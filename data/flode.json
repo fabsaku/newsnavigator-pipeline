@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-11-28T14:04:54.134974+00:00",
+  "skapad": "2026-11-28T15:06:09.534535+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -7,48 +7,50 @@
       "id": "0e779a88fc",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 33.8,
+      "poang": 33.3,
       "vikt": {
-        "bredd": 1.182,
+        "bredd": 1.118,
         "regioner": {
           "europa": 3,
           "afrika": 1,
-          "asien": 5,
-          "mellanostern": 4
+          "asien": 6,
+          "mellanostern": 3,
+          "usa": 1
         },
-        "timmar": 44,
+        "timmar": 45,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 13,
+      "antal_kallor": 14,
       "har_primarkalla": false,
-      "senast": "2026-11-28T13:32:17+00:00",
+      "senast": "2026-11-28T14:31:26+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVTE6GZNU2Ldb1twAxhE'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVXu22szMMhYKkQQEQHi'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.77,
+      "sammanhang": 0.769,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "afrika",
           "asien",
           "europa",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "europa": [
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-              "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-              "tid": 1795872737.0,
+              "rubrik": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+              "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+              "tid": 1795876286.0,
               "statskontrollerad": false
             },
             {
@@ -106,9 +108,17 @@
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Israeli strike killed two staff outside Gaza clinic, MSF says",
+              "rubrik": "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic",
               "url": "https://www.straitstimes.com/world/europe/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
               "tid": 1795853240.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+              "url": "https://www.dawn.com/news/2047658/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+              "tid": 1795851682.0,
               "statskontrollerad": false
             },
             {
@@ -138,20 +148,22 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
-              "url": "https://www.arabnews.com/middle-east/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-3014339",
-              "tid": 1795840401.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The National",
               "land": "AE",
               "rubrik": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
               "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/",
               "tid": 1795863702.0,
               "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+              "tid": 1795875926.0,
+              "statskontrollerad": false
             }
           ]
         },
@@ -160,13 +172,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+      "reserv_rubrik": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
       "kallor": [
         {
           "namn": "France 24",
-          "rubrik": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-          "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-          "tid": 1795872737.0,
+          "rubrik": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+          "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+          "tid": 1795876286.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -272,12 +284,24 @@
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Israeli strike killed two staff outside Gaza clinic, MSF says",
+          "rubrik": "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic",
           "url": "https://www.straitstimes.com/world/europe/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
           "tid": 1795853240.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "url": "https://www.dawn.com/news/2047658/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+          "tid": 1795851682.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -295,14 +319,14 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Arab News",
-          "rubrik": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
-          "url": "https://www.arabnews.com/middle-east/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-3014339",
-          "tid": 1795840401.0,
-          "betalvagg": false,
+          "namn": "The New York Times",
+          "rubrik": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "tid": 1795875926.0,
+          "betalvagg": true,
           "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -322,7 +346,7 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -335,16 +359,16 @@
       "id": "b7446b8a47",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 30.8,
+      "poang": 30.9,
       "vikt": {
         "bredd": 0.882,
         "regioner": {
+          "europa": 2,
           "asien": 8,
           "mellanostern": 1,
-          "europa": 2,
           "afrika": 1
         },
-        "timmar": 44,
+        "timmar": 45,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -353,14 +377,14 @@
       "maste": false,
       "antal_kallor": 12,
       "har_primarkalla": false,
-      "senast": "2026-11-28T13:57:25+00:00",
+      "senast": "2026-11-28T14:35:57+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVTE6HZZveqxhJSqnn3Q'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVXu247GKFM8KYH5KX3w'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.699,
+      "sammanhang": 0.676,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -370,6 +394,24 @@
           "mellanostern"
         ],
         "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+              "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+              "tid": 1795876557.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Taiwan election: DPP gains ground but loses Taipei race",
+              "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
+              "tid": 1795833420.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
               "kalla": "ABC News (Australien)",
@@ -377,6 +419,14 @@
               "rubrik": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
               "url": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
               "tid": 1795874245.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "KMT's Lee wins New Taipei mayoral race, extends party's rule (update)",
+              "url": "https://focustaiwan.tw/politics/202611280026",
+              "tid": 1795873619.0,
               "statskontrollerad": false
             },
             {
@@ -393,14 +443,6 @@
               "rubrik": "Taipei mayor re-elected in tight election race",
               "url": "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471",
               "tid": 1795871640.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Focus Taiwan",
-              "land": "TW",
-              "rubrik": "KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-              "url": "https://focustaiwan.tw/politics/202611280014",
-              "tid": 1795868612.0,
               "statskontrollerad": false
             },
             {
@@ -446,24 +488,6 @@
               "statskontrollerad": false
             }
           ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Taiwan holds elections to choose mayors and other local leaders",
-              "url": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
-              "tid": 1795864009.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Polls close in Taiwan's closely watched local elections",
-              "url": "https://www.dw.com/en/polls-close-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795833420.0,
-              "statskontrollerad": false
-            }
-          ],
           "afrika": [
             {
               "kalla": "Daily Maverick",
@@ -480,8 +504,20 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
+      "reserv_rubrik": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
       "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+          "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+          "tid": 1795876557.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "ABC News (Australien)",
           "rubrik": "Taiwan elections: Candidate criticised by China concedes Taipei mayoral race",
@@ -492,6 +528,18 @@
           "land": "AU",
           "region": "asien",
           "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "KMT's Lee wins New Taipei mayoral race, extends party's rule (update)",
+          "url": "https://focustaiwan.tw/politics/202611280026",
+          "tid": 1795873619.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
+          "region": "asien",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -531,30 +579,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Focus Taiwan",
-          "rubrik": "KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-          "url": "https://focustaiwan.tw/politics/202611280014",
-          "tid": 1795868612.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "TW",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Taiwan holds elections to choose mayors and other local leaders",
-          "url": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
-          "tid": 1795864009.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Hindu",
           "rubrik": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
           "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece",
@@ -568,8 +592,8 @@
         },
         {
           "namn": "Deutsche Welle",
-          "rubrik": "Polls close in Taiwan's closely watched local elections",
-          "url": "https://www.dw.com/en/polls-close-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-all-1573-rdf",
+          "rubrik": "Taiwan election: DPP gains ground but loses Taipei race",
+          "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
           "tid": 1795833420.0,
           "betalvagg": false,
           "typ": "media",
@@ -640,246 +664,143 @@
       "data": null
     },
     {
-      "id": "b21ae77d72",
+      "id": "a921765792",
       "amnen": [
-        "geopolitik",
-        "varlden"
+        "latinamerika",
+        "usa"
       ],
       "amnen_sektion": [
-        "geopolitik"
+        "latinamerika",
+        "usa"
       ],
-      "poang": 30.5,
+      "poang": 30.8,
       "vikt": {
-        "bredd": 0.22,
+        "bredd": 1.104,
         "regioner": {
+          "latinamerika": 2,
           "europa": 1,
-          "usa": 1,
-          "mellanostern": 1
+          "mellanostern": 4,
+          "asien": 4
         },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-11-27T21:41:12+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVTE6FKYR8hhyXJ99AL4'}"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.443,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-              "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-              "tid": 1795813752.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-              "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-              "tid": 1795815672.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Russia-Ukraine war increasingly expanding out to sea",
-              "url": "https://www.thenationalnews.com/news/2026/11/27/russia-ukraine-war-increasingly-expanding-out-to-sea/",
-              "tid": 1795773998.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-      "kallor": [
-        {
-          "namn": "France 24",
-          "rubrik": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-          "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-          "tid": 1795813752.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-          "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-          "tid": 1795815672.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Russia-Ukraine war increasingly expanding out to sea",
-          "url": "https://www.thenationalnews.com/news/2026/11/27/russia-ukraine-war-increasingly-expanding-out-to-sea/",
-          "tid": 1795773998.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "28342cc91e",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 30.2,
-      "vikt": {
-        "bredd": 0.587,
-        "regioner": {
-          "asien": 3,
-          "mellanostern": 2,
-          "europa": 2,
-          "usa": 1
-        },
-        "timmar": 77,
+        "timmar": 26,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 8,
+      "antal_kallor": 11,
       "har_primarkalla": false,
-      "senast": "2026-11-28T06:40:04+00:00",
+      "senast": "2026-11-28T14:54:36+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVTE6FaBazXV74beaGFX'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVXu23NTzUG6MAgaAybt'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.569,
+      "sammanhang": 0.626,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "mellanostern",
-          "usa"
+          "latinamerika",
+          "mellanostern"
         ],
         "per_region": {
-          "asien": [
+          "latinamerika": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
-              "url": "https://www.straitstimes.com/world/united-states/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast",
-              "tid": 1795848004.0,
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Francesca Albanese, relatora de la ONU que acusa a Israel de genocidio, llega a México luego de que Costa Rica le rechazó el ingreso al país",
+              "url": "https://www.eltiempo.com/mundo/latinoamerica/francesca-albanese-relatora-de-la-onu-que-acusa-a-israel-de-genocidio-llega-a-mexico-luego-de-que-costa-rica-le-rechazo-el-ingreso-al-pais-3605143",
+              "tid": 1795877676.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "After Thanksgiving storms bring flooding, power outages and snow, cleanup begins across the US",
-              "url": "https://www.hindustantimes.com/world-news/us-news/after-thanksgiving-storms-bring-flooding-power-outages-and-snow-cleanup-begins-across-the-us-101795838921340.html",
-              "tid": 1795841463.0,
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
+              "url": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
+              "tid": 1795858200.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Severe weather disrupts Thanksgiving travel across US",
-              "url": "https://newsus.cgtn.com/news/2026-11-28/Severe-weather-disrupts-Thanksgiving-travel-across-US-1SqCTUzNHEY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1795817052.0,
-              "statskontrollerad": true
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
-              "url": "https://www.arabnews.com/world/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast-3014327",
-              "tid": 1795821353.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
-              "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
-              "tid": 1795798709.0,
-              "statskontrollerad": true
             }
           ],
           "europa": [
             {
               "kalla": "The Guardian",
               "land": "GB",
-              "rubrik": "Thousands still without power after storms that snarled Thanksgiving travel",
-              "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-              "tid": 1795817696.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-              "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-              "tid": 1795798007.0,
+              "rubrik": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+              "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+              "tid": 1795875113.0,
               "statskontrollerad": false
             }
           ],
-          "usa": [
+          "mellanostern": [
             {
-              "kalla": "The Washington Times",
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Francesca Albanese leaves Costa Rica after being denied entry, airport detention",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/francesca-albanese-leaves-costa-rice-after-been-denied-entry-and",
+              "tid": 1795867785.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
+              "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
+              "tid": 1795853118.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
               "land": "US",
-              "rubrik": "Parts of the U.S. clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/parts-us-clean-power-outages-slowly-restored-thanksgiving-storm-soaks/",
-              "tid": 1795811652.0,
+              "rubrik": "UN rapporteur to leave for Mexico after halted at Costa Rica airport",
+              "url": "https://www.al-monitor.com/originals/2026/11/un-rapporteur-leave-mexico-after-halted-costa-rica-airport",
+              "tid": 1795815026.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "UN special rapporteur Francesca Albanese denied entry to Costa Rica",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/28/un-special-rapporteur-francesca-albanese-denied-entry-to-costa-rica/",
+              "tid": 1795851073.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Francesca Albanese, UN rapporteur on Palestinian rights, to leave for Mexico after Costa Rica government denies entry",
+              "url": "https://www.hindustantimes.com/world-news/francesca-albanese-un-rapporteur-on-palestinian-rights-to-leave-for-mexico-after-costa-rica-government-denies-entry-101795839733586.html",
+              "tid": 1795840210.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Costa Rica bars UN-picked human rights expert on Palestinian territories",
+              "url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
+              "tid": 1795836442.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "UN rapporteur halted at Costa Rica airport to leave for Mexico on Nov 28",
+              "url": "https://www.straitstimes.com/world/un-rapporteur-halted-at-costa-rica-airport-to-leave-on-saturday",
+              "tid": 1795832400.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Costa Rica bars entry to UN rapporteur over ‘links to terrorist acts’",
+              "url": "https://www.thehindu.com/news/international/costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts/article71749582.ece",
+              "tid": 1795769775.0,
               "statskontrollerad": false
             }
           ]
@@ -889,25 +810,73 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
+      "reserv_rubrik": "Francesca Albanese, relatora de la ONU que acusa a Israel de genocidio, llega a México luego de que Costa Rica le rechazó el ingreso al país",
       "kallor": [
         {
-          "namn": "The Straits Times",
-          "rubrik": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
-          "url": "https://www.straitstimes.com/world/united-states/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast",
-          "tid": 1795848004.0,
+          "namn": "El Tiempo",
+          "rubrik": "Francesca Albanese, relatora de la ONU que acusa a Israel de genocidio, llega a México luego de que Costa Rica le rechazó el ingreso al país",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/francesca-albanese-relatora-de-la-onu-que-acusa-a-israel-de-genocidio-llega-a-mexico-luego-de-que-costa-rica-le-rechazo-el-ingreso-al-pais-3605143",
+          "tid": 1795877676.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
-          "region": "asien",
+          "land": "CO",
+          "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
+          "namn": "The Guardian",
+          "rubrik": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "tid": 1795875113.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Francesca Albanese leaves Costa Rica after being denied entry, airport detention",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/francesca-albanese-leaves-costa-rice-after-been-denied-entry-and",
+          "tid": 1795867785.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
+          "url": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
+          "tid": 1795858200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
+          "tid": 1795853118.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Hindustan Times",
-          "rubrik": "After Thanksgiving storms bring flooding, power outages and snow, cleanup begins across the US",
-          "url": "https://www.hindustantimes.com/world-news/us-news/after-thanksgiving-storms-bring-flooding-power-outages-and-snow-cleanup-begins-across-the-us-101795838921340.html",
-          "tid": 1795841463.0,
+          "rubrik": "Francesca Albanese, UN rapporteur on Palestinian rights, to leave for Mexico after Costa Rica government denies entry",
+          "url": "https://www.hindustantimes.com/world-news/francesca-albanese-un-rapporteur-on-palestinian-rights-to-leave-for-mexico-after-costa-rica-government-denies-entry-101795839733586.html",
+          "tid": 1795840210.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -916,70 +885,58 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Arab News",
-          "rubrik": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
-          "url": "https://www.arabnews.com/world/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast-3014327",
-          "tid": 1795821353.0,
+          "namn": "South China Morning Post",
+          "rubrik": "Costa Rica bars UN-picked human rights expert on Palestinian territories",
+          "url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
+          "tid": 1795836442.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SA",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "UN rapporteur halted at Costa Rica airport to leave for Mexico on Nov 28",
+          "url": "https://www.straitstimes.com/world/un-rapporteur-halted-at-costa-rica-airport-to-leave-on-saturday",
+          "tid": 1795832400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "UN rapporteur to leave for Mexico after halted at Costa Rica airport",
+          "url": "https://www.al-monitor.com/originals/2026/11/un-rapporteur-leave-mexico-after-halted-costa-rica-airport",
+          "tid": 1795815026.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
           "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "Thousands still without power after storms that snarled Thanksgiving travel",
-          "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-          "tid": 1795817696.0,
+          "namn": "The Hindu",
+          "rubrik": "Costa Rica bars entry to UN rapporteur over ‘links to terrorist acts’",
+          "url": "https://www.thehindu.com/news/international/costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts/article71749582.ece",
+          "tid": 1795769775.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "Parts of the U.S. clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-          "url": "https://www.washingtontimes.com/news/2026/nov/27/parts-us-clean-power-outages-slowly-restored-thanksgiving-storm-soaks/",
-          "tid": 1795811652.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-          "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-          "tid": 1795798007.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Severe weather disrupts Thanksgiving travel across US",
-          "url": "https://newsus.cgtn.com/news/2026-11-28/Severe-weather-disrupts-Thanksgiving-travel-across-US-1SqCTUzNHEY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1795817052.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
+          "land": "IN",
           "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "agare": "privat",
+          "statskontrollerad": false
         },
         {
           "namn": "The National",
-          "rubrik": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
-          "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
-          "tid": 1795798709.0,
+          "rubrik": "UN special rapporteur Francesca Albanese denied entry to Costa Rica",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/un-special-rapporteur-francesca-albanese-denied-entry-to-costa-rica/",
+          "tid": 1795851073.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -991,7 +948,151 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "2d31a12558",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 30.0,
+      "vikt": {
+        "bredd": 0.487,
+        "regioner": {
+          "afrika": 1,
+          "mellanostern": 2,
+          "asien": 1
+        },
+        "timmar": 92,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T14:32:16+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVXu23sWkyUwM1e4mEYq'}"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.655,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
+              "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
+              "tid": 1795876336.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Saudi-led coalition says it intercepted ballistic missile fired towards southern Saudi town",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-ballistic-missile-fired-towards",
+              "tid": 1795876246.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/28/live-iran-war-houthis-saudi-arabia/",
+              "tid": 1795841718.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Saudi strike kills 11 in Yemen, reports Houthi media",
+              "url": "https://www.thehindu.com/news/international/saudi-strike-kills-11-in-yemen-reports-houthi-media/article71752134.ece",
+              "tid": 1795801926.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
+      "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
+          "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
+          "tid": 1795876336.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Saudi-led coalition says it intercepted ballistic missile fired towards southern Saudi town",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-ballistic-missile-fired-towards",
+          "tid": 1795876246.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Saudi strike kills 11 in Yemen, reports Houthi media",
+          "url": "https://www.thehindu.com/news/international/saudi-strike-kills-11-in-yemen-reports-houthi-media/article71752134.ece",
+          "tid": 1795801926.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/live-iran-war-houthis-saudi-arabia/",
+          "tid": 1795841718.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
@@ -1105,255 +1206,6 @@
       "data": null
     },
     {
-      "id": "63e18907ca",
-      "amnen": [
-        "latinamerika"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 29.1,
-      "vikt": {
-        "bredd": 0.89,
-        "regioner": {
-          "europa": 3,
-          "mellanostern": 3,
-          "latinamerika": 2,
-          "asien": 1
-        },
-        "timmar": 29,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T13:36:36+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.768,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
-              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-              "tid": 1795872996.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Argentina fails to block oil drilling off Falkland Islands",
-              "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-              "tid": 1795872130.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "UN-backed court rejects Argentine's bid to stop Falklands oil project",
-              "url": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
-              "tid": 1795872782.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands",
-              "url": "https://www.arabnews.com/world/argentina-loses-bid-to-halt-oil-drilling-at-nearby-uk-held-falkland-islands-3014379",
-              "tid": 1795872695.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "UN-backed court rejects Argentine bid to halt Falklands oil project",
-              "url": "https://www.al-monitor.com/originals/2026/11/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project-0",
-              "tid": 1795872621.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-              "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-              "tid": 1795872264.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
-              "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1795872000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Buenos Aires Times",
-              "land": "AR",
-              "rubrik": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-              "url": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
-              "tid": 1795864212.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-              "url": "https://www.straitstimes.com/world/europe/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
-              "tid": 1795869134.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
-      "kallor": [
-        {
-          "namn": "BBC World",
-          "rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-          "tid": 1795872996.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Arab News",
-          "rubrik": "Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands",
-          "url": "https://www.arabnews.com/world/argentina-loses-bid-to-halt-oil-drilling-at-nearby-uk-held-falkland-islands-3014379",
-          "tid": 1795872695.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "UN-backed court rejects Argentine bid to halt Falklands oil project",
-          "url": "https://www.al-monitor.com/originals/2026/11/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project-0",
-          "tid": 1795872621.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-          "tid": 1795872264.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Argentina fails to block oil drilling off Falkland Islands",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-          "tid": 1795872130.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
-          "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1795872000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-          "url": "https://www.straitstimes.com/world/europe/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
-          "tid": 1795869134.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Buenos Aires Times",
-          "rubrik": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-          "url": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
-          "tid": 1795864212.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "UN-backed court rejects Argentine's bid to stop Falklands oil project",
-          "url": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
-          "tid": 1795872782.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "6343c8cd51",
       "amnen": [
         "usa",
@@ -1458,6 +1310,296 @@
       "data": null
     },
     {
+      "id": "8ee2a985ff",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 29.0,
+      "vikt": {
+        "bredd": 0.461,
+        "regioner": {
+          "mellanostern": 1,
+          "asien": 2,
+          "europa": 1,
+          "afrika": 1
+        },
+        "timmar": 78,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T09:59:11+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.77,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
+              "tid": 1795859951.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+              "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+              "tid": 1795843536.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction",
+              "url": "https://www.straitstimes.com/world/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction",
+              "tid": 1795789922.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Kenyan doomsday cult leader convicted over further 123 deaths",
+              "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+              "tid": 1795799971.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Kenyan starvation cult leader convicted of radicalisation",
+              "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+              "tid": 1795784801.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
+          "tid": 1795859951.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Kenya cult leader found guilty of manslaughter of 123 followers asked to starve to meet Jesus",
+          "url": "https://www.thehindu.com/news/international/kenya-cult-leader-found-guilty-of-manslaughter-of-123-followers-asked-to-starve-to-meet-jesus/article71753625.ece",
+          "tid": 1795843536.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Kenyan doomsday cult leader convicted over further 123 deaths",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+          "tid": 1795799971.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction",
+          "url": "https://www.straitstimes.com/world/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction",
+          "tid": 1795789922.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Kenyan starvation cult leader convicted of radicalisation",
+          "url": "http://www.africanews.com/2026/11/27/kenyan-starvation-cult-leader-convicted-of-radicalisation/",
+          "tid": 1795784801.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: convicted"
+      ],
+      "data": null
+    },
+    {
+      "id": "969b07bb89",
+      "amnen": [
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 28.7,
+      "vikt": {
+        "bredd": 0.345,
+        "regioner": {
+          "mellanostern": 2,
+          "asien": 1
+        },
+        "timmar": 95,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T10:32:42+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.644,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+              "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
+              "tid": 1795861962.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Trump backs Iraq's Al Zaidi as tensions rise with Kurds",
+              "url": "https://www.thenationalnews.com/news/us/2026/11/27/trump-backs-iraqs-al-zaidi-in-fight-against-oil-smuggling/",
+              "tid": 1795792503.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump backs Iraqi PM al-Zaidi’s plan to end oil smuggling and bring weapons under state control: Report",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-backs-iraqi-pm-al-zaidi-s-plan-to-end-oil-smuggling-and-bring-weapons-under-state-control-report-101795820770163.html",
+              "tid": 1795821406.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+          "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
+          "tid": 1795861962.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump backs Iraqi PM al-Zaidi’s plan to end oil smuggling and bring weapons under state control: Report",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-backs-iraqi-pm-al-zaidi-s-plan-to-end-oil-smuggling-and-bring-weapons-under-state-control-report-101795820770163.html",
+          "tid": 1795821406.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Trump backs Iraq's Al Zaidi as tensions rise with Kurds",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/27/trump-backs-iraqs-al-zaidi-in-fight-against-oil-smuggling/",
+          "tid": 1795792503.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "9127e7b5e5",
       "amnen": [],
       "amnen_sektion": [],
@@ -1469,7 +1611,7 @@
           "afrika": 2,
           "asien": 1
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1599,6 +1741,183 @@
       "data": null
     },
     {
+      "id": "9fdad26e83",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.329,
+        "regioner": {
+          "asien": 3,
+          "europa": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T14:09:55+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.681,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
+              "tid": 1795874995.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Russia says shot down more than 1,200 Ukraine drones overnight",
+              "url": "https://www.channelnewsasia.com/world/russia-ukraine-shot-down-drones-overnight-6589261",
+              "tid": 1795851660.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Russia says it downed 1,246 Ukrainian drones overnight",
+              "url": "https://www.straitstimes.com/world/europe/russia-says-it-downed-1246-ukrainian-drones-overnight",
+              "tid": 1795850818.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
+              "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+              "tid": 1795860308.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
+              "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
+              "tid": 1795849920.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Ukrainian drones strike St. Petersburg and three Russian regions, injuring three and disrupting flights",
+              "url": "https://meduza.io/en/news/2026/11/27/ukrainian-drones-strike-st-petersburg-and-three-russian-regions-injuring-three-and-disrupting-flights",
+              "tid": 1795767152.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
+      "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
+          "tid": 1795874995.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
+          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+          "tid": 1795860308.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Russia says shot down more than 1,200 Ukraine drones overnight",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-shot-down-drones-overnight-6589261",
+          "tid": 1795851660.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Russia says it downed 1,246 Ukrainian drones overnight",
+          "url": "https://www.straitstimes.com/world/europe/russia-says-it-downed-1246-ukrainian-drones-overnight",
+          "tid": 1795850818.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
+          "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
+          "tid": 1795849920.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Ukrainian drones strike St. Petersburg and three Russian regions, injuring three and disrupting flights",
+          "url": "https://meduza.io/en/news/2026/11/27/ukrainian-drones-strike-st-petersburg-and-three-russian-regions-injuring-three-and-disrupting-flights",
+          "tid": 1795767152.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "6a4e75d3a6",
       "amnen": [
         "usa",
@@ -1614,7 +1933,7 @@
           "afrika": 3,
           "asien": 1
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1909,147 +2228,6 @@
       "data": null
     },
     {
-      "id": "68b751956e",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.4,
-      "vikt": {
-        "bredd": 0.308,
-        "regioner": {
-          "asien": 2,
-          "europa": 1,
-          "afrika": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T11:32:50+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.755,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
-              "url": "https://www.hindustantimes.com/world-news/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelensky-says-101795864505480.html",
-              "tid": 1795865570.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
-              "url": "https://www.straitstimes.com/world/europe/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelenskiy-says",
-              "tid": 1795858929.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Zelensky acknowledges Ukraine did not coordinate Libya strike with European partners",
-              "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
-              "tid": 1795803998.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
-              "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
-              "tid": 1795768669.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
-          "url": "https://www.hindustantimes.com/world-news/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelensky-says-101795864505480.html",
-          "tid": 1795865570.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
-          "url": "https://www.straitstimes.com/world/europe/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelenskiy-says",
-          "tid": 1795858929.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Zelensky acknowledges Ukraine did not coordinate Libya strike with European partners",
-          "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
-          "tid": 1795803998.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
-          "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
-          "tid": 1795768669.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "d655950f02",
       "amnen": [
         "ai",
@@ -2060,13 +2238,13 @@
         "ai",
         "halvledare"
       ],
-      "poang": 28.3,
+      "poang": 28.4,
       "vikt": {
         "bredd": 0.118,
         "regioner": {
           "asien": 2
         },
-        "timmar": 73,
+        "timmar": 74,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2149,6 +2327,169 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (2)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "0dc8dea10e",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 28.2,
+      "vikt": {
+        "bredd": 0.376,
+        "regioner": {
+          "asien": 3,
+          "europa": 1,
+          "mellanostern": 1
+        },
+        "timmar": 78,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T04:51:03+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.578,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "After Thanksgiving storms bring flooding, power outages and snow, cleanup begins across the US",
+              "url": "https://www.hindustantimes.com/world-news/us-news/after-thanksgiving-storms-bring-flooding-power-outages-and-snow-cleanup-begins-across-the-us-101795838921340.html",
+              "tid": 1795841463.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Hundreds of thousands out of power in US after Thanksgiving storm",
+              "url": "https://www.straitstimes.com/world/united-states/hundreds-of-thousands-out-of-power-in-us-after-thanksgiving-storm",
+              "tid": 1795807362.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Severe weather disrupts Thanksgiving travel across US",
+              "url": "https://newsus.cgtn.com/news/2026-11-28/Severe-weather-disrupts-Thanksgiving-travel-across-US-1SqCTUzNHEY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1795817052.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+              "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+              "tid": 1795798007.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
+              "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
+              "tid": 1795798709.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "After Thanksgiving storms bring flooding, power outages and snow, cleanup begins across the US",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "After Thanksgiving storms bring flooding, power outages and snow, cleanup begins across the US",
+          "url": "https://www.hindustantimes.com/world-news/us-news/after-thanksgiving-storms-bring-flooding-power-outages-and-snow-cleanup-begins-across-the-us-101795838921340.html",
+          "tid": 1795841463.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Hundreds of thousands out of power in US after Thanksgiving storm",
+          "url": "https://www.straitstimes.com/world/united-states/hundreds-of-thousands-out-of-power-in-us-after-thanksgiving-storm",
+          "tid": 1795807362.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+          "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+          "tid": 1795798007.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Severe weather disrupts Thanksgiving travel across US",
+          "url": "https://newsus.cgtn.com/news/2026-11-28/Severe-weather-disrupts-Thanksgiving-travel-across-US-1SqCTUzNHEY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1795817052.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Thanksgiving storms batter US, leaving hundreds of thousands without power",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/27/thanksgiving-storms-flight-delays-cancellations/",
+          "tid": 1795798709.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -2360,21 +2701,21 @@
       "data": null
     },
     {
-      "id": "bba9c89d7b",
+      "id": "753ea5581e",
       "amnen": [
         "geopolitik"
       ],
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 27.8,
+      "poang": 27.9,
       "vikt": {
         "bredd": 0.58,
         "regioner": {
           "asien": 5,
           "mellanostern": 2
         },
-        "timmar": 44,
+        "timmar": 45,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2562,44 +2903,76 @@
       "data": null
     },
     {
-      "id": "2a622a9d06",
+      "id": "68b751956e",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.3,
+      "poang": 27.8,
       "vikt": {
-        "bredd": 0.202,
+        "bredd": 0.451,
         "regioner": {
-          "asien": 1,
+          "asien": 2,
+          "europa": 1,
+          "afrika": 1,
           "mellanostern": 1
         },
-        "timmar": 96,
+        "timmar": 60,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-11-28T04:45:00+00:00",
+      "senast": "2026-11-28T14:04:35+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.661,
+      "sammanhang": 0.666,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
+          "europa",
           "mellanostern"
         ],
         "per_region": {
           "asien": [
             {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "The week in photos: November 21-27, 2026",
-              "url": "https://www.rappler.com/world/the-week-in-photos-november-21-27-2026/",
-              "tid": 1795841100.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
+              "url": "https://www.hindustantimes.com/world-news/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelensky-says-101795864505480.html",
+              "tid": 1795865570.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
+              "url": "https://www.straitstimes.com/world/europe/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelenskiy-says",
+              "tid": 1795858929.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Zelensky acknowledges Ukraine did not coordinate Libya strike with European partners",
+              "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
+              "tid": 1795803998.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
+              "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
+              "tid": 1795768669.0,
               "statskontrollerad": false
             }
           ],
@@ -2607,37 +2980,73 @@
             {
               "kalla": "The National",
               "land": "AE",
-              "rubrik": "Cartoon for November 28, 2026",
-              "url": "https://www.thenationalnews.com/opinion/cartoon/2026/11/27/un-unifil-lebanon-israel-hezbollah/",
-              "tid": 1795802001.0,
+              "rubrik": "Italy-Ukraine relations grow tense over attack on Russian warship in Libya",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/28/italy-ukraine-relations-grow-tense-over-attack-on-russian-warship-in-libya/",
+              "tid": 1795874675.0,
               "statskontrollerad": true
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": false,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "The week in photos: November 21-27, 2026",
+      "reserv_rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
       "kallor": [
         {
-          "namn": "Rappler",
-          "rubrik": "The week in photos: November 21-27, 2026",
-          "url": "https://www.rappler.com/world/the-week-in-photos-november-21-27-2026/",
-          "tid": 1795841100.0,
+          "namn": "Hindustan Times",
+          "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelensky says",
+          "url": "https://www.hindustantimes.com/world-news/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelensky-says-101795864505480.html",
+          "tid": 1795865570.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "PH",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
+          "namn": "The Straits Times",
+          "rubrik": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
+          "url": "https://www.straitstimes.com/world/europe/ukraines-attack-on-russian-ship-in-libya-was-not-coordinated-with-partners-zelenskiy-says",
+          "tid": 1795858929.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Zelensky acknowledges Ukraine did not coordinate Libya strike with European partners",
+          "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
+          "tid": 1795803998.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Italy says not informed about Ukraine drone strike on Russian ships in Libya",
+          "url": "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
+          "tid": 1795768669.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The National",
-          "rubrik": "Cartoon for November 28, 2026",
-          "url": "https://www.thenationalnews.com/opinion/cartoon/2026/11/27/un-unifil-lebanon-israel-hezbollah/",
-          "tid": 1795802001.0,
+          "rubrik": "Italy-Ukraine relations grow tense over attack on Russian warship in Libya",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/italy-ukraine-relations-grow-tense-over-attack-on-russian-warship-in-libya/",
+          "tid": 1795874675.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -2648,126 +3057,228 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "ingen källkontroll"
       ],
       "data": null
     },
     {
-      "id": "109be638ad",
+      "id": "63e18907ca",
       "amnen": [
-        "ai",
-        "rymd"
+        "latinamerika"
       ],
       "amnen_sektion": [
-        "ai",
-        "rymd"
+        "latinamerika"
       ],
-      "poang": 27.3,
+      "poang": 27.8,
       "vikt": {
-        "bredd": 0.097,
+        "bredd": 0.747,
         "regioner": {
-          "usa": 2,
-          "europa": 1
+          "europa": 3,
+          "mellanostern": 2,
+          "latinamerika": 2,
+          "asien": 1
         },
-        "timmar": 61,
+        "timmar": 30,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 8,
       "har_primarkalla": false,
-      "senast": "2026-11-28T13:00:00+00:00",
+      "senast": "2026-11-28T13:36:36+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.589,
+      "sammanhang": 0.78,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "asien",
           "europa",
-          "usa"
+          "latinamerika",
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
+          "europa": [
             {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
-              "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-              "tid": 1795870800.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
+              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+              "tid": 1795872996.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "FCC approves 1 million SpaceX satellites for data centers in space",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/fcc-approves-1-million-spacex-satellites-data-centers-space/",
-              "tid": 1795816018.0,
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Argentina fails to block oil drilling off Falkland Islands",
+              "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+              "tid": 1795872130.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "UN-backed court rejects Argentine's bid to stop Falklands oil project",
+              "url": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
+              "tid": 1795872782.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "mellanostern": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "AI data centers in space: Millions of satellites and so many unknowns",
-              "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795867740.0,
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "UN-backed court rejects Argentine bid to halt Falklands oil project",
+              "url": "https://www.al-monitor.com/originals/2026/11/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project-0",
+              "tid": 1795872621.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+              "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+              "tid": 1795872264.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
+              "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1795872000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Buenos Aires Times",
+              "land": "AR",
+              "rubrik": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
+              "url": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
+              "tid": 1795864212.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+              "url": "https://www.straitstimes.com/world/europe/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
+              "tid": 1795869134.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+      "reserv_rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
       "kallor": [
         {
-          "namn": "Tom's Hardware",
-          "rubrik": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
-          "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-          "tid": 1795870800.0,
+          "namn": "BBC World",
+          "rubrik": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "tid": 1795872996.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "AI data centers in space: Millions of satellites and so many unknowns",
-          "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-all-1573-rdf",
-          "tid": 1795867740.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
+          "land": "GB",
           "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Times",
-          "rubrik": "FCC approves 1 million SpaceX satellites for data centers in space",
-          "url": "https://www.washingtontimes.com/news/2026/nov/27/fcc-approves-1-million-spacex-satellites-data-centers-space/",
-          "tid": 1795816018.0,
+          "namn": "Al-Monitor",
+          "rubrik": "UN-backed court rejects Argentine bid to halt Falklands oil project",
+          "url": "https://www.al-monitor.com/originals/2026/11/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project-0",
+          "tid": 1795872621.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
-          "region": "usa",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+          "tid": 1795872264.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Argentina fails to block oil drilling off Falkland Islands",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "tid": 1795872130.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
+          "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1795872000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+          "url": "https://www.straitstimes.com/world/europe/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
+          "tid": 1795869134.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Buenos Aires Times",
+          "rubrik": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
+          "url": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
+          "tid": 1795864212.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AR",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "UN-backed court rejects Argentine's bid to stop Falklands oil project",
+          "url": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
+          "tid": 1795872782.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         }
@@ -2775,12 +3286,146 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "17c3b52cde",
+      "amnen": [
+        "asien"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.6,
+      "vikt": {
+        "bredd": 0.235,
+        "regioner": {
+          "asien": 4
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T10:37:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.739,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Saudi, Houthis trade strikes targeting capitals",
+              "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
+              "tid": 1795862220.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Saudi Arabia, Houthis trade attacks on rival capitals",
+              "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
+              "tid": 1795851352.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Saudis, Houthis trade strikes targeting capitals",
+              "url": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals",
+              "tid": 1795844400.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Makkah pact nations review regional security, condemn Houthi attacks on Saudi Arabia",
+              "url": "https://www.dawn.com/news/2047415/makkah-pact-nations-review-regional-security-condemn-houthi-attacks-on-saudi-arabia",
+              "tid": 1795804084.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Saudi, Houthis trade strikes targeting capitals",
+      "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "Saudi, Houthis trade strikes targeting capitals",
+          "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
+          "tid": 1795862220.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Saudi Arabia, Houthis trade attacks on rival capitals",
+          "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
+          "tid": 1795851352.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Saudis, Houthis trade strikes targeting capitals",
+          "url": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals",
+          "tid": 1795844400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Makkah pact nations review regional security, condemn Houthi attacks on Saudi Arabia",
+          "url": "https://www.dawn.com/news/2047415/makkah-pact-nations-review-regional-security-condemn-houthi-attacks-on-saudi-arabia",
+          "tid": 1795804084.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "bara en region"
       ],
       "data": null
     },
@@ -2788,7 +3433,7 @@
       "id": "ccb66f3f83",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.3,
+      "poang": 27.4,
       "vikt": {
         "bredd": 0.62,
         "regioner": {
@@ -2796,7 +3441,7 @@
           "mellanostern": 2,
           "latinamerika": 1
         },
-        "timmar": 36,
+        "timmar": 37,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2985,19 +3630,17 @@
       "data": null
     },
     {
-      "id": "8055b26aef",
-      "amnen": [
-        "mellanostern",
-        "varlden"
-      ],
+      "id": "2a622a9d06",
+      "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.2,
+      "poang": 27.3,
       "vikt": {
-        "bredd": 0.286,
+        "bredd": 0.202,
         "regioner": {
-          "mellanostern": 2
+          "asien": 1,
+          "mellanostern": 1
         },
-        "timmar": 77,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3006,32 +3649,35 @@
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-11-27T23:51:52+00:00",
+      "senast": "2026-11-28T04:45:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.552,
+      "sammanhang": 0.661,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "asien",
           "mellanostern"
         ],
         "per_region": {
-          "mellanostern": [
+          "asien": [
             {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Iraq oil smuggling clampdown threatens ties with Kurds, Iran",
-              "url": "https://www.arabnews.com/middle-east/iraq-oil-smuggling-clampdown-threatens-ties-with-kurds-iran-3014332",
-              "tid": 1795823512.0,
+              "kalla": "Rappler",
+              "land": "PH",
+              "rubrik": "The week in photos: November 21-27, 2026",
+              "url": "https://www.rappler.com/world/the-week-in-photos-november-21-27-2026/",
+              "tid": 1795841100.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "mellanostern": [
             {
               "kalla": "The National",
               "land": "AE",
-              "rubrik": "Iraq estimates $100bn lost to Kurdistan oil smuggling",
-              "url": "https://www.thenationalnews.com/news/mena/2026/11/27/iraqs-government-closes-two-border-crossing-with-iran-and-syria/",
-              "tid": 1795758462.0,
+              "rubrik": "Cartoon for November 28, 2026",
+              "url": "https://www.thenationalnews.com/opinion/cartoon/2026/11/27/un-unifil-lebanon-israel-hezbollah/",
+              "tid": 1795802001.0,
               "statskontrollerad": true
             }
           ]
@@ -3041,25 +3687,25 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Iraq oil smuggling clampdown threatens ties with Kurds, Iran",
+      "reserv_rubrik": "The week in photos: November 21-27, 2026",
       "kallor": [
         {
-          "namn": "Arab News",
-          "rubrik": "Iraq oil smuggling clampdown threatens ties with Kurds, Iran",
-          "url": "https://www.arabnews.com/middle-east/iraq-oil-smuggling-clampdown-threatens-ties-with-kurds-iran-3014332",
-          "tid": 1795823512.0,
+          "namn": "Rappler",
+          "rubrik": "The week in photos: November 21-27, 2026",
+          "url": "https://www.rappler.com/world/the-week-in-photos-november-21-27-2026/",
+          "tid": 1795841100.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
+          "land": "PH",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
           "namn": "The National",
-          "rubrik": "Iraq estimates $100bn lost to Kurdistan oil smuggling",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/27/iraqs-government-closes-two-border-crossing-with-iran-and-syria/",
-          "tid": 1795758462.0,
+          "rubrik": "Cartoon for November 28, 2026",
+          "url": "https://www.thenationalnews.com/opinion/cartoon/2026/11/27/un-unifil-lebanon-israel-hezbollah/",
+          "tid": 1795802001.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -3082,264 +3728,98 @@
       "data": null
     },
     {
-      "id": "e54c83fe46",
+      "id": "c36bb07c0c",
       "amnen": [
-        "varlden"
+        "geopolitik"
       ],
-      "amnen_sektion": [],
-      "poang": 27.2,
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 27.3,
       "vikt": {
-        "bredd": 0.446,
+        "bredd": 0.21,
         "regioner": {
-          "asien": 3,
-          "europa": 4,
-          "usa": 3
+          "europa": 1,
+          "usa": 1,
+          "mellanostern": 1
         },
-        "timmar": 53,
+        "timmar": 93,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-11-28T13:02:12+00:00",
+      "senast": "2026-11-28T13:25:26+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.796,
+      "sammanhang": 0.552,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
           "europa",
+          "mellanostern",
           "usa"
         ],
         "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Canada SC upholds turban, hijab ban on certain Quebec public servants",
-              "url": "https://www.hindustantimes.com/world-news/canada-sc-upholds-turban-hijab-ban-on-certain-quebec-public-servants-101795870932748.html",
-              "tid": 1795870932.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Canada’s top court upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants",
-              "tid": 1795811158.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Canada’s top court rules on Quebec secularism law in landmark case",
-              "url": "https://www.thehindu.com/news/international/canadas-top-court-rules-on-quebec-secularism-law-in-landmark-case/article71749545.ece",
-              "tid": 1795769532.0,
-              "statskontrollerad": false
-            }
-          ],
           "europa": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Canada: Supreme Court largely upholds Quebec secularism bill",
-              "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795812180.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-              "tid": 1795798426.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-              "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-              "tid": 1795795987.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Canada's top court largely upholds controversial Quebec secularism law",
-              "url": "https://www.lemonde.fr/en/international/article/2026/11/28/canada-s-top-court-largely-upholds-quebec-secularism-law_6790258_4.html",
-              "tid": 1795823039.0,
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says",
+              "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-missile-fuel-production-facility-in-russias-tula-oblast-military-says/",
+              "tid": 1795804587.0,
               "statskontrollerad": false
             }
           ],
           "usa": [
             {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "Canada's Supreme Court largely upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/canadas-supreme-court-largely-upholds-quebecs-ban-religious-symbols/",
-              "tid": 1795800648.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The New York Times",
               "land": "US",
-              "rubrik": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-              "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-              "tid": 1795814232.0,
+              "rubrik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+              "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+              "tid": 1795872326.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "mellanostern": [
             {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
-              "url": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
-              "tid": 1795809060.0,
-              "statskontrollerad": false
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Russia-Ukraine war increasingly expanding out to sea",
+              "url": "https://www.thenationalnews.com/news/2026/11/27/russia-ukraine-war-increasingly-expanding-out-to-sea/",
+              "tid": 1795773998.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "The Washington Times",
-              "rubrik": "Canada's Supreme Court largely upholds Quebec ban on religious symbols for public servants",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/canadas-supreme-court-largely-upholds-quebecs-ban-religious-symbols/",
-              "tid": 1795800648.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-              "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-              "tid": 1795814232.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
-              "url": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
-              "tid": 1795809060.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Canada SC upholds turban, hijab ban on certain Quebec public servants",
+      "reserv_rubrik": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says",
       "kallor": [
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Canada SC upholds turban, hijab ban on certain Quebec public servants",
-          "url": "https://www.hindustantimes.com/world-news/canada-sc-upholds-turban-hijab-ban-on-certain-quebec-public-servants-101795870932748.html",
-          "tid": 1795870932.0,
+          "namn": "The Kyiv Independent",
+          "rubrik": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-missile-fuel-production-facility-in-russias-tula-oblast-military-says/",
+          "tid": 1795804587.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Canada: Supreme Court largely upholds Quebec secularism bill",
-          "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf",
-          "tid": 1795812180.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Canada’s top court upholds Quebec ban on religious symbols for public servants",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants",
-          "tid": 1795811158.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "Canada's Supreme Court largely upholds Quebec ban on religious symbols for public servants",
-          "url": "https://www.washingtontimes.com/news/2026/nov/27/canadas-supreme-court-largely-upholds-quebecs-ban-religious-symbols/",
-          "tid": 1795800648.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-          "tid": 1795798426.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-          "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-          "tid": 1795795987.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Canada’s top court rules on Quebec secularism law in landmark case",
-          "url": "https://www.thehindu.com/news/international/canadas-top-court-rules-on-quebec-secularism-law-in-landmark-case/article71749545.ece",
-          "tid": 1795769532.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Canada's top court largely upholds controversial Quebec secularism law",
-          "url": "https://www.lemonde.fr/en/international/article/2026/11/28/canada-s-top-court-largely-upholds-quebec-secularism-law_6790258_4.html",
-          "tid": 1795823039.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
+          "land": "UA",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
           "namn": "The New York Times",
-          "rubrik": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-          "tid": 1795814232.0,
+          "rubrik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+          "tid": 1795872326.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -3348,27 +3828,27 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
-          "url": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
-          "tid": 1795809060.0,
-          "betalvagg": true,
+          "namn": "The National",
+          "rubrik": "Russia-Ukraine war increasingly expanding out to sea",
+          "url": "https://www.thenationalnews.com/news/2026/11/27/russia-ukraine-war-increasingly-expanding-out-to-sea/",
+          "tid": 1795773998.0,
+          "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 3
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
@@ -3388,7 +3868,7 @@
           "mellanostern": 1,
           "asien": 2
         },
-        "timmar": 79,
+        "timmar": 80,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3495,618 +3975,32 @@
       "data": null
     },
     {
-      "id": "17c3b52cde",
-      "amnen": [
-        "asien",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.176,
-        "regioner": {
-          "asien": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T10:37:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.89,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Saudi, Houthis trade strikes targeting capitals",
-              "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
-              "tid": 1795862220.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Saudi Arabia, Houthis trade attacks on rival capitals",
-              "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
-              "tid": 1795851352.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Saudis, Houthis trade strikes targeting capitals",
-              "url": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals",
-              "tid": 1795844400.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Saudi, Houthis trade strikes targeting capitals",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "Saudi, Houthis trade strikes targeting capitals",
-          "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
-          "tid": 1795862220.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Saudi Arabia, Houthis trade attacks on rival capitals",
-          "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
-          "tid": 1795851352.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Saudis, Houthis trade strikes targeting capitals",
-          "url": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals",
-          "tid": 1795844400.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "c36bb07c0c",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.163,
-        "regioner": {
-          "mellanostern": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T13:47:54+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.665,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Russia, Ukraine step up strikes on bridges: monitor",
-              "url": "https://www.arabnews.com/world/russia-ukraine-step-up-strikes-on-bridges-monitor-3014382",
-              "tid": 1795873674.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-              "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-              "tid": 1795872326.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Russia, Ukraine step up strikes on bridges: monitor",
-      "kallor": [
-        {
-          "namn": "Arab News",
-          "rubrik": "Russia, Ukraine step up strikes on bridges: monitor",
-          "url": "https://www.arabnews.com/world/russia-ukraine-step-up-strikes-on-bridges-monitor-3014382",
-          "tid": 1795873674.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-          "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-          "tid": 1795872326.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "af2bdc6728",
-      "amnen": [
-        "mellanostern"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "mellanostern": 2
-        },
-        "timmar": 72,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T12:49:42+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/armed-group-boards-cargo-ship-yemen-and-takes-control-ukmto-says",
-              "tid": 1795870182.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-              "url": "https://www.arabnews.com/middle-east/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says-3014353",
-              "tid": 1795867952.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/armed-group-boards-cargo-ship-yemen-and-takes-control-ukmto-says",
-          "tid": 1795870182.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Arab News",
-          "rubrik": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-          "url": "https://www.arabnews.com/middle-east/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says-3014353",
-          "tid": 1795867952.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "442438db14",
-      "amnen": [
-        "ai"
-      ],
-      "amnen_sektion": [
-        "ai"
-      ],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.635,
-        "regioner": {
-          "europa": 3,
-          "afrika": 1,
-          "asien": 3,
-          "mellanostern": 1,
-          "usa": 1
-        },
-        "timmar": 15,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T11:35:34+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.888,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-              "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-              "tid": 1795865734.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "OpenAI countersues Apple for allegedly stealing trade secrets",
-              "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-              "tid": 1795822130.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "OpenAI countersues Apple in dispute over trade secret thefts",
-              "url": "https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html",
-              "tid": 1795832865.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "OpenAI countersues Apple for stealing trade secrets",
-              "url": "https://nation.africa/kenya/news/world/openai-countersues-apple-for-stealing-trade-secrets--5687474",
-              "tid": 1795855223.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "OpenAI says Apple pressured suppliers to shun its devices",
-              "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
-              "tid": 1795828140.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "OpenAI countersues Apple for stealing trade secrets",
-              "url": "https://www.straitstimes.com/world/united-states/openai-countersues-apple-for-stealing-trade-secrets",
-              "tid": 1795814570.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "OpenAI countersues Apple, accuses tech giant of stealing trade secrets and blocking suppliers",
-              "url": "https://www.hindustantimes.com/world-news/us-news/openai-countersues-apple-accuses-tech-of-stealing-trade-secrets-and-blocking-suppliers-101795807860740.html",
-              "tid": 1795809713.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Arab News",
-              "land": "SA",
-              "rubrik": "OpenAI countersues Apple in row over trade secrets, suppliers",
-              "url": "https://www.arabnews.com/world/openai-countersues-apple-in-row-over-trade-secrets-suppliers-3014328",
-              "tid": 1795821560.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Information",
-              "land": "US",
-              "rubrik": "OpenAI Countersues Apple In Trade Secrets Battle",
-              "url": "https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
-              "tid": 1795806364.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Techmeme",
-              "land": "US",
-              "rubrik": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
-              "url": "https://www.techmeme.com/261127/p12#a261127p12",
-              "tid": 1795805867.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "kallor": [
-        {
-          "namn": "BBC World",
-          "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "tid": 1795865734.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nation (Kenya)",
-          "rubrik": "OpenAI countersues Apple for stealing trade secrets",
-          "url": "https://nation.africa/kenya/news/world/openai-countersues-apple-for-stealing-trade-secrets--5687474",
-          "tid": 1795855223.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "OpenAI says Apple pressured suppliers to shun its devices",
-          "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
-          "tid": 1795828140.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "OpenAI countersues Apple for allegedly stealing trade secrets",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-          "tid": 1795822130.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Arab News",
-          "rubrik": "OpenAI countersues Apple in row over trade secrets, suppliers",
-          "url": "https://www.arabnews.com/world/openai-countersues-apple-in-row-over-trade-secrets-suppliers-3014328",
-          "tid": 1795821560.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SA",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "OpenAI countersues Apple for stealing trade secrets",
-          "url": "https://www.straitstimes.com/world/united-states/openai-countersues-apple-for-stealing-trade-secrets",
-          "tid": 1795814570.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "OpenAI countersues Apple, accuses tech giant of stealing trade secrets and blocking suppliers",
-          "url": "https://www.hindustantimes.com/world-news/us-news/openai-countersues-apple-accuses-tech-of-stealing-trade-secrets-and-blocking-suppliers-101795807860740.html",
-          "tid": 1795809713.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "OpenAI countersues Apple in dispute over trade secret thefts",
-          "url": "https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html",
-          "tid": 1795832865.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Information",
-          "rubrik": "OpenAI Countersues Apple In Trade Secrets Battle",
-          "url": "https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
-          "tid": 1795806364.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Techmeme",
-          "rubrik": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
-          "url": "https://www.techmeme.com/261127/p12#a261127p12",
-          "tid": 1795805867.0,
-          "betalvagg": false,
-          "typ": "kuraterat",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "24766e3113",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 26.8,
+      "poang": 26.7,
       "vikt": {
-        "bredd": 0.563,
+        "bredd": 0.543,
         "regioner": {
-          "usa": 4,
+          "usa": 3,
           "asien": 4,
           "europa": 2,
           "mellanostern": 1
         },
-        "timmar": 36,
+        "timmar": 37,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 11,
+      "antal_kallor": 10,
       "har_primarkalla": false,
       "senast": "2026-11-28T04:53:22+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.681,
+      "sammanhang": 0.686,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4131,14 +4025,6 @@
               "rubrik": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
               "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
               "tid": 1795805287.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/us-military-says-disabled-another-ship-attempted-breach-naval/",
-              "tid": 1795802926.0,
               "statskontrollerad": false
             },
             {
@@ -4230,13 +4116,6 @@
               "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
               "tid": 1795805287.0,
               "lutning": "hoger"
-            },
-            {
-              "kalla": "The Washington Times",
-              "rubrik": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports",
-              "url": "https://www.washingtontimes.com/news/2026/nov/27/us-military-says-disabled-another-ship-attempted-breach-naval/",
-              "tid": 1795802926.0,
-              "lutning": "lutar_hoger"
             }
           ],
           "mitten": [
@@ -4249,7 +4128,7 @@
             }
           ]
         },
-        "usa_blind": "mest_rod"
+        "usa_blind": null
       },
       "reserv_rubrik": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
       "kallor": [
@@ -4338,18 +4217,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Times",
-          "rubrik": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports",
-          "url": "https://www.washingtontimes.com/news/2026/nov/27/us-military-says-disabled-another-ship-attempted-breach-naval/",
-          "tid": 1795802926.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Straits Times",
           "rubrik": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
           "url": "https://www.straitstimes.com/world/middle-east/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade",
@@ -4407,13 +4274,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.7,
+      "poang": 24.8,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 56,
+        "timmar": 57,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4501,14 +4368,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 24.5,
+      "poang": 24.7,
       "vikt": {
         "bredd": 0.173,
         "regioner": {
           "europa": 1,
           "latinamerika": 1
         },
-        "timmar": 26,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4601,14 +4468,14 @@
       "id": "9c7c216c68",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 23.9,
+      "poang": 24.1,
       "vikt": {
         "bredd": 0.286,
         "regioner": {
           "afrika": 1,
           "mellanostern": 1
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4704,13 +4571,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.0,
+      "poang": 22.2,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4803,13 +4670,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.0,
+      "poang": 22.2,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4902,13 +4769,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 21.6,
+      "poang": 21.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5001,13 +4868,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 21.5,
+      "poang": 21.6,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5101,13 +4968,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.7,
+      "poang": 20.9,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5198,13 +5065,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.4,
+      "poang": 20.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5295,13 +5162,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 17.6,
+      "poang": 17.9,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5384,102 +5251,6 @@
       "data": null
     },
     {
-      "id": "ac546d2bf8",
-      "amnen": [
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 14.0,
-      "vikt": {
-        "bredd": 0.154,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 4,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T10:50:49+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.908,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
-              "url": "https://www.di.se/nyheter/olof-lundh-ar-allvarligt-sjuk-hoppas-pa-mirakel/",
-              "tid": 1795863049.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Fotbollsjournalisten Olof Lundh allvarligt sjuk – hoppas på ett mirakel",
-              "url": "https://www.dn.se/sport/fotbollsjournalisten-olof-lundh-allvarligt-sjuk/",
-              "tid": 1795856911.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
-      "kallor": [
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
-          "url": "https://www.di.se/nyheter/olof-lundh-ar-allvarligt-sjuk-hoppas-pa-mirakel/",
-          "tid": 1795863049.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Fotbollsjournalisten Olof Lundh allvarligt sjuk – hoppas på ett mirakel",
-          "url": "https://www.dn.se/sport/fotbollsjournalisten-olof-lundh-allvarligt-sjuk/",
-          "tid": 1795856911.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "035f1ac815",
       "amnen": [
         "geopolitik"
@@ -5487,14 +5258,14 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 13.5,
+      "poang": 15.3,
       "vikt": {
         "bredd": 0.2,
         "regioner": {
           "mellanostern": 1,
           "europa": 1
         },
-        "timmar": 1,
+        "timmar": 2,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5579,6 +5350,180 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "ac546d2bf8",
+      "amnen": [
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 14.8,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 5,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T10:50:49+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.908,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
+              "url": "https://www.di.se/nyheter/olof-lundh-ar-allvarligt-sjuk-hoppas-pa-mirakel/",
+              "tid": 1795863049.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Fotbollsjournalisten Olof Lundh allvarligt sjuk – hoppas på ett mirakel",
+              "url": "https://www.dn.se/sport/fotbollsjournalisten-olof-lundh-allvarligt-sjuk/",
+              "tid": 1795856911.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
+      "kallor": [
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Olof Lundh är allvarligt sjuk: ”Hoppas på mirakel”",
+          "url": "https://www.di.se/nyheter/olof-lundh-ar-allvarligt-sjuk-hoppas-pa-mirakel/",
+          "tid": 1795863049.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Fotbollsjournalisten Olof Lundh allvarligt sjuk – hoppas på ett mirakel",
+          "url": "https://www.dn.se/sport/fotbollsjournalisten-olof-lundh-allvarligt-sjuk/",
+          "tid": 1795856911.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "0eac3ea3ad",
+      "amnen": [
+        "afrika"
+      ],
+      "amnen_sektion": [],
+      "poang": 12.9,
+      "vikt": {
+        "bredd": 0.143,
+        "regioner": {
+          "afrika": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T09:32:35+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "The East African",
+              "land": "KE",
+              "rubrik": "Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa",
+              "url": "https://www.theeastafrican.co.ke/tea/news/north-africa/sudan-peace-mediation-and-ethiopia-egypt-battle-for-influence-in-the-horn-of-africa-5687480",
+              "tid": 1795858355.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa",
+      "kallor": [
+        {
+          "namn": "The East African",
+          "rubrik": "Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa",
+          "url": "https://www.theeastafrican.co.ke/tea/news/north-africa/sudan-peace-mediation-and-ethiopia-egypt-battle-for-influence-in-the-horn-of-africa-5687480",
+          "tid": 1795858355.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
       ],
       "data": null
     },
@@ -5689,7 +5634,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-11-28T13:26:30+00:00",
+      "senast": "2026-11-28T14:02:04+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5706,7 +5651,7 @@
               "land": "SE",
               "rubrik": "Välj vägen till frihet och bättre klimat",
               "url": "https://www.di.se/debatt/valj-vagen-till-frihet-och-battre-klimat/",
-              "tid": 1795872390.0,
+              "tid": 1795874524.0,
               "statskontrollerad": false
             }
           ]
@@ -5722,7 +5667,7 @@
           "namn": "Dagens industri",
           "rubrik": "Välj vägen till frihet och bättre klimat",
           "url": "https://www.di.se/debatt/valj-vagen-till-frihet-och-battre-klimat/",
-          "tid": 1795872390.0,
+          "tid": 1795874524.0,
           "betalvagg": true,
           "typ": "media",
           "land": "SE",
@@ -5832,7 +5777,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 37,
+      "artiklar": 38,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -5844,7 +5789,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 102,
+      "artiklar": 108,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5868,7 +5813,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 23,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5976,19 +5921,19 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 34,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 23,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 24,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -6012,7 +5957,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 21,
+      "artiklar": 25,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -6064,9 +6009,8 @@
     },
     {
       "id": "arabnews",
-      "ok": true,
-      "artiklar": 50,
-      "url": "https://www.arabnews.com/rss.xml"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "mg",
@@ -6083,7 +6027,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 21,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6166,13 +6110,13 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 29,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -6254,7 +6198,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 6,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -6266,14 +6210,13 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 9,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
       "id": "import-ai",
-      "ok": true,
-      "artiklar": 0,
-      "url": "https://importai.substack.com/feed"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "superhuman",
@@ -6308,7 +6251,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6325,9 +6268,8 @@
     },
     {
       "id": "wash-times",
-      "ok": true,
-      "artiklar": 20,
-      "url": "https://www.washingtontimes.com/rss/headlines/news/"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "reason",
@@ -6452,7 +6394,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 37,
+      "artiklar": 38,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -6464,7 +6406,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 80,
+      "artiklar": 77,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6476,7 +6418,7 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 17,
       "url": "https://www.al-monitor.com/rss"
     },
     {
@@ -6500,18 +6442,20 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 48,
+      "artiklar": 34,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
       "id": "dawn",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 26,
+      "url": "https://www.dawn.com/feeds/home"
     },
     {
       "id": "bangkokpost",
-      "ok": false,
-      "fel": "HTTP Error 451: "
+      "ok": true,
+      "artiklar": 10,
+      "url": "https://www.bangkokpost.com/rss/data/topstories.xml"
     },
     {
       "id": "rappler",
@@ -6594,7 +6538,7 @@
     {
       "id": "theeastafrican",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 14,
       "url": "https://www.theeastafrican.co.ke/rss.xml"
     },
     {
@@ -6612,7 +6556,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 35,
+      "artiklar": 49,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
@@ -6648,7 +6592,7 @@
     {
       "id": "mongabay",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 13,
       "url": "https://news.mongabay.com/feed/"
     },
     {
