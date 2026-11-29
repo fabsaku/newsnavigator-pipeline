@@ -1,23 +1,659 @@
 {
-  "skapad": "2026-11-29T12:06:29.831519+00:00",
+  "skapad": "2026-11-29T13:06:49.535652+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
     {
+      "id": "a782ab0e85",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 35.7,
+      "vikt": {
+        "bredd": 1.037,
+        "regioner": {
+          "asien": 6,
+          "usa": 2,
+          "europa": 1,
+          "mellanostern": 4
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 13,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T12:32:47+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXGc8uA1Tcvhzou2NwEb'}"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.766,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
+              "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
+              "tid": 1795955567.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+              "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+              "tid": 1795945716.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Pakistan sends troops to Saudi to boost defence against Houthi attacks under Mecca pact",
+              "url": "https://www.hindustantimes.com/world-news/pakistan-sends-troops-to-saudi-arabia-to-boost-defence-against-houthi-attacks-under-mecca-pact-101795937798431.html",
+              "tid": 1795944367.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+              "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+              "tid": 1795943179.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+              "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+              "tid": 1795942225.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+              "tid": 1795940959.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+              "tid": 1795951784.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+              "tid": 1795953723.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+              "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+              "tid": 1795948034.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+              "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+              "tid": 1795947567.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Pakistan deploys troops in Saudi Arabia, army says",
+              "url": "https://www.al-monitor.com/originals/2026/11/pakistan-deploys-troops-saudi-arabia-army-says",
+              "tid": 1795945586.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia",
+              "tid": 1795935593.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
+              "tid": 1795940912.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
+      "kallor": [
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
+          "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
+          "tid": 1795955567.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "tid": 1795951784.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+          "tid": 1795948034.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+          "tid": 1795947567.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Pakistan sends troops to bolster Saudi defences as Houthi attacks intensify",
+          "url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks",
+          "tid": 1795945716.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Pakistan deploys troops in Saudi Arabia, army says",
+          "url": "https://www.al-monitor.com/originals/2026/11/pakistan-deploys-troops-saudi-arabia-army-says",
+          "tid": 1795945586.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Pakistan sends troops to Saudi to boost defence against Houthi attacks under Mecca pact",
+          "url": "https://www.hindustantimes.com/world-news/pakistan-sends-troops-to-saudi-arabia-to-boost-defence-against-houthi-attacks-under-mecca-pact-101795937798431.html",
+          "tid": 1795944367.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+          "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+          "tid": 1795943179.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+          "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+          "tid": 1795942225.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+          "tid": 1795940959.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia",
+          "tid": 1795935593.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "tid": 1795953723.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
+          "tid": 1795940912.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "058bd0a809",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 33.3,
+      "vikt": {
+        "bredd": 0.95,
+        "regioner": {
+          "europa": 3,
+          "mellanostern": 4,
+          "asien": 3,
+          "usa": 2
+        },
+        "timmar": 67,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 12,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T11:54:58+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXGc8v9QJ1U44fMc8FBc'}"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.673,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+              "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+              "tid": 1795953298.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+              "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+              "tid": 1795868089.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "tid": 1795862098.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Palestinian killed, three others wounded in Israeli attacks on Gaza",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-three-others-wounded-israeli-strike-gaza",
+              "tid": 1795937251.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+              "url": "https://www.al-monitor.com/originals/2026/11/msf-charity-condemns-israeli-drone-strike-killed-two-staff-outside-gaza-clinic",
+              "tid": 1795855587.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Israel kills two Doctors Without Borders staff in Gaza in ‘direct hit’",
+              "url": "https://www.tehrantimes.com/news/532619/Israel-kills-two-Doctors-Without-Borders-staff-in-Gaza-in-direct",
+              "tid": 1795888300.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
+              "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/",
+              "tid": 1795863702.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
+              "url": "https://www.straitstimes.com/world/middle-east/un-chief-condemns-israeli-killing-of-two-doctors-without-borders-staff",
+              "tid": 1795926243.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+              "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+              "tid": 1795866099.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+              "url": "https://www.hindustantimes.com/world-news/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza-101795864447381.html",
+              "tid": 1795865441.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+              "tid": 1795888723.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
+              "url": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/",
+              "tid": 1795884916.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+          "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+          "tid": 1795953298.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Palestinian killed, three others wounded in Israeli attacks on Gaza",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-three-others-wounded-israeli-strike-gaza",
+          "tid": 1795937251.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
+          "url": "https://www.straitstimes.com/world/middle-east/un-chief-condemns-israeli-killing-of-two-doctors-without-borders-staff",
+          "tid": 1795926243.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "tid": 1795868089.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+          "tid": 1795866099.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "url": "https://www.hindustantimes.com/world-news/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza-101795864447381.html",
+          "tid": 1795865441.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "tid": 1795862098.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+          "url": "https://www.al-monitor.com/originals/2026/11/msf-charity-condemns-israeli-drone-strike-killed-two-staff-outside-gaza-clinic",
+          "tid": 1795855587.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "tid": 1795888723.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
+          "url": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/",
+          "tid": 1795884916.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Israel kills two Doctors Without Borders staff in Gaza in ‘direct hit’",
+          "url": "https://www.tehrantimes.com/news/532619/Israel-kills-two-Doctors-Without-Borders-staff-in-Gaza-in-direct",
+          "tid": 1795888300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/",
+          "tid": 1795863702.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "50972be9bf",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 32.1,
+      "poang": 32.3,
       "vikt": {
         "bredd": 1.343,
         "regioner": {
+          "europa": 6,
+          "asien": 6,
           "usa": 5,
           "afrika": 1,
-          "mellanostern": 3,
-          "europa": 6,
-          "asien": 6
+          "mellanostern": 3
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -26,14 +662,14 @@
       "maste": false,
       "antal_kallor": 21,
       "har_primarkalla": false,
-      "senast": "2026-11-29T11:46:08+00:00",
+      "senast": "2026-11-29T12:51:56+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXC1KEKxYNzC8WpJNiir'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXGc8u9zLhwwbNuz2X1A'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.647,
+      "sammanhang": 0.632,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -44,6 +680,106 @@
           "usa"
         ],
         "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+              "tid": 1795956716.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
+              "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+              "tid": 1795956451.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+              "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+              "tid": 1795954982.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+              "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+              "tid": 1795898340.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Netanyahu's party announces it will meet with Eisenkot on Sunday for negotiations",
+              "url": "https://www.lemonde.fr/en/international/article/2026/11/29/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer_6790885_4.html",
+              "tid": 1795907901.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+              "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+              "tid": 1795900626.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Netanyahu, Eisenkot sought to bridge ‘substantial differences’ in talks for a unity deal",
+              "url": "https://www.straitstimes.com/world/middle-east/eisenkot-netanyahu-hold-talks-as-coalition-deadline-nears",
+              "tid": 1795955743.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Netanyahu, Eisenkot hold talks for 2 hours on potential unity govt in Israel as uncertainty looms",
+              "url": "https://www.hindustantimes.com/world-news/netanyahu-eisenkot-hold-talks-for-2-hours-on-potential-unity-govt-in-israel-as-uncertainty-looms-101795953754626.html",
+              "tid": 1795954710.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Political rivals Netanyahu, Eisenkot begin talks on Israeli coalition",
+              "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israeli-coalition-talks-6590566",
+              "tid": 1795942713.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
+              "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+              "tid": 1795904047.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
+              "tid": 1795887200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Israel's Eisenkot to assess Netanyahu's commitment to unity government",
+              "url": "https://news.cgtn.com/news/2026-11-29/Israel-s-Eisenkot-to-assess-Netanyahu-s-commitment-to-unity-government-1SsxpTPjuKI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1795918235.0,
+              "statskontrollerad": true
+            }
+          ],
           "usa": [
             {
               "kalla": "NPR",
@@ -121,106 +857,6 @@
               "tid": 1795928336.0,
               "statskontrollerad": true
             }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Israeli leadership rivals hold talks to break election deadlock",
-              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-              "tid": 1795943755.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
-              "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-              "tid": 1795938075.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-              "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795898340.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-              "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-              "tid": 1795896263.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Netanyahu's party announces it will meet with Eisenkot on Sunday for negotiations",
-              "url": "https://www.lemonde.fr/en/international/article/2026/11/29/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer_6790885_4.html",
-              "tid": 1795907901.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-              "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-              "tid": 1795900626.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Political rivals Netanyahu, Eisenkot begin talks on Israeli coalition",
-              "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israeli-coalition-talks-6590566",
-              "tid": 1795942713.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Netanyahu-Eisenkot talks LIVE: Key meet on potential unity govt ends amid political uncertainty, says report",
-              "url": "https://www.hindustantimes.com/world-news/eisenkot-netanyahu-unity-government-talks-live-updates-israel-coalition-news-101795933009943.html",
-              "tid": 1795935473.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
-              "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
-              "tid": 1795904047.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-              "tid": 1795887200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Eisenkot and Netanyahu to hold coalition talks on Nov 29 after rotating premiership offer",
-              "url": "https://www.straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
-              "tid": 1795886530.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Israel's Eisenkot to assess Netanyahu's commitment to unity government",
-              "url": "https://news.cgtn.com/news/2026-11-29/Israel-s-Eisenkot-to-assess-Netanyahu-s-commitment-to-unity-government-1SsxpTPjuKI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1795918235.0,
-              "statskontrollerad": true
-            }
           ]
         },
         "blind_flack": "saknas_i_sverige",
@@ -268,8 +904,68 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "reserv_rubrik": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
       "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "tid": 1795956716.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+          "tid": 1795956451.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Netanyahu, Eisenkot sought to bridge ‘substantial differences’ in talks for a unity deal",
+          "url": "https://www.straitstimes.com/world/middle-east/eisenkot-netanyahu-hold-talks-as-coalition-deadline-nears",
+          "tid": 1795955743.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "tid": 1795954982.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Netanyahu, Eisenkot hold talks for 2 hours on potential unity govt in Israel as uncertainty looms",
+          "url": "https://www.hindustantimes.com/world-news/netanyahu-eisenkot-hold-talks-for-2-hours-on-potential-unity-govt-in-israel-as-uncertainty-looms-101795953754626.html",
+          "tid": 1795954710.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "NPR",
           "rubrik": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
@@ -307,18 +1003,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "BBC World",
-          "rubrik": "Israeli leadership rivals hold talks to break election deadlock",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-          "tid": 1795943755.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "CNA",
           "rubrik": "Political rivals Netanyahu, Eisenkot begin talks on Israeli coalition",
           "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israeli-coalition-talks-6590566",
@@ -343,18 +1027,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-          "tid": 1795938075.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Fox News",
           "rubrik": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
           "url": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
@@ -363,18 +1035,6 @@
           "typ": "media",
           "land": "US",
           "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Netanyahu-Eisenkot talks LIVE: Key meet on potential unity govt ends amid political uncertainty, says report",
-          "url": "https://www.hindustantimes.com/world-news/eisenkot-netanyahu-unity-government-talks-live-updates-israel-coalition-news-101795933009943.html",
-          "tid": 1795935473.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -415,18 +1075,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-          "tid": 1795896263.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "South China Morning Post",
           "rubrik": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
           "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
@@ -434,18 +1082,6 @@
           "betalvagg": false,
           "typ": "media",
           "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Eisenkot and Netanyahu to hold coalition talks on Nov 29 after rotating premiership offer",
-          "url": "https://www.straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
-          "tid": 1795886530.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -540,33 +1176,33 @@
       "id": "ccb66f3f83",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 31.3,
+      "poang": 31.6,
       "vikt": {
-        "bredd": 0.997,
+        "bredd": 1.017,
         "regioner": {
-          "usa": 4,
           "europa": 8,
-          "asien": 4,
           "mellanostern": 1,
+          "usa": 5,
+          "asien": 4,
           "latinamerika": 1
         },
-        "timmar": 38,
+        "timmar": 39,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 18,
+      "antal_kallor": 19,
       "har_primarkalla": false,
-      "senast": "2026-11-29T11:11:54+00:00",
+      "senast": "2026-11-29T12:21:58+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXC1KD5WKSoqvHchSqqX'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXGc8uQVHYkRGoqKUZBW'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.697,
+      "sammanhang": 0.68,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -577,41 +1213,15 @@
           "usa"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
-              "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
-              "tid": 1795950714.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-              "tid": 1795945793.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Spaniards vote in contentious election that could see far-right gains",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-              "tid": 1795945096.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-              "tid": 1795948236.0,
-              "statskontrollerad": false
-            }
-          ],
           "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Spain votes in snap election: PM Sanchez fights to stay in power",
+              "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+              "tid": 1795954918.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "The Guardian",
               "land": "GB",
@@ -626,14 +1236,6 @@
               "rubrik": "Why Spain's election is so important",
               "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
               "tid": 1795941707.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "🔴 Polls open in election that could see Spain's far right enter government",
-              "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-              "tid": 1795940180.0,
               "statskontrollerad": false
             },
             {
@@ -677,6 +1279,58 @@
               "statskontrollerad": false
             }
           ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+              "tid": 1795954503.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+              "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+              "tid": 1795950714.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+              "tid": 1795945793.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Spaniards vote in contentious election that could see far-right gains",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+              "tid": 1795945096.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+              "tid": 1795923655.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+              "tid": 1795948236.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
               "kalla": "The Hindu",
@@ -708,16 +1362,6 @@
               "rubrik": "Spain heads to polls with far right in sight of power",
               "url": "https://www.straitstimes.com/world/europe/spain-heads-to-polls-with-far-right-in-sight-of-power",
               "tid": 1795910840.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-              "tid": 1795945255.0,
               "statskontrollerad": false
             }
           ],
@@ -762,6 +1406,13 @@
               "lutning": "lutar_vanster"
             },
             {
+              "kalla": "HuffPost",
+              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+              "tid": 1795923655.0,
+              "lutning": "vanster"
+            },
+            {
               "kalla": "The New York Times",
               "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
               "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
@@ -772,8 +1423,32 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+      "reserv_rubrik": "Spain votes in snap election: PM Sanchez fights to stay in power",
       "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Spain votes in snap election: PM Sanchez fights to stay in power",
+          "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+          "tid": 1795954918.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+          "tid": 1795954503.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
         {
           "namn": "Fox News",
           "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
@@ -823,18 +1498,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Al Jazeera",
-          "rubrik": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-          "tid": 1795945255.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
           "namn": "NPR",
           "rubrik": "Spaniards vote in contentious election that could see far-right gains",
           "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
@@ -866,18 +1529,6 @@
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "🔴 Polls open in election that could see Spain's far right enter government",
-          "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-          "tid": 1795940180.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
           "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
@@ -915,6 +1566,18 @@
           "typ": "media",
           "land": "ES",
           "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+          "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+          "tid": 1795923655.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -1003,7 +1666,154 @@
       "data": null
     },
     {
-      "id": "c5c7e816bd",
+      "id": "e6a0fe1319",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 31.3,
+      "vikt": {
+        "bredd": 0.308,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 1,
+          "europa": 1
+        },
+        "timmar": 95,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "rattigheter"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T13:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.66,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Rappler",
+              "land": "PH",
+              "rubrik": "ICC begins Rodrigo Duterte’s trial amid US sanctions",
+              "url": "https://www.rappler.com/philippines/icc-begins-rodrigo-duterte-trial-crimes-against-humanity/",
+              "tid": 1795957200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Ex-Philippines president Rodrigo Duterte faces ICC trial over killings in anti-drug crackdown",
+              "url": "https://www.hindustantimes.com/world-news/ex-philippines-president-rodrigo-duterte-faces-icc-trial-over-killings-in-anti-drug-crackdown-101795943538121.html",
+              "tid": 1795943815.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Philippine families seek justice as Duterte’s ICC trial set to open",
+              "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+              "tid": 1795947323.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+              "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+              "tid": 1795924804.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "ICC begins Rodrigo Duterte’s trial amid US sanctions",
+      "kallor": [
+        {
+          "namn": "Rappler",
+          "rubrik": "ICC begins Rodrigo Duterte’s trial amid US sanctions",
+          "url": "https://www.rappler.com/philippines/icc-begins-rodrigo-duterte-trial-crimes-against-humanity/",
+          "tid": 1795957200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PH",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Philippine families seek justice as Duterte’s ICC trial set to open",
+          "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+          "tid": 1795947323.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Ex-Philippines president Rodrigo Duterte faces ICC trial over killings in anti-drug crackdown",
+          "url": "https://www.hindustantimes.com/world-news/ex-philippines-president-rodrigo-duterte-faces-icc-trial-over-killings-in-anti-drug-crackdown-101795943538121.html",
+          "tid": 1795943815.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+          "tid": 1795924804.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "552757a4e0",
       "amnen": [],
       "amnen_sektion": [],
       "poang": 31.2,
@@ -1014,7 +1824,7 @@
           "asien": 2,
           "global": 1
         },
-        "timmar": 81,
+        "timmar": 82,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1026,10 +1836,7 @@
       "antal_kallor": 4,
       "har_primarkalla": false,
       "senast": "2026-11-29T10:35:29+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXC1KEKgAJ6yjmMxgqSy'}"
-      },
+      "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.613,
@@ -1149,145 +1956,82 @@
       "data": null
     },
     {
-      "id": "a782ab0e85",
-      "amnen": [],
-      "amnen_sektion": [],
+      "id": "188a4af564",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
       "poang": 30.8,
       "vikt": {
-        "bredd": 1.006,
+        "bredd": 0.546,
         "regioner": {
-          "usa": 1,
-          "asien": 6,
-          "europa": 1,
-          "mellanostern": 4
+          "mellanostern": 3,
+          "asien": 2
         },
-        "timmar": 33,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 12,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-11-29T11:29:44+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXC1KFKGko7SHn9oR52H'}"
-      },
+      "senast": "2026-11-29T12:16:59+00:00",
+      "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.721,
+      "sammanhang": 0.612,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
-          "mellanostern",
-          "usa"
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-              "tid": 1795951784.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa evacuation",
-              "url": "https://www.rappler.com/world/middle-east/houthis-warning-saudi-ports-red-sea-coast-attacks/",
-              "tid": 1795949018.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Houthis threaten Saudi Red Sea ports as Ras Isa attack fuels new escalation",
-              "url": "https://www.straitstimes.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation",
-              "tid": 1795946230.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Pakistan sends troops to Saudi to boost defence against Houthi attacks under Mecca pact",
-              "url": "https://www.hindustantimes.com/world-news/pakistan-sends-troops-to-saudi-arabia-to-boost-defence-against-houthi-attacks-under-mecca-pact-101795937798431.html",
-              "tid": 1795944367.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
-              "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
-              "tid": 1795943179.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
-              "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
-              "tid": 1795942225.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
-              "tid": 1795940959.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-              "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-              "tid": 1795948034.0,
-              "statskontrollerad": false
-            }
-          ],
           "mellanostern": [
             {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-              "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-              "tid": 1795947567.0,
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Houthis say air strikes struck multiple areas in Yemen",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
+              "tid": 1795954619.0,
               "statskontrollerad": false
             },
             {
               "kalla": "Al-Monitor",
               "land": "US",
-              "rubrik": "Pakistan deploys troops in Saudi Arabia, army says",
-              "url": "https://www.al-monitor.com/originals/2026/11/pakistan-deploys-troops-saudi-arabia-army-says",
-              "tid": 1795945586.0,
+              "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+              "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+              "tid": 1795949186.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia",
-              "tid": 1795935593.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Saudi-led coalition strikes Houthi targets in Yemen",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+              "tid": 1795943149.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+              "url": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
+              "tid": 1795949243.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
-              "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
-              "tid": 1795940912.0,
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
+              "url": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1795918066.0,
               "statskontrollerad": true
             }
           ]
@@ -1297,61 +2041,25 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "reserv_rubrik": "Houthis say air strikes struck multiple areas in Yemen",
       "kallor": [
         {
-          "namn": "NPR",
-          "rubrik": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "tid": 1795951784.0,
+          "namn": "Middle East Eye",
+          "rubrik": "Houthis say air strikes struck multiple areas in Yemen",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
+          "tid": 1795954619.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Rappler",
-          "rubrik": "Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa evacuation",
-          "url": "https://www.rappler.com/world/middle-east/houthis-warning-saudi-ports-red-sea-coast-attacks/",
-          "tid": 1795949018.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PH",
-          "region": "asien",
+          "land": "GB",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-          "tid": 1795948034.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-          "tid": 1795947567.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Straits Times",
-          "rubrik": "Houthis threaten Saudi Red Sea ports as Ras Isa attack fuels new escalation",
-          "url": "https://www.straitstimes.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation",
-          "tid": 1795946230.0,
+          "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+          "url": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
+          "tid": 1795949243.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -1361,9 +2069,9 @@
         },
         {
           "namn": "Al-Monitor",
-          "rubrik": "Pakistan deploys troops in Saudi Arabia, army says",
-          "url": "https://www.al-monitor.com/originals/2026/11/pakistan-deploys-troops-saudi-arabia-army-says",
-          "tid": 1795945586.0,
+          "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+          "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+          "tid": 1795949186.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -1372,74 +2080,26 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Pakistan sends troops to Saudi to boost defence against Houthi attacks under Mecca pact",
-          "url": "https://www.hindustantimes.com/world-news/pakistan-sends-troops-to-saudi-arabia-to-boost-defence-against-houthi-attacks-under-mecca-pact-101795937798431.html",
-          "tid": 1795944367.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Saudi-led coalition strikes Houthi targets in Yemen",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+          "tid": 1795943149.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
-          "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
-          "tid": 1795943179.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
-          "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
-          "tid": 1795942225.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
-          "tid": 1795940959.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia",
-          "tid": 1795935593.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
+          "land": "QA",
           "region": "mellanostern",
-          "agare": "privat",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
-          "namn": "The National",
-          "rubrik": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
-          "tid": 1795940912.0,
+          "namn": "CGTN",
+          "rubrik": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
+          "url": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1795918066.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
+          "land": "CN",
+          "region": "asien",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -1447,7 +2107,7 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
@@ -1466,7 +2126,7 @@
         "geopolitik",
         "latinamerika"
       ],
-      "poang": 30.1,
+      "poang": 30.2,
       "vikt": {
         "bredd": 0.751,
         "regioner": {
@@ -1476,7 +2136,7 @@
           "latinamerika": 2,
           "usa": 1
         },
-        "timmar": 51,
+        "timmar": 52,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1732,6 +2392,187 @@
       "data": null
     },
     {
+      "id": "385d0f8c06",
+      "amnen": [
+        "marknader"
+      ],
+      "amnen_sektion": [
+        "marknader"
+      ],
+      "poang": 29.7,
+      "vikt": {
+        "bredd": 0.437,
+        "regioner": {
+          "mellanostern": 1,
+          "asien": 5
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T12:16:59+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.741,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+              "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+              "tid": 1795954619.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Awami League activist killed in fresh violence in Bangladesh",
+              "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
+              "tid": 1795943174.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
+              "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
+              "tid": 1795943160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Awami League activist killed in fresh violence as Sheikh Hasina eyes Bangladesh return",
+              "url": "https://www.hindustantimes.com/world-news/awami-league-activist-killed-in-fresh-violence-as-sheikh-hasina-eyes-bangladesh-return-101795940539592.html",
+              "tid": 1795940735.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+              "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
+              "tid": 1795940291.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+              "url": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+              "tid": 1795939765.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+          "tid": 1795954619.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Awami League activist killed in fresh violence in Bangladesh",
+          "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
+          "tid": 1795943174.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
+          "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
+          "tid": 1795943160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Awami League activist killed in fresh violence as Sheikh Hasina eyes Bangladesh return",
+          "url": "https://www.hindustantimes.com/world-news/awami-league-activist-killed-in-fresh-violence-as-sheikh-hasina-eyes-bangladesh-return-101795940539592.html",
+          "tid": 1795940735.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+          "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
+          "tid": 1795940291.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+          "url": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+          "tid": 1795939765.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "fd00209ef9",
       "amnen": [
         "ai",
@@ -1860,11 +2701,11 @@
       "id": "0e779a88fc",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.3,
+      "poang": 28.7,
       "vikt": {
-        "bredd": 0.403,
+        "bredd": 0.345,
         "regioner": {
-          "asien": 2,
+          "asien": 1,
           "mellanostern": 2
         },
         "timmar": 96,
@@ -1874,13 +2715,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 3,
       "har_primarkalla": false,
       "senast": "2026-11-28T23:20:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.808,
+      "sammanhang": 0.742,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1895,14 +2736,6 @@
               "rubrik": "Iran’s flogging of singer was warning from anxious hard-liners, insiders say",
               "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-flogging-singer-hardliners/",
               "tid": 1795908000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Iran’s flogging of singer was warning from anxious hardliners, insiders say",
-              "url": "https://www.straitstimes.com/world/middle-east/irans-flogging-of-singer-was-warning-from-anxious-hardliners-insiders-say",
-              "tid": 1795850231.0,
               "statskontrollerad": false
             }
           ],
@@ -1957,18 +2790,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "Iran’s flogging of singer was warning from anxious hardliners, insiders say",
-          "url": "https://www.straitstimes.com/world/middle-east/irans-flogging-of-singer-was-warning-from-anxious-hardliners-insiders-say",
-          "tid": 1795850231.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The National",
           "rubrik": "Iran's flogging of Parastoo Ahmadi seen as pushback from hardliners under pressure",
           "url": "https://www.thenationalnews.com/news/mena/2026/11/28/irans-flogging-of-parastoo-ahmadi-seen-as-pushback-from-hardliners-under-pressure/",
@@ -1983,12 +2804,13 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 2
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
         "blind fläck"
       ],
       "data": null
@@ -2021,7 +2843,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.717,
+      "sammanhang": 0.664,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2053,7 +2875,7 @@
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "Ukraine restricts reporting on impact of Russian strikes",
+              "rubrik": "Ukraine restricts media outlets from reporting on impact of Russian strikes",
               "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
               "tid": 1795889921.0,
               "statskontrollerad": false
@@ -2125,7 +2947,7 @@
         },
         {
           "namn": "France 24",
-          "rubrik": "Ukraine restricts reporting on impact of Russian strikes",
+          "rubrik": "Ukraine restricts media outlets from reporting on impact of Russian strikes",
           "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
           "tid": 1795889921.0,
           "betalvagg": false,
@@ -2182,7 +3004,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.534,
+      "sammanhang": 0.541,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2193,7 +3015,7 @@
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "Israeli West Bank settler industries are strangling the Palestinian economy",
+              "rubrik": "Israeli settler industries in West Bank strangling the Palestinian economy",
               "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
               "tid": 1795948164.0,
               "statskontrollerad": false
@@ -2213,11 +3035,11 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Israeli West Bank settler industries are strangling the Palestinian economy",
+      "reserv_rubrik": "Israeli settler industries in West Bank strangling the Palestinian economy",
       "kallor": [
         {
           "namn": "Al Jazeera",
-          "rubrik": "Israeli West Bank settler industries are strangling the Palestinian economy",
+          "rubrik": "Israeli settler industries in West Bank strangling the Palestinian economy",
           "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
           "tid": 1795948164.0,
           "betalvagg": false,
@@ -2254,80 +3076,57 @@
       "data": null
     },
     {
-      "id": "385d0f8c06",
+      "id": "9127e7b5e5",
       "amnen": [
-        "asien",
-        "marknader"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "marknader"
-      ],
+      "amnen_sektion": [],
       "poang": 28.2,
       "vikt": {
-        "bredd": 0.294,
+        "bredd": 0.359,
         "regioner": {
-          "asien": 5
+          "norden": 1,
+          "asien": 1
         },
-        "timmar": 96,
+        "timmar": 82,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-11-29T09:06:14+00:00",
+      "senast": "2026-11-29T12:24:07+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.748,
+      "sammanhang": 0.723,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien"
+          "asien",
+          "norden"
         ],
         "per_region": {
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "6.000 er nu døde af ebola i DR Congo",
+              "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+              "tid": 1795955047.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Awami League activist killed in fresh violence in Bangladesh",
-              "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
-              "tid": 1795943174.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
-              "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
-              "tid": 1795943160.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Awami League activist killed in fresh violence as Sheikh Hasina eyes Bangladesh return",
-              "url": "https://www.hindustantimes.com/world-news/awami-league-activist-killed-in-fresh-violence-as-sheikh-hasina-eyes-bangladesh-return-101795940539592.html",
-              "tid": 1795940735.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-              "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
-              "tid": 1795940291.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-              "url": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
-              "tid": 1795939765.0,
-              "statskontrollerad": false
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "WHO issues updated Ebola response recommendations as cases top 12,000",
+              "url": "https://newsaf.cgtn.com/news/2026-11-28/WHO-issues-updated-Ebola-response-recommendations-as-cases-top-12-000-1SrkWIQxiLu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1795862617.0,
+              "statskontrollerad": true
             }
           ]
         },
@@ -2336,222 +3135,25 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Awami League activist killed in fresh violence in Bangladesh",
+      "reserv_rubrik": "6.000 er nu døde af ebola i DR Congo",
       "kallor": [
         {
-          "namn": "The Hindu",
-          "rubrik": "Awami League activist killed in fresh violence in Bangladesh",
-          "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
-          "tid": 1795943174.0,
+          "namn": "DR Nyheder",
+          "rubrik": "6.000 er nu døde af ebola i DR Congo",
+          "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+          "tid": 1795955047.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
-          "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
-          "tid": 1795943160.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Awami League activist killed in fresh violence as Sheikh Hasina eyes Bangladesh return",
-          "url": "https://www.hindustantimes.com/world-news/awami-league-activist-killed-in-fresh-violence-as-sheikh-hasina-eyes-bangladesh-return-101795940539592.html",
-          "tid": 1795940735.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-          "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
-          "tid": 1795940291.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-          "url": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
-          "tid": 1795939765.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "188a4af564",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 28.0,
-      "vikt": {
-        "bredd": 0.546,
-        "regioner": {
-          "asien": 2,
-          "mellanostern": 3
-        },
-        "timmar": 50,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T10:47:23+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.677,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-              "url": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
-              "tid": 1795949243.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
-              "url": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1795918066.0,
-              "statskontrollerad": true
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition",
-              "tid": 1795949231.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-              "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-              "tid": 1795949186.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Saudi-led coalition strikes Houthi targets in Yemen",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-              "tid": 1795943149.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-          "url": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
-          "tid": 1795949243.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition",
-          "tid": 1795949231.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-          "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-          "tid": 1795949186.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Saudi-led coalition strikes Houthi targets in Yemen",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-          "tid": 1795943149.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "CGTN",
-          "rubrik": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
-          "url": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1795918066.0,
+          "rubrik": "WHO issues updated Ebola response recommendations as cases top 12,000",
+          "url": "https://newsaf.cgtn.com/news/2026-11-28/WHO-issues-updated-Ebola-response-recommendations-as-cases-top-12-000-1SrkWIQxiLu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1795862617.0,
           "betalvagg": false,
           "typ": "media",
           "land": "CN",
@@ -2562,13 +3164,14 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 2
+        "sv": 2,
+        "en": 0
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "färre än tre oberoende källor (1)",
+        "bara en region"
       ],
       "data": null
     },
@@ -2580,14 +3183,14 @@
       "amnen_sektion": [
         "rymd"
       ],
-      "poang": 28.0,
+      "poang": 28.1,
       "vikt": {
         "bredd": 0.079,
         "regioner": {
           "usa": 1,
           "asien": 1
         },
-        "timmar": 75,
+        "timmar": 76,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2677,601 +3280,6 @@
       "data": null
     },
     {
-      "id": "39d7360d1f",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.8,
-      "vikt": {
-        "bredd": 0.808,
-        "regioner": {
-          "asien": 3,
-          "europa": 4,
-          "usa": 2,
-          "mellanostern": 2,
-          "sverige": 1
-        },
-        "timmar": 26,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 12,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T23:54:26+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.83,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
-              "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
-              "tid": 1795903730.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Several students feared dead, injured in explosion at middle school in Afghanistan",
-              "url": "https://www.hindustantimes.com/world-news/several-students-feared-dead-injured-in-explosion-at-middle-school-in-afghanistan-101795855521699.html",
-              "tid": 1795855683.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Explosion near school kills 10, injures over 110 in east Afghanistan",
-              "url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1795856895.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-              "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-              "tid": 1795898449.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Afghanistan: Several killed in blast near middle school",
-              "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795887300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-              "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-              "tid": 1795875001.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "At least ten killed in explosion near school in Afghanistan (VIDEOS)",
-              "url": "https://rt-english.com/news/649457-afghanistan-explosion-near-school/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1795910066.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
-              "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
-              "tid": 1795879506.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-              "tid": 1795865557.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Afghanistan school blast kills 7 students, injures up to 99",
-              "url": "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
-              "tid": 1795873589.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Explosion kills 10 students and injures more than 100 in Afghanistan",
-              "url": "https://www.tehrantimes.com/news/532633/Explosion-kills-10-students-and-injures-more-than-100-in-Afghanistan",
-              "tid": 1795889121.0,
-              "statskontrollerad": true
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Explosion vid skola i Afghanistan – sju döda",
-              "url": "https://www.sverigesradio.se/artikel/9352167",
-              "tid": 1795869360.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
-              "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
-              "tid": 1795879506.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-              "tid": 1795865557.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
-      "kallor": [
-        {
-          "namn": "The Hindu",
-          "rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
-          "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
-          "tid": 1795903730.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-          "tid": 1795898449.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Afghanistan: Several killed in blast near middle school",
-          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-          "tid": 1795887300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
-          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
-          "tid": 1795879506.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-          "tid": 1795875001.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Afghanistan school blast kills 7 students, injures up to 99",
-          "url": "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
-          "tid": 1795873589.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Explosion vid skola i Afghanistan – sju döda",
-          "url": "https://www.sverigesradio.se/artikel/9352167",
-          "tid": 1795869360.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-          "tid": 1795865557.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Several students feared dead, injured in explosion at middle school in Afghanistan",
-          "url": "https://www.hindustantimes.com/world-news/several-students-feared-dead-injured-in-explosion-at-middle-school-in-afghanistan-101795855521699.html",
-          "tid": 1795855683.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "At least ten killed in explosion near school in Afghanistan (VIDEOS)",
-          "url": "https://rt-english.com/news/649457-afghanistan-explosion-near-school/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1795910066.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Explosion kills 10 students and injures more than 100 in Afghanistan",
-          "url": "https://www.tehrantimes.com/news/532633/Explosion-kills-10-students-and-injures-more-than-100-in-Afghanistan",
-          "tid": 1795889121.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Explosion near school kills 10, injures over 110 in east Afghanistan",
-          "url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1795856895.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: children"
-      ],
-      "data": null
-    },
-    {
-      "id": "e6a0fe1319",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.4,
-      "vikt": {
-        "bredd": 0.308,
-        "regioner": {
-          "asien": 2,
-          "mellanostern": 1,
-          "europa": 1
-        },
-        "timmar": 38,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T10:59:09+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.63,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-              "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-              "tid": 1795949949.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Ex-Philippines president Rodrigo Duterte faces ICC trial over killings in anti-drug crackdown",
-              "url": "https://www.hindustantimes.com/world-news/ex-philippines-president-rodrigo-duterte-faces-icc-trial-over-killings-in-anti-drug-crackdown-101795943538121.html",
-              "tid": 1795943815.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Philippine families seek justice as Duterte’s ICC trial set to open",
-              "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-              "tid": 1795947323.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-              "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-              "tid": 1795924804.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-      "kallor": [
-        {
-          "namn": "Rappler",
-          "rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-          "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-          "tid": 1795949949.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PH",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Philippine families seek justice as Duterte’s ICC trial set to open",
-          "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-          "tid": 1795947323.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Ex-Philippines president Rodrigo Duterte faces ICC trial over killings in anti-drug crackdown",
-          "url": "https://www.hindustantimes.com/world-news/ex-philippines-president-rodrigo-duterte-faces-icc-trial-over-killings-in-anti-drug-crackdown-101795943538121.html",
-          "tid": 1795943815.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-          "tid": 1795924804.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "442438db14",
-      "amnen": [
-        "ai"
-      ],
-      "amnen_sektion": [
-        "ai"
-      ],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.125,
-        "regioner": {
-          "usa": 1,
-          "europa": 2
-        },
-        "timmar": 54,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T19:02:58+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.788,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-              "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-              "tid": 1795888007.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-              "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-              "tid": 1795865734.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "OpenAI accuses Apple of stealing trade secrets",
-              "url": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1795892578.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "kallor": [
-        {
-          "namn": "TechCrunch",
-          "rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "tid": 1795888007.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "tid": 1795865734.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "OpenAI accuses Apple of stealing trade secrets",
-          "url": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1795892578.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "96b2e43f8d",
       "amnen": [
         "rymd",
@@ -3281,17 +3289,17 @@
         "rymd",
         "usa"
       ],
-      "poang": 26.7,
+      "poang": 27.8,
       "vikt": {
-        "bredd": 0.946,
+        "bredd": 1.03,
         "regioner": {
-          "asien": 6,
-          "mellanostern": 3,
+          "mellanostern": 4,
+          "asien": 5,
           "usa": 2,
           "sverige": 1,
           "europa": 1
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3300,11 +3308,11 @@
       "maste": false,
       "antal_kallor": 13,
       "har_primarkalla": false,
-      "senast": "2026-11-29T11:30:36+00:00",
+      "senast": "2026-11-29T12:05:31+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.856,
+      "sammanhang": 0.847,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3315,57 +3323,15 @@
           "usa"
         ],
         "per_region": {
-          "asien": [
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Iran used Starlink in attacks on US forces, Washington Post reports",
-              "url": "https://www.rappler.com/world/middle-east/iran-used-starlink-attacks-usa-forces/",
-              "tid": 1795930178.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Iran used Starlink in attacks on U.S. forces: report",
-              "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
-              "tid": 1795911925.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Iran used Musk’s Starlink in attacks on US forces, report says",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
-              "tid": 1795910082.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Iran used Musk’s Starlink in attacks on US forces: Washington Post",
-              "url": "https://www.straitstimes.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
-              "tid": 1795908735.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Iran used Starlink in attacks on U.S. forces, report says",
-              "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
-              "tid": 1795907880.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming'",
-              "url": "https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html",
-              "tid": 1795901196.0,
-              "statskontrollerad": false
-            }
-          ],
           "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Did Iran use Musk’s Starlink in attacks against US forces?",
+              "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+              "tid": 1795953931.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "Middle East Eye",
               "land": "GB",
@@ -3389,6 +3355,48 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/11/29/iran-used-starlink-against-us-forces/",
               "tid": 1795940436.0,
               "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Iran used Starlink in attacks on U.S. forces: report",
+              "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+              "tid": 1795911925.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Iran used Musk’s Starlink in attacks on US forces, report says",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+              "tid": 1795910082.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Iran used Musk’s Starlink in attacks on US forces: Report",
+              "url": "https://www.straitstimes.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+              "tid": 1795908735.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Iran used Starlink in attacks on U.S. forces, report says",
+              "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+              "tid": 1795907880.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming'",
+              "url": "https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html",
+              "tid": 1795901196.0,
+              "statskontrollerad": false
             }
           ],
           "usa": [
@@ -3443,18 +3451,18 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Iran used Starlink in attacks on US forces, Washington Post reports",
+      "reserv_rubrik": "Did Iran use Musk’s Starlink in attacks against US forces?",
       "kallor": [
         {
-          "namn": "Rappler",
-          "rubrik": "Iran used Starlink in attacks on US forces, Washington Post reports",
-          "url": "https://www.rappler.com/world/middle-east/iran-used-starlink-attacks-usa-forces/",
-          "tid": 1795930178.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+          "tid": 1795953931.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "PH",
-          "region": "asien",
-          "agare": "privat",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -3507,7 +3515,7 @@
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Iran used Musk’s Starlink in attacks on US forces: Washington Post",
+          "rubrik": "Iran used Musk’s Starlink in attacks on US forces: Report",
           "url": "https://www.straitstimes.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
           "tid": 1795908735.0,
           "betalvagg": false,
@@ -3626,100 +3634,84 @@
       "data": null
     },
     {
-      "id": "7f583b96a4",
+      "id": "442438db14",
       "amnen": [
-        "geopolitik",
-        "usa"
+        "ai"
       ],
       "amnen_sektion": [
-        "geopolitik",
-        "usa"
+        "ai"
       ],
-      "poang": 26.6,
+      "poang": 27.2,
       "vikt": {
-        "bredd": 0.126,
+        "bredd": 0.125,
         "regioner": {
-          "europa": 1,
           "usa": 1,
-          "asien": 1
+          "europa": 2
         },
-        "timmar": 96,
+        "timmar": 55,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "teknik"
+        ]
       },
       "maste": false,
       "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-11-28T16:19:17+00:00",
+      "senast": "2026-11-28T19:02:58+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.615,
+      "sammanhang": 0.788,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
           "europa",
           "usa"
         ],
         "per_region": {
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
-              "url": "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/",
-              "tid": 1795882757.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
-              "kalla": "Fox News",
+              "kalla": "TechCrunch",
               "land": "US",
-              "rubrik": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-              "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
-              "tid": 1795871957.0,
+              "rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+              "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+              "tid": 1795888007.0,
               "statskontrollerad": false
             }
           ],
-          "asien": [
+          "europa": [
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
-              "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
-              "tid": 1795850426.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+              "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+              "tid": 1795865734.0,
               "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "OpenAI accuses Apple of stealing trade secrets",
+              "url": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1795892578.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
+      "reserv_rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "kallor": [
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
-          "url": "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/",
-          "tid": 1795882757.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-          "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
-          "tid": 1795871957.0,
+          "namn": "TechCrunch",
+          "rubrik": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "tid": 1795888007.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -3728,16 +3720,333 @@
           "statskontrollerad": false
         },
         {
+          "namn": "BBC World",
+          "rubrik": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "tid": 1795865734.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "OpenAI accuses Apple of stealing trade secrets",
+          "url": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1795892578.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "39d7360d1f",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.1,
+      "vikt": {
+        "bredd": 0.716,
+        "regioner": {
+          "asien": 3,
+          "europa": 4,
+          "usa": 2,
+          "mellanostern": 2
+        },
+        "timmar": 27,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 11,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T23:54:26+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.842,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+              "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+              "tid": 1795903730.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Several students feared dead, injured in explosion at middle school in Afghanistan",
+              "url": "https://www.hindustantimes.com/world-news/several-students-feared-dead-injured-in-explosion-at-middle-school-in-afghanistan-101795855521699.html",
+              "tid": 1795855683.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Explosion near school kills 10, injures over 110 in east Afghanistan",
+              "url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1795856895.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+              "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+              "tid": 1795898449.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Afghanistan: Several killed in blast near middle school",
+              "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+              "tid": 1795887300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+              "tid": 1795875001.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "At least ten killed in explosion near school in Afghanistan (VIDEOS)",
+              "url": "https://rt-english.com/news/649457-afghanistan-explosion-near-school/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1795910066.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+              "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+              "tid": 1795879506.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+              "tid": 1795865557.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Afghanistan school blast kills 7 students, injures up to 99",
+              "url": "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
+              "tid": 1795873589.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Explosion kills 10 students and injures more than 100 in Afghanistan",
+              "url": "https://www.tehrantimes.com/news/532633/Explosion-kills-10-students-and-injures-more-than-100-in-Afghanistan",
+              "tid": 1795889121.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+              "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+              "tid": 1795879506.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+              "tid": 1795865557.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+      "kallor": [
+        {
           "namn": "The Hindu",
-          "rubrik": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
-          "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
-          "tid": 1795850426.0,
+          "rubrik": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+          "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+          "tid": 1795903730.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "tid": 1795898449.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Afghanistan: Several killed in blast near middle school",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "tid": 1795887300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "tid": 1795879506.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+          "tid": 1795875001.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Afghanistan school blast kills 7 students, injures up to 99",
+          "url": "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
+          "tid": 1795873589.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "tid": 1795865557.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Several students feared dead, injured in explosion at middle school in Afghanistan",
+          "url": "https://www.hindustantimes.com/world-news/several-students-feared-dead-injured-in-explosion-at-middle-school-in-afghanistan-101795855521699.html",
+          "tid": 1795855683.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "At least ten killed in explosion near school in Afghanistan (VIDEOS)",
+          "url": "https://rt-english.com/news/649457-afghanistan-explosion-near-school/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1795910066.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Explosion kills 10 students and injures more than 100 in Afghanistan",
+          "url": "https://www.tehrantimes.com/news/532633/Explosion-kills-10-students-and-injures-more-than-100-in-Afghanistan",
+          "tid": 1795889121.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Explosion near school kills 10, injures over 110 in east Afghanistan",
+          "url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1795856895.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -3748,7 +4057,8 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "spärrord: killer"
+        "spärrord: children",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3758,14 +4068,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 26.5,
+      "poang": 26.6,
       "vikt": {
         "bredd": 0.281,
         "regioner": {
           "asien": 3,
           "europa": 2
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3912,102 +4222,6 @@
       "data": null
     },
     {
-      "id": "6656aa783b",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T11:03:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.936,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
-              "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
-              "tid": 1795950180.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Yonhap",
-              "land": "KR",
-              "rubrik": "(LEAD) Lee says difficult to predict N. Korea-China summit",
-              "url": "https://en.yna.co.kr/view/AEN20261129002351315",
-              "tid": 1795941946.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
-          "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
-          "tid": 1795950180.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Yonhap",
-          "rubrik": "(LEAD) Lee says difficult to predict N. Korea-China summit",
-          "url": "https://en.yna.co.kr/view/AEN20261129002351315",
-          "tid": 1795941946.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KR",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "a921765792",
       "amnen": [
         "latinamerika"
@@ -4015,7 +4229,7 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 26.4,
+      "poang": 26.6,
       "vikt": {
         "bredd": 0.769,
         "regioner": {
@@ -4025,7 +4239,7 @@
           "mellanostern": 2,
           "latinamerika": 1
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4281,6 +4495,229 @@
       "data": null
     },
     {
+      "id": "7f583b96a4",
+      "amnen": [
+        "geopolitik",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "usa"
+      ],
+      "poang": 26.6,
+      "vikt": {
+        "bredd": 0.126,
+        "regioner": {
+          "europa": 1,
+          "usa": 1,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-11-28T16:19:17+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.615,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
+              "url": "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/",
+              "tid": 1795882757.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+              "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+              "tid": 1795871957.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+              "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
+              "tid": 1795850426.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
+      "kallor": [
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure",
+          "url": "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/",
+          "tid": 1795882757.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+          "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+          "tid": 1795871957.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Zelenskyy urges U.S. to pressure Russia and questions Trump referring Putin as ‘friend’",
+          "url": "https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece",
+          "tid": 1795850426.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: killer"
+      ],
+      "data": null
+    },
+    {
+      "id": "6656aa783b",
+      "amnen": [
+        "asien"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T11:03:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.936,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+              "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
+              "tid": 1795950180.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "(LEAD) Lee says difficult to predict N. Korea-China summit",
+              "url": "https://en.yna.co.kr/view/AEN20261129002351315",
+              "tid": 1795941946.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+      "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+          "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
+          "tid": 1795950180.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Yonhap",
+          "rubrik": "(LEAD) Lee says difficult to predict N. Korea-China summit",
+          "url": "https://en.yna.co.kr/view/AEN20261129002351315",
+          "tid": 1795941946.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "78f126d517",
       "amnen": [
         "halvledare",
@@ -4291,14 +4728,14 @@
         "halvledare",
         "usa"
       ],
-      "poang": 26.3,
+      "poang": 26.4,
       "vikt": {
         "bredd": 0.079,
         "regioner": {
           "asien": 1,
           "usa": 1
         },
-        "timmar": 50,
+        "timmar": 51,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4388,290 +4825,6 @@
       "data": null
     },
     {
-      "id": "40eef33366",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.3,
-      "vikt": {
-        "bredd": 0.099,
-        "regioner": {
-          "asien": 1,
-          "usa": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-11-28T15:31:45+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.686,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Princess Kate takes to the mountains to face mortality in film about cancer recovery",
-              "url": "https://www.straitstimes.com/world/europe/princess-kate-takes-to-the-mountains-to-face-mortality-in-film-about-cancer-recovery",
-              "tid": 1795854957.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Princess Kate’s new film talks about cancer and mortality. Here’s what to know.",
-              "url": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/",
-              "tid": 1795879905.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
-              "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-              "tid": 1795865205.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Princess Kate takes to the mountains to face mortality in film about cancer recovery",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Princess Kate takes to the mountains to face mortality in film about cancer recovery",
-          "url": "https://www.straitstimes.com/world/europe/princess-kate-takes-to-the-mountains-to-face-mortality-in-film-about-cancer-recovery",
-          "tid": 1795854957.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Princess Kate’s new film talks about cancer and mortality. Here’s what to know.",
-          "url": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/",
-          "tid": 1795879905.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
-          "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-          "tid": 1795865205.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "cd80e49dae",
-      "amnen": [
-        "energi"
-      ],
-      "amnen_sektion": [
-        "energi"
-      ],
-      "poang": 26.2,
-      "vikt": {
-        "bredd": 0.546,
-        "regioner": {
-          "mellanostern": 2,
-          "asien": 2,
-          "afrika": 1
-        },
-        "timmar": 33,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T06:15:54+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.79,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
-              "tid": 1795913173.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Middle East latest: Saudi Arabia intercepts Houthi missiles and vows military response",
-              "url": "https://www.thenationalnews.com/news/mena/2026/11/29/live-iran-war-houthi-missile-saudi-arabia-al-shuqaiq/",
-              "tid": 1795932954.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-              "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
-              "tid": 1795906025.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-              "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
-              "tid": 1795899367.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
-              "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
-              "tid": 1795876336.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
-          "tid": 1795913173.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-          "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
-          "tid": 1795906025.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-          "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
-          "tid": 1795899367.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
-          "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
-          "tid": 1795876336.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Middle East latest: Saudi Arabia intercepts Houthi missiles and vows military response",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/live-iran-war-houthi-missile-saudi-arabia-al-shuqaiq/",
-          "tid": 1795932954.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "53cd7af4af",
       "amnen": [
         "noje"
@@ -4679,13 +4832,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 23.9,
+      "poang": 24.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 48,
+        "timmar": 49,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4779,14 +4932,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.6,
+      "poang": 22.8,
       "vikt": {
         "bredd": 0.392,
         "regioner": {
           "sverige": 1,
           "norden": 1
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4880,7 +5033,7 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 21.9,
+      "poang": 22.3,
       "vikt": {
         "bredd": 0.269,
         "regioner": {
@@ -4889,7 +5042,7 @@
           "usa": 1,
           "europa": 1
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5032,13 +5185,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.6,
+      "poang": 20.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 22,
+        "timmar": 23,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5132,7 +5285,7 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.7,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.52,
         "regioner": {
@@ -5140,7 +5293,7 @@
           "sverige": 1,
           "mellanostern": 1
         },
-        "timmar": 7,
+        "timmar": 8,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5258,13 +5411,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 17.8,
+      "poang": 18.1,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5273,7 +5426,7 @@
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-11-29T04:00:00+00:00",
+      "senast": "2026-11-29T12:08:09+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5286,19 +5439,19 @@
         "per_region": {
           "sverige": [
             {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Så gick det sen för deltagarna i ”Gift vid första ögonkastet XL” 2026",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/gd59x5/gift-vid-forsta-ogonkastet-xl-2026-sa-gick-det-sen?utm_medium=rss",
+              "tid": 1795954089.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Expressen Nöje",
               "land": "SE",
               "rubrik": "Så gick det sen efter ”Gift vid första ögonkastet XL”",
               "url": "https://www.expressen.se/noje/tv-och-streaming/sa-gick-det-sen-efter-gift-vid-forsta-ogonkastet-xl/",
               "tid": 1795924800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Så gick det sen för deltagarna i ”Gift vid första ögonkastet XL” 2026",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/gd59x5/gift-vid-forsta-ogonkastet-xl-2026-sa-gick-det-sen?utm_medium=rss",
-              "tid": 1795917600.0,
               "statskontrollerad": false
             }
           ]
@@ -5308,13 +5461,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Så gick det sen efter ”Gift vid första ögonkastet XL”",
+      "reserv_rubrik": "Så gick det sen för deltagarna i ”Gift vid första ögonkastet XL” 2026",
       "kallor": [
         {
-          "namn": "Expressen Nöje",
-          "rubrik": "Så gick det sen efter ”Gift vid första ögonkastet XL”",
-          "url": "https://www.expressen.se/noje/tv-och-streaming/sa-gick-det-sen-efter-gift-vid-forsta-ogonkastet-xl/",
-          "tid": 1795924800.0,
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Så gick det sen för deltagarna i ”Gift vid första ögonkastet XL” 2026",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/gd59x5/gift-vid-forsta-ogonkastet-xl-2026-sa-gick-det-sen?utm_medium=rss",
+          "tid": 1795954089.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5323,10 +5476,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Så gick det sen för deltagarna i ”Gift vid första ögonkastet XL” 2026",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/gd59x5/gift-vid-forsta-ogonkastet-xl-2026-sa-gick-det-sen?utm_medium=rss",
-          "tid": 1795917600.0,
+          "namn": "Expressen Nöje",
+          "rubrik": "Så gick det sen efter ”Gift vid första ögonkastet XL”",
+          "url": "https://www.expressen.se/noje/tv-och-streaming/sa-gick-det-sen-efter-gift-vid-forsta-ogonkastet-xl/",
+          "tid": 1795924800.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5357,13 +5510,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 14.8,
+      "poang": 15.5,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5454,13 +5607,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 13.2,
+      "poang": 14.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6180,7 +6333,7 @@
       "data": null
     },
     {
-      "id": "fb5cd4eebf",
+      "id": "d8dd3b0477",
       "amnen": [
         "noje"
       ],
@@ -6202,7 +6355,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-11-29T11:11:39+00:00",
+      "senast": "2026-11-29T12:15:35+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6217,9 +6370,9 @@
             {
               "kalla": "Expressen Nöje",
               "land": "SE",
-              "rubrik": "Molly Sandéns kryptiska bild möts av gratulationer",
-              "url": "https://www.expressen.se/noje/molly-sandens-kryptiska-bild-mots-av-gratulationer/",
-              "tid": 1795950699.0,
+              "rubrik": "Viktor Frisk har blivit pappa",
+              "url": "https://www.expressen.se/noje/viktor-frisk-har-blivit-pappa-/",
+              "tid": 1795954535.0,
               "statskontrollerad": false
             }
           ]
@@ -6229,13 +6382,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Molly Sandéns kryptiska bild möts av gratulationer",
+      "reserv_rubrik": "Viktor Frisk har blivit pappa",
       "kallor": [
         {
           "namn": "Expressen Nöje",
-          "rubrik": "Molly Sandéns kryptiska bild möts av gratulationer",
-          "url": "https://www.expressen.se/noje/molly-sandens-kryptiska-bild-mots-av-gratulationer/",
-          "tid": 1795950699.0,
+          "rubrik": "Viktor Frisk har blivit pappa",
+          "url": "https://www.expressen.se/noje/viktor-frisk-har-blivit-pappa-/",
+          "tid": 1795954535.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -6262,7 +6415,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 16,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -6274,7 +6427,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 84,
+      "artiklar": 87,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6346,7 +6499,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 19,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -6364,7 +6517,7 @@
     {
       "id": "france24",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://www.france24.com/en/rss"
     },
     {
@@ -6388,7 +6541,7 @@
     {
       "id": "politico-eu",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 8,
       "url": "https://www.politico.eu/feed/"
     },
     {
@@ -6412,7 +6565,7 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 18,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -6424,7 +6577,7 @@
     {
       "id": "fox",
       "ok": true,
-      "artiklar": 21,
+      "artiklar": 22,
       "url": "https://moxie.foxnews.com/google-publisher/world.xml"
     },
     {
@@ -6442,7 +6595,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -6512,7 +6665,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 16,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6601,7 +6754,7 @@
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -6736,13 +6889,13 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 7,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
       "id": "vox",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 5,
       "url": "https://www.vox.com/rss/index.xml"
     },
     {
@@ -6807,7 +6960,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 34,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6837,13 +6990,13 @@
     {
       "id": "mexnews",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://mexiconewsdaily.com/feed/"
     },
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
@@ -6903,7 +7056,7 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://www.al-monitor.com/rss"
     },
     {
@@ -6927,7 +7080,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 25,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -6963,7 +7116,7 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
@@ -7041,7 +7194,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 45,
+      "artiklar": 46,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
