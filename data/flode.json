@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-11-30T00:06:15.462667+00:00",
+  "skapad": "2026-11-30T00:17:18.840974+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -37,7 +37,7 @@
       "senast": "2026-11-29T23:43:42+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY8tiNpfx4XMspTCrA7K'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY9jc6AKbWYAGLaYCXMe'}"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -513,7 +513,7 @@
       "senast": "2026-11-29T23:36:29+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY8tiPok8jCKGSHd37ge'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY9jc9te8NJZKfrxugeh'}"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -797,123 +797,375 @@
       "data": null
     },
     {
-      "id": "9127e7b5e5",
+      "id": "37baeb50b8",
       "amnen": [
-        "varlden"
+        "usa"
       ],
-      "amnen_sektion": [],
-      "poang": 30.2,
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 31.7,
       "vikt": {
-        "bredd": 0.502,
+        "bredd": 0.64,
         "regioner": {
-          "afrika": 1,
-          "asien": 1,
-          "norden": 1
+          "mellanostern": 1,
+          "europa": 4,
+          "asien": 2,
+          "usa": 5,
+          "sverige": 1
         },
-        "timmar": 93,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 13,
       "har_primarkalla": false,
-      "senast": "2026-11-29T21:35:02+00:00",
+      "senast": "2026-11-29T23:57:36+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY8tiP5Fx6sE4CKYtidN'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY9jc2w5WqCR6W5tq7HY'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.953,
+      "sammanhang": 0.629,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika",
           "asien",
-          "norden"
+          "europa",
+          "mellanostern",
+          "sverige",
+          "usa"
         ],
         "per_region": {
-          "afrika": [
+          "mellanostern": [
             {
-              "kalla": "Daily Maverick",
-              "land": "ZA",
-              "rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
-              "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
-              "tid": 1795988102.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Pedro Sanchez concedes defeat in Spanish election",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+              "tid": 1795996656.0,
               "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+              "tid": 1795996055.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "Trump, on Pedro Sánchez’s election defeat: ‘He did a terrible job; he deserves to lose. That’s great news’",
+              "url": "https://english.elpais.com/usa/2026-11-29/trump-on-pedro-sanchezs-election-defeat-he-did-a-terrible-job-he-deserves-to-lose-thats-great-news.html",
+              "tid": 1795992993.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "Sánchez loses Spanish election — as it happened",
+              "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1795965513.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Spanish conservatives poised to oust Sanchez",
+              "url": "https://rt-english.com/news/649474-spain-general-election-voting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1795959157.0,
+              "statskontrollerad": true
             }
           ],
           "asien": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Ebola deaths in Congo exceed 6,000, government data shows",
-              "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
-              "tid": 1795959300.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Spain election: Macron, Meloni and other world leaders congratulate Feijóo as Sánchez accepts defeat",
+              "url": "https://www.hindustantimes.com/world-news/spain-election-macron-meloni-and-other-world-leaders-congratulate-feij-o-as-s-nchez-accepts-defeat-101795993405990.html",
+              "tid": 1795994730.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Socialists ousted from power by conservatives in Spain",
+              "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+              "tid": 1795987299.0,
               "statskontrollerad": false
             }
           ],
-          "norden": [
+          "usa": [
             {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "6.000 er nu døde af ebola i DR Congo",
-              "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
-              "tid": 1795955047.0,
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
+              "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
+              "tid": 1795991909.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+              "tid": 1795991205.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+              "tid": 1795996619.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
+              "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
+              "tid": 1795993089.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
+              "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
+              "tid": 1795991220.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Sánchez erkänner sig besegrad i spanska valet",
+              "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/",
+              "tid": 1795978807.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
+              "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
+              "tid": 1795991909.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+              "tid": 1795991205.0,
+              "lutning": "mitten"
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
+              "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
+              "tid": 1795991220.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+              "tid": 1795996619.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
+              "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
+              "tid": 1795993089.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
+      "reserv_rubrik": "Pedro Sanchez concedes defeat in Spanish election",
       "kallor": [
         {
-          "namn": "Daily Maverick",
-          "rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
-          "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
-          "tid": 1795988102.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Pedro Sanchez concedes defeat in Spanish election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+          "tid": 1795996656.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "ZA",
-          "region": "afrika",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+          "tid": 1795996055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "Ebola deaths in Congo exceed 6,000, government data shows",
-          "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
-          "tid": 1795959300.0,
+          "namn": "Hindustan Times",
+          "rubrik": "Spain election: Macron, Meloni and other world leaders congratulate Feijóo as Sánchez accepts defeat",
+          "url": "https://www.hindustantimes.com/world-news/spain-election-macron-meloni-and-other-world-leaders-congratulate-feij-o-as-s-nchez-accepts-defeat-101795993405990.html",
+          "tid": 1795994730.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "DR Nyheder",
-          "rubrik": "6.000 er nu døde af ebola i DR Congo",
-          "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
-          "tid": 1795955047.0,
+          "namn": "El País (English)",
+          "rubrik": "Trump, on Pedro Sánchez’s election defeat: ‘He did a terrible job; he deserves to lose. That’s great news’",
+          "url": "https://english.elpais.com/usa/2026-11-29/trump-on-pedro-sanchezs-election-defeat-he-did-a-terrible-job-he-deserves-to-lose-thats-great-news.html",
+          "tid": 1795992993.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "DK",
-          "region": "norden",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
+          "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
+          "tid": 1795991909.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "tid": 1795991205.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "Socialists ousted from power by conservatives in Spain",
+          "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+          "tid": 1795987299.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
           "agare": "public-service",
           "statskontrollerad": false
+        },
+        {
+          "namn": "Politico Europe",
+          "rubrik": "Sánchez loses Spanish election — as it happened",
+          "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1795965513.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+          "tid": 1795996619.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
+          "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
+          "tid": 1795993089.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
+          "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
+          "tid": 1795991220.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Sánchez erkänner sig besegrad i spanska valet",
+          "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/",
+          "tid": 1795978807.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Spanish conservatives poised to oust Sanchez",
+          "url": "https://rt-english.com/news/649474-spain-general-election-voting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1795959157.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 2,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -925,16 +1177,17 @@
       "id": "50972be9bf",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 30.2,
+      "poang": 31.6,
       "vikt": {
-        "bredd": 1.769,
+        "bredd": 1.912,
         "regioner": {
+          "usa": 5,
           "mellanostern": 4,
           "asien": 7,
           "europa": 5,
-          "usa": 5,
           "latinamerika": 1,
-          "norden": 1
+          "norden": 1,
+          "afrika": 1
         },
         "timmar": 4,
         "konsekvens": null,
@@ -943,19 +1196,20 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 23,
+      "antal_kallor": 24,
       "har_primarkalla": false,
-      "senast": "2026-11-29T20:16:24+00:00",
+      "senast": "2026-11-29T21:44:55+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY8tiPKVxwSJ2R7cjLMA'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY9jc2hUqwewP2gEvnTp'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.742,
+      "sammanhang": 0.734,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
           "europa",
           "latinamerika",
@@ -964,6 +1218,48 @@
           "usa"
         ],
         "per_region": {
+          "usa": [
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Israel Unity Government Prospect Fizzles As Netanyahu-Eisenkot Talks End Without Agreement",
+              "url": "https://www.huffpost.com/entry/ap-ml-israel-election_n_6b0c9b00e4b01f494a0462b1",
+              "tid": 1795988695.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Netanyahu's push for unity government collapses in Israel",
+              "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+              "tid": 1795972959.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+              "tid": 1795952768.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+              "tid": 1795975411.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
+              "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
+              "tid": 1795959880.0,
+              "statskontrollerad": false
+            }
+          ],
           "mellanostern": [
             {
               "kalla": "Al Jazeera",
@@ -1098,48 +1394,6 @@
               "statskontrollerad": false
             }
           ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Netanyahu's push for unity government collapses in Israel",
-              "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
-              "tid": 1795972959.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-              "tid": 1795952768.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot",
-              "url": "https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae",
-              "tid": 1795904066.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-              "tid": 1795975411.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-              "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
-              "tid": 1795959880.0,
-              "statskontrollerad": false
-            }
-          ],
           "latinamerika": [
             {
               "kalla": "El País América",
@@ -1159,34 +1413,35 @@
               "tid": 1795962120.0,
               "statskontrollerad": false
             }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Netanyahu offers rotation deal as Israeli unity talks intensify",
+              "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+              "tid": 1795952230.0,
+              "statskontrollerad": false
+            }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": true,
         "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Netanyahu's push for unity government collapses in Israel",
-              "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
-              "tid": 1795972959.0,
-              "lutning": "hoger"
-            }
-          ],
           "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Israel Unity Government Prospect Fizzles As Netanyahu-Eisenkot Talks End Without Agreement",
+              "url": "https://www.huffpost.com/entry/ap-ml-israel-election_n_6b0c9b00e4b01f494a0462b1",
+              "tid": 1795988695.0,
+              "lutning": "vanster"
+            },
             {
               "kalla": "NPR",
               "rubrik": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
               "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
               "tid": 1795952768.0,
               "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "HuffPost",
-              "rubrik": "At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot",
-              "url": "https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae",
-              "tid": 1795904066.0,
-              "lutning": "vanster"
             },
             {
               "kalla": "The New York Times",
@@ -1202,12 +1457,33 @@
               "tid": 1795959880.0,
               "lutning": "lutar_vanster"
             }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Netanyahu's push for unity government collapses in Israel",
+              "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+              "tid": 1795972959.0,
+              "lutning": "hoger"
+            }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "reserv_rubrik": "Israel Unity Government Prospect Fizzles As Netanyahu-Eisenkot Talks End Without Agreement",
       "kallor": [
+        {
+          "namn": "HuffPost",
+          "rubrik": "Israel Unity Government Prospect Fizzles As Netanyahu-Eisenkot Talks End Without Agreement",
+          "url": "https://www.huffpost.com/entry/ap-ml-israel-election_n_6b0c9b00e4b01f494a0462b1",
+          "tid": 1795988695.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "Al Jazeera",
           "rubrik": "Eisenkot plays down prospect of forming unity government with Netanyahu",
@@ -1389,6 +1665,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Africanews",
+          "rubrik": "Netanyahu offers rotation deal as Israeli unity talks intensify",
+          "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+          "tid": 1795952230.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Middle East Eye",
           "rubrik": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
           "url": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out",
@@ -1397,18 +1685,6 @@
           "typ": "media",
           "land": "GB",
           "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot",
-          "url": "https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae",
-          "tid": 1795904066.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -1494,6 +1770,128 @@
         "inget utkast",
         "ingen källkontroll",
         "troligen hopslagna händelser"
+      ],
+      "data": null
+    },
+    {
+      "id": "9127e7b5e5",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 30.2,
+      "vikt": {
+        "bredd": 0.502,
+        "regioner": {
+          "afrika": 1,
+          "asien": 1,
+          "norden": 1
+        },
+        "timmar": 93,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T21:35:02+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.953,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "norden"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
+              "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+              "tid": 1795988102.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Ebola deaths in Congo exceed 6,000, government data shows",
+              "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
+              "tid": 1795959300.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "6.000 er nu døde af ebola i DR Congo",
+              "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+              "tid": 1795955047.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
+      "kallor": [
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "Ebola deaths in Congo exceed 6,000, government data show",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+          "tid": 1795988102.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Ebola deaths in Congo exceed 6,000, government data shows",
+          "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
+          "tid": 1795959300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "6.000 er nu døde af ebola i DR Congo",
+          "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+          "tid": 1795955047.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2675,6 +3073,104 @@
       "data": null
     },
     {
+      "id": "17c3b52cde",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.2,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "mellanostern": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-11-30T00:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.601,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+              "tid": 1795996800.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "U.S. Media and the Selling of Iran War",
+              "url": "https://www.tehrantimes.com/news/532662/U-S-Media-and-the-Selling-of-Iran-War",
+              "tid": 1795973400.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+          "tid": 1795996800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "U.S. Media and the Selling of Iran War",
+          "url": "https://www.tehrantimes.com/news/532662/U-S-Media-and-the-Selling-of-Iran-War",
+          "tid": 1795973400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "442438db14",
       "amnen": [
         "ai"
@@ -2775,6 +3271,516 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "76a2b6a6e1",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.4,
+      "vikt": {
+        "bredd": 1.075,
+        "regioner": {
+          "asien": 5,
+          "europa": 8,
+          "mellanostern": 1,
+          "usa": 5,
+          "latinamerika": 1
+        },
+        "timmar": 12,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 20,
+      "har_primarkalla": false,
+      "senast": "2026-11-29T23:53:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.61,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "‘Spain has spoken’: Alberto Núñez Feijóo promises sweeping change as People's Party prepares to form government",
+              "url": "https://www.hindustantimes.com/world-news/spain-has-spoken-alberto-n-ez-feij-o-promises-sweeping-change-as-peoples-party-prepares-to-form-government-101795995133029.html",
+              "tid": 1795996092.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "What happens now after Spain’s general election?",
+              "url": "https://www.straitstimes.com/world/europe/explainer-what-happens-now-after-spains-general-election",
+              "tid": 1795993943.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Spain's PP wins election, may bring far right into government for first time since Franco",
+              "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
+              "tid": 1795993620.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Spain vote in an election dominated by housing issues and potential far-right gains",
+              "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
+              "tid": 1795977586.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Spain kicks off a year of EU elections with far right advancing",
+              "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+              "tid": 1795942800.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "Alberto Núñez Feijóo celebrates victory in Spain’s election: ‘We have managed to tear down the wall!’",
+              "url": "https://english.elpais.com/spain/2026-11-29/alberto-nunez-feijoo-celebrates-victory-in-spains-election-we-have-managed-to-tear-down-the-wall.html",
+              "tid": 1795995445.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Spain's conservatives and far-right win general election",
+              "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+              "tid": 1795994160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Spanish general election 2026: live results",
+              "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+              "tid": 1795990783.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+              "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+              "tid": 1795988073.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "Spain’s right sweeps Sánchez out of power",
+              "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1795983751.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Why Spain's election is so important",
+              "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+              "tid": 1795941707.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Spain’s far right wins chance to join government as PM Sánchez defeated",
+              "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+              "tid": 1795994505.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Spanish right wins majority over Socialist Sanchez in legislative elections",
+              "url": "https://www.lemonde.fr/en/international/article/2026/11/29/spanish-right-wins-majority-over-socialist-sanchez-in-legislative-election_6791512_4.html",
+              "tid": 1795988561.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Spain’s conservative People’s Party celebrates election victory",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+              "tid": 1795994353.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Voters in Spain cast ballots in hotly contested elections",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+              "tid": 1795991029.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+              "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+              "tid": 1795950714.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+              "tid": 1795923655.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+              "tid": 1795996380.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+              "tid": 1795976320.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Spain goes to the polls in its most consequential election in decades",
+              "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
+              "tid": 1795926900.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Voters in Spain cast ballots in hotly contested elections",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+              "tid": 1795991029.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+              "tid": 1795923655.0,
+              "lutning": "vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+              "tid": 1795976320.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+              "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+              "tid": 1795950714.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+              "tid": 1795996380.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "‘Spain has spoken’: Alberto Núñez Feijóo promises sweeping change as People's Party prepares to form government",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "‘Spain has spoken’: Alberto Núñez Feijóo promises sweeping change as People's Party prepares to form government",
+          "url": "https://www.hindustantimes.com/world-news/spain-has-spoken-alberto-n-ez-feij-o-promises-sweeping-change-as-peoples-party-prepares-to-form-government-101795995133029.html",
+          "tid": 1795996092.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País (English)",
+          "rubrik": "Alberto Núñez Feijóo celebrates victory in Spain’s election: ‘We have managed to tear down the wall!’",
+          "url": "https://english.elpais.com/spain/2026-11-29/alberto-nunez-feijoo-celebrates-victory-in-spains-election-we-have-managed-to-tear-down-the-wall.html",
+          "tid": 1795995445.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Spain’s conservative People’s Party celebrates election victory",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+          "tid": 1795994353.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Spain's conservatives and far-right win general election",
+          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+          "tid": 1795994160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "What happens now after Spain’s general election?",
+          "url": "https://www.straitstimes.com/world/europe/explainer-what-happens-now-after-spains-general-election",
+          "tid": 1795993943.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Spain's PP wins election, may bring far right into government for first time since Franco",
+          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
+          "tid": 1795993620.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Voters in Spain cast ballots in hotly contested elections",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+          "tid": 1795991029.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Spanish general election 2026: live results",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "tid": 1795990783.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+          "tid": 1795988073.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Politico Europe",
+          "rubrik": "Spain’s right sweeps Sánchez out of power",
+          "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1795983751.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Spain vote in an election dominated by housing issues and potential far-right gains",
+          "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
+          "tid": 1795977586.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+          "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+          "tid": 1795950714.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Spain kicks off a year of EU elections with far right advancing",
+          "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+          "tid": 1795942800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Why Spain's election is so important",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "tid": 1795941707.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Spain goes to the polls in its most consequential election in decades",
+          "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
+          "tid": 1795926900.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
+          "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+          "tid": 1795923655.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+          "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+          "tid": 1795996380.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Spain’s far right wins chance to join government as PM Sánchez defeated",
+          "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+          "tid": 1795994505.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Spanish right wins majority over Socialist Sanchez in legislative elections",
+          "url": "https://www.lemonde.fr/en/international/article/2026/11/29/spanish-right-wins-majority-over-socialist-sanchez-in-legislative-election_6791512_4.html",
+          "tid": 1795988561.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "tid": 1795976320.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2998,233 +4004,6 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "a27649a941",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.2,
-      "vikt": {
-        "bredd": 0.587,
-        "regioner": {
-          "asien": 4,
-          "sverige": 1,
-          "mellanostern": 1,
-          "europa": 2
-        },
-        "timmar": 38,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T21:45:29+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.623,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "sverige"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-              "url": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
-              "tid": 1795988729.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-              "url": "https://www.thehindu.com/news/international/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes/article71758312.ece",
-              "tid": 1795969242.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "50 dead following Myanmar weekend air strikes on wedding venue, market",
-              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-              "tid": 1795952289.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Four Myanmar airstrikes in 3 days leave more than 60 dead",
-              "url": "https://www.hindustantimes.com/world-news/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-101795874962098.html",
-              "tid": 1795876769.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Över 70 döda i Myanmar – flera bara barn",
-              "url": "https://www.sverigesradio.se/artikel/9352396",
-              "tid": 1795976760.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Myanmar air raids kill at least 70 civilians, including children",
-              "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-              "tid": 1795973573.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Myanmar military airstrikes on wedding and market kill at least 30",
-              "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-              "tid": 1795902035.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Dozens killed in Myanmar military strikes on wedding venue and school",
-              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-              "tid": 1795884800.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-      "kallor": [
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-          "url": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
-          "tid": 1795988729.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Över 70 döda i Myanmar – flera bara barn",
-          "url": "https://www.sverigesradio.se/artikel/9352396",
-          "tid": 1795976760.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Myanmar air raids kill at least 70 civilians, including children",
-          "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-          "tid": 1795973573.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-          "url": "https://www.thehindu.com/news/international/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes/article71758312.ece",
-          "tid": 1795969242.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "50 dead following Myanmar weekend air strikes on wedding venue, market",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-          "tid": 1795952289.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Myanmar military airstrikes on wedding and market kill at least 30",
-          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-          "tid": 1795902035.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "tid": 1795884800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Four Myanmar airstrikes in 3 days leave more than 60 dead",
-          "url": "https://www.hindustantimes.com/world-news/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-101795874962098.html",
-          "tid": 1795876769.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: barn, children"
       ],
       "data": null
     },
@@ -3606,496 +4385,6 @@
       "data": null
     },
     {
-      "id": "76a2b6a6e1",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 26.8,
-      "vikt": {
-        "bredd": 1.017,
-        "regioner": {
-          "europa": 8,
-          "asien": 4,
-          "usa": 5,
-          "mellanostern": 1,
-          "latinamerika": 1
-        },
-        "timmar": 12,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 19,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T23:58:10+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.632,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Spain's conservatives and far-right win general election",
-              "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-              "tid": 1795994160.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "Spain shifts to the right as PP and Vox win clear majority amid record turnout",
-              "url": "https://english.elpais.com/international/2026-11-29/spain-shifts-to-the-right-as-pp-and-vox-win-clear-majority-amid-record-turnout.html",
-              "tid": 1795991955.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Spanish general election 2026: live results",
-              "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-              "tid": 1795990783.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-              "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-              "tid": 1795988073.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "Spain’s right sweeps Sánchez out of power",
-              "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1795983751.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Why Spain's election is so important",
-              "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-              "tid": 1795941707.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Spain’s far right wins chance to join government as PM Sánchez defeated",
-              "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-              "tid": 1795994505.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Spanish right wins majority over Socialist Sanchez in legislative elections",
-              "url": "https://www.lemonde.fr/en/international/article/2026/11/29/spanish-right-wins-majority-over-socialist-sanchez-in-legislative-election_6791512_4.html",
-              "tid": 1795988561.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "What happens now after Spain’s general election?",
-              "url": "https://www.straitstimes.com/world/europe/explainer-what-happens-now-after-spains-general-election",
-              "tid": 1795993943.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Spain's PP wins election, may bring far right into government for first time since Franco",
-              "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
-              "tid": 1795993620.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Spain vote in an election dominated by housing issues and potential far-right gains",
-              "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
-              "tid": 1795977586.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Spain kicks off a year of EU elections with far right advancing",
-              "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
-              "tid": 1795942800.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-              "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-              "tid": 1795991909.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Voters in Spain cast ballots in hotly contested elections",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-              "tid": 1795991029.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
-              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
-              "tid": 1795923655.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-              "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-              "tid": 1795996690.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
-              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
-              "tid": 1795996380.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Right, far-right parties set to win Spain’s elections",
-              "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-              "tid": 1795980037.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Spain goes to the polls in its most consequential election in decades",
-              "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
-              "tid": 1795926900.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-              "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-              "tid": 1795991909.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Voters in Spain cast ballots in hotly contested elections",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-              "tid": 1795991029.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "HuffPost",
-              "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
-              "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
-              "tid": 1795923655.0,
-              "lutning": "vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-              "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-              "tid": 1795996690.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
-              "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
-              "tid": 1795996380.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Spain's conservatives and far-right win general election",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Spain's conservatives and far-right win general election",
-          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-          "tid": 1795994160.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "What happens now after Spain’s general election?",
-          "url": "https://www.straitstimes.com/world/europe/explainer-what-happens-now-after-spains-general-election",
-          "tid": 1795993943.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Spain's PP wins election, may bring far right into government for first time since Franco",
-          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
-          "tid": 1795993620.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País (English)",
-          "rubrik": "Spain shifts to the right as PP and Vox win clear majority amid record turnout",
-          "url": "https://english.elpais.com/international/2026-11-29/spain-shifts-to-the-right-as-pp-and-vox-win-clear-majority-amid-record-turnout.html",
-          "tid": 1795991955.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-          "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-          "tid": 1795991909.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Voters in Spain cast ballots in hotly contested elections",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-          "tid": 1795991029.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Spanish general election 2026: live results",
-          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-          "tid": 1795990783.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
-          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-          "tid": 1795988073.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Politico Europe",
-          "rubrik": "Spain’s right sweeps Sánchez out of power",
-          "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1795983751.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Right, far-right parties set to win Spain’s elections",
-          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-          "tid": 1795980037.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Spain vote in an election dominated by housing issues and potential far-right gains",
-          "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
-          "tid": 1795977586.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Spain kicks off a year of EU elections with far right advancing",
-          "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
-          "tid": 1795942800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Why Spain's election is so important",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-          "tid": 1795941707.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Spain goes to the polls in its most consequential election in decades",
-          "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
-          "tid": 1795926900.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "Spain Heads To Polls With Far Right In Sight Of Power",
-          "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
-          "tid": 1795923655.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-          "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-          "tid": 1795996690.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
-          "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
-          "tid": 1795996380.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Spain’s far right wins chance to join government as PM Sánchez defeated",
-          "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-          "tid": 1795994505.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Spanish right wins majority over Socialist Sanchez in legislative elections",
-          "url": "https://www.lemonde.fr/en/international/article/2026/11/29/spanish-right-wins-majority-over-socialist-sanchez-in-legislative-election_6791512_4.html",
-          "tid": 1795988561.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "09df874580",
       "amnen": [
         "sverige",
@@ -4356,103 +4645,6 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "8203bf6f83",
-      "amnen": [
-        "asien",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T20:47:26+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Kremlin says Europe hindering Ukraine peace prospects",
-              "url": "https://www.straitstimes.com/world/europe/kremlin-says-europe-hindering-ukraine-peace-prospects",
-              "tid": 1795985246.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Kremlin says Europe hindering Ukraine peace prospects",
-              "url": "https://www.hindustantimes.com/world-news/us-news/kremlin-says-europe-hindering-ukraine-peace-prospects-101795985126825.html",
-              "tid": 1795985126.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Kremlin says Europe hindering Ukraine peace prospects",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://www.straitstimes.com/world/europe/kremlin-says-europe-hindering-ukraine-peace-prospects",
-          "tid": 1795985246.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Kremlin says Europe hindering Ukraine peace prospects",
-          "url": "https://www.hindustantimes.com/world-news/us-news/kremlin-says-europe-hindering-ukraine-peace-prospects-101795985126825.html",
-          "tid": 1795985126.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
       ],
       "data": null
     },
@@ -6230,7 +6422,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 25,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6284,7 +6476,7 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 31,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
@@ -6314,7 +6506,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -6338,7 +6530,7 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 28,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -6527,7 +6719,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -6668,7 +6860,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 8,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
