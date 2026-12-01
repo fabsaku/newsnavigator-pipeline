@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-01T01:06:22.568521+00:00",
+  "skapad": "2026-12-01T02:06:19.768729+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,14 +11,14 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 35.9,
+      "poang": 35.7,
       "vikt": {
-        "bredd": 0.762,
+        "bredd": 0.743,
         "regioner": {
-          "asien": 5,
+          "asien": 4,
+          "usa": 3,
           "europa": 3,
           "afrika": 1,
-          "usa": 1,
           "mellanostern": 1
         },
         "timmar": 96,
@@ -30,16 +30,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 11,
+      "antal_kallor": 12,
       "har_primarkalla": false,
-      "senast": "2026-12-01T01:03:12+00:00",
+      "senast": "2026-12-01T02:00:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cha7HXi2zSs7p5FgVtmPf'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChaBrgdgzmP4EtGCDAxbm'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.652,
+      "sammanhang": 0.627,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -54,9 +54,9 @@
             {
               "kalla": "Rappler",
               "land": "PH",
-              "rubrik": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
-              "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-              "tid": 1796086992.0,
+              "rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+              "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+              "tid": 1796090400.0,
               "statskontrollerad": false
             },
             {
@@ -76,19 +76,37 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
-              "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
-              "tid": 1796013300.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Nikkei Asia",
               "land": "JP",
               "rubrik": "Rodrigo Duterte pleads not guilty at ICC as trial begins",
               "url": "https://asia.nikkei.com/politics/rodrigo-duterte-pleads-not-guilty-at-icc-as-trial-begins",
               "tid": null,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Reason",
+              "land": "US",
+              "rubrik": "Trump Is Taking a Page From a Brutal Drug Warrior Now on Trial for 'Crimes Against Humanity'",
+              "url": "https://reason.com/2026/11/30/trump-is-taking-a-page-from-a-brutal-drug-warrior-now-on-trial-for-crimes-against-humanity/",
+              "tid": 1796069729.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
+              "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b",
+              "tid": 1796035265.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+              "tid": 1796060577.0,
               "statskontrollerad": false
             }
           ],
@@ -128,16 +146,6 @@
               "statskontrollerad": false
             }
           ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
-              "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-              "tid": 1796060577.0,
-              "statskontrollerad": false
-            }
-          ],
           "mellanostern": [
             {
               "kalla": "The National",
@@ -151,20 +159,58 @@
         },
         "blind_flack": null,
         "grannar_svenska": true,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Reason",
+              "rubrik": "Trump Is Taking a Page From a Brutal Drug Warrior Now on Trial for 'Crimes Against Humanity'",
+              "url": "https://reason.com/2026/11/30/trump-is-taking-a-page-from-a-brutal-drug-warrior-now-on-trial-for-crimes-against-humanity/",
+              "tid": 1796069729.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
+              "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b",
+              "tid": 1796035265.0,
+              "lutning": "vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+              "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+              "tid": 1796060577.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "reserv_rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
       "kallor": [
         {
           "namn": "Rappler",
-          "rubrik": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
-          "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-          "tid": 1796086992.0,
+          "rubrik": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+          "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+          "tid": 1796090400.0,
           "betalvagg": false,
           "typ": "media",
           "land": "PH",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Reason",
+          "rubrik": "Trump Is Taking a Page From a Brutal Drug Warrior Now on Trial for 'Crimes Against Humanity'",
+          "url": "https://reason.com/2026/11/30/trump-is-taking-a-page-from-a-brutal-drug-warrior-now-on-trial-for-crimes-against-humanity/",
+          "tid": 1796069729.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -217,6 +263,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "HuffPost",
+          "rubrik": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
+          "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b",
+          "tid": 1796035265.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Hindustan Times",
           "rubrik": "Former Philippine leader Rodrigo Duterte pleads not guilty to alleged crimes against humanity at ICC trial",
           "url": "https://www.hindustantimes.com/world-news/former-philippine-leader-rodrigo-duterte-pleads-not-guilty-to-alleged-crimes-against-humanity-at-icc-trial-101796034234100.html",
@@ -238,18 +296,6 @@
           "land": "DE",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
-          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
-          "tid": 1796013300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -302,763 +348,21 @@
       "data": null
     },
     {
-      "id": "3b815b927a",
-      "amnen": [
-        "halvledare",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "halvledare",
-        "usa"
-      ],
-      "poang": 32.9,
-      "vikt": {
-        "bredd": 0.835,
-        "regioner": {
-          "asien": 6,
-          "usa": 4,
-          "europa": 1,
-          "latinamerika": 1,
-          "sverige": 1,
-          "mellanostern": 1
-        },
-        "timmar": 40,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 14,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T22:17:22+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cha7HXinkXsEyoSY3ZKH5'}"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.528,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-              "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
-              "tid": 1796077042.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
-              "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-to-face-us-congress-three-big-questions",
-              "tid": 1796073510.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Nvidia bolsters security safeguards ahead of Jensen Huang’s US Congress interview",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
-              "tid": 1796059023.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Nvidia tightens export controls ahead of CEO Jensen Huang’s Congress grilling",
-              "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-tightens-export-controls-ahead-of-ceo-jensen-huang-s-congress-grilling-101796054610295.html",
-              "tid": 1796054778.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
-              "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
-              "tid": 1796008185.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-              "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Ars Technica",
-              "land": "US",
-              "rubrik": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-              "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-              "tid": 1796063289.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
-              "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
-              "tid": 1796040037.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
-              "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-              "tid": 1796000373.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Information",
-              "land": "US",
-              "rubrik": "Jensen Huang’s Congressional Testimony Dominates Busy Week",
-              "url": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
-              "tid": 1795993280.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796033830.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Jensen Huang ante el Congreso: la seguridad nacional, la mano de Trump y otros temas por los que cuestionarán el jefe de Nvidia",
-              "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html",
-              "tid": 1796013000.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Breakit",
-              "land": "SE",
-              "rubrik": "Nvidia-chefens dubbelliv: Nu ska Jensen Huang förhöras av kongressen",
-              "url": "https://www.breakit.se/artikel/48166/nvidia-chefens-dubbelliv-nu-ska-jensen-huang-forhoras-av-kongressen",
-              "tid": 1796025120.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
-              "url": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
-              "tid": 1796065113.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
-              "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
-              "tid": 1796040037.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
-              "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-              "tid": 1796000373.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-          "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
-          "tid": 1796077042.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
-          "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-to-face-us-congress-three-big-questions",
-          "tid": 1796073510.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Ars Technica",
-          "rubrik": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-          "tid": 1796063289.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Nvidia bolsters security safeguards ahead of Jensen Huang’s US Congress interview",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
-          "tid": 1796059023.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Nvidia tightens export controls ahead of CEO Jensen Huang’s Congress grilling",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-tightens-export-controls-ahead-of-ceo-jensen-huang-s-congress-grilling-101796054610295.html",
-          "tid": 1796054778.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
-          "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
-          "tid": 1796040037.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796033830.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Jensen Huang ante el Congreso: la seguridad nacional, la mano de Trump y otros temas por los que cuestionarán el jefe de Nvidia",
-          "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html",
-          "tid": 1796013000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
-          "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
-          "tid": 1796008185.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Breakit",
-          "rubrik": "Nvidia-chefens dubbelliv: Nu ska Jensen Huang förhöras av kongressen",
-          "url": "https://www.breakit.se/artikel/48166/nvidia-chefens-dubbelliv-nu-ska-jensen-huang-forhoras-av-kongressen",
-          "tid": 1796025120.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
-          "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-          "tid": 1796000373.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Information",
-          "rubrik": "Jensen Huang’s Congressional Testimony Dominates Busy Week",
-          "url": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
-          "tid": 1795993280.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-          "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
-          "url": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
-          "tid": 1796065113.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "db7e2346d0",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 32.8,
-      "vikt": {
-        "bredd": 0.752,
-        "regioner": {
-          "europa": 5,
-          "latinamerika": 2,
-          "asien": 2,
-          "usa": 3,
-          "sverige": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 13,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T16:53:56+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cha7HXjmwmbzcApyffeLQ'}"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.578,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Carbon Brief",
-              "land": "GB",
-              "rubrik": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-              "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-              "tid": 1796057636.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-              "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796053603.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-              "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-              "tid": 1796051999.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-              "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-              "tid": 1796035754.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Sanchez ‘deserves to lose’ – Trump",
-              "url": "https://rt-english.com/news/649486-spains-sanchez-deserved-to-lose/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796012670.0,
-              "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "Pedro Sánchez resigns as Socialist leader and gives up his seat after election defeat",
-              "url": "https://en.mercopress.com/2026/11/30/pedro-sanchez-resigns-as-socialist-leader-and-gives-up-his-seat-after-election-defeat?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1796044800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-              "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-              "tid": 1796035754.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss",
-              "url": "https://www.hindustantimes.com/world-news/spanish-prime-minister-s-nchez-resigns-as-leader-of-the-socialist-party-after-election-loss-101796044213457.html",
-              "tid": 1796044635.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Spain's conservative leader Feijoo mum on coalition plans after election win",
-              "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece",
-              "tid": 1796017539.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-              "tid": 1795998926.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
-              "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
-              "tid": 1795993089.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
-              "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
-              "tid": 1795991220.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Sánchez erkänner sig besegrad i spanska valet",
-              "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/",
-              "tid": 1795978807.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-              "tid": 1795998926.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
-              "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
-              "tid": 1795993089.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
-              "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
-              "tid": 1795991220.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-      "kallor": [
-        {
-          "namn": "Carbon Brief",
-          "rubrik": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-          "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-          "tid": 1796057636.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796053603.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-          "tid": 1796051999.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "Pedro Sánchez resigns as Socialist leader and gives up his seat after election defeat",
-          "url": "https://en.mercopress.com/2026/11/30/pedro-sanchez-resigns-as-socialist-leader-and-gives-up-his-seat-after-election-defeat?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1796044800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss",
-          "url": "https://www.hindustantimes.com/world-news/spanish-prime-minister-s-nchez-resigns-as-leader-of-the-socialist-party-after-election-loss-101796044213457.html",
-          "tid": 1796044635.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País (English)",
-          "rubrik": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-          "tid": 1796035754.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-          "tid": 1796035754.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Spain's conservative leader Feijoo mum on coalition plans after election win",
-          "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece",
-          "tid": 1796017539.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-          "tid": 1795998926.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
-          "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
-          "tid": 1795993089.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Opinion | Spain Rejects the Sánchez Socialists",
-          "url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
-          "tid": 1795991220.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Sánchez erkänner sig besegrad i spanska valet",
-          "url": "https://www.dn.se/varlden/spanien-till-val-hogerradikala-vox-kan-ta-historisk-plats-i-regeringen/",
-          "tid": 1795978807.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Sanchez ‘deserves to lose’ – Trump",
-          "url": "https://rt-english.com/news/649486-spains-sanchez-deserved-to-lose/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796012670.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "7be2ca7963",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 32.3,
+      "poang": 33.5,
       "vikt": {
-        "bredd": 1.018,
+        "bredd": 1.123,
         "regioner": {
           "asien": 3,
+          "latinamerika": 1,
           "mellanostern": 3,
           "afrika": 2,
-          "usa": 4,
+          "usa": 3,
           "europa": 1
         },
-        "timmar": 46,
+        "timmar": 47,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1067,20 +371,21 @@
       "maste": false,
       "antal_kallor": 13,
       "har_primarkalla": false,
-      "senast": "2026-12-01T00:16:30+00:00",
+      "senast": "2026-12-01T01:28:37+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cha7HXjXyiUitd8aZpVRq'}"
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChaBrgF8wGM7yyx7AtdBE'}"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.644,
+      "sammanhang": 0.647,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "afrika",
           "asien",
           "europa",
+          "latinamerika",
           "mellanostern",
           "usa"
         ],
@@ -1091,7 +396,7 @@
               "land": "IN",
               "rubrik": "Eisenkot says Israel unity talks with Netanyahu break down",
               "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
-              "tid": 1796084190.0,
+              "tid": 1796088517.0,
               "statskontrollerad": false
             },
             {
@@ -1109,6 +414,16 @@
               "url": "https://news.cgtn.com/news/2026-11-30/Likud-denies-Netanyahu-proposed-power-sharing-rotation-with-Eisenkot-1Su9R0Lgq2I/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
               "tid": 1796005744.0,
               "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Gadi Eisenkot declara rotas negociaciones para formar gobierno con Benjamin Netanyahu en Israel",
+              "url": "https://www.eltiempo.com/mundo/medio-oriente/gadi-eisenkot-declara-rotas-negociaciones-para-formar-gobierno-con-benjamin-netanyahu-en-israel-3605735",
+              "tid": 1796086689.0,
+              "statskontrollerad": false
             }
           ],
           "mellanostern": [
@@ -1179,14 +494,6 @@
               "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
               "tid": 1795975412.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-              "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
-              "tid": 1795959880.0,
-              "statskontrollerad": false
             }
           ],
           "europa": [
@@ -1217,13 +524,6 @@
               "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
               "tid": 1795975412.0,
               "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-              "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
-              "tid": 1795959880.0,
-              "lutning": "lutar_vanster"
             }
           ],
           "rod": [
@@ -1244,11 +544,23 @@
           "namn": "The Hindu",
           "rubrik": "Eisenkot says Israel unity talks with Netanyahu break down",
           "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
-          "tid": 1796084190.0,
+          "tid": 1796088517.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El Tiempo",
+          "rubrik": "Gadi Eisenkot declara rotas negociaciones para formar gobierno con Benjamin Netanyahu en Israel",
+          "url": "https://www.eltiempo.com/mundo/medio-oriente/gadi-eisenkot-declara-rotas-negociaciones-para-formar-gobierno-con-benjamin-netanyahu-en-israel-3605735",
+          "tid": 1796086689.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CO",
+          "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -1361,18 +673,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Post",
-          "rubrik": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-          "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
-          "tid": 1795959880.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The National",
           "rubrik": "Key players in Eisenkot's push to form new Israeli government this week",
           "url": "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/",
@@ -1409,12 +709,383 @@
       "data": null
     },
     {
+      "id": "3b815b927a",
+      "amnen": [
+        "halvledare",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "halvledare",
+        "usa"
+      ],
+      "poang": 32.4,
+      "vikt": {
+        "bredd": 0.776,
+        "regioner": {
+          "asien": 5,
+          "usa": 4,
+          "europa": 1,
+          "latinamerika": 1,
+          "sverige": 1,
+          "mellanostern": 1
+        },
+        "timmar": 41,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 13,
+      "har_primarkalla": false,
+      "senast": "2026-12-01T01:37:18+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChaBrgH81SUVCziGE3MKC'}"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.539,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "sverige",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+              "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+              "tid": 1796089038.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
+              "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+              "tid": 1796077042.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
+              "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-to-face-us-congress-three-big-questions",
+              "tid": 1796073510.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Nvidia bolsters security safeguards ahead of Jensen Huang’s US Congress interview",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
+              "tid": 1796059023.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nvidia tightens export controls ahead of CEO Jensen Huang’s Congress grilling",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-tightens-export-controls-ahead-of-ceo-jensen-huang-s-congress-grilling-101796054610295.html",
+              "tid": 1796054778.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
+              "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+              "tid": 1796077317.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Ars Technica",
+              "land": "US",
+              "rubrik": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+              "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+              "tid": 1796063289.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
+              "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
+              "tid": 1796040037.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
+              "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+              "tid": 1796000373.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796033830.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Jensen Huang ante el Congreso: la seguridad nacional, la mano de Trump y otros temas por los que cuestionarán el jefe de Nvidia",
+              "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html",
+              "tid": 1796013000.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Breakit",
+              "land": "SE",
+              "rubrik": "Nvidia-chefens dubbelliv: Nu ska Jensen Huang förhöras av kongressen",
+              "url": "https://www.breakit.se/artikel/48166/nvidia-chefens-dubbelliv-nu-ska-jensen-huang-forhoras-av-kongressen",
+              "tid": 1796025120.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "White House official defends Jensen Huang's reinstatement as Nvidia CEO",
+              "url": "https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/",
+              "tid": 1795977553.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
+              "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+              "tid": 1796077317.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
+              "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
+              "tid": 1796040037.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
+              "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+              "tid": 1796000373.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+          "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+          "tid": 1796089038.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Jeffries accuses GOP of trying to 'bury' truth about Huang spy scandal",
+          "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+          "tid": 1796077317.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
+          "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+          "tid": 1796077042.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
+          "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-to-face-us-congress-three-big-questions",
+          "tid": 1796073510.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Ars Technica",
+          "rubrik": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "tid": 1796063289.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Nvidia bolsters security safeguards ahead of Jensen Huang’s US Congress interview",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
+          "tid": 1796059023.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Nvidia tightens export controls ahead of CEO Jensen Huang’s Congress grilling",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-tightens-export-controls-ahead-of-ceo-jensen-huang-s-congress-grilling-101796054610295.html",
+          "tid": 1796054778.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
+          "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
+          "tid": 1796040037.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796033830.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Jensen Huang ante el Congreso: la seguridad nacional, la mano de Trump y otros temas por los que cuestionarán el jefe de Nvidia",
+          "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html",
+          "tid": 1796013000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Breakit",
+          "rubrik": "Nvidia-chefens dubbelliv: Nu ska Jensen Huang förhöras av kongressen",
+          "url": "https://www.breakit.se/artikel/48166/nvidia-chefens-dubbelliv-nu-ska-jensen-huang-forhoras-av-kongressen",
+          "tid": 1796025120.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Jensen Huang faces high-risk testimony. Here’s who’s helping him win over lawmakers.",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+          "tid": 1796000373.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "White House official defends Jensen Huang's reinstatement as Nvidia CEO",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/",
+          "tid": 1795977553.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "9fdad26e83",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 31.7,
+      "poang": 31.8,
       "vikt": {
         "bredd": 0.379,
         "regioner": {
@@ -1422,7 +1093,7 @@
           "usa": 1,
           "asien": 1
         },
-        "timmar": 88,
+        "timmar": 89,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1434,7 +1105,10 @@
       "antal_kallor": 3,
       "har_primarkalla": false,
       "senast": "2026-11-30T06:45:33+00:00",
-      "utkast": null,
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChaBrgFdcGTKSnjtS7vmV'}"
+      },
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.661,
@@ -1533,6 +1207,610 @@
       "data": null
     },
     {
+      "id": "3055397f68",
+      "amnen": [
+        "halvledare"
+      ],
+      "amnen_sektion": [
+        "halvledare"
+      ],
+      "poang": 31.7,
+      "vikt": {
+        "bredd": 0.339,
+        "regioner": {
+          "asien": 3,
+          "usa": 1,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-01T01:30:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.419,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Rappler",
+              "land": "PH",
+              "rubrik": "4 uncertainties ahead of Sara Duterte’s testimony at impeachment trial",
+              "url": "https://www.rappler.com/philippines/questions-uncertainties-prosecution-ahead-sara-duterte-impeachment-trial-testimony/",
+              "tid": 1796088600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Jensen Huang could skip Nvidia's events in DC partially coinciding with his Congressional hearing",
+              "url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-could-skip-nvidias-gtc-dc-events-partially-coinciding-with-his-congressional-hearing-101796054106177.html",
+              "tid": 1796055961.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+              "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
+              "tid": null,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Jensen Huang’s Congressional Testimony Dominates Busy Week",
+              "url": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
+              "tid": 1795993280.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
+              "url": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
+              "tid": 1796065113.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "4 uncertainties ahead of Sara Duterte’s testimony at impeachment trial",
+      "kallor": [
+        {
+          "namn": "Rappler",
+          "rubrik": "4 uncertainties ahead of Sara Duterte’s testimony at impeachment trial",
+          "url": "https://www.rappler.com/philippines/questions-uncertainties-prosecution-ahead-sara-duterte-impeachment-trial-testimony/",
+          "tid": 1796088600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PH",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Jensen Huang could skip Nvidia's events in DC partially coinciding with his Congressional hearing",
+          "url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-could-skip-nvidias-gtc-dc-events-partially-coinciding-with-his-congressional-hearing-101796054106177.html",
+          "tid": 1796055961.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Jensen Huang’s Congressional Testimony Dominates Busy Week",
+          "url": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
+          "tid": 1795993280.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nikkei Asia",
+          "rubrik": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+          "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
+          "tid": null,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Jensen Huang ‘unlikely’ to appear at GTC as anticipation builds for congressional hearings",
+          "url": "https://www.thenationalnews.com/future/2026/11/30/nvidia-gtc-dc-jensen-huang-congress/",
+          "tid": 1796065113.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "5907bf05f5",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 31.0,
+      "vikt": {
+        "bredd": 1.409,
+        "regioner": {
+          "europa": 5,
+          "usa": 3,
+          "mellanostern": 2,
+          "asien": 4,
+          "norden": 1,
+          "latinamerika": 2
+        },
+        "timmar": 13,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 17,
+      "har_primarkalla": false,
+      "senast": "2026-12-01T01:41:38+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.728,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "norden",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US judge pauses execution of Fort Hood shooter",
+              "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+              "tid": 1796087640.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US judge pauses planned firing squad execution of Fort Hood attacker",
+              "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796084508.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
+              "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+              "tid": 1796082886.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+              "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+              "tid": 1796081657.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Judge temporarily halts execution of US military base shooter",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/01/judge-temporarily-halts-execution-of-us-military-base-shooter_6792238_4.html",
+              "tid": 1796081476.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday",
+              "url": "https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal",
+              "tid": 1796084183.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Judge Delays Execution of Fort Hood Shooter",
+              "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+              "tid": 1796089298.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Judge halts Fort Hood shooter’s execution three days before firing squad",
+              "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/",
+              "tid": 1796083289.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+              "tid": 1796083183.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Judges pauses firing squad execution of Fort Hood gunman",
+              "url": "https://www.thenationalnews.com/news/us/2026/11/30/fort-hood-shooter-execution-stopped/",
+              "tid": 1796083103.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+              "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+              "tid": 1796082935.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "US judge pauses firing squad execution of Nidal Hasan",
+              "url": "https://www.abc.net.au/news/2026-12-01/nidal-hasan-stay-of-execution-fort-hood-military-shootings/107445308",
+              "tid": 1796080212.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nidal Hasan: Judge halts Fort Hood shooter’s Dec. 3 execution; Justice Department appeals last-minute stay",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-judge-halts-fort-hood-shooter-s-dec-3-execution-justice-department-appeals-last-minute-stay-101796079410369.html",
+              "tid": 1796079860.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US judge delays firing squad execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
+              "tid": 1796079451.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Dommer udskyder henrettelse af manden bag Fort Hood-massakren",
+              "url": "https://www.dr.dk/nyheder/seneste/doedsdom-ved-skydning-af-amerikansk-major-udsaettes",
+              "tid": 1796080846.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Suspenden la ejecución por fusilamiento de Nidal Hasan en Estados Unidos, responsable del tiroteo en Fort Hood",
+              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/suspenden-la-ejecucion-por-fusilamiento-de-nidal-hasan-en-estados-unidos-responsable-del-tiroteo-en-fort-hood-3605711",
+              "tid": 1796080257.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Un juez pausa la ejecución por fusilamiento del autor de la matanza de Fort Hood",
+              "url": "https://elpais.com/us/2026-11-30/un-juez-pausa-la-ejecucion-por-fusilamiento-del-autor-de-la-matanza-de-fort-hood.html",
+              "tid": 1796056145.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday",
+              "url": "https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal",
+              "tid": 1796084183.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Judge Delays Execution of Fort Hood Shooter",
+              "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+              "tid": 1796089298.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Judge halts Fort Hood shooter’s execution three days before firing squad",
+              "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/",
+              "tid": 1796083289.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US judge pauses execution of Fort Hood shooter",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "US judge pauses execution of Fort Hood shooter",
+          "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+          "tid": 1796087640.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796084508.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday",
+          "url": "https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal",
+          "tid": 1796084183.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+          "tid": 1796083183.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+          "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+          "tid": 1796082935.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
+          "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+          "tid": 1796082886.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+          "tid": 1796081657.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "Dommer udskyder henrettelse af manden bag Fort Hood-massakren",
+          "url": "https://www.dr.dk/nyheder/seneste/doedsdom-ved-skydning-af-amerikansk-major-udsaettes",
+          "tid": 1796080846.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El Tiempo",
+          "rubrik": "Suspenden la ejecución por fusilamiento de Nidal Hasan en Estados Unidos, responsable del tiroteo en Fort Hood",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/suspenden-la-ejecucion-por-fusilamiento-de-nidal-hasan-en-estados-unidos-responsable-del-tiroteo-en-fort-hood-3605711",
+          "tid": 1796080257.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CO",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "US judge pauses firing squad execution of Nidal Hasan",
+          "url": "https://www.abc.net.au/news/2026-12-01/nidal-hasan-stay-of-execution-fort-hood-military-shootings/107445308",
+          "tid": 1796080212.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Nidal Hasan: Judge halts Fort Hood shooter’s Dec. 3 execution; Justice Department appeals last-minute stay",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-judge-halts-fort-hood-shooter-s-dec-3-execution-justice-department-appeals-last-minute-stay-101796079410369.html",
+          "tid": 1796079860.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "US judge delays firing squad execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
+          "tid": 1796079451.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Un juez pausa la ejecución por fusilamiento del autor de la matanza de Fort Hood",
+          "url": "https://elpais.com/us/2026-11-30/un-juez-pausa-la-ejecucion-por-fusilamiento-del-autor-de-la-matanza-de-fort-hood.html",
+          "tid": 1796056145.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Judge Delays Execution of Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+          "tid": 1796089298.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Judge halts Fort Hood shooter’s execution three days before firing squad",
+          "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/",
+          "tid": 1796083289.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Judge temporarily halts execution of US military base shooter",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/01/judge-temporarily-halts-execution-of-us-military-base-shooter_6792238_4.html",
+          "tid": 1796081476.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Judges pauses firing squad execution of Fort Hood gunman",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/30/fort-hood-shooter-execution-stopped/",
+          "tid": 1796083103.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "b8da4c6ebf",
       "amnen": [
         "europa"
@@ -1540,19 +1818,19 @@
       "amnen_sektion": [
         "europa"
       ],
-      "poang": 31.7,
+      "poang": 30.9,
       "vikt": {
-        "bredd": 1.319,
+        "bredd": 1.224,
         "regioner": {
-          "europa": 5,
+          "europa": 6,
           "asien": 2,
           "usa": 8,
           "afrika": 1,
           "latinamerika": 2,
           "sverige": 1,
-          "mellanostern": 2
+          "mellanostern": 1
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1565,7 +1843,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.587,
+      "sammanhang": 0.579,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1617,6 +1895,14 @@
               "rubrik": "The European far right celebrates Spain’s conservative victory as its own",
               "url": "https://english.elpais.com/international/2026-11-30/the-european-far-right-celebrates-spains-conservative-victory-as-its-own.html",
               "tid": 1796034661.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Europe’s far right will not revive fascism",
+              "url": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+              "tid": 1796041823.0,
               "statskontrollerad": false
             }
           ],
@@ -1674,17 +1960,9 @@
             {
               "kalla": "HuffPost",
               "land": "US",
-              "rubrik": "Europe Loses Its Loudest Left-wing Leader As Spain's Sanchez Defeated",
-              "url": "https://www.huffpost.com/entry/pedro-sanchez-lose-left-wing-leader_n_6b0cbb63e4b084fa2e189bee",
-              "tid": 1795996694.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Spain ousts Europe's leading left-wing voice",
-              "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
-              "tid": 1795991053.0,
+              "rubrik": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
+              "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+              "tid": 1795992106.0,
               "statskontrollerad": false
             },
             {
@@ -1701,6 +1979,14 @@
               "rubrik": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
               "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
               "tid": 1796079069.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Spain fired its prime minister. Is a far-right wave about to sweep Europe?",
+              "url": "https://www.washingtonpost.com/world/2026/11/30/spain-fired-its-prime-minister-is-far-right-wave-about-sweep-europe/",
+              "tid": 1796058795.0,
               "statskontrollerad": false
             }
           ],
@@ -1750,14 +2036,6 @@
               "url": "https://www.tehrantimes.com/news/532704/Spanish-voters-turn-to-the-right",
               "tid": 1796068720.0,
               "statskontrollerad": true
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Right-wing parties triumph in Spanish election as Pedro Sanchez is defeated",
-              "url": "https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/",
-              "tid": 1796029156.0,
-              "statskontrollerad": true
             }
           ]
         },
@@ -1806,23 +2084,23 @@
             },
             {
               "kalla": "HuffPost",
-              "rubrik": "Europe Loses Its Loudest Left-wing Leader As Spain's Sanchez Defeated",
-              "url": "https://www.huffpost.com/entry/pedro-sanchez-lose-left-wing-leader_n_6b0cbb63e4b084fa2e189bee",
-              "tid": 1795996694.0,
+              "rubrik": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
+              "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+              "tid": 1795992106.0,
               "lutning": "vanster"
-            },
-            {
-              "kalla": "Axios",
-              "rubrik": "Spain ousts Europe's leading left-wing voice",
-              "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
-              "tid": 1795991053.0,
-              "lutning": "lutar_vanster"
             },
             {
               "kalla": "The New York Times",
               "rubrik": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
               "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
               "tid": 1796079069.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Spain fired its prime minister. Is a far-right wave about to sweep Europe?",
+              "url": "https://www.washingtonpost.com/world/2026/11/30/spain-fired-its-prime-minister-is-far-right-wave-about-sweep-europe/",
+              "tid": 1796058795.0,
               "lutning": "lutar_vanster"
             }
           ]
@@ -1989,21 +2267,9 @@
         },
         {
           "namn": "HuffPost",
-          "rubrik": "Europe Loses Its Loudest Left-wing Leader As Spain's Sanchez Defeated",
-          "url": "https://www.huffpost.com/entry/pedro-sanchez-lose-left-wing-leader_n_6b0cbb63e4b084fa2e189bee",
-          "tid": 1795996694.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Spain ousts Europe's leading left-wing voice",
-          "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
-          "tid": 1795991053.0,
+          "rubrik": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
+          "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+          "tid": 1795992106.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2048,6 +2314,30 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Washington Post",
+          "rubrik": "Spain fired its prime minister. Is a far-right wave about to sweep Europe?",
+          "url": "https://www.washingtonpost.com/world/2026/11/30/spain-fired-its-prime-minister-is-far-right-wave-about-sweep-europe/",
+          "tid": 1796058795.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Europe’s far right will not revive fascism",
+          "url": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+          "tid": 1796041823.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Tehran Times",
           "rubrik": "Spanish voters turn to the right",
           "url": "https://www.tehrantimes.com/news/532704/Spanish-voters-turn-to-the-right",
@@ -2055,18 +2345,6 @@
           "betalvagg": false,
           "typ": "media",
           "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Right-wing parties triumph in Spanish election as Pedro Sanchez is defeated",
-          "url": "https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/",
-          "tid": 1796029156.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
           "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
@@ -2097,105 +2375,6 @@
       "data": null
     },
     {
-      "id": "b00bc015a6",
-      "amnen": [
-        "afrika",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 30.4,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "afrika": 2
-        },
-        "timmar": 80,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T21:29:42+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.616,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "South Sudan: African Union, UN launch initiative to support transition",
-              "url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/",
-              "tid": 1796074182.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "South Sudan: A Shrinking UNMISS Must Pre-Empt South Sudan's Electoral Violence",
-              "url": "https://allafrica.com/stories/202611300325.html",
-              "tid": 1796044962.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "South Sudan: African Union, UN launch initiative to support transition",
-      "kallor": [
-        {
-          "namn": "Africanews",
-          "rubrik": "South Sudan: African Union, UN launch initiative to support transition",
-          "url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/",
-          "tid": 1796074182.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "AllAfrica",
-          "rubrik": "South Sudan: A Shrinking UNMISS Must Pre-Empt South Sudan's Electoral Violence",
-          "url": "https://allafrica.com/stories/202611300325.html",
-          "tid": 1796044962.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "bc4ff4b4b6",
       "amnen": [
         "rymd"
@@ -2203,14 +2382,14 @@
       "amnen_sektion": [
         "rymd"
       ],
-      "poang": 30.4,
+      "poang": 30.5,
       "vikt": {
         "bredd": 0.319,
         "regioner": {
           "asien": 3,
           "afrika": 1
         },
-        "timmar": 75,
+        "timmar": 76,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2335,6 +2514,105 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "b00bc015a6",
+      "amnen": [
+        "afrika",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 30.4,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "afrika": 2
+        },
+        "timmar": 81,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-11-30T21:29:42+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.616,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "South Sudan: African Union, UN launch initiative to support transition",
+              "url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/",
+              "tid": 1796074182.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "South Sudan: A Shrinking UNMISS Must Pre-Empt South Sudan's Electoral Violence",
+              "url": "https://allafrica.com/stories/202611300325.html",
+              "tid": 1796044962.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "South Sudan: African Union, UN launch initiative to support transition",
+      "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "South Sudan: African Union, UN launch initiative to support transition",
+          "url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/",
+          "tid": 1796074182.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "South Sudan: A Shrinking UNMISS Must Pre-Empt South Sudan's Electoral Violence",
+          "url": "https://allafrica.com/stories/202611300325.html",
+          "tid": 1796044962.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
       ],
       "data": null
     },
@@ -2535,7 +2813,7 @@
           "asien": 2,
           "global": 1
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2645,7 +2923,7 @@
       "data": null
     },
     {
-      "id": "51aba49ca9",
+      "id": "6d469f107c",
       "amnen": [
         "europa",
         "halvledare",
@@ -2752,23 +3030,19 @@
     },
     {
       "id": "35ed938c7b",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 28.9,
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 29.0,
       "vikt": {
-        "bredd": 0.966,
+        "bredd": 0.955,
         "regioner": {
-          "europa": 4,
-          "asien": 8,
-          "latinamerika": 1,
+          "asien": 7,
           "usa": 4,
+          "europa": 5,
+          "latinamerika": 1,
           "sverige": 1
         },
-        "timmar": 23,
+        "timmar": 24,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2777,11 +3051,11 @@
       "maste": false,
       "antal_kallor": 18,
       "har_primarkalla": false,
-      "senast": "2026-12-01T00:30:51+00:00",
+      "senast": "2026-12-01T02:00:14+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.742,
+      "sammanhang": 0.764,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2792,47 +3066,21 @@
           "usa"
         ],
         "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "North Korea's Kim Jong Un heads to China for state visit",
-              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796084190.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Xi Jinping invites Kim Jong-un to China for state visit",
-              "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-              "tid": 1796051433.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-              "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796032440.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "North Korea’s Kim attends military air show with his family (VIDEO, PHOTOS)",
-              "url": "https://rt-english.com/news/649517-north-korea-kim-family-military/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796073087.0,
-              "statskontrollerad": true
-            }
-          ],
           "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
+              "url": "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
+              "tid": 1796090414.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "CNA",
               "land": "SG",
-              "rubrik": "North Korea's Kim Jong Un leaves for China state visit",
-              "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361",
-              "tid": 1796083980.0,
+              "rubrik": "CNA Now: Kim Jong Un makes first state visit to China, plus other news as it happens",
+              "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-1-live-blog-6593571",
+              "tid": 1796087040.0,
               "statskontrollerad": false
             },
             {
@@ -2844,27 +3092,11 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-              "tid": 1796041359.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The Hindu",
               "land": "IN",
               "rubrik": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
               "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
               "tid": 1796022933.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
-              "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
-              "tid": 1796015640.0,
               "statskontrollerad": false
             },
             {
@@ -2892,23 +3124,13 @@
               "statskontrollerad": true
             }
           ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
-              "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
-              "tid": 1796034727.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
               "kalla": "NPR",
               "land": "US",
-              "rubrik": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-              "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-              "tid": 1796028034.0,
+              "rubrik": "North Korea's Kim Jong Un heads to China for first state visit",
+              "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+              "tid": 1796089644.0,
               "statskontrollerad": false
             },
             {
@@ -2936,6 +3158,58 @@
               "statskontrollerad": false
             }
           ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "North Korea's Kim Jong Un heads to China for state visit",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796087515.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Xi Jinping invites Kim Jong-un to China for state visit",
+              "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+              "tid": 1796051433.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+              "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
+              "tid": 1796032440.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+              "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+              "tid": 1796086267.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Kim Jong-un to pay first state visit ever to China",
+              "url": "https://rt-english.com/news/649510-north-korea-kim-china/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1796060486.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
+              "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
+              "tid": 1796034727.0,
+              "statskontrollerad": false
+            }
+          ],
           "sverige": [
             {
               "kalla": "Dagens industri",
@@ -2953,9 +3227,9 @@
           "bla": [
             {
               "kalla": "NPR",
-              "rubrik": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-              "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-              "tid": 1796028034.0,
+              "rubrik": "North Korea's Kim Jong Un heads to China for first state visit",
+              "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+              "tid": 1796089644.0,
               "lutning": "lutar_vanster"
             },
             {
@@ -2985,13 +3259,37 @@
         },
         "usa_blind": "mest_bla"
       },
-      "reserv_rubrik": "North Korea's Kim Jong Un heads to China for state visit",
+      "reserv_rubrik": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
       "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
+          "tid": 1796090414.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "North Korea's Kim Jong Un heads to China for first state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "tid": 1796089644.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "BBC World",
           "rubrik": "North Korea's Kim Jong Un heads to China for state visit",
           "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796084190.0,
+          "tid": 1796087515.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -3001,9 +3299,9 @@
         },
         {
           "namn": "CNA",
-          "rubrik": "North Korea's Kim Jong Un leaves for China state visit",
-          "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361",
-          "tid": 1796083980.0,
+          "rubrik": "CNA Now: Kim Jong Un makes first state visit to China, plus other news as it happens",
+          "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-1-live-blog-6593571",
+          "tid": 1796087040.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -3036,18 +3334,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "South China Morning Post",
-          "rubrik": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-          "tid": 1796041359.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "El País América",
           "rubrik": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
           "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
@@ -3072,18 +3358,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "NPR",
-          "rubrik": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-          "tid": 1796028034.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Hindu",
           "rubrik": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
           "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
@@ -3091,18 +3365,6 @@
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "After shunning Trump, North Korea’s Kim heads to China for Xi meeting",
-          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
-          "tid": 1796015640.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -3116,6 +3378,18 @@
           "typ": "media",
           "land": "IN",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+          "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+          "tid": 1796086267.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -3181,9 +3455,9 @@
         },
         {
           "namn": "RT",
-          "rubrik": "North Korea’s Kim attends military air show with his family (VIDEO, PHOTOS)",
-          "url": "https://rt-english.com/news/649517-north-korea-kim-family-military/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796073087.0,
+          "rubrik": "Kim Jong-un to pay first state visit ever to China",
+          "url": "https://rt-english.com/news/649510-north-korea-kim-china/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1796060486.0,
           "betalvagg": false,
           "typ": "media",
           "land": "RU",
@@ -3224,7 +3498,7 @@
       "amnen_sektion": [
         "ai"
       ],
-      "poang": 28.9,
+      "poang": 29.0,
       "vikt": {
         "bredd": 0.492,
         "regioner": {
@@ -3233,7 +3507,7 @@
           "mellanostern": 2,
           "europa": 1
         },
-        "timmar": 35,
+        "timmar": 36,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3473,14 +3747,14 @@
         "teknik"
       ],
       "amnen_sektion": [],
-      "poang": 28.8,
+      "poang": 28.9,
       "vikt": {
         "bredd": 0.178,
         "regioner": {
           "usa": 3,
           "asien": 2
         },
-        "timmar": 72,
+        "timmar": 73,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3638,7 +3912,7 @@
         "geopolitik",
         "usa"
       ],
-      "poang": 28.5,
+      "poang": 28.6,
       "vikt": {
         "bredd": 0.311,
         "regioner": {
@@ -3646,7 +3920,7 @@
           "usa": 2,
           "sverige": 2
         },
-        "timmar": 49,
+        "timmar": 50,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3856,6 +4130,127 @@
       "data": null
     },
     {
+      "id": "2d5a6ed7c6",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.4,
+      "vikt": {
+        "bredd": 0.306,
+        "regioner": {
+          "mellanostern": 2,
+          "usa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-01T00:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.786,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+              "tid": 1796083200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Iran prepared to ‘break US blockade’, says top security official",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
+              "tid": 1796082290.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Iran seeks to break US blockade",
+              "url": "https://thehill.com/newsletters/defense-national-security/6249957-iran-seeks-to-break-us-blockade/",
+              "tid": 1796081552.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+          "tid": 1796083200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Iran prepared to ‘break US blockade’, says top security official",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
+          "tid": 1796082290.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Iran seeks to break US blockade",
+          "url": "https://thehill.com/newsletters/defense-national-security/6249957-iran-seeks-to-break-us-blockade/",
+          "tid": 1796081552.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "016d700c0b",
       "amnen": [],
       "amnen_sektion": [],
@@ -3953,6 +4348,123 @@
       "data": null
     },
     {
+      "id": "c6c5ddc0e7",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 27.9,
+      "vikt": {
+        "bredd": 0.262,
+        "regioner": {
+          "sverige": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-11-30T15:53:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.687,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Kristersson släpps fram som statsminister – 78 dagar efter valet",
+              "url": "https://www.sverigesradio.se/artikel/9353158",
+              "tid": 1796053980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”",
+              "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
+              "tid": 1796042671.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Kristersson: Ser fram emot statsministeromröstning",
+              "url": "https://www.dn.se/sverige/kristersson-ser-fram-emot-omrostningen/",
+              "tid": 1795972861.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Kristersson släpps fram som statsminister – 78 dagar efter valet",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Kristersson släpps fram som statsminister – 78 dagar efter valet",
+          "url": "https://www.sverigesradio.se/artikel/9353158",
+          "tid": 1796053980.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”",
+          "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
+          "tid": 1796042671.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Kristersson: Ser fram emot statsministeromröstning",
+          "url": "https://www.dn.se/sverige/kristersson-ser-fram-emot-omrostningen/",
+          "tid": 1795972861.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "1d11e03fd3",
       "amnen": [
         "geopolitik"
@@ -3960,14 +4472,14 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 28.0,
+      "poang": 27.8,
       "vikt": {
-        "bredd": 0.182,
+        "bredd": 0.162,
         "regioner": {
           "asien": 2,
-          "usa": 3
+          "usa": 2
         },
-        "timmar": 58,
+        "timmar": 59,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3976,13 +4488,13 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-11-30T19:17:33+00:00",
+      "senast": "2026-12-01T01:05:09+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.549,
+      "sammanhang": 0.633,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3994,9 +4506,9 @@
             {
               "kalla": "Rappler",
               "land": "PH",
-              "rubrik": "In The Hague, Duterte faces a world-class trial",
-              "url": "https://www.rappler.com/philippines/rodrigo-duterte-faces-world-class-trial-international-criminal-court/",
-              "tid": 1796066253.0,
+              "rubrik": "Victims at ICC: Drug war was a hoax, state-sponsored mass murder",
+              "url": "https://www.rappler.com/philippines/victims-icc-drug-war-hoax-state-sponsored-mass-murder/",
+              "tid": 1796087109.0,
               "statskontrollerad": false
             },
             {
@@ -4024,55 +4536,21 @@
               "url": "https://www.washingtonpost.com/world/2026/11/30/rodrigo-duterte-trial-icc-over-alleged-atrocities-filipinos/",
               "tid": 1796048483.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
-              "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
-              "tid": 1796043540.0,
-              "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": true,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Can Duterte's 'drug war' trial restore faith in international justice?",
-              "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-              "tid": 1796032800.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Duterte’s ICC trial is a moment of reckoning for families of those slain in drug war",
-              "url": "https://www.washingtonpost.com/world/2026/11/30/rodrigo-duterte-trial-icc-over-alleged-atrocities-filipinos/",
-              "tid": 1796048483.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
-              "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
-              "tid": 1796043540.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "In The Hague, Duterte faces a world-class trial",
+      "reserv_rubrik": "Victims at ICC: Drug war was a hoax, state-sponsored mass murder",
       "kallor": [
         {
           "namn": "Rappler",
-          "rubrik": "In The Hague, Duterte faces a world-class trial",
-          "url": "https://www.rappler.com/philippines/rodrigo-duterte-faces-world-class-trial-international-criminal-court/",
-          "tid": 1796066253.0,
+          "rubrik": "Victims at ICC: Drug war was a hoax, state-sponsored mass murder",
+          "url": "https://www.rappler.com/philippines/victims-icc-drug-war-hoax-state-sponsored-mass-murder/",
+          "tid": 1796087109.0,
           "betalvagg": false,
           "typ": "media",
           "land": "PH",
@@ -4115,18 +4593,6 @@
           "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
-          "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
-          "tid": 1796043540.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
@@ -4136,7 +4602,8 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "spärrord: murder"
       ],
       "data": null
     },
@@ -4260,6 +4727,105 @@
       "data": null
     },
     {
+      "id": "2bf0f775f9",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.3,
+      "vikt": {
+        "bredd": 0.202,
+        "regioner": {
+          "mellanostern": 1,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-11-30T19:27:23+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.876,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+              "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+              "tid": 1796066843.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "LA residents are under an evacuation warning ahead of a powerful storm",
+              "url": "https://www.hindustantimes.com/world-news/us-news/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm-101796064589144.html",
+              "tid": 1796064588.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+          "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+          "tid": 1796066843.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "LA residents are under an evacuation warning ahead of a powerful storm",
+          "url": "https://www.hindustantimes.com/world-news/us-news/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm-101796064589144.html",
+          "tid": 1796064588.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
       "id": "47e6cc7764",
       "amnen": [
         "varlden"
@@ -4360,6 +4926,109 @@
       "data": null
     },
     {
+      "id": "0aed334d3a",
+      "amnen": [
+        "halvledare"
+      ],
+      "amnen_sektion": [
+        "halvledare"
+      ],
+      "poang": 27.2,
+      "vikt": {
+        "bredd": 0.079,
+        "regioner": {
+          "asien": 1,
+          "usa": 1
+        },
+        "timmar": 62,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-01T01:11:56+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.72,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nvidia’s newly-hired compliance officer on national security will report to Jensen Huang",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nvidias-newly-hired-compliance-officer-on-national-security-will-report-to-jensen-huang-101796083708428.html",
+              "tid": 1796087516.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Nvidia Adds Three Compliance and Security Roles That Report To Huang",
+              "url": "https://www.theinformation.com/briefings/nvidia-adds-three-compliance-security-roles-report-huang",
+              "tid": 1796063005.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Nvidia’s newly-hired compliance officer on national security will report to Jensen Huang",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Nvidia’s newly-hired compliance officer on national security will report to Jensen Huang",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nvidias-newly-hired-compliance-officer-on-national-security-will-report-to-jensen-huang-101796083708428.html",
+          "tid": 1796087516.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Nvidia Adds Three Compliance and Security Roles That Report To Huang",
+          "url": "https://www.theinformation.com/briefings/nvidia-adds-three-compliance-security-roles-report-huang",
+          "tid": 1796063005.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
       "id": "f6e6663f9e",
       "amnen": [
         "halvledare",
@@ -4377,7 +5046,7 @@
           "usa": 1,
           "asien": 1
         },
-        "timmar": 61,
+        "timmar": 62,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4660,625 +5329,6 @@
       "data": null
     },
     {
-      "id": "09df874580",
-      "amnen": [
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.185,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T13:10:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.968,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Kristersson (M) vald till statsminister: ”En samarbetsregering”",
-              "url": "https://www.sverigesradio.se/artikel/9352891",
-              "tid": 1796044200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”",
-              "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
-              "tid": 1796042671.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Kristersson (M) vald till statsminister: ”En samarbetsregering”",
-      "kallor": [
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Kristersson (M) vald till statsminister: ”En samarbetsregering”",
-          "url": "https://www.sverigesradio.se/artikel/9352891",
-          "tid": 1796044200.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”",
-          "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
-          "tid": 1796042671.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "35ebdfc535",
-      "amnen": [
-        "noje"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.323,
-        "regioner": {
-          "sverige": 4
-        },
-        "timmar": 69,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-11-29T18:37:58+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.734,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "Vännerna sörjer Suzanne Axell",
-              "url": "https://www.expressen.se/noje/vannerna-sorjer-suzanne-axell/",
-              "tid": 1795977478.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "SVT-profilen Suzanne Axell död",
-              "url": "https://www.svt.se/kultur/tv-profilen-suzanne-axell-dod",
-              "tid": 1795962591.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Suzanne Axell är död",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/r8gg3a/susanne-axell-ar-dod?utm_medium=rss",
-              "tid": 1795962497.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Suzanne Axell från ”Fråga doktorn” är död – blev 70 år",
-              "url": "https://www.dn.se/kultur/suzanne-axell-fran-fraga-doktorn-ar-dod-blev-70-ar/",
-              "tid": 1795964405.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Vännerna sörjer Suzanne Axell",
-      "kallor": [
-        {
-          "namn": "Expressen Nöje",
-          "rubrik": "Vännerna sörjer Suzanne Axell",
-          "url": "https://www.expressen.se/noje/vannerna-sorjer-suzanne-axell/",
-          "tid": 1795977478.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "SVT-profilen Suzanne Axell död",
-          "url": "https://www.svt.se/kultur/tv-profilen-suzanne-axell-dod",
-          "tid": 1795962591.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Suzanne Axell är död",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/r8gg3a/susanne-axell-ar-dod?utm_medium=rss",
-          "tid": 1795962497.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Suzanne Axell från ”Fråga doktorn” är död – blev 70 år",
-          "url": "https://www.dn.se/kultur/suzanne-axell-fran-fraga-doktorn-ar-dod-blev-70-ar/",
-          "tid": 1795964405.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "dafef591e6",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.159,
-        "regioner": {
-          "global": 1,
-          "asien": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T12:10:07+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.648,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "global"
-        ],
-        "per_region": {
-          "global": [
-            {
-              "kalla": "Amnesty International",
-              "land": "GB",
-              "rubrik": "Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence",
-              "url": "https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/",
-              "tid": 1796040607.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-              "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-              "tid": 1796030370.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence",
-      "kallor": [
-        {
-          "namn": "Amnesty International",
-          "rubrik": "Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence",
-          "url": "https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/",
-          "tid": 1796040607.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-          "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-          "tid": 1796030370.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "1e108d5582",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.423,
-        "regioner": {
-          "usa": 1,
-          "mellanostern": 2,
-          "asien": 2
-        },
-        "timmar": 52,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T22:37:22+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.827,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Immigration judge clears way for deportation of Georgetown scholar accused of spreading Hamas propaganda",
-              "url": "https://www.washingtonexaminer.com/policy/immigration/4817806/immigration-judge-ruling-georgetown-scholar-badar-khan-suri-hamas-propaganda/",
-              "tid": 1796078242.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
-              "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
-              "tid": 1796071895.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-              "url": "https://www.al-monitor.com/originals/2026/11/us-immigration-judge-rules-pro-palestinian-scholar-georgetown-can-be-deported",
-              "tid": 1796067993.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-              "url": "https://www.straitstimes.com/world/united-states/us-immigration-judge-rules-pro-palestinian-scholar-at-georgetown-can-be-deported",
-              "tid": 1796065652.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-immigration-judge-rules-pro-palestinian-scholar-at-georgetown-can-be-deported-101796065272377.html",
-              "tid": 1796065271.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Immigration judge clears way for deportation of Georgetown scholar accused of spreading Hamas propaganda",
-      "kallor": [
-        {
-          "namn": "Washington Examiner",
-          "rubrik": "Immigration judge clears way for deportation of Georgetown scholar accused of spreading Hamas propaganda",
-          "url": "https://www.washingtonexaminer.com/policy/immigration/4817806/immigration-judge-ruling-georgetown-scholar-badar-khan-suri-hamas-propaganda/",
-          "tid": 1796078242.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
-          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
-          "tid": 1796071895.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-          "url": "https://www.al-monitor.com/originals/2026/11/us-immigration-judge-rules-pro-palestinian-scholar-georgetown-can-be-deported",
-          "tid": 1796067993.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-          "url": "https://www.straitstimes.com/world/united-states/us-immigration-judge-rules-pro-palestinian-scholar-at-georgetown-can-be-deported",
-          "tid": 1796065652.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-immigration-judge-rules-pro-palestinian-scholar-at-georgetown-can-be-deported-101796065272377.html",
-          "tid": 1796065271.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "8012d2e363",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 26.7,
-      "vikt": {
-        "bredd": 0.333,
-        "regioner": {
-          "mellanostern": 2,
-          "europa": 1
-        },
-        "timmar": 30,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-11-30T19:40:07+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.712,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Israeli prosecutor formally seeks first death penalty against Palestinian",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-prosecutor-formally-seeks-first-death-penalty-against",
-              "tid": 1796067607.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Israel to seek death penalty for Palestinian prisoner in first case under new law",
-              "url": "https://www.thenationalnews.com/news/mena/2026/11/30/israel-to-seek-death-penalty-for-palestinian-prisoner-in-first-case-under-new-law/",
-              "tid": 1796032079.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Israeli minister hails ‘historic’ bid to execute Palestinian murder suspect",
-              "url": "https://rt-english.com/news/649484-israeli-minister-celebrates-historic-bid/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1795998442.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israeli prosecutor formally seeks first death penalty against Palestinian",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Israeli prosecutor formally seeks first death penalty against Palestinian",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-prosecutor-formally-seeks-first-death-penalty-against",
-          "tid": 1796067607.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Israel to seek death penalty for Palestinian prisoner in first case under new law",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/30/israel-to-seek-death-penalty-for-palestinian-prisoner-in-first-case-under-new-law/",
-          "tid": 1796032079.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Israeli minister hails ‘historic’ bid to execute Palestinian murder suspect",
-          "url": "https://rt-english.com/news/649484-israeli-minister-celebrates-historic-bid/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1795998442.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "spärrord: murder, suspect",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "dcb0a23389",
       "amnen": [
         "sverige",
@@ -5287,13 +5337,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.6,
+      "poang": 24.7,
       "vikt": {
         "bredd": 0.262,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 44,
+        "timmar": 45,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5404,14 +5454,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 23.7,
+      "poang": 24.1,
       "vikt": {
         "bredd": 0.785,
         "regioner": {
           "sverige": 2,
           "norden": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5546,13 +5596,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.2,
+      "poang": 22.3,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5642,13 +5692,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.8,
+      "poang": 20.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5741,13 +5791,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.3,
+      "poang": 19.5,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 16,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5840,13 +5890,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 18.1,
+      "poang": 18.5,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 12,
+        "timmar": 13,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5940,13 +5990,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.1,
+      "poang": 18.5,
       "vikt": {
         "bredd": 0.262,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 9,
+        "timmar": 10,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6056,13 +6106,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 17.4,
+      "poang": 17.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6157,14 +6207,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 16.2,
+      "poang": 16.9,
       "vikt": {
         "bredd": 0.294,
         "regioner": {
           "latinamerika": 1,
           "sverige": 2
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6277,13 +6327,13 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 14.9,
+      "poang": 15.9,
       "vikt": {
         "bredd": 0.04,
         "regioner": {
           "usa": 2
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6639,7 +6689,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 87,
+      "artiklar": 83,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6699,7 +6749,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 11,
+      "artiklar": 10,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -6711,7 +6761,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 27,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -6771,7 +6821,7 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 43,
+      "artiklar": 42,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -6783,13 +6833,13 @@
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 22,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
       "id": "fox",
       "ok": true,
-      "artiklar": 39,
+      "artiklar": 40,
       "url": "https://moxie.foxnews.com/google-publisher/world.xml"
     },
     {
@@ -6843,7 +6893,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 45,
+      "artiklar": 49,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -6877,7 +6927,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 25,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -7043,7 +7093,7 @@
     {
       "id": "cyberscoop",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 6,
       "url": "https://cyberscoop.com/feed/"
     },
     {
@@ -7061,7 +7111,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -7090,19 +7140,19 @@
     {
       "id": "politico",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://rss.politico.com/politics-news.xml"
     },
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 13,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 8,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -7167,7 +7217,7 @@
     {
       "id": "platformer",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://www.platformer.news/rss/"
     },
     {
@@ -7179,7 +7229,7 @@
     {
       "id": "ieee-spectrum",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://spectrum.ieee.org/feeds/feed.rss"
     },
     {
@@ -7227,7 +7277,7 @@
     {
       "id": "allafrica",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
     },
     {
@@ -7245,7 +7295,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -7257,7 +7307,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 87,
+      "artiklar": 81,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -7353,7 +7403,7 @@
     {
       "id": "usgs",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
     },
     {
@@ -7407,13 +7457,14 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 22,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
       "id": "hrw",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 4,
+      "url": "https://www.hrw.org/rss/news"
     },
     {
       "id": "amnesty",
