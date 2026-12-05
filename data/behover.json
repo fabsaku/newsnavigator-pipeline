@@ -1,10 +1,10 @@
 {
- "skapad": "2026-12-05T15:05:51.120872+00:00",
+ "skapad": "2026-12-05T16:06:25.581208+00:00",
  "rader": [
   {
    "kod": "ai",
    "id": "ai",
-   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011ChinXv4ueLLrak1ZNwLSZ, path: /v1/messages, type: authentication_error)",
+   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011Chis9o7BdV3uSP9h2d7fc, path: /v1/messages, type: authentication_error)",
    "handling": "Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console",
    "url": null,
    "allvarlig": true
@@ -12,7 +12,7 @@
   {
    "kod": "hopslagen",
    "id": "hopslagen:2bf0f775f9",
-   "rad": "Troligen hopslagna händelser: Trump names Michael Waltz as White House press secretary",
+   "rad": "Troligen hopslagna händelser: Who is Mike Waltz, Trump’s next White House press secretary?",
    "handling": "Dela upp eller avvisa",
    "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
    "allvarlig": false
@@ -28,7 +28,7 @@
   {
    "kod": "hopslagen",
    "id": "hopslagen:49cef6391b",
-   "rad": "Troligen hopslagna händelser: Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+   "rad": "Troligen hopslagna händelser: Trump says pilot rescued after F-16 lost near Iran",
    "handling": "Dela upp eller avvisa",
    "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
    "allvarlig": false
@@ -51,6 +51,14 @@
   },
   {
    "kod": "tyst",
+   "id": "tyst:imf",
+   "rad": "IMF tyst sedan 4 november",
+   "handling": "Kontrollera flödet, pausa",
+   "url": null,
+   "allvarlig": false
+  },
+  {
+   "kod": "tyst",
    "id": "tyst:spiegel",
    "rad": "Der Spiegel International tyst sedan måndag",
    "handling": "Kontrollera flödet, pausa",
@@ -67,7 +75,7 @@
   }
  ],
  "rapport": {
-  "amne": "Newsnavigator: 8 saker behöver dig",
-  "text": "8 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011ChinXv4ueLLrak1ZNwLSZ, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: Trump names Michael Waltz as White House press secretary\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. Troligen hopslagna händelser: Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n4. Troligen hopslagna händelser: Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n5. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n6. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n7. Der Spiegel International tyst sedan måndag\n   Gör: Kontrollera flödet, pausa\n8. Platformer tyst sedan tisdag\n   Gör: Kontrollera flödet, pausa\n\nKällor: 131 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
+  "amne": "Newsnavigator: 9 saker behöver dig",
+  "text": "9 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011Chis9o7BdV3uSP9h2d7fc, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: Who is Mike Waltz, Trump’s next White House press secretary?\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. Troligen hopslagna händelser: Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n4. Troligen hopslagna händelser: Trump says pilot rescued after F-16 lost near Iran\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n5. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n6. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n7. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n8. Der Spiegel International tyst sedan måndag\n   Gör: Kontrollera flödet, pausa\n9. Platformer tyst sedan tisdag\n   Gör: Kontrollera flödet, pausa\n\nKällor: 129 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
  }
 }
