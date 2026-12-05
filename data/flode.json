@@ -1,43 +1,45 @@
 {
-  "skapad": "2026-12-05T20:06:29.685894+00:00",
+  "skapad": "2026-12-05T21:06:23.370226+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
     {
-      "id": "92953ba961",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 39.2,
+      "id": "e21725e8f6",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 41.8,
       "vikt": {
-        "bredd": 1.925,
+        "bredd": 1.973,
         "regioner": {
-          "mellanostern": 3,
-          "europa": 5,
+          "europa": 6,
           "usa": 8,
           "asien": 7,
+          "mellanostern": 3,
           "latinamerika": 2,
           "sverige": 1,
           "norden": 1
         },
-        "timmar": 13,
+        "timmar": 45,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 27,
+      "antal_kallor": 28,
       "har_primarkalla": false,
-      "senast": "2026-12-05T20:04:44+00:00",
+      "senast": "2026-12-05T21:03:56+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjBTn6znorB8oqkMHSzz, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjG2ggT59pj3P8bRkgSS, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.631,
+      "sammanhang": 0.589,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -50,39 +52,13 @@
           "usa"
         ],
         "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "US Army executes former US Army major Nidal Hasan by firing squad",
-              "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
-              "tid": 1796501084.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-              "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-              "tid": 1796498693.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-              "url": "https://www.al-monitor.com/originals/2026/12/us-army-executes-fort-hood-shooter-nidal-hasan-firing-squad",
-              "tid": 1796453185.0,
-              "statskontrollerad": false
-            }
-          ],
           "europa": [
             {
               "kalla": "BBC World",
               "land": "GB",
               "rubrik": "US military executes Fort Hood attacker by firing squad",
               "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796500923.0,
+              "tid": 1796504562.0,
               "statskontrollerad": false
             },
             {
@@ -110,6 +86,14 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "US military executes Fort Hood murderer by firing squad",
+              "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+              "tid": 1796501082.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Le Monde (English)",
               "land": "FR",
               "rubrik": "US Army executes soldier Nidal Hasan by firing squad in Texas, a first since 1945",
@@ -120,19 +104,27 @@
           ],
           "usa": [
             {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
+              "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+              "tid": 1796504473.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Inside Fort Hood terrorist Nidal Hasan’s ‘pretty fast’ execution inside ‘garage’",
+              "url": "https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/",
+              "tid": 1796503581.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "CNBC",
               "land": "US",
               "rubrik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
               "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
               "tid": 1796500430.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
-              "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
-              "tid": 1796499303.0,
               "statskontrollerad": false
             },
             {
@@ -152,19 +144,19 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad",
-              "url": "https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/",
-              "tid": 1796498672.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "NPR",
               "land": "US",
               "rubrik": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
               "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
               "tid": 1796413397.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+              "tid": 1796504636.0,
               "statskontrollerad": false
             },
             {
@@ -174,31 +166,31 @@
               "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
               "tid": 1796500722.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-              "tid": 1796500712.0,
-              "statskontrollerad": false
             }
           ],
           "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nidal Hasan ‘said no words the entire time’: Media witnesses describe Fort Hood shooter's final moments before execution",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-last-words-before-execution-media-witnesses-say-he-said-no-words-the-entire-time-phil-stewart-lucas-tomlinson-details-101796503113837.html",
+              "tid": 1796504273.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+              "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+              "tid": 1796501483.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "South China Morning Post",
               "land": "HK",
               "rubrik": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
               "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
               "tid": 1796500385.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Nidal Hasan, Fort Hood shooter, executed by US Army; firing squad had 14 members",
-              "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-fort-hood-shooter-executed-by-us-army-firing-squad-details-had-14-members-101796499485026.html",
-              "tid": 1796499710.0,
               "statskontrollerad": false
             },
             {
@@ -220,7 +212,7 @@
             {
               "kalla": "ABC News (Australien)",
               "land": "AU",
-              "rubrik": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+              "rubrik": "Fort Hood shooter Nidal Hasan executed by firing squad",
               "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
               "tid": 1796499533.0,
               "statskontrollerad": false
@@ -228,17 +220,35 @@
             {
               "kalla": "CNA",
               "land": "SG",
-              "rubrik": "US Army firing squad to execute convicted military base shooter",
+              "rubrik": "US Army firing squad executes convicted military base shooter",
               "url": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986",
-              "tid": 1796494078.0,
+              "tid": 1796494020.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+              "tid": 1796502880.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
-              "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
-              "tid": 1796414877.0,
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "US military executes former army major Nidal Hasan by firing squad",
+              "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+              "tid": 1796501084.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-army-executes-fort-hood-shooter-nidal-hasan-firing-squad",
+              "tid": 1796453185.0,
               "statskontrollerad": false
             }
           ],
@@ -248,7 +258,7 @@
               "land": "CO",
               "rubrik": "Estados Unidos fusila a Nidal Hasan, autor de una matanza en 2009 en una base militar en Texas: esto se sabe",
               "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-fusila-a-nidal-hasan-autor-de-una-matanza-en-2009-en-una-base-militar-en-texas-esto-se-sabe-3607292",
-              "tid": 1796500196.0,
+              "tid": 1796500923.0,
               "statskontrollerad": false
             },
             {
@@ -284,6 +294,52 @@
         "blind_flack": null,
         "grannar_svenska": false,
         "usa": {
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
+              "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+              "tid": 1796504473.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "NPR",
+              "rubrik": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+              "tid": 1796413397.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+              "tid": 1796504636.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "What to know about the military firing squad execution at Fort Hood",
+              "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
+              "tid": 1796500722.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "New York Post",
+              "rubrik": "Inside Fort Hood terrorist Nidal Hasan’s ‘pretty fast’ execution inside ‘garage’",
+              "url": "https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/",
+              "tid": 1796503581.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/",
+              "tid": 1796498913.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
           "mitten": [
             {
               "kalla": "CNBC",
@@ -299,61 +355,87 @@
               "tid": 1796498866.0,
               "lutning": "mitten"
             }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
-              "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
-              "tid": 1796499303.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "NPR",
-              "rubrik": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-              "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-              "tid": 1796413397.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "What to know about the military firing squad execution at Fort Hood",
-              "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
-              "tid": 1796500722.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-              "tid": 1796500712.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
-              "url": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/",
-              "tid": 1796498913.0,
-              "lutning": "lutar_hoger"
-            },
-            {
-              "kalla": "New York Post",
-              "rubrik": "Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad",
-              "url": "https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/",
-              "tid": 1796498672.0,
-              "lutning": "hoger"
-            }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "US Army executes former US Army major Nidal Hasan by firing squad",
+      "reserv_rubrik": "US military executes Fort Hood attacker by firing squad",
       "kallor": [
         {
+          "namn": "BBC World",
+          "rubrik": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796504562.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
+          "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+          "tid": 1796504473.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Nidal Hasan ‘said no words the entire time’: Media witnesses describe Fort Hood shooter's final moments before execution",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-last-words-before-execution-media-witnesses-say-he-said-no-words-the-entire-time-phil-stewart-lucas-tomlinson-details-101796503113837.html",
+          "tid": 1796504273.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "Inside Fort Hood terrorist Nidal Hasan’s ‘pretty fast’ execution inside ‘garage’",
+          "url": "https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/",
+          "tid": 1796503581.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "tid": 1796502880.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+          "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+          "tid": 1796501483.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Middle East Eye",
-          "rubrik": "US Army executes former US Army major Nidal Hasan by firing squad",
+          "rubrik": "US military executes former army major Nidal Hasan by firing squad",
           "url": "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
           "tid": 1796501084.0,
           "betalvagg": false,
@@ -364,15 +446,15 @@
           "statskontrollerad": false
         },
         {
-          "namn": "BBC World",
-          "rubrik": "US military executes Fort Hood attacker by firing squad",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "namn": "El Tiempo",
+          "rubrik": "Estados Unidos fusila a Nidal Hasan, autor de una matanza en 2009 en una base militar en Texas: esto se sabe",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-fusila-a-nidal-hasan-autor-de-una-matanza-en-2009-en-una-base-militar-en-texas-esto-se-sabe-3607292",
           "tid": 1796500923.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
+          "land": "CO",
+          "region": "latinamerika",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -395,30 +477,6 @@
           "betalvagg": false,
           "typ": "media",
           "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El Tiempo",
-          "rubrik": "Estados Unidos fusila a Nidal Hasan, autor de una matanza en 2009 en una base militar en Texas: esto se sabe",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-fusila-a-nidal-hasan-autor-de-una-matanza-en-2009-en-una-base-militar-en-texas-esto-se-sabe-3607292",
-          "tid": 1796500196.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Nidal Hasan, Fort Hood shooter, executed by US Army; firing squad had 14 members",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-fort-hood-shooter-executed-by-us-army-firing-squad-details-had-14-members-101796499485026.html",
-          "tid": 1796499710.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -461,7 +519,7 @@
         },
         {
           "namn": "ABC News (Australien)",
-          "rubrik": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+          "rubrik": "Fort Hood shooter Nidal Hasan executed by firing squad",
           "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
           "tid": 1796499533.0,
           "betalvagg": false,
@@ -469,18 +527,6 @@
           "land": "AU",
           "region": "asien",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "U.S. military executes Fort Hood shooter by firing squad",
-          "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
-          "tid": 1796499303.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -532,30 +578,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Al Jazeera",
-          "rubrik": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-          "tid": 1796498693.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "New York Post",
-          "rubrik": "Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad",
-          "url": "https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/",
-          "tid": 1796498672.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Sveriges Radio Ekot",
           "rubrik": "Nidal Hasan avrättad – första militära arkebuseringen sedan andra världskriget",
           "url": "https://www.sverigesradio.se/artikel/9356901",
@@ -581,9 +603,9 @@
         },
         {
           "namn": "CNA",
-          "rubrik": "US Army firing squad to execute convicted military base shooter",
+          "rubrik": "US Army firing squad executes convicted military base shooter",
           "url": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986",
-          "tid": 1796494078.0,
+          "tid": 1796494020.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -600,18 +622,6 @@
           "typ": "media",
           "land": "US",
           "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
-          "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
-          "tid": 1796414877.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -640,10 +650,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Post",
-          "rubrik": "What to know about the military firing squad execution at Fort Hood",
-          "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
-          "tid": 1796500722.0,
+          "namn": "The New York Times",
+          "rubrik": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+          "tid": 1796504636.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -652,10 +662,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-          "tid": 1796500712.0,
+          "namn": "Financial Times",
+          "rubrik": "US military executes Fort Hood murderer by firing squad",
+          "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+          "tid": 1796501082.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "What to know about the military firing squad execution at Fort Hood",
+          "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
+          "tid": 1796500722.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -685,12 +707,12 @@
         "inget utkast",
         "ingen källkontroll",
         "troligen hopslagna händelser",
-        "spärrord: convicted"
+        "spärrord: convicted, murderer"
       ],
       "data": null
     },
     {
-      "id": "49cef6391b",
+      "id": "a538b4b4ec",
       "amnen": [
         "geopolitik",
         "usa"
@@ -699,17 +721,17 @@
         "geopolitik",
         "usa"
       ],
-      "poang": 37.3,
+      "poang": 36.3,
       "vikt": {
-        "bredd": 1.433,
+        "bredd": 1.326,
         "regioner": {
-          "asien": 8,
-          "europa": 4,
+          "europa": 3,
           "afrika": 1,
-          "mellanostern": 3,
-          "usa": 8
+          "asien": 7,
+          "usa": 8,
+          "mellanostern": 3
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -718,16 +740,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 24,
+      "antal_kallor": 22,
       "har_primarkalla": false,
-      "senast": "2026-12-05T19:25:03+00:00",
+      "senast": "2026-12-05T19:04:15+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjBTn7kWZ7k4AEwv6qX3, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjG2gghMb2WffmTjTAMR, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.585,
+      "sammanhang": 0.667,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -738,21 +760,57 @@
           "usa"
         ],
         "per_region": {
-          "asien": [
+          "europa": [
             {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran's Guards say five tankers catch fire in Hormuz Strait",
-              "url": "https://www.hindustantimes.com/world-news/us-news/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-101796498704108.html",
-              "tid": 1796498703.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "tid": 1796497455.0,
               "statskontrollerad": false
             },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+              "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+              "tid": 1796482522.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US F-16 fighter jet goes down near Strait of Hormuz",
+              "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+              "tid": 1796430780.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+              "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+              "tid": 1796490124.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
             {
               "kalla": "ABC News (Australien)",
               "land": "AU",
               "rubrik": "Iran claims US jet hit by friendly fire as tensions spread across Gulf",
               "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
               "tid": 1796482930.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran denies shooting down US F-16, claims another American fighter jet fired missile",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-pilot-rescued-after-f-16-crashes-near-strait-of-hormuz-101796465389563.html",
+              "tid": 1796465529.0,
               "statskontrollerad": false
             },
             {
@@ -788,89 +846,11 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump says pilot rescued after F-16 lost near Iran",
-              "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
-              "tid": 1796429400.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "CGTN",
               "land": "CN",
               "rubrik": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat",
               "url": "https://news.cgtn.com/news/2026-12-05/news-1SCjk8rVs1G/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
               "tid": 1796425148.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-              "tid": 1796497455.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-              "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-              "tid": 1796487948.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-              "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-              "tid": 1796487796.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "US F-16 fighter jet goes down near Strait of Hormuz",
-              "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796430780.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-              "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-              "tid": 1796490124.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Trump says pilot rescued after F-16 lost near Iran",
-              "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
-              "tid": 1796484623.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "US F-16 was downed by another American fighter jet, Iran says",
-              "url": "https://www.tehrantimes.com/news/532859/US-F-16-was-downed-by-another-American-fighter-jet-Iran-says",
-              "tid": 1796492528.0,
-              "statskontrollerad": true
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "US F-16 pilot rescued by drone boat after jet goes down in Strait of Hormuz",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
-              "tid": 1796434927.0,
               "statskontrollerad": true
             }
           ],
@@ -939,6 +919,32 @@
               "tid": 1796428980.0,
               "statskontrollerad": false
             }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-pilot-good-condition-after-fighter-downed-near-iran-us-military-says",
+              "tid": 1796431586.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "US F-16 was downed by another American fighter jet, Iran says",
+              "url": "https://www.tehrantimes.com/news/532859/US-F-16-was-downed-by-another-American-fighter-jet-Iran-says",
+              "tid": 1796492528.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "US F-16 pilot rescued by drone boat after jet goes down in Strait of Hormuz",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+              "tid": 1796434927.0,
+              "statskontrollerad": true
+            }
           ]
         },
         "blind_flack": null,
@@ -1002,20 +1008,8 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Iran's Guards say five tankers catch fire in Hormuz Strait",
+      "reserv_rubrik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Iran's Guards say five tankers catch fire in Hormuz Strait",
-          "url": "https://www.hindustantimes.com/world-news/us-news/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-101796498704108.html",
-          "tid": 1796498703.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
         {
           "namn": "BBC World",
           "rubrik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -1041,42 +1035,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-          "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-          "tid": 1796487948.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-          "tid": 1796487796.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Trump says pilot rescued after F-16 lost near Iran",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
-          "tid": 1796484623.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "ABC News (Australien)",
           "rubrik": "Iran claims US jet hit by friendly fire as tensions spread across Gulf",
           "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
@@ -1089,6 +1047,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "France 24",
+          "rubrik": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+          "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+          "tid": 1796482522.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Daily Caller",
           "rubrik": "Iran Downs First F-16 Of The War, Pilot Recovered Unharmed",
           "url": "https://dailycaller.com/2026/12/05/iran-downs-first-f-16-pilot-recovered-unharmed-iran-war",
@@ -1097,6 +1067,18 @@
           "typ": "media",
           "land": "US",
           "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Iran denies shooting down US F-16, claims another American fighter jet fired missile",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-pilot-rescued-after-f-16-crashes-near-strait-of-hormuz-101796465389563.html",
+          "tid": 1796465529.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -1161,6 +1143,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Al-Monitor",
+          "rubrik": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-pilot-good-condition-after-fighter-downed-near-iran-us-military-says",
+          "tid": 1796431586.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "South China Morning Post",
           "rubrik": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
@@ -1182,18 +1176,6 @@
           "land": "DE",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump says pilot rescued after F-16 lost near Iran",
-          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
-          "tid": 1796429400.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -1335,7 +1317,7 @@
       "senast": "2026-12-05T10:48:36+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjBTn8juDrfcCJWjNEsP, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjG2gghgEZATcbk1dk8D, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1522,7 +1504,7 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 34.1,
+      "poang": 34.3,
       "vikt": {
         "bredd": 1.438,
         "regioner": {
@@ -1534,7 +1516,7 @@
           "norden": 1,
           "sverige": 1
         },
-        "timmar": 26,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1546,7 +1528,7 @@
       "senast": "2026-12-05T15:22:35+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjBTn8V1m3mjy9QtxFwa, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChjG2ghCkNG36scKjbp3g, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -2213,7 +2195,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.644,
+      "sammanhang": 0.667,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2243,7 +2225,7 @@
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Houthis threatens to target skyscraper, Aramco HQ in Saudi capital",
+              "rubrik": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
               "url": "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital",
               "tid": 1796484578.0,
               "statskontrollerad": false
@@ -2357,7 +2339,7 @@
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Houthis threatens to target skyscraper, Aramco HQ in Saudi capital",
+          "rubrik": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
           "url": "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital",
           "tid": 1796484578.0,
           "betalvagg": false,
@@ -2393,19 +2375,344 @@
       "data": null
     },
     {
+      "id": "62225686f3",
+      "amnen": [
+        "rymd"
+      ],
+      "amnen_sektion": [
+        "rymd"
+      ],
+      "poang": 30.3,
+      "vikt": {
+        "bredd": 0.198,
+        "regioner": {
+          "usa": 4,
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T20:24:32+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.703,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "Ars Technica",
+              "land": "US",
+              "rubrik": "US official: China tested a new kind of space weapon nobody else has",
+              "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+              "tid": 1796502272.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+              "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+              "tid": 1796479563.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "China space weapons test puts spotlight on Trump's Golden Dome",
+              "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+              "tid": 1796433074.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Breaking Defense",
+              "land": "US",
+              "rubrik": "China tested a space-based interceptor: Report",
+              "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+              "tid": 1796414790.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "China fired satellite weapon at missile in unprecedented space test",
+              "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+              "tid": 1796426280.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
+              "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
+              "tid": 1796410539.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US official: China tested a new kind of space weapon nobody else has",
+      "kallor": [
+        {
+          "namn": "Ars Technica",
+          "rubrik": "US official: China tested a new kind of space weapon nobody else has",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "tid": 1796502272.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+          "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+          "tid": 1796479563.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "China space weapons test puts spotlight on Trump's Golden Dome",
+          "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+          "tid": 1796433074.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "China fired satellite weapon at missile in unprecedented space test",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+          "tid": 1796426280.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Breaking Defense",
+          "rubrik": "China tested a space-based interceptor: Report",
+          "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+          "tid": 1796414790.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
+          "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
+          "tid": 1796410539.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "8fc530666b",
+      "amnen": [
+        "ai",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 30.3,
+      "vikt": {
+        "bredd": 0.196,
+        "regioner": {
+          "asien": 3,
+          "usa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T19:33:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.669,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "FBI warns AI helping hackers automate attacks on US targets, after series of breaches",
+              "url": "https://www.hindustantimes.com/world-news/us-news/fbi-warns-ai-helping-hackers-automate-attacks-on-us-targets-after-series-of-breaches-101796497916140.html",
+              "tid": 1796499208.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "China-linked hackers used AI to breach US agencies, NYT reports",
+              "url": "https://www.straitstimes.com/world/united-states/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+              "tid": 1796490303.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Aided by AI, China is said to have hacked several U.S. agencies",
+              "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
+              "tid": 1796439120.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+              "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+              "tid": 1796415745.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "FBI warns AI helping hackers automate attacks on US targets, after series of breaches",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "FBI warns AI helping hackers automate attacks on US targets, after series of breaches",
+          "url": "https://www.hindustantimes.com/world-news/us-news/fbi-warns-ai-helping-hackers-automate-attacks-on-us-targets-after-series-of-breaches-101796497916140.html",
+          "tid": 1796499208.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "China-linked hackers used AI to breach US agencies, NYT reports",
+          "url": "https://www.straitstimes.com/world/united-states/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+          "tid": 1796490303.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Aided by AI, China is said to have hacked several U.S. agencies",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
+          "tid": 1796439120.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+          "tid": 1796415745.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "f58dedd9bf",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 30.0,
+      "poang": 30.2,
       "vikt": {
         "bredd": 1.027,
         "regioner": {
-          "asien": 4,
           "mellanostern": 5,
+          "asien": 4,
           "europa": 1,
           "usa": 1
         },
-        "timmar": 26,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2414,11 +2721,11 @@
       "maste": false,
       "antal_kallor": 11,
       "har_primarkalla": false,
-      "senast": "2026-12-05T19:51:41+00:00",
+      "senast": "2026-12-05T20:31:14+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.795,
+      "sammanhang": 0.782,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2428,6 +2735,48 @@
           "usa"
         ],
         "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Hezbollah supporters block roads in protest over disarmament",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+              "tid": 1796502674.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+              "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+              "tid": 1796499026.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Hezbollah chief vows more protests against Lebanese government",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
+              "tid": 1796497592.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Fifth day of protests in Lebanon as Hezbollah leader vows ‘aggression will not pass’",
+              "url": "https://www.tehrantimes.com/news/532851/Fifth-day-of-protests-in-Lebanon-as-Hezbollah-leader-vows-aggression",
+              "tid": 1796493064.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
+              "tid": 1796449193.0,
+              "statskontrollerad": true
+            }
+          ],
           "asien": [
             {
               "kalla": "CNA",
@@ -2462,48 +2811,6 @@
               "statskontrollerad": false
             }
           ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-              "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
-              "tid": 1796499026.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Hezbollah chief vows more protests against Lebanese government",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
-              "tid": 1796497592.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-              "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-              "tid": 1796490937.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Fifth day of protests in Lebanon as Hezbollah leader vows ‘aggression will not pass’",
-              "url": "https://www.tehrantimes.com/news/532851/Fifth-day-of-protests-in-Lebanon-as-Hezbollah-leader-vows-aggression",
-              "tid": 1796493064.0,
-              "statskontrollerad": true
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
-              "tid": 1796449193.0,
-              "statskontrollerad": true
-            }
-          ],
           "europa": [
             {
               "kalla": "BBC World",
@@ -2530,8 +2837,20 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Hezbollah chief vows more protests against Lebanese government",
+      "reserv_rubrik": "Hezbollah supporters block roads in protest over disarmament",
       "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Hezbollah supporters block roads in protest over disarmament",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+          "tid": 1796502674.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
         {
           "namn": "CNA",
           "rubrik": "Hezbollah chief vows more protests against Lebanese government",
@@ -2590,18 +2909,6 @@
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "tid": 1796490937.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -2797,6 +3104,110 @@
       "data": null
     },
     {
+      "id": "a445b33d59",
+      "amnen": [
+        "asien",
+        "geopolitik",
+        "robotik",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "robotik"
+      ],
+      "poang": 29.2,
+      "vikt": {
+        "bredd": 0.129,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 87,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T18:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.251,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+              "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+              "tid": 1796493600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "How US and China tech sell-offs are different and the same",
+              "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
+              "tid": 1796459409.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+      "kallor": [
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+          "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+          "tid": 1796493600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "How US and China tech sell-offs are different and the same",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
+          "tid": 1796459409.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "2bf0f775f9",
       "amnen": [
         "usa"
@@ -2804,31 +3215,31 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 29.3,
+      "poang": 28.9,
       "vikt": {
-        "bredd": 1.24,
+        "bredd": 1.169,
         "regioner": {
           "usa": 8,
-          "asien": 7,
+          "asien": 6,
           "latinamerika": 1,
           "europa": 4,
           "sverige": 2,
           "mellanostern": 1
         },
-        "timmar": 13,
+        "timmar": 14,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 23,
+      "antal_kallor": 22,
       "har_primarkalla": false,
-      "senast": "2026-12-05T19:47:56+00:00",
+      "senast": "2026-12-05T20:47:08+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.711,
+      "sammanhang": 0.708,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2882,6 +3293,14 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Trump’s new press secretary is a diplomat, former Green Beret — and an unusual pick",
+              "url": "https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/",
+              "tid": 1796503628.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The Wall Street Journal",
               "land": "US",
               "rubrik": "President Trump has selected U.N. Ambassador Mike Waltz to become his next White House press secretary. Here are five things to know.",
@@ -2895,14 +3314,6 @@
               "rubrik": "Trump Chooses Michael Waltz to Be White House Press Secretary",
               "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
               "tid": 1796480429.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Trump announces Mike Waltz as next White House press secretary",
-              "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
-              "tid": 1796448519.0,
               "statskontrollerad": false
             }
           ],
@@ -2921,14 +3332,6 @@
               "rubrik": "Trump names UN ambassador Mike Waltz as White House press secretary",
               "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
               "tid": 1796457576.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Trump appoints official behind war group chat scandal as press secretary",
-              "url": "https://www.abc.net.au/news/2026-12-05/michael-waltz-new-white-house-press-secretary/107465908",
-              "tid": 1796448385.0,
               "statskontrollerad": false
             },
             {
@@ -3072,17 +3475,17 @@
               "lutning": "lutar_vanster"
             },
             {
+              "kalla": "The Washington Post",
+              "rubrik": "Trump’s new press secretary is a diplomat, former Green Beret — and an unusual pick",
+              "url": "https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/",
+              "tid": 1796503628.0,
+              "lutning": "lutar_vanster"
+            },
+            {
               "kalla": "The New York Times",
               "rubrik": "Trump Chooses Michael Waltz to Be White House Press Secretary",
               "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
               "tid": 1796480429.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Trump announces Mike Waltz as next White House press secretary",
-              "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
-              "tid": 1796448519.0,
               "lutning": "lutar_vanster"
             }
           ],
@@ -3228,18 +3631,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Trump appoints official behind war group chat scandal as press secretary",
-          "url": "https://www.abc.net.au/news/2026-12-05/michael-waltz-new-white-house-press-secretary/107465908",
-          "tid": 1796448385.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Hindu",
           "rubrik": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
           "url": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
@@ -3312,6 +3703,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Washington Post",
+          "rubrik": "Trump’s new press secretary is a diplomat, former Green Beret — and an unusual pick",
+          "url": "https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/",
+          "tid": 1796503628.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Wall Street Journal",
           "rubrik": "President Trump has selected U.N. Ambassador Mike Waltz to become his next White House press secretary. Here are five things to know.",
           "url": "https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93?mod=rss_socialpoliticsfeed",
@@ -3344,18 +3747,6 @@
           "typ": "media",
           "land": "SE",
           "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Trump announces Mike Waltz as next White House press secretary",
-          "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
-          "tid": 1796448519.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -3397,110 +3788,6 @@
       "data": null
     },
     {
-      "id": "a445b33d59",
-      "amnen": [
-        "asien",
-        "geopolitik",
-        "robotik",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "robotik"
-      ],
-      "poang": 29.1,
-      "vikt": {
-        "bredd": 0.129,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 86,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T18:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.251,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
-              "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
-              "tid": 1796493600.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "How US and China tech sell-offs are different and the same",
-              "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
-              "tid": 1796459409.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
-      "kallor": [
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
-          "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
-          "tid": 1796493600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "How US and China tech sell-offs are different and the same",
-          "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
-          "tid": 1796459409.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "368e03acbb",
       "amnen": [
         "varlden"
@@ -3514,7 +3801,7 @@
           "mellanostern": 1,
           "asien": 2
         },
-        "timmar": 88,
+        "timmar": 89,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3644,337 +3931,12 @@
       "data": null
     },
     {
-      "id": "4d02e2da20",
-      "amnen": [
-        "halvledare"
-      ],
-      "amnen_sektion": [
-        "halvledare"
-      ],
-      "poang": 28.8,
-      "vikt": {
-        "bredd": 0.42,
-        "regioner": {
-          "latinamerika": 1,
-          "asien": 4,
-          "usa": 3
-        },
-        "timmar": 40,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T11:00:18+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.675,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "usa"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-              "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-              "tid": 1796468418.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Nvidia delays quarterly report, flags top management failures amid probe into CEO's relationships",
-              "url": "https://www.hindustantimes.com/world-news/nvidia-delays-quarterly-report-flags-top-management-failures-amid-probe-into-ceo-jensen-huangs-relationships-101796438794335.html",
-              "tid": 1796442137.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-              "url": "https://www.straitstimes.com/world/united-states/nvidia-delays-quarterly-filing-as-board-probes-ceo-jensen-huang-export-control-practices",
-              "tid": 1796427300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
-              "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-              "tid": 1796425980.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Nvidia probes Taiwan shipments, delays earnings filing",
-              "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-              "tid": 1796434148.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-              "tid": 1796429370.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Information",
-              "land": "US",
-              "rubrik": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-              "url": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-              "tid": 1796423679.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-      "kallor": [
-        {
-          "namn": "El País América",
-          "rubrik": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-          "tid": 1796468418.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Nvidia delays quarterly report, flags top management failures amid probe into CEO's relationships",
-          "url": "https://www.hindustantimes.com/world-news/nvidia-delays-quarterly-report-flags-top-management-failures-amid-probe-into-ceo-jensen-huangs-relationships-101796438794335.html",
-          "tid": 1796442137.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "TechCrunch",
-          "rubrik": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "tid": 1796434148.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-          "tid": 1796429370.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-          "url": "https://www.straitstimes.com/world/united-states/nvidia-delays-quarterly-filing-as-board-probes-ceo-jensen-huang-export-control-practices",
-          "tid": 1796427300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
-          "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-          "tid": 1796425980.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Information",
-          "rubrik": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-          "url": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-          "tid": 1796423679.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Nvidia probes Taiwan shipments, delays earnings filing",
-          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "5907bf05f5",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.7,
-      "vikt": {
-        "bredd": 0.079,
-        "regioner": {
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 88,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T19:57:21+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.602,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Nidal Hasan executed after US Supreme Court again rejected last-minute appeal",
-              "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-executed-after-us-supreme-court-again-rejected-last-minute-appeal-101796498233646.html",
-              "tid": 1796500641.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Supreme Court again denies Hasan's motion to delay execution",
-              "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
-              "tid": 1796497420.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Nidal Hasan executed after US Supreme Court again rejected last-minute appeal",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Nidal Hasan executed after US Supreme Court again rejected last-minute appeal",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nidal-hasan-executed-after-us-supreme-court-again-rejected-last-minute-appeal-101796498233646.html",
-          "tid": 1796500641.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Supreme Court again denies Hasan's motion to delay execution",
-          "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
-          "tid": 1796497420.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "ded316f7ca",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.4,
+      "poang": 28.5,
       "vikt": {
         "bredd": 0.364,
         "regioner": {
@@ -3982,7 +3944,7 @@
           "asien": 1,
           "afrika": 1
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4229,411 +4191,10 @@
       "data": null
     },
     {
-      "id": "bf85c75640",
-      "amnen": [
-        "energi"
-      ],
-      "amnen_sektion": [
-        "energi"
-      ],
-      "poang": 27.9,
-      "vikt": {
-        "bredd": 0.667,
-        "regioner": {
-          "europa": 4,
-          "usa": 6,
-          "asien": 2,
-          "sverige": 1,
-          "mellanostern": 1
-        },
-        "timmar": 37,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 14,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T23:59:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.731,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Russia: What really happened at the nuclear research center blast?",
-              "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796428740.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
-              "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
-              "tid": 1796402423.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "What we know about deadly accident at Russian nuclear centre",
-              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796393965.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-              "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
-              "tid": 1796374704.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
-              "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
-              "tid": 1796409053.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
-              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-              "tid": 1796406809.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
-              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
-              "tid": 1796382421.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-              "tid": 1796408082.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
-              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
-              "tid": 1796406180.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
-              "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
-              "tid": 1796396108.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-              "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
-              "tid": 1796382240.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Emergency at Russia's main nuclear research centre leaves five dead",
-              "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
-              "tid": 1796381963.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
-              "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/",
-              "tid": 1796398615.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Five killed in incident at Russian nuclear research centre",
-              "url": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
-              "tid": 1796380331.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
-              "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
-              "tid": 1796409053.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "Fox News",
-              "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
-              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-              "tid": 1796406809.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "HuffPost",
-              "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
-              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
-              "tid": 1796382421.0,
-              "lutning": "vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-              "tid": 1796408082.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
-              "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
-              "tid": 1796396108.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
-              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
-              "tid": 1796406180.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Russia: What really happened at the nuclear research center blast?",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Russia: What really happened at the nuclear research center blast?",
-          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
-          "tid": 1796428740.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
-          "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
-          "tid": 1796409053.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
-          "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-          "tid": 1796406809.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
-          "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
-          "tid": 1796402423.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "What we know about deadly accident at Russian nuclear centre",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796393965.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
-          "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
-          "tid": 1796382421.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
-          "tid": 1796382240.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Emergency at Russia's main nuclear research centre leaves five dead",
-          "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
-          "tid": 1796381963.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
-          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
-          "tid": 1796374704.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-          "tid": 1796408082.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
-          "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
-          "tid": 1796406180.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
-          "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/",
-          "tid": 1796398615.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
-          "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
-          "tid": 1796396108.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Five killed in incident at Russian nuclear research centre",
-          "url": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
-          "tid": 1796380331.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "ea3aaa1730",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.7,
+      "poang": 27.8,
       "vikt": {
         "bredd": 0.641,
         "regioner": {
@@ -4641,7 +4202,7 @@
           "europa": 3,
           "sverige": 2
         },
-        "timmar": 37,
+        "timmar": 38,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4890,12 +4451,393 @@
       "data": null
     },
     {
+      "id": "bf85c75640",
+      "amnen": [
+        "energi"
+      ],
+      "amnen_sektion": [
+        "energi"
+      ],
+      "poang": 27.5,
+      "vikt": {
+        "bredd": 0.619,
+        "regioner": {
+          "europa": 3,
+          "usa": 6,
+          "asien": 2,
+          "sverige": 1,
+          "mellanostern": 1
+        },
+        "timmar": 38,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 13,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T23:59:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.727,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "sverige",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Russia: What really happened at the nuclear research center blast?",
+              "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
+              "tid": 1796428740.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
+              "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
+              "tid": 1796402423.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "What we know about deadly accident at Russian nuclear centre",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796393965.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
+              "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
+              "tid": 1796409053.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
+              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+              "tid": 1796406809.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
+              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
+              "tid": 1796382421.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+              "tid": 1796408082.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
+              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
+              "tid": 1796406180.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+              "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+              "tid": 1796396108.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+              "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+              "tid": 1796382240.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Emergency at Russia's main nuclear research centre leaves five dead",
+              "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+              "tid": 1796381963.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
+              "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/",
+              "tid": 1796398615.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Five killed in incident at Russian nuclear research centre",
+              "url": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
+              "tid": 1796380331.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
+              "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
+              "tid": 1796409053.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Fox News",
+              "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
+              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+              "tid": 1796406809.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
+              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
+              "tid": 1796382421.0,
+              "lutning": "vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+              "tid": 1796408082.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+              "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+              "tid": 1796396108.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
+              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
+              "tid": 1796406180.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russia: What really happened at the nuclear research center blast?",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Russia: What really happened at the nuclear research center blast?",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
+          "tid": 1796428740.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead",
+          "url": "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
+          "tid": 1796409053.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Five people killed during fire at Russia's main nuclear weapons research center",
+          "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+          "tid": 1796406809.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
+          "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
+          "tid": 1796402423.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "What we know about deadly accident at Russian nuclear centre",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796393965.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
+          "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b",
+          "tid": 1796382421.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+          "tid": 1796382240.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Emergency at Russia's main nuclear research centre leaves five dead",
+          "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+          "tid": 1796381963.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "tid": 1796408082.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Explosion at Russian Nuclear-Research Facility Kills Five",
+          "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
+          "tid": 1796406180.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning",
+          "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/",
+          "tid": 1796398615.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+          "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+          "tid": 1796396108.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Five killed in incident at Russian nuclear research centre",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
+          "tid": 1796380331.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "038bfa1371",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 27.4,
+      "poang": 27.5,
       "vikt": {
         "bredd": 0.662,
         "regioner": {
@@ -4904,7 +4846,7 @@
           "afrika": 2,
           "europa": 1
         },
-        "timmar": 33,
+        "timmar": 34,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5295,405 +5237,6 @@
       "data": null
     },
     {
-      "id": "8fd4015bd8",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.979,
-        "regioner": {
-          "asien": 4,
-          "mellanostern": 3,
-          "europa": 4,
-          "usa": 4
-        },
-        "timmar": 15,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 15,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T19:56:49+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.609,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Why did militants in Pakistan take Australians hostage?",
-              "url": "https://www.abc.net.au/news/2026-12-06/why-balochistan-militants-took-australians-hostage-in-pakistan/107466186",
-              "tid": 1796500609.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
-              "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-              "tid": 1796495870.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-              "tid": 1796492569.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killed",
-              "url": "https://www.hindustantimes.com/world-news/pakistan-reko-diq-attackers-killed-mine-attack-barrick-islamabad-balochistan-update-hostages-rescued-foreign-australian-101796491052924.html",
-              "tid": 1796491274.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Eight civilians killed in Pakistan mine attack, including three foreigners",
-              "url": "https://www.al-monitor.com/originals/2026/12/eight-civilians-killed-pakistan-mine-attack-including-three-foreigners",
-              "tid": 1796499026.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Nine killed in Baloch separatist attack on Pakistan mine",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-              "tid": 1796498259.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "All seven attackers killed in rescue operation at Pakistani mining project, authorities say",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/",
-              "tid": 1796470494.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Three foreigners among eight killed in militant attack on Pakistan mine",
-              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-              "tid": 1796494087.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "At least five killed in Pakistan mine attack, dozens still held hostage",
-              "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-              "tid": 1796487869.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Pakistan: Three foreign nationals killed in mine attack",
-              "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796443440.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html",
-              "tid": 1796462904.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-              "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-              "tid": 1796487526.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-              "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-              "tid": 1796467388.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
-              "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-              "tid": 1796496960.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-              "tid": 1796496640.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-              "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-              "tid": 1796487526.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-              "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-              "tid": 1796467388.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-              "tid": 1796496640.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
-              "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-              "tid": 1796496960.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Why did militants in Pakistan take Australians hostage?",
-      "kallor": [
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Why did militants in Pakistan take Australians hostage?",
-          "url": "https://www.abc.net.au/news/2026-12-06/why-balochistan-militants-took-australians-hostage-in-pakistan/107466186",
-          "tid": 1796500609.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Eight civilians killed in Pakistan mine attack, including three foreigners",
-          "url": "https://www.al-monitor.com/originals/2026/12/eight-civilians-killed-pakistan-mine-attack-including-three-foreigners",
-          "tid": 1796499026.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Nine killed in Baloch separatist attack on Pakistan mine",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-          "tid": 1796498259.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
-          "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-          "tid": 1796495870.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "tid": 1796494087.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-          "tid": 1796492569.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killed",
-          "url": "https://www.hindustantimes.com/world-news/pakistan-reko-diq-attackers-killed-mine-attack-barrick-islamabad-balochistan-update-hostages-rescued-foreign-australian-101796491052924.html",
-          "tid": 1796491274.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "At least five killed in Pakistan mine attack, dozens still held hostage",
-          "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-          "tid": 1796487869.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-          "tid": 1796487526.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-          "tid": 1796467388.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Pakistan: Three foreign nationals killed in mine attack",
-          "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-          "tid": 1796443440.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
-          "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
-          "tid": 1796496960.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "tid": 1796496640.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html",
-          "tid": 1796462904.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "All seven attackers killed in rescue operation at Pakistani mining project, authorities say",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/",
-          "tid": 1796470494.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "a629eb2a1b",
       "amnen": [
         "geopolitik",
@@ -5702,7 +5245,7 @@
       "amnen_sektion": [
         "rymd"
       ],
-      "poang": 27.2,
+      "poang": 27.3,
       "vikt": {
         "bredd": 0.174,
         "regioner": {
@@ -5710,7 +5253,7 @@
           "asien": 1,
           "usa": 1
         },
-        "timmar": 49,
+        "timmar": 50,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5842,296 +5385,6 @@
       "data": null
     },
     {
-      "id": "3aade7cd29",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.178,
-        "regioner": {
-          "usa": 3,
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T16:12:25+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.772,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Top Rubio adviser leaving State Department",
-              "url": "https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department/",
-              "tid": 1796487145.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-              "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
-              "tid": 1796415413.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
-              "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
-              "tid": 1796412380.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Dan Holler, Rubio's aide since Senate days, becomes latest high-profile State Department departure",
-              "url": "https://www.hindustantimes.com/world-news/us-news/dan-holler-marco-rubios-aide-since-senate-days-becomes-latest-high-profile-state-department-departure-101796425470627.html",
-              "tid": 1796428382.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Top Rubio aide Dan Holler becomes latest senior official to leave U.S. State Department",
-              "url": "https://www.thehindu.com/news/international/top-rubio-aide-dan-holler-becomes-latest-senior-official-to-leave-us-state-department/article71778962.ece",
-              "tid": 1796424786.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Top Rubio adviser leaving State Department",
-              "url": "https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department/",
-              "tid": 1796487145.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-              "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
-              "tid": 1796415413.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
-              "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
-              "tid": 1796412380.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Top Rubio adviser leaving State Department",
-      "kallor": [
-        {
-          "namn": "The Hill",
-          "rubrik": "Top Rubio adviser leaving State Department",
-          "url": "https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department/",
-          "tid": 1796487145.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Dan Holler, Rubio's aide since Senate days, becomes latest high-profile State Department departure",
-          "url": "https://www.hindustantimes.com/world-news/us-news/dan-holler-marco-rubios-aide-since-senate-days-becomes-latest-high-profile-state-department-departure-101796425470627.html",
-          "tid": 1796428382.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Top Rubio aide Dan Holler becomes latest senior official to leave U.S. State Department",
-          "url": "https://www.thehindu.com/news/international/top-rubio-aide-dan-holler-becomes-latest-senior-official-to-leave-us-state-department/article71778962.ece",
-          "tid": 1796424786.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-          "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
-          "tid": 1796415413.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
-          "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
-          "tid": 1796412380.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "642cebd8b3",
-      "amnen": [
-        "latinamerika"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.173,
-        "regioner": {
-          "latinamerika": 1,
-          "europa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T20:58:27+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.605,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "latinamerika"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "Mexico News Daily",
-              "land": "MX",
-              "rubrik": "Sheinbaum acknowledges that Russia is using deception to recruit Mexicans to fight against Ukraine",
-              "url": "https://mexiconewsdaily.com/news/sheinbaum-confirms-russia-using-deception-recruit-mexicans-fight-ukraine/",
-              "tid": 1796417907.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "How Russian propaganda is using a fake Macron–Burnham conversation to frighten Russians. Meduza collected some of this week’s unsettling headlines.",
-              "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
-              "tid": 1796415080.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sheinbaum acknowledges that Russia is using deception to recruit Mexicans to fight against Ukraine",
-      "kallor": [
-        {
-          "namn": "Mexico News Daily",
-          "rubrik": "Sheinbaum acknowledges that Russia is using deception to recruit Mexicans to fight against Ukraine",
-          "url": "https://mexiconewsdaily.com/news/sheinbaum-confirms-russia-using-deception-recruit-mexicans-fight-ukraine/",
-          "tid": 1796417907.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "MX",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "How Russian propaganda is using a fake Macron–Burnham conversation to frighten Russians. Meduza collected some of this week’s unsettling headlines.",
-          "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
-          "tid": 1796415080.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "a9bb39032e",
       "amnen": [
         "sverige",
@@ -6221,6 +5474,417 @@
       "relevans": {
         "sv": 3,
         "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "d45156a928",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.9,
+      "vikt": {
+        "bredd": 0.079,
+        "regioner": {
+          "asien": 1,
+          "usa": 1
+        },
+        "timmar": 58,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T03:07:15+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.617,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
+              "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+              "tid": 1796440035.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+              "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+              "tid": 1796408049.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
+          "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+          "tid": 1796440035.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+          "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+          "tid": 1796408049.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "c4027cc99f",
+      "amnen": [
+        "ai"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 26.9,
+      "vikt": {
+        "bredd": 0.798,
+        "regioner": {
+          "europa": 5,
+          "mellanostern": 2,
+          "asien": 4,
+          "usa": 1
+        },
+        "timmar": 10,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 12,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T20:15:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.465,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "MI6 chief blasts fake Macron-Burnham call, warns of Russian disinformation",
+              "url": "https://kyivindependent.com/mi6-chief-blasts-fake-macron-burnham-call-warns-of-russian-disinformation/",
+              "tid": 1796494900.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+              "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+              "tid": 1796478554.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "'Act now' on AI weapons threat, warns UK spy chief",
+              "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+              "tid": 1796478300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
+              "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+              "tid": 1796473040.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+              "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+              "tid": 1796464243.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+              "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+              "tid": 1796482919.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "UK spy chief urges collective action over AI 'peril'",
+              "url": "https://www.al-monitor.com/originals/2026/12/uk-spy-chief-urges-collective-action-over-ai-peril",
+              "tid": 1796473826.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, says British spy agency chief",
+              "url": "https://www.straitstimes.com/world/europe/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-says-british-spy-agency-chief",
+              "tid": 1796475300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+              "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+              "tid": 1796473246.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+              "tid": 1796472703.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
+              "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+              "tid": 1796472208.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "MI6 chief warns of ‘cognitive warfare’ and increased threats by Russia",
+              "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+              "tid": 1796501700.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "MI6 chief blasts fake Macron-Burnham call, warns of Russian disinformation",
+      "kallor": [
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "MI6 chief blasts fake Macron-Burnham call, warns of Russian disinformation",
+          "url": "https://kyivindependent.com/mi6-chief-blasts-fake-macron-burnham-call-warns-of-russian-disinformation/",
+          "tid": 1796494900.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+          "tid": 1796482919.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "tid": 1796478554.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "'Act now' on AI weapons threat, warns UK spy chief",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+          "tid": 1796478300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, says British spy agency chief",
+          "url": "https://www.straitstimes.com/world/europe/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-says-british-spy-agency-chief",
+          "tid": 1796475300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "UK spy chief urges collective action over AI 'peril'",
+          "url": "https://www.al-monitor.com/originals/2026/12/uk-spy-chief-urges-collective-action-over-ai-peril",
+          "tid": 1796473826.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+          "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+          "tid": 1796473246.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
+          "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+          "tid": 1796473040.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+          "tid": 1796472703.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
+          "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+          "tid": 1796472208.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "MI6 chief warns of ‘cognitive warfare’ and increased threats by Russia",
+          "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+          "tid": 1796501700.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+          "tid": 1796464243.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -6336,13 +6000,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.3,
+      "poang": 24.5,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 25,
+        "timmar": 26,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6428,123 +6092,7 @@
       "data": null
     },
     {
-      "id": "4ca4fa0f73",
-      "amnen": [
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 23.5,
-      "vikt": {
-        "bredd": 0.246,
-        "regioner": {
-          "sverige": 3
-        },
-        "timmar": 35,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T09:06:03+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.735,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Niels Paarup-Petersen (C) ny kulturminister",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/Brlv6g/niels-paarup-petersen-c-ny-kulturminister?utm_medium=rss",
-              "tid": 1796373349.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Niels Paarup-Petersen (C) blir ny kultur- och demokratiminister",
-              "url": "https://www.svt.se/kultur/nils-parup-petersen-c-blir-ny-kulturminister",
-              "tid": 1796373255.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Detta är nya kulturministern Niels Paarup-Petersen: ”Jag är ju dansk, jag har rökt på”",
-              "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen/",
-              "tid": 1796375163.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Niels Paarup-Petersen (C) ny kulturminister",
-      "kallor": [
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Niels Paarup-Petersen (C) ny kulturminister",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/Brlv6g/niels-paarup-petersen-c-ny-kulturminister?utm_medium=rss",
-          "tid": 1796373349.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Niels Paarup-Petersen (C) blir ny kultur- och demokratiminister",
-          "url": "https://www.svt.se/kultur/nils-parup-petersen-c-blir-ny-kulturminister",
-          "tid": 1796373255.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Detta är nya kulturministern Niels Paarup-Petersen: ”Jag är ju dansk, jag har rökt på”",
-          "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen/",
-          "tid": 1796375163.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "fe2d2930e3",
+      "id": "92953ba961",
       "amnen": [
         "norden",
         "sverige",
@@ -6553,13 +6101,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.9,
+      "poang": 23.2,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 13,
+        "timmar": 14,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6653,13 +6201,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.5,
+      "poang": 22.7,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 35,
+        "timmar": 36,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6754,13 +6302,13 @@
         "noje",
         "sverige"
       ],
-      "poang": 22.3,
+      "poang": 22.4,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 33,
+        "timmar": 34,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6854,13 +6402,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.8,
+      "poang": 21.9,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6951,14 +6499,14 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 21.4,
+      "poang": 21.6,
       "vikt": {
         "bredd": 0.201,
         "regioner": {
           "europa": 1,
           "sverige": 2
         },
-        "timmar": 24,
+        "timmar": 25,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -7071,13 +6619,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.3,
+      "poang": 18.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 12,
+        "timmar": 13,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -7220,6 +6768,84 @@
           "betalvagg": false,
           "typ": "media",
           "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "2858527795",
+      "amnen": [
+        "afrika"
+      ],
+      "amnen_sektion": [],
+      "poang": 12.9,
+      "vikt": {
+        "bredd": 0.143,
+        "regioner": {
+          "afrika": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "rattigheter"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T15:45:16+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "Ex-AG Wako honoured for role in Africa’s formative human rights push",
+              "url": "https://nation.africa/kenya/news/africa/ex-ag-wako-honoured-for-role-in-africa-s-formative-human-rights-push-11240656",
+              "tid": 1796485516.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ex-AG Wako honoured for role in Africa’s formative human rights push",
+      "kallor": [
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "Ex-AG Wako honoured for role in Africa’s formative human rights push",
+          "url": "https://nation.africa/kenya/news/africa/ex-ag-wako-honoured-for-role-in-africa-s-formative-human-rights-push-11240656",
+          "tid": 1796485516.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
           "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
@@ -7397,6 +7023,84 @@
       "data": null
     },
     {
+      "id": "0409f5e9a4",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 12.8,
+      "vikt": {
+        "bredd": 0.125,
+        "regioner": {
+          "latinamerika": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "religion"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T19:42:42+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "latinamerika"
+        ],
+        "per_region": {
+          "latinamerika": [
+            {
+              "kalla": "The Rio Times",
+              "land": "BR",
+              "rubrik": "Machado Caravan Attacked on Pilgrimage Route",
+              "url": "https://www.riotimesonline.com/machado-caravan-attacked-pilgrimage-venezuela/",
+              "tid": 1796499762.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Machado Caravan Attacked on Pilgrimage Route",
+      "kallor": [
+        {
+          "namn": "The Rio Times",
+          "rubrik": "Machado Caravan Attacked on Pilgrimage Route",
+          "url": "https://www.riotimesonline.com/machado-caravan-attacked-pilgrimage-venezuela/",
+          "tid": 1796499762.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "d7d8642be3",
       "amnen": [
         "sverige"
@@ -7474,6 +7178,122 @@
         "färre än tre oberoende källor (1)",
         "bara en region",
         "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "66f8554dfe",
+      "amnen": [
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 12.7,
+      "vikt": {
+        "bredd": 0.246,
+        "regioner": {
+          "sverige": 3
+        },
+        "timmar": 2,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T20:48:24+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.724,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Regeringen överens om budget",
+              "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+              "tid": 1796498482.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Svantesson: Regeringen överens om budgeten",
+              "url": "https://www.di.se/nyheter/svantesson-regeringen-overens-om-budgeten/",
+              "tid": 1796503704.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Regeringen överens om budget: Elstöd till hushåll",
+              "url": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
+              "tid": 1796502026.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Regeringen överens om budget",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Regeringen överens om budget",
+          "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+          "tid": 1796498482.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Svantesson: Regeringen överens om budgeten",
+          "url": "https://www.di.se/nyheter/svantesson-regeringen-overens-om-budgeten/",
+          "tid": 1796503704.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Regeringen överens om budget: Elstöd till hushåll",
+          "url": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
+          "tid": 1796502026.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -7558,91 +7378,13 @@
         "färre än två svenska källor"
       ],
       "data": null
-    },
-    {
-      "id": "3ecbd71fbd",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 12.1,
-      "vikt": {
-        "bredd": 0.059,
-        "regioner": {
-          "asien": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "religion"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-05T08:54:27+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Focus Taiwan",
-              "land": "TW",
-              "rubrik": "Man turns himself in after fatal shooting of temple chairman",
-              "url": "https://focustaiwan.tw/society/202612050010",
-              "tid": 1796460867.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Man turns himself in after fatal shooting of temple chairman",
-      "kallor": [
-        {
-          "namn": "Focus Taiwan",
-          "rubrik": "Man turns himself in after fatal shooting of temple chairman",
-          "url": "https://focustaiwan.tw/society/202612050010",
-          "tid": 1796460867.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "TW",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
     }
   ],
   "kallrapport": [
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 31,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -7666,13 +7408,13 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
@@ -7714,7 +7456,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -7726,7 +7468,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -7774,7 +7516,7 @@
     {
       "id": "ecb",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
@@ -7792,7 +7534,7 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 37,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -7804,7 +7546,7 @@
     {
       "id": "fox",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 34,
       "url": "https://moxie.foxnews.com/google-publisher/world.xml"
     },
     {
@@ -7886,7 +7628,7 @@
     {
       "id": "cgtn",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 16,
       "url": "https://www.cgtn.com/subscribe/rss/section/world.xml"
     },
     {
@@ -7939,7 +7681,7 @@
     {
       "id": "ars",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://feeds.arstechnica.com/arstechnica/index"
     },
     {
@@ -7969,13 +7711,13 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -8005,7 +7747,7 @@
     {
       "id": "breaking-defense",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 11,
       "url": "https://breakingdefense.com/feed/"
     },
     {
@@ -8063,7 +7805,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -8139,7 +7881,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 33,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -8163,7 +7905,7 @@
     {
       "id": "sifted",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://sifted.eu/feed"
     },
     {
@@ -8187,7 +7929,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 27,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -8229,7 +7971,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 82,
+      "artiklar": 84,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -8259,7 +8001,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 29,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -8271,7 +8013,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 66,
+      "artiklar": 62,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -8307,7 +8049,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 21,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -8349,7 +8091,7 @@
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 6,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -8373,7 +8115,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 22,
       "url": "https://meduza.io/rss/en/all"
     },
     {
@@ -8408,7 +8150,7 @@
     {
       "id": "kyivindependent",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 14,
       "url": "https://kyivindependent.com/news-archive/rss/"
     },
     {
@@ -8420,7 +8162,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 22,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
