@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-05T00:06:31.166766+00:00",
+  "skapad": "2026-12-05T01:01:14.929796+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -9,34 +9,34 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 35.0,
+      "poang": 35.8,
       "vikt": {
-        "bredd": 1.34,
+        "bredd": 1.411,
         "regioner": {
-          "asien": 5,
+          "asien": 6,
+          "latinamerika": 1,
           "europa": 2,
           "mellanostern": 1,
           "norden": 2,
-          "usa": 3,
-          "latinamerika": 1
+          "usa": 3
         },
-        "timmar": 40,
+        "timmar": 41,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 14,
+      "antal_kallor": 15,
       "har_primarkalla": false,
-      "senast": "2026-12-04T23:40:13+00:00",
+      "senast": "2026-12-05T00:56:25+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChhbxSiHe3XTPi5GiBhQX, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Chhg8WXThorRFxHmMcRBm, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.594,
+      "sammanhang": 0.578,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -49,6 +49,14 @@
         ],
         "per_region": {
           "asien": [
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Fort Hood shooter makes last attempt to block execution",
+              "url": "https://www.abc.net.au/news/2026-12-05/fort-hood-shooter-nidal-hasan-tries-block-firing-squad-execution/107465446",
+              "tid": 1796432185.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "CNA",
               "land": "SG",
@@ -87,6 +95,16 @@
               "rubrik": "US Supreme Court won’t halt firing squad execution of Fort Hood shooter",
               "url": "https://www.straitstimes.com/world/united-states/us-supreme-court-wont-halt-fort-hood-shooters-execution",
               "tid": 1796412800.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+              "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+              "tid": 1796431096.0,
               "statskontrollerad": false
             }
           ],
@@ -161,16 +179,6 @@
               "tid": 1796421571.0,
               "statskontrollerad": false
             }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-              "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-              "tid": 1796412379.0,
-              "statskontrollerad": false
-            }
           ]
         },
         "blind_flack": null,
@@ -178,8 +186,32 @@
         "usa": null,
         "usa_blind": "mest_bla"
       },
-      "reserv_rubrik": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "reserv_rubrik": "Fort Hood shooter makes last attempt to block execution",
       "kallor": [
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "Fort Hood shooter makes last attempt to block execution",
+          "url": "https://www.abc.net.au/news/2026-12-05/fort-hood-shooter-nidal-hasan-tries-block-firing-squad-execution/107465446",
+          "tid": 1796432185.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+          "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+          "tid": 1796431096.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "CNA",
           "rubrik": "US Supreme Court clears way for Fort Hood shooter's execution",
@@ -313,18 +345,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "El País América",
-          "rubrik": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-          "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-          "tid": 1796412379.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The New York Times",
           "rubrik": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
           "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
@@ -362,193 +382,6 @@
       "data": null
     },
     {
-      "id": "9f4fb80fad",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 31.6,
-      "vikt": {
-        "bredd": 0.65,
-        "regioner": {
-          "mellanostern": 4,
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 91,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T20:05:19+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChhbxSmVrrDvhXXcAKoKr, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.531,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-              "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-              "tid": 1796414719.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
-              "tid": 1796404204.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Pakistan PM offers to host Iran, US talks in Islamabad",
-              "url": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad",
-              "tid": 1796399203.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Tehran ECO summit & Iran’s regional economy opportunity",
-              "url": "https://www.tehrantimes.com/news/532806/Tehran-ECO-summit-Iran-s-regional-economy-opportunity",
-              "tid": 1796396418.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
-              "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
-              "tid": 1796410446.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-              "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
-              "tid": 1796408049.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-          "tid": 1796414719.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
-          "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
-          "tid": 1796410446.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-          "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
-          "tid": 1796408049.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
-          "tid": 1796404204.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Pakistan PM offers to host Iran, US talks in Islamabad",
-          "url": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad",
-          "tid": 1796399203.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Tehran ECO summit & Iran’s regional economy opportunity",
-          "url": "https://www.tehrantimes.com/news/532806/Tehran-ECO-summit-Iran-s-regional-economy-opportunity",
-          "tid": 1796396418.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "8060a8a3d0",
       "amnen": [],
       "amnen_sektion": [],
@@ -574,7 +407,7 @@
       "senast": "2026-12-04T16:28:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChhbxSkmFHFBaTqidbddX, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Chhg8WZCbgjbs2FKqnY1v, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -728,7 +561,7 @@
       "senast": "2026-12-04T23:38:03+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChhbxSkmB2fSj5pNgLSVu, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Chhg8WfuDJ8ckCfn8mU3m, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -898,32 +731,35 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 31.2,
+      "poang": 31.1,
       "vikt": {
-        "bredd": 1.73,
+        "bredd": 1.659,
         "regioner": {
           "usa": 8,
-          "asien": 5,
+          "asien": 4,
           "europa": 6,
           "mellanostern": 3,
           "latinamerika": 1,
           "norden": 1,
           "sverige": 1
         },
-        "timmar": 6,
+        "timmar": 7,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 25,
+      "antal_kallor": 24,
       "har_primarkalla": false,
-      "senast": "2026-12-04T23:33:34+00:00",
-      "utkast": null,
+      "senast": "2026-12-05T00:39:35+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Chhg8WYCtegKyvL98JYrS, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.8,
+      "sammanhang": 0.831,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -946,19 +782,19 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "John Bolton Sentenced To 6 Months In Prison",
+              "url": "https://dailycaller.com/2026/12/04/john-bolton-sentenced-six-months-prison",
+              "tid": 1796418653.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "CNBC",
               "land": "US",
               "rubrik": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
               "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
               "tid": 1796417057.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
-              "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
-              "tid": 1796413587.0,
               "statskontrollerad": false
             },
             {
@@ -990,7 +826,7 @@
               "land": "US",
               "rubrik": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
               "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-              "tid": 1796425047.0,
+              "tid": 1796431175.0,
               "statskontrollerad": false
             },
             {
@@ -1009,14 +845,6 @@
               "rubrik": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison",
               "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/",
               "tid": 1796426100.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Ex-Trump adviser John Bolton sentenced to prison",
-              "url": "https://www.abc.net.au/news/2026-12-05/john-bolton-sentenced-prison-us-classified-information-case/107465102",
-              "tid": 1796415471.0,
               "statskontrollerad": false
             },
             {
@@ -1163,6 +991,13 @@
               "lutning": "hoger"
             },
             {
+              "kalla": "The Daily Caller",
+              "rubrik": "John Bolton Sentenced To 6 Months In Prison",
+              "url": "https://dailycaller.com/2026/12/04/john-bolton-sentenced-six-months-prison",
+              "tid": 1796418653.0,
+              "lutning": "hoger"
+            },
+            {
               "kalla": "Fox News",
               "rubrik": "John Bolton sentenced to six months in prison for mishandling classified information",
               "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
@@ -1176,13 +1011,6 @@
               "rubrik": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
               "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
               "tid": 1796417057.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Hill",
-              "rubrik": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
-              "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
-              "tid": 1796413587.0,
               "lutning": "mitten"
             }
           ],
@@ -1205,7 +1033,7 @@
               "kalla": "The New York Times",
               "rubrik": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
               "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-              "tid": 1796425047.0,
+              "tid": 1796431175.0,
               "lutning": "lutar_vanster"
             },
             {
@@ -1270,6 +1098,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Daily Caller",
+          "rubrik": "John Bolton Sentenced To 6 Months In Prison",
+          "url": "https://dailycaller.com/2026/12/04/john-bolton-sentenced-six-months-prison",
+          "tid": 1796418653.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "CNBC",
           "rubrik": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
           "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
@@ -1291,30 +1131,6 @@
           "land": "FR",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Ex-Trump adviser John Bolton sentenced to prison",
-          "url": "https://www.abc.net.au/news/2026-12-05/john-bolton-sentenced-prison-us-classified-information-case/107465102",
-          "tid": 1796415471.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
-          "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
-          "tid": 1796413587.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -1453,7 +1269,7 @@
           "namn": "The New York Times",
           "rubrik": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
           "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-          "tid": 1796425047.0,
+          "tid": 1796431175.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -1839,30 +1655,30 @@
       "id": "50972be9bf",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 30.1,
+      "poang": 30.0,
       "vikt": {
-        "bredd": 0.645,
+        "bredd": 0.625,
         "regioner": {
           "latinamerika": 1,
           "mellanostern": 2,
-          "usa": 4,
+          "usa": 3,
           "europa": 2,
           "asien": 1
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 9,
       "har_primarkalla": false,
       "senast": "2026-12-04T21:00:01+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.613,
+      "sammanhang": 0.606,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1908,14 +1724,6 @@
               "rubrik": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel",
               "url": "https://religionnews.com/2026/12/04/eisenkot-and-netanyahu-trade-accusations-as-clock-ticks-on-forming-a-new-government-in-israel/",
               "tid": 1796402895.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Israel's Eisenkot Back On Track In Bid To Oust Netanyahu After Brief Coalition Snag",
-              "url": "https://www.huffpost.com/entry/eisenkot-clears-key-coalition-hurdle_n_6b115846e4b027e2a872239b",
-              "tid": 1796299909.0,
               "statskontrollerad": false
             },
             {
@@ -1967,7 +1775,7 @@
         "blind_flack": null,
         "grannar_svenska": true,
         "usa": null,
-        "usa_blind": "mest_bla"
+        "usa_blind": null
       },
       "reserv_rubrik": "El líder opositor Gadi Eisenkot rechaza el llamado de unidad de Benjamin Netanyahu para formar gobierno en Israel",
       "kallor": [
@@ -2044,18 +1852,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "HuffPost",
-          "rubrik": "Israel's Eisenkot Back On Track In Bid To Oust Netanyahu After Brief Coalition Snag",
-          "url": "https://www.huffpost.com/entry/eisenkot-clears-key-coalition-hurdle_n_6b115846e4b027e2a872239b",
-          "tid": 1796299909.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Washington Post",
           "rubrik": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
           "url": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
@@ -2099,124 +1895,77 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
     {
-      "id": "ded316f7ca",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 30.0,
+      "id": "581da4cf20",
+      "amnen": [
+        "ai",
+        "halvledare",
+        "marknader"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "halvledare",
+        "marknader"
+      ],
+      "poang": 29.9,
       "vikt": {
-        "bredd": 0.64,
+        "bredd": 0.164,
         "regioner": {
-          "europa": 3,
-          "asien": 4,
-          "afrika": 1,
-          "global": 1
+          "europa": 2,
+          "asien": 1
         },
-        "timmar": 65,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "teknik"
+        ]
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-04T16:00:32+00:00",
+      "senast": "2026-12-04T21:51:25+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.753,
+      "sammanhang": 0.719,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika",
           "asien",
-          "europa",
-          "global"
+          "europa"
         ],
         "per_region": {
           "europa": [
             {
               "kalla": "BBC World",
               "land": "GB",
-              "rubrik": "How deadly riots in Indonesia's Papua region unfolded",
-              "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-              "tid": 1796400032.0,
+              "rubrik": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "tid": 1796418882.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Guardian",
+              "kalla": "Financial Times",
               "land": "GB",
-              "rubrik": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-              "tid": 1796395605.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Indonesia: Over 60 killed in Papua region riots",
-              "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796382660.0,
+              "rubrik": "Nvidia stock tumbles as new AI concerns spook investors",
+              "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+              "tid": 1796421085.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
-              "url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
-              "tid": 1796384866.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
-              "url": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
-              "tid": 1796384089.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
+              "kalla": "Nikkei Asia",
               "land": "JP",
-              "rubrik": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
-              "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
-              "tid": 1796369460.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "62 killed, several injured as Papua independence riots take violent turn in Indonesia",
-              "url": "https://www.hindustantimes.com/world-news/people-die-injured-in-as-papua-independence-riots-take-violent-turn-in-indonesia-jayapura-kendari-sulawesi-island-101796366384935.html",
-              "tid": 1796366868.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Daily Maverick",
-              "land": "ZA",
-              "rubrik": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
-              "tid": 1796380567.0,
-              "statskontrollerad": false
-            }
-          ],
-          "global": [
-            {
-              "kalla": "Amnesty International",
-              "land": "GB",
-              "rubrik": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
-              "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
-              "tid": 1796303756.0,
+              "rubrik": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+              "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+              "tid": null,
               "statskontrollerad": false
             }
           ]
@@ -2226,13 +1975,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "How deadly riots in Indonesia's Papua region unfolded",
+      "reserv_rubrik": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "kallor": [
         {
           "namn": "BBC World",
-          "rubrik": "How deadly riots in Indonesia's Papua region unfolded",
-          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-          "tid": 1796400032.0,
+          "rubrik": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "tid": 1796418882.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -2241,11 +1990,11 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "tid": 1796395605.0,
-          "betalvagg": false,
+          "namn": "Financial Times",
+          "rubrik": "Nvidia stock tumbles as new AI concerns spook investors",
+          "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+          "tid": 1796421085.0,
+          "betalvagg": true,
           "typ": "media",
           "land": "GB",
           "region": "europa",
@@ -2253,94 +2002,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Hindu",
-          "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
-          "url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
-          "tid": 1796384866.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
-          "url": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
-          "tid": 1796384089.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Indonesia: Over 60 killed in Papua region riots",
-          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
-          "tid": 1796382660.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Daily Maverick",
-          "rubrik": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
-          "tid": 1796380567.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ZA",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
-          "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
-          "tid": 1796369460.0,
-          "betalvagg": false,
+          "namn": "Nikkei Asia",
+          "rubrik": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+          "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+          "tid": null,
+          "betalvagg": true,
           "typ": "media",
           "land": "JP",
           "region": "asien",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "62 killed, several injured as Papua independence riots take violent turn in Indonesia",
-          "url": "https://www.hindustantimes.com/world-news/people-die-injured-in-as-papua-independence-riots-take-violent-turn-in-indonesia-jayapura-kendari-sulawesi-island-101796366384935.html",
-          "tid": 1796366868.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Amnesty International",
-          "rubrik": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
-          "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
-          "tid": 1796303756.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "global",
-          "agare": "organisation",
           "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -2367,7 +2044,7 @@
           "usa": 1,
           "europa": 1
         },
-        "timmar": 91,
+        "timmar": 92,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2800,6 +2477,353 @@
       "data": null
     },
     {
+      "id": "62225686f3",
+      "amnen": [
+        "rymd"
+      ],
+      "amnen_sektion": [
+        "rymd"
+      ],
+      "poang": 29.5,
+      "vikt": {
+        "bredd": 0.138,
+        "regioner": {
+          "asien": 2,
+          "usa": 1
+        },
+        "timmar": 91,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T23:18:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.743,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "China fired satellite weapon at missile in unprecedented space test",
+              "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+              "tid": 1796426280.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
+              "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
+              "tid": 1796410539.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Breaking Defense",
+              "land": "US",
+              "rubrik": "China tested a space-based interceptor: Report",
+              "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+              "tid": 1796414790.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "China fired satellite weapon at missile in unprecedented space test",
+      "kallor": [
+        {
+          "namn": "The Japan Times",
+          "rubrik": "China fired satellite weapon at missile in unprecedented space test",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+          "tid": 1796426280.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Breaking Defense",
+          "rubrik": "China tested a space-based interceptor: Report",
+          "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+          "tid": 1796414790.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
+          "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
+          "tid": 1796410539.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "ded316f7ca",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 29.5,
+      "vikt": {
+        "bredd": 0.583,
+        "regioner": {
+          "europa": 2,
+          "asien": 4,
+          "afrika": 1,
+          "global": 1
+        },
+        "timmar": 66,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 8,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T16:00:32+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.737,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "global"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "How deadly riots in Indonesia's Papua region unfolded",
+              "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+              "tid": 1796400032.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+              "tid": 1796395605.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+              "url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
+              "tid": 1796384866.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+              "url": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
+              "tid": 1796384089.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
+              "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
+              "tid": 1796369460.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "62 killed, several injured as Papua independence riots take violent turn in Indonesia",
+              "url": "https://www.hindustantimes.com/world-news/people-die-injured-in-as-papua-independence-riots-take-violent-turn-in-indonesia-jayapura-kendari-sulawesi-island-101796366384935.html",
+              "tid": 1796366868.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
+              "tid": 1796380567.0,
+              "statskontrollerad": false
+            }
+          ],
+          "global": [
+            {
+              "kalla": "Amnesty International",
+              "land": "GB",
+              "rubrik": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
+              "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
+              "tid": 1796303756.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "How deadly riots in Indonesia's Papua region unfolded",
+      "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "How deadly riots in Indonesia's Papua region unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+          "tid": 1796400032.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "tid": 1796395605.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+          "url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
+          "tid": 1796384866.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+          "url": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
+          "tid": 1796384089.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
+          "tid": 1796380567.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
+          "tid": 1796369460.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "62 killed, several injured as Papua independence riots take violent turn in Indonesia",
+          "url": "https://www.hindustantimes.com/world-news/people-die-injured-in-as-papua-independence-riots-take-violent-turn-in-indonesia-jayapura-kendari-sulawesi-island-101796366384935.html",
+          "tid": 1796366868.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Amnesty International",
+          "rubrik": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
+          "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
+          "tid": 1796303756.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "bac4c895f5",
       "amnen": [
         "ai",
@@ -2944,545 +2968,6 @@
       "data": null
     },
     {
-      "id": "0c5770ad25",
-      "amnen": [
-        "halvledare",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "halvledare",
-        "usa"
-      ],
-      "poang": 29.4,
-      "vikt": {
-        "bredd": 0.866,
-        "regioner": {
-          "usa": 12,
-          "asien": 3,
-          "latinamerika": 2,
-          "europa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 16,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 19,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T22:49:55+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.489,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-              "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-              "tid": 1796424595.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
-              "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
-              "tid": 1796420192.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Ars Technica",
-              "land": "US",
-              "rubrik": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-              "tid": 1796418727.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "‘Wet Fish On The End Of The Line’: Megyn Kelly Rips Jensen Huang Over Squirmy Senate Testimony",
-              "url": "https://dailycaller.com/2026/12/04/megyn-kelly-jensen-huang-senate-hearing-alleged-spy-chips-china",
-              "tid": 1796417685.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Senate Commerce members push to join Lutnick hearing",
-              "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-              "tid": 1796413544.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Verge",
-              "land": "US",
-              "rubrik": "Jensen Huang’s testimony does not compute",
-              "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-              "tid": 1796396623.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-              "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-              "tid": 1796393779.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-              "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-              "tid": 1796343252.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Senate panel authorizes Lutnick subpoena if he skips hearing",
-              "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
-              "tid": 1796323018.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Jensen Huang’s Testimony Reveals Blind Spot on China",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
-              "tid": 1796413790.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Jensen Huang’s Senate testimony was rough, but Commerce Secretary Howard Lutnick might have an even harder time at his own hearing Dec. 17. Read more in today’s WSJ Politics newsletter:",
-              "url": "https://www.wsj.com/politics/policy/huangs-senate-hearing-was-bad-lutnicks-might-be-worse-c2d6d3e6?mod=rss_socialpoliticsfeed",
-              "tid": 1796384520.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Five takeaways from Jensen Huang’s tense hearing with lawmakers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/03/takeaways-nvidia-ceo-jensen-huangs-public-testimony-congress/",
-              "tid": 1796322496.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Techmeme",
-              "land": "US",
-              "rubrik": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
-              "url": "https://www.techmeme.com/261204/p39#a261204p39",
-              "tid": 1796423101.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-              "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
-              "tid": 1796369759.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Elon Musk calls Nvidia CEO Jensen Huang's Senate hearing ‘fake’",
-              "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-calls-nvidia-ceo-jensen-huangs-senate-hearing-fake-101796362712754.html",
-              "tid": 1796367698.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
-              "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
-              "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1796342160.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
-              "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
-              "tid": 1796323788.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "What we learned from Jensen Huang's tense Senate hearing",
-              "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-              "tid": 1796338663.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Jensen Huang tells US Senate 'computers were smuggled' to China with Nvidia chips in them",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/03/nvidia-jensen-huang-hearing-senator-warren-warnock/",
-              "tid": 1796309384.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-              "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-              "tid": 1796424595.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Hill",
-              "rubrik": "Senate Commerce members push to join Lutnick hearing",
-              "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-              "tid": 1796413544.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Jensen Huang’s Senate testimony was rough, but Commerce Secretary Howard Lutnick might have an even harder time at his own hearing Dec. 17. Read more in today’s WSJ Politics newsletter:",
-              "url": "https://www.wsj.com/politics/policy/huangs-senate-hearing-was-bad-lutnicks-might-be-worse-c2d6d3e6?mod=rss_socialpoliticsfeed",
-              "tid": 1796384520.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
-              "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
-              "tid": 1796420192.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "‘Wet Fish On The End Of The Line’: Megyn Kelly Rips Jensen Huang Over Squirmy Senate Testimony",
-              "url": "https://dailycaller.com/2026/12/04/megyn-kelly-jensen-huang-senate-hearing-alleged-spy-chips-china",
-              "tid": 1796417685.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Senate panel authorizes Lutnick subpoena if he skips hearing",
-              "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
-              "tid": 1796323018.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Jensen Huang’s Testimony Reveals Blind Spot on China",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
-              "tid": 1796413790.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Five takeaways from Jensen Huang’s tense hearing with lawmakers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/03/takeaways-nvidia-ceo-jensen-huangs-public-testimony-congress/",
-              "tid": 1796322496.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-          "tid": 1796424595.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
-          "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
-          "tid": 1796420192.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Ars Technica",
-          "rubrik": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-          "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-          "tid": 1796418727.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "‘Wet Fish On The End Of The Line’: Megyn Kelly Rips Jensen Huang Over Squirmy Senate Testimony",
-          "url": "https://dailycaller.com/2026/12/04/megyn-kelly-jensen-huang-senate-hearing-alleged-spy-chips-china",
-          "tid": 1796417685.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Senate Commerce members push to join Lutnick hearing",
-          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
-          "tid": 1796413544.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Verge",
-          "rubrik": "Jensen Huang’s testimony does not compute",
-          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-          "tid": 1796396623.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-          "tid": 1796393779.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
-          "tid": 1796369759.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Elon Musk calls Nvidia CEO Jensen Huang's Senate hearing ‘fake’",
-          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-calls-nvidia-ceo-jensen-huangs-senate-hearing-fake-101796362712754.html",
-          "tid": 1796367698.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "TechCrunch",
-          "rubrik": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-          "tid": 1796343252.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
-          "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1796342160.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "What we learned from Jensen Huang's tense Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "tid": 1796338663.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
-          "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
-          "tid": 1796323788.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Senate panel authorizes Lutnick subpoena if he skips hearing",
-          "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
-          "tid": 1796323018.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Jensen Huang’s Testimony Reveals Blind Spot on China",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
-          "tid": 1796413790.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Jensen Huang’s Senate testimony was rough, but Commerce Secretary Howard Lutnick might have an even harder time at his own hearing Dec. 17. Read more in today’s WSJ Politics newsletter:",
-          "url": "https://www.wsj.com/politics/policy/huangs-senate-hearing-was-bad-lutnicks-might-be-worse-c2d6d3e6?mod=rss_socialpoliticsfeed",
-          "tid": 1796384520.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Five takeaways from Jensen Huang’s tense hearing with lawmakers",
-          "url": "https://www.washingtonpost.com/politics/2026/12/03/takeaways-nvidia-ceo-jensen-huangs-public-testimony-congress/",
-          "tid": 1796322496.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
-          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Techmeme",
-          "rubrik": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
-          "url": "https://www.techmeme.com/261204/p39#a261204p39",
-          "tid": 1796423101.0,
-          "betalvagg": false,
-          "typ": "kuraterat",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Jensen Huang tells US Senate 'computers were smuggled' to China with Nvidia chips in them",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/03/nvidia-jensen-huang-hearing-senator-warren-warnock/",
-          "tid": 1796309384.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "091cd94477",
       "amnen": [],
       "amnen_sektion": [],
@@ -3494,7 +2979,7 @@
           "europa": 2,
           "asien": 1
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3644,108 +3129,6 @@
       "data": null
     },
     {
-      "id": "03e13b41b7",
-      "amnen": [
-        "europa",
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "europa",
-        "geopolitik"
-      ],
-      "poang": 29.2,
-      "vikt": {
-        "bredd": 0.095,
-        "regioner": {
-          "europa": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T14:09:10+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.673,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-              "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1796393350.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
-              "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
-              "tid": 1796372248.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-      "kallor": [
-        {
-          "namn": "Politico Europe",
-          "rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1796393350.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
-          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
-          "tid": 1796372248.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "bf85c75640",
       "amnen": [
         "energi"
@@ -3753,7 +3136,7 @@
       "amnen_sektion": [
         "energi"
       ],
-      "poang": 29.1,
+      "poang": 29.3,
       "vikt": {
         "bredd": 1.106,
         "regioner": {
@@ -3763,7 +3146,7 @@
           "usa": 5,
           "sverige": 2
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4240,60 +3623,190 @@
       "data": null
     },
     {
-      "id": "62225686f3",
+      "id": "03e13b41b7",
       "amnen": [
-        "rymd"
+        "europa",
+        "geopolitik"
       ],
       "amnen_sektion": [
-        "rymd"
+        "europa",
+        "geopolitik"
       ],
-      "poang": 28.8,
+      "poang": 29.2,
       "vikt": {
-        "bredd": 0.079,
+        "bredd": 0.095,
         "regioner": {
-          "usa": 1,
-          "asien": 1
+          "europa": 2
         },
-        "timmar": 90,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "teknik"
+          "samarbete"
         ]
       },
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-04T20:06:30+00:00",
+      "senast": "2026-12-04T14:09:10+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.638,
+      "sammanhang": 0.673,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+              "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1796393350.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
+              "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+              "tid": 1796372248.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+      "kallor": [
+        {
+          "namn": "Politico Europe",
+          "rubrik": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1796393350.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine",
+          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+          "tid": 1796372248.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "46bed7bdb9",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.8,
+      "vikt": {
+        "bredd": 0.423,
+        "regioner": {
+          "asien": 2,
+          "usa": 1,
+          "mellanostern": 2
+        },
+        "timmar": 40,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-05T00:44:33+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.667,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
+          "mellanostern",
           "usa"
         ],
         "per_region": {
-          "usa": [
+          "asien": [
             {
-              "kalla": "Breaking Defense",
-              "land": "US",
-              "rubrik": "China tested a space-based interceptor: Report",
-              "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-              "tid": 1796414790.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
+              "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+              "tid": 1796431473.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
+              "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
+              "tid": 1796410446.0,
               "statskontrollerad": false
             }
           ],
-          "asien": [
+          "usa": [
             {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
-              "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
-              "tid": 1796410539.0,
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+              "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+              "tid": 1796408049.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
+              "tid": 1796404204.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Pakistan PM offers to host Iran, US talks in Islamabad",
+              "url": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad",
+              "tid": 1796399203.0,
               "statskontrollerad": false
             }
           ]
@@ -4303,13 +3816,37 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "China tested a space-based interceptor: Report",
+      "reserv_rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
       "kallor": [
         {
-          "namn": "Breaking Defense",
-          "rubrik": "China tested a space-based interceptor: Report",
-          "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-          "tid": 1796414790.0,
+          "namn": "The Hindu",
+          "rubrik": "Pakistan PM Sharif offers to host peace talks between U.S. and Iran",
+          "url": "https://www.thehindu.com/news/international/pakistan-pm-sharif-offers-to-host-peace-talks-between-us-and-iran/article71779852.ece",
+          "tid": 1796431473.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
+          "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
+          "tid": 1796410446.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+          "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+          "tid": 1796408049.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -4318,27 +3855,38 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "China fired satellite weapon at Earth-launched missile in landmark space test: Report",
-          "url": "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
-          "tid": 1796410539.0,
+          "namn": "Middle East Eye",
+          "rubrik": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
+          "tid": 1796404204.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Pakistan PM offers to host Iran, US talks in Islamabad",
+          "url": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad",
+          "tid": 1796399203.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -4348,7 +3896,7 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.7,
+      "poang": 28.8,
       "vikt": {
         "bredd": 0.461,
         "regioner": {
@@ -4357,7 +3905,7 @@
           "europa": 1,
           "asien": 2
         },
-        "timmar": 73,
+        "timmar": 74,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4612,6 +4160,222 @@
       "data": null
     },
     {
+      "id": "9f4fb80fad",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.0,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "mellanostern": 2
+        },
+        "timmar": 92,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T20:05:19+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.568,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+              "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+              "tid": 1796414719.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Tehran ECO summit & Iran’s regional economy opportunity",
+              "url": "https://www.tehrantimes.com/news/532806/Tehran-ECO-summit-Iran-s-regional-economy-opportunity",
+              "tid": 1796396418.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+          "tid": 1796414719.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Tehran ECO summit & Iran’s regional economy opportunity",
+          "url": "https://www.tehrantimes.com/news/532806/Tehran-ECO-summit-Iran-s-regional-economy-opportunity",
+          "tid": 1796396418.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "2d1ef201d5",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.0,
+      "vikt": {
+        "bredd": 0.586,
+        "regioner": {
+          "mellanostern": 2,
+          "norden": 1
+        },
+        "timmar": 46,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T18:11:15+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.584,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern",
+          "norden"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-kills-palestinian-girl-and-injures-others-gaza-amid-winter",
+              "tid": 1796407875.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Israeli aggression and winter floods turn Gaza displacement camps into disaster zones",
+              "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps",
+              "tid": 1796406767.0,
+              "statskontrollerad": true
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
+              "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
+              "tid": 1796363260.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
+      "kallor": [
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-kills-palestinian-girl-and-injures-others-gaza-amid-winter",
+          "tid": 1796407875.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
+          "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
+          "tid": 1796363260.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Israeli aggression and winter floods turn Gaza displacement camps into disaster zones",
+          "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps",
+          "tid": 1796406767.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "spärrord: girl"
+      ],
+      "data": null
+    },
+    {
       "id": "d2b04c229d",
       "amnen": [],
       "amnen_sektion": [],
@@ -4726,314 +4490,6 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (2)",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "e468980bee",
-      "amnen": [
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.9,
-      "vikt": {
-        "bredd": 0.387,
-        "regioner": {
-          "europa": 1,
-          "asien": 3,
-          "usa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 72,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T23:55:02+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.683,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-              "tid": 1796428502.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Federal judge allows Trump to close, but not immediately demolish, Kennedy Center",
-              "url": "https://www.channelnewsasia.com/world/federal-judge-allows-trump-close-not-immediately-demolish-kennedy-center-6605781",
-              "tid": 1796427274.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump-appointed Kennedy Center board gets court approval to shut building for renovations",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trumpappointed-kennedy-center-board-gets-court-approval-to-shut-building-for-renovations-101796407086119.html",
-              "tid": 1796408797.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US judge allows Kennedy Centre to close for Trump’s renovations",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
-              "tid": 1796408183.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Trump can proceed with Kennedy Center closure — but not its renaming",
-              "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-              "tid": 1796412277.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "US judge says Kennedy Center can close in bump for Trump",
-              "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-              "tid": 1796410401.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-      "kallor": [
-        {
-          "namn": "The Guardian",
-          "rubrik": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-          "tid": 1796428502.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Federal judge allows Trump to close, but not immediately demolish, Kennedy Center",
-          "url": "https://www.channelnewsasia.com/world/federal-judge-allows-trump-close-not-immediately-demolish-kennedy-center-6605781",
-          "tid": 1796427274.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Trump can proceed with Kennedy Center closure — but not its renaming",
-          "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-          "tid": 1796412277.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "US judge says Kennedy Center can close in bump for Trump",
-          "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-          "tid": 1796410401.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump-appointed Kennedy Center board gets court approval to shut building for renovations",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trumpappointed-kennedy-center-board-gets-court-approval-to-shut-building-for-renovations-101796407086119.html",
-          "tid": 1796408797.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US judge allows Kennedy Centre to close for Trump’s renovations",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
-          "tid": 1796408183.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "2d1ef201d5",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.9,
-      "vikt": {
-        "bredd": 0.586,
-        "regioner": {
-          "mellanostern": 2,
-          "norden": 1
-        },
-        "timmar": 45,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T18:11:15+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.584,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "norden"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-kills-palestinian-girl-and-injures-others-gaza-amid-winter",
-              "tid": 1796407875.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Israeli aggression and winter floods turn Gaza displacement camps into disaster zones",
-              "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps",
-              "tid": 1796406767.0,
-              "statskontrollerad": true
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
-              "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
-              "tid": 1796363260.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-kills-palestinian-girl-and-injures-others-gaza-amid-winter",
-          "tid": 1796407875.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
-          "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
-          "tid": 1796363260.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Israeli aggression and winter floods turn Gaza displacement camps into disaster zones",
-          "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps",
-          "tid": 1796406767.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "spärrord: girl"
       ],
       "data": null
     },
@@ -5157,370 +4613,10 @@
       "data": null
     },
     {
-      "id": "642cebd8b3",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.7,
-      "vikt": {
-        "bredd": 0.782,
-        "regioner": {
-          "asien": 6,
-          "europa": 8,
-          "usa": 1
-        },
-        "timmar": 27,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 15,
-      "har_primarkalla": false,
-      "senast": "2026-12-04T22:19:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.557,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Britain, France accuse Russia of 'new low' over 'fake' transcript",
-              "url": "https://www.hindustantimes.com/world-news/us-news/britain-france-accuse-russia-of-new-low-over-fake-transcript-101796422753285.html",
-              "tid": 1796422752.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "France, Britain accuse Russia of stooping to 'new low' over 'fake' transcript",
-              "url": "https://www.channelnewsasia.com/world/france-britain-accuse-russia-stooping-new-low-over-fake-transcript-6606011",
-              "tid": 1796417880.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "France, Britain accuse Moscow of 'stalling tactics' after ambassadors summoned",
-              "url": "https://www.dawn.com/news/2048993/france-britain-accuse-moscow-of-stalling-tactics-after-ambassadors-summoned",
-              "tid": 1796403873.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Russia, UK and France trade barbs, summons over alleged call transcript",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
-              "tid": 1796383824.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-              "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-              "tid": 1796325682.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Russia summons UK, French ambassadors over purported phone transcript",
-              "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1796346741.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "How Russian propaganda is using a fake Macron–Burnham conversation to frighten Russians. Meduza collected some of this week’s unsettling headlines.",
-              "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
-              "tid": 1796415080.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-              "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-              "tid": 1796410154.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-              "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796409287.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
-              "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf",
-              "tid": 1796407320.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Franco-British joint statement lambasts Russia for 'blatant stalling tactics' on peace talks",
-              "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-              "tid": 1796402649.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-              "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-              "tid": 1796401803.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Disinformation: Transcript of 'discussion' between Macron and Burnham shows all the hallmarks of a Russian operation",
-              "url": "https://www.lemonde.fr/en/pixels/article/2026/12/04/disinformation-transcript-of-discussion-between-macron-and-burnham-shows-all-the-hallmarks-of-a-russian-operation_6795175_13.html",
-              "tid": 1796391641.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "RT examines purported Macron-Burnham transcript on Ukraine (VIDEO)",
-              "url": "https://rt-english.com/news/649640-rt-examines-macron-burnham-conversation/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796325652.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-              "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-              "tid": 1796340674.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Britain, France accuse Russia of 'new low' over 'fake' transcript",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Britain, France accuse Russia of 'new low' over 'fake' transcript",
-          "url": "https://www.hindustantimes.com/world-news/us-news/britain-france-accuse-russia-of-new-low-over-fake-transcript-101796422753285.html",
-          "tid": 1796422752.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "France, Britain accuse Russia of stooping to 'new low' over 'fake' transcript",
-          "url": "https://www.channelnewsasia.com/world/france-britain-accuse-russia-stooping-new-low-over-fake-transcript-6606011",
-          "tid": 1796417880.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "How Russian propaganda is using a fake Macron–Burnham conversation to frighten Russians. Meduza collected some of this week’s unsettling headlines.",
-          "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
-          "tid": 1796415080.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-          "tid": 1796410154.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796409287.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
-          "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf",
-          "tid": 1796407320.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "France, Britain accuse Moscow of 'stalling tactics' after ambassadors summoned",
-          "url": "https://www.dawn.com/news/2048993/france-britain-accuse-moscow-of-stalling-tactics-after-ambassadors-summoned",
-          "tid": 1796403873.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Franco-British joint statement lambasts Russia for 'blatant stalling tactics' on peace talks",
-          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-          "tid": 1796402649.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-          "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-          "tid": 1796401803.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Russia, UK and France trade barbs, summons over alleged call transcript",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
-          "tid": 1796383824.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-          "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-          "tid": 1796325682.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Disinformation: Transcript of 'discussion' between Macron and Burnham shows all the hallmarks of a Russian operation",
-          "url": "https://www.lemonde.fr/en/pixels/article/2026/12/04/disinformation-transcript-of-discussion-between-macron-and-burnham-shows-all-the-hallmarks-of-a-russian-operation_6795175_13.html",
-          "tid": 1796391641.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-          "tid": 1796340674.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Russia summons UK, French ambassadors over purported phone transcript",
-          "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1796346741.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "RT",
-          "rubrik": "RT examines purported Macron-Burnham transcript on Ukraine (VIDEO)",
-          "url": "https://rt-english.com/news/649640-rt-examines-macron-burnham-conversation/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796325652.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "2d31a12558",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.6,
+      "poang": 27.7,
       "vikt": {
         "bredd": 0.462,
         "regioner": {
@@ -5529,7 +4625,7 @@
           "asien": 1,
           "mellanostern": 2
         },
-        "timmar": 56,
+        "timmar": 57,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5757,7 +4853,7 @@
         "halvledare",
         "usa"
       ],
-      "poang": 27.3,
+      "poang": 27.6,
       "vikt": {
         "bredd": 0.588,
         "regioner": {
@@ -5765,7 +4861,7 @@
           "asien": 4,
           "usa": 10
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6212,7 +5308,124 @@
       "data": null
     },
     {
-      "id": "9e022048d7",
+      "id": "2c8c58870e",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.4,
+      "vikt": {
+        "bredd": 0.261,
+        "regioner": {
+          "afrika": 1,
+          "asien": 2
+        },
+        "timmar": 86,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-04T10:35:25+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.762,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-04-south-korea-seeks-unesco-taekwondo-listing-after-north-korea-wins-recognition/",
+              "tid": 1796380525.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "Lee says to find ways to list taekwondo as joint Korean heritage at UNESCO",
+              "url": "https://en.yna.co.kr/view/AEN20261204009300320",
+              "tid": 1796377226.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Seoul hopes to land Unesco taekwondo heritage spot after North Korea wins one",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3376853/seoul-hopes-land-unesco-taekwondo-heritage-spot-after-north-korea-wins-one",
+              "tid": 1796371417.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition",
+      "kallor": [
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-south-korea-seeks-unesco-taekwondo-listing-after-north-korea-wins-recognition/",
+          "tid": 1796380525.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Yonhap",
+          "rubrik": "Lee says to find ways to list taekwondo as joint Korean heritage at UNESCO",
+          "url": "https://en.yna.co.kr/view/AEN20261204009300320",
+          "tid": 1796377226.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Seoul hopes to land Unesco taekwondo heritage spot after North Korea wins one",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3376853/seoul-hopes-land-unesco-taekwondo-heritage-spot-after-north-korea-wins-one",
+          "tid": 1796371417.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "a9bb39032e",
       "amnen": [
         "sverige",
         "varlden"
@@ -6322,7 +5535,7 @@
         "regioner": {
           "sverige": 2
         },
-        "timmar": 86,
+        "timmar": 87,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6408,7 +5621,7 @@
       "data": null
     },
     {
-      "id": "e52cc5131c",
+      "id": "c5b57ab204",
       "amnen": [
         "noje"
       ],
@@ -6421,7 +5634,7 @@
         "regioner": {
           "sverige": 2
         },
-        "timmar": 86,
+        "timmar": 87,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6514,15 +5727,15 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.2,
+      "poang": 23.3,
       "vikt": {
-        "bredd": 0.417,
+        "bredd": 0.483,
         "regioner": {
-          "mellanostern": 1,
+          "mellanostern": 2,
           "europa": 2,
-          "sverige": 2
+          "sverige": 1
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6533,11 +5746,11 @@
       "maste": false,
       "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-04T23:30:24+00:00",
+      "senast": "2026-12-05T00:05:56+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.558,
+      "sammanhang": 0.666,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -6547,6 +5760,14 @@
         ],
         "per_region": {
           "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "France expels pro-Palestinian Swedish academic Andreas Malm",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/france-expels-pro-palestinian-swedish-academic",
+              "tid": 1796429156.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "Al-Monitor",
               "land": "US",
@@ -6582,14 +5803,6 @@
               "url": "https://www.svt.se/kultur/svenske-aktivisten-andreas-malm-gripen-i-frankrike",
               "tid": 1796403871.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Malm utvisades från Frankrike: ”Fördes ombord på planet i handklovar”",
-              "url": "https://www.dn.se/varlden/poliser-utkladda-till-uber-eats-bud-grep-andreas-malm-angrepp-pa-yttrandefriheten/",
-              "tid": 1796395339.0,
-              "statskontrollerad": false
             }
           ]
         },
@@ -6598,8 +5811,20 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "France expels pro-Palestinian Swedish academic",
+      "reserv_rubrik": "France expels pro-Palestinian Swedish academic Andreas Malm",
       "kallor": [
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "France expels pro-Palestinian Swedish academic Andreas Malm",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/france-expels-pro-palestinian-swedish-academic",
+          "tid": 1796429156.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "Al-Monitor",
           "rubrik": "France expels pro-Palestinian Swedish academic",
@@ -6647,28 +5872,17 @@
           "region": "sverige",
           "agare": "public-service",
           "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Malm utvisades från Frankrike: ”Fördes ombord på planet i handklovar”",
-          "url": "https://www.dn.se/varlden/poliser-utkladda-till-uber-eats-bud-grep-andreas-malm-angrepp-pa-yttrandefriheten/",
-          "tid": 1796395339.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 3,
+        "sv": 2,
         "en": 2
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
+        "färre än två svenska källor",
         "spärrord: arrest, greps"
       ],
       "data": null
@@ -6681,13 +5895,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 21.6,
+      "poang": 21.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6780,13 +5994,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 21.6,
+      "poang": 21.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6879,13 +6093,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.0,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.246,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6995,13 +6209,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.7,
+      "poang": 19.4,
       "vikt": {
         "bredd": 0.246,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -7518,7 +6732,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 43,
+      "artiklar": 39,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -7548,13 +6762,13 @@
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 8,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 25,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -7578,7 +6792,7 @@
     {
       "id": "regeringen",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 1,
       "url": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&preFilteredCategories=1324"
     },
     {
@@ -7590,13 +6804,13 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://www.ft.com/rss/home"
     },
     {
       "id": "economist",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://www.economist.com/finance-and-economics/rss.xml"
     },
     {
@@ -7638,7 +6852,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 16,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -7686,7 +6900,7 @@
     {
       "id": "npr",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 17,
       "url": "https://feeds.npr.org/1004/rss.xml"
     },
     {
@@ -7734,7 +6948,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 39,
+      "artiklar": 41,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -7756,13 +6970,13 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 44,
+      "artiklar": 42,
       "url": "https://mg.co.za/rss/"
     },
     {
       "id": "cgtn",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 14,
       "url": "https://www.cgtn.com/subscribe/rss/section/world.xml"
     },
     {
@@ -7940,7 +7154,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 19,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -7987,13 +7201,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 21,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -8016,7 +7230,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 46,
+      "artiklar": 45,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -8028,7 +7242,7 @@
     {
       "id": "daily-caller",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 24,
       "url": "https://dailycaller.com/feed/"
     },
     {
@@ -8064,7 +7278,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 24,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -8100,7 +7314,7 @@
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 7,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
@@ -8118,7 +7332,7 @@
     {
       "id": "allafrica",
       "ok": true,
-      "artiklar": 31,
+      "artiklar": 30,
       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
     },
     {
@@ -8136,7 +7350,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 42,
+      "artiklar": 41,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -8148,7 +7362,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 77,
+      "artiklar": 74,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -8160,7 +7374,7 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://www.al-monitor.com/rss"
     },
     {
@@ -8184,7 +7398,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 72,
+      "artiklar": 73,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -8327,7 +7541,7 @@
     {
       "id": "insideclimate",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 6,
       "url": "https://insideclimatenews.org/feed/"
     },
     {
