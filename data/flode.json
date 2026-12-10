@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-10T13:15:25.621500+00:00",
+  "skapad": "2026-12-10T14:06:41.979372+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -13,15 +13,16 @@
         "marknader",
         "usa"
       ],
-      "poang": 35.7,
+      "poang": 37.9,
       "vikt": {
-        "bredd": 1.044,
+        "bredd": 1.263,
         "regioner": {
           "usa": 6,
+          "asien": 6,
+          "latinamerika": 2,
           "mellanostern": 2,
-          "asien": 5,
-          "europa": 4,
-          "latinamerika": 1
+          "sverige": 1,
+          "europa": 3
         },
         "timmar": 96,
         "konsekvens": null,
@@ -30,16 +31,16 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 18,
+      "antal_kallor": 20,
       "har_primarkalla": false,
-      "senast": "2026-12-10T12:23:25+00:00",
+      "senast": "2026-12-10T13:54:23+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cht6Ux7EtSUt4119Yqshw, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChtB529zawFTRukDD1nQp, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.511,
+      "sammanhang": 0.509,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -47,6 +48,7 @@
           "europa",
           "latinamerika",
           "mellanostern",
+          "sverige",
           "usa"
         ],
         "per_region": {
@@ -56,7 +58,7 @@
               "land": "US",
               "rubrik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
               "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-              "tid": 1796905405.0,
+              "tid": 1796910863.0,
               "statskontrollerad": false
             },
             {
@@ -100,31 +102,21 @@
               "statskontrollerad": false
             }
           ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Why is the US Fed raising interest rates and will it curb inflation?",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-              "tid": 1796905189.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "UAE joins humanitarian initiatives, US Fed raises interest rates and Iraq bans GTA 6",
-              "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/10/uae-joins-humanitarian-initiatives-us-fed-raises-interest-rates-and-iraq-bans-gta-6/",
-              "tid": 1796883154.0,
-              "statskontrollerad": true
-            }
-          ],
           "asien": [
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Gold prices fall nearly 2% after Fed rate hike as investors await US CPI inflation data",
-              "url": "https://www.hindustantimes.com/world-news/us-news/gold-prices-fall-nearly-2-after-fed-rate-hike-as-investors-await-us-cpi-inflation-data-101796899586092.html",
-              "tid": 1796901608.0,
+              "rubrik": "Fed rate hike: How credit card rates, mortgage costs and savings account returns could change in 2027",
+              "url": "https://www.hindustantimes.com/world-news/us-news/fed-rate-hike-how-credit-card-rates-mortgage-costs-and-savings-account-returns-could-change-in-2027-101796909311666.html",
+              "tid": 1796910087.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "US futures fall after hawkish Fed as inflation test looms",
+              "url": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
+              "tid": 1796908085.0,
               "statskontrollerad": false
             },
             {
@@ -160,6 +152,52 @@
               "statskontrollerad": false
             }
           ],
+          "latinamerika": [
+            {
+              "kalla": "Agência Brasil",
+              "land": "BR",
+              "rubrik": "Brazil’s Central Bank keeps benchmark interest rate at 13.75% a year",
+              "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazils-central-bank-keeps-benchmark-interest-rate-1375-year",
+              "tid": 1796906340.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
+              "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
+              "tid": 1796846720.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Why is the US Fed raising interest rates and will it curb inflation?",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+              "tid": 1796905189.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "UAE joins humanitarian initiatives, US Fed raises interest rates and Iraq bans GTA 6",
+              "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/10/uae-joins-humanitarian-initiatives-us-fed-raises-interest-rates-and-iraq-bans-gta-6/",
+              "tid": 1796883154.0,
+              "statskontrollerad": true
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Fed höjer räntan – flaggar för fler höjningar nästa år",
+              "url": "https://www.sverigesradio.se/artikel/9359640",
+              "tid": 1796883900.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
             {
               "kalla": "Deutsche Welle",
@@ -167,14 +205,6 @@
               "rubrik": "Trump lashes out at Fed after US interest rate hike",
               "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
               "tid": 1796863140.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Federal Reserve defies Trump with second rate hike",
-              "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
-              "tid": 1796853039.0,
               "statskontrollerad": false
             },
             {
@@ -193,27 +223,17 @@
               "tid": 1796846720.0,
               "statskontrollerad": false
             }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
-              "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
-              "tid": 1796846720.0,
-              "statskontrollerad": false
-            }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": {
           "mitten": [
             {
               "kalla": "CNBC",
               "rubrik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
               "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-              "tid": 1796905405.0,
+              "tid": 1796910863.0,
               "lutning": "mitten"
             },
             {
@@ -265,12 +285,48 @@
           "namn": "CNBC",
           "rubrik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
           "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-          "tid": 1796905405.0,
+          "tid": 1796910863.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
           "region": "usa",
           "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Fed rate hike: How credit card rates, mortgage costs and savings account returns could change in 2027",
+          "url": "https://www.hindustantimes.com/world-news/us-news/fed-rate-hike-how-credit-card-rates-mortgage-costs-and-savings-account-returns-could-change-in-2027-101796909311666.html",
+          "tid": 1796910087.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "US futures fall after hawkish Fed as inflation test looms",
+          "url": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
+          "tid": 1796908085.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Agência Brasil",
+          "rubrik": "Brazil’s Central Bank keeps benchmark interest rate at 13.75% a year",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazils-central-bank-keeps-benchmark-interest-rate-1375-year",
+          "tid": 1796906340.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -298,15 +354,15 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Gold prices fall nearly 2% after Fed rate hike as investors await US CPI inflation data",
-          "url": "https://www.hindustantimes.com/world-news/us-news/gold-prices-fall-nearly-2-after-fed-rate-hike-as-investors-await-us-cpi-inflation-data-101796899586092.html",
-          "tid": 1796901608.0,
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Fed höjer räntan – flaggar för fler höjningar nästa år",
+          "url": "https://www.sverigesradio.se/artikel/9359640",
+          "tid": 1796883900.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -367,18 +423,6 @@
           "land": "US",
           "region": "usa",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Federal Reserve defies Trump with second rate hike",
-          "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
-          "tid": 1796853039.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -480,7 +524,7 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
+        "sv": 2,
         "en": 3
       },
       "autopilot": [
@@ -493,10 +537,11 @@
       "id": "d2b04c229d",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 33.0,
+      "poang": 34.5,
       "vikt": {
-        "bredd": 0.775,
+        "bredd": 0.918,
         "regioner": {
+          "afrika": 1,
           "europa": 2,
           "mellanostern": 3,
           "asien": 2,
@@ -509,25 +554,36 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 13,
+      "antal_kallor": 14,
       "har_primarkalla": false,
-      "senast": "2026-12-09T19:27:05+00:00",
+      "senast": "2026-12-10T13:34:50+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cht6Ux7FMAhtJMf8bJpaf, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChtB52CiXAWiq2A9sTR6A, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.75,
+      "sammanhang": 0.746,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
           "europa",
           "mellanostern",
           "usa"
         ],
         "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+              "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+              "tid": 1796909690.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
             {
               "kalla": "The Guardian",
@@ -695,8 +751,20 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "reserv_rubrik": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
       "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+          "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+          "tid": 1796909690.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "The Guardian",
           "rubrik": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
@@ -874,19 +942,19 @@
       "amnen_sektion": [
         "halvledare"
       ],
-      "poang": 32.6,
+      "poang": 33.5,
       "vikt": {
-        "bredd": 1.635,
+        "bredd": 1.655,
         "regioner": {
           "europa": 5,
           "asien": 5,
           "mellanostern": 2,
           "afrika": 2,
           "latinamerika": 2,
-          "usa": 4,
+          "usa": 5,
           "sverige": 2
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -895,16 +963,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 22,
+      "antal_kallor": 23,
       "har_primarkalla": false,
-      "senast": "2026-12-10T12:49:16+00:00",
+      "senast": "2026-12-10T13:49:28+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cht6Ux7VLXD77ACmoKaiX, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChtB52BUQyRycb95SdQUs, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.612,
+      "sammanhang": 0.593,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -923,7 +991,15 @@
               "land": "GB",
               "rubrik": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
               "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-              "tid": 1796906956.0,
+              "tid": 1796910568.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+              "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+              "tid": 1796908748.0,
               "statskontrollerad": false
             },
             {
@@ -943,14 +1019,6 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
-              "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
-              "tid": 1796861848.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "El País (English)",
               "land": "ES",
               "rubrik": "David Dorfman, the child actor from ‘The Ring,’ is one of the lawyers who questioned Jensen Huang in the Nvidia case",
@@ -963,9 +1031,9 @@
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Jensen Huang set for another grilling as US Congress continues probe into Nvidia and China link",
-              "url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-set-for-another-grilling-as-us-congress-continues-probe-into-nvidia-and-china-link-101796904210657.html",
-              "tid": 1796906822.0,
+              "rubrik": "Nvidia CEO Jensen Huang faces classified US hearing over China chip smuggling probe",
+              "url": "https://www.hindustantimes.com/world-news/nvidia-ceo-jensen-huang-faces-classified-us-hearing-over-china-chip-smuggling-probe-101796905141778.html",
+              "tid": 1796906159.0,
               "statskontrollerad": false
             },
             {
@@ -1065,6 +1133,14 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Nvidia Cuts Jensen Huang’s Salary To $1 As Post-Return Stock Price Gains Evaporate",
+              "url": "https://dailycaller.com/2026/12/09/nvidia-jensen-huang-salary-cut-1-dollar",
+              "tid": 1796870513.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "NPR",
               "land": "US",
               "rubrik": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
@@ -1120,6 +1196,15 @@
               "lutning": "mitten"
             }
           ],
+          "rod": [
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Nvidia Cuts Jensen Huang’s Salary To $1 As Post-Return Stock Price Gains Evaporate",
+              "url": "https://dailycaller.com/2026/12/09/nvidia-jensen-huang-salary-cut-1-dollar",
+              "tid": 1796870513.0,
+              "lutning": "hoger"
+            }
+          ],
           "bla": [
             {
               "kalla": "NPR",
@@ -1138,7 +1223,7 @@
           "namn": "The Guardian",
           "rubrik": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-          "tid": 1796906956.0,
+          "tid": 1796910568.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -1147,10 +1232,22 @@
           "statskontrollerad": false
         },
         {
+          "namn": "France 24",
+          "rubrik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+          "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+          "tid": 1796908748.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Hindustan Times",
-          "rubrik": "Jensen Huang set for another grilling as US Congress continues probe into Nvidia and China link",
-          "url": "https://www.hindustantimes.com/world-news/us-news/jensen-huang-set-for-another-grilling-as-us-congress-continues-probe-into-nvidia-and-china-link-101796904210657.html",
-          "tid": 1796906822.0,
+          "rubrik": "Nvidia CEO Jensen Huang faces classified US hearing over China chip smuggling probe",
+          "url": "https://www.hindustantimes.com/world-news/nvidia-ceo-jensen-huang-faces-classified-us-hearing-over-china-chip-smuggling-probe-101796905141778.html",
+          "tid": 1796906159.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -1279,15 +1376,15 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
-          "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
-          "tid": 1796861848.0,
+          "namn": "The Daily Caller",
+          "rubrik": "Nvidia Cuts Jensen Huang’s Salary To $1 As Post-Return Stock Price Gains Evaporate",
+          "url": "https://dailycaller.com/2026/12/09/nvidia-jensen-huang-salary-cut-1-dollar",
+          "tid": 1796870513.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -1441,7 +1538,7 @@
       "senast": "2026-12-10T06:00:01+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cht6Ux8V7sWUsKAMxvKDK, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChtB529zeyFarHtUTb7XA, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1559,6 +1656,125 @@
       "data": null
     },
     {
+      "id": "ea9a061291",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 29.0,
+      "vikt": {
+        "bredd": 0.411,
+        "regioner": {
+          "latinamerika": 1,
+          "afrika": 2
+        },
+        "timmar": 87,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T13:00:17+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.655,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "latinamerika"
+        ],
+        "per_region": {
+          "latinamerika": [
+            {
+              "kalla": "The Rio Times",
+              "land": "BR",
+              "rubrik": "Africa Intelligence Brief — Thursday, December 10, 2026",
+              "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-10-2026/",
+              "tid": 1796907617.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Africa: All of Africa Today - December 10, 2026",
+              "url": "https://allafrica.com/stories/202612100173.html",
+              "tid": 1796886568.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
+              "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
+              "tid": 1796815955.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Africa Intelligence Brief — Thursday, December 10, 2026",
+      "kallor": [
+        {
+          "namn": "The Rio Times",
+          "rubrik": "Africa Intelligence Brief — Thursday, December 10, 2026",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-10-2026/",
+          "tid": 1796907617.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Africa: All of Africa Today - December 10, 2026",
+          "url": "https://allafrica.com/stories/202612100173.html",
+          "tid": 1796886568.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
+          "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
+          "tid": 1796815955.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "7e5e910383",
       "amnen": [
         "geopolitik",
@@ -1568,11 +1784,11 @@
         "geopolitik",
         "usa"
       ],
-      "poang": 29.1,
+      "poang": 28.6,
       "vikt": {
-        "bredd": 0.376,
+        "bredd": 0.328,
         "regioner": {
-          "europa": 5,
+          "europa": 4,
           "usa": 3,
           "asien": 1
         },
@@ -1583,13 +1799,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 8,
       "har_primarkalla": false,
       "senast": "2026-12-10T10:32:47+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.517,
+      "sammanhang": 0.514,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1618,17 +1834,9 @@
             {
               "kalla": "Deutsche Welle",
               "land": "DE",
-              "rubrik": "How Russia's war in Ukraine is changing life in Kaliningrad",
-              "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+              "rubrik": "How Russia's war against Ukraine is changing life in Kaliningrad",
+              "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
               "tid": 1796881560.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
-              "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-              "tid": 1796851155.0,
               "statskontrollerad": false
             },
             {
@@ -1750,8 +1958,8 @@
         },
         {
           "namn": "Deutsche Welle",
-          "rubrik": "How Russia's war in Ukraine is changing life in Kaliningrad",
-          "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+          "rubrik": "How Russia's war against Ukraine is changing life in Kaliningrad",
+          "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
           "tid": 1796881560.0,
           "betalvagg": false,
           "typ": "media",
@@ -1781,18 +1989,6 @@
           "typ": "media",
           "land": "IN",
           "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
-          "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-          "tid": 1796851155.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -2005,6 +2201,166 @@
       "data": null
     },
     {
+      "id": "670648fecc",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.326,
+        "regioner": {
+          "mellanostern": 2,
+          "usa": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T00:46:31+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.58,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-democrats-vowed-end-iran-war-now-their-time",
+              "tid": 1796863591.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Iraq proposes regional diplomatic initiative to end Iran war",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/",
+              "tid": 1796807182.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Lawmakers May Actually Be Able To End The Iran War Sooner Than Later",
+              "url": "https://dailycaller.com/2026/12/09/lawmakers-could-cut-off-iran-war-funding",
+              "tid": 1796851121.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Vox",
+              "land": "US",
+              "rubrik": "Democrats want to end gerrymandering. Can they agree on how?",
+              "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
+              "tid": 1796838326.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Lawmakers May Actually Be Able To End The Iran War Sooner Than Later",
+              "url": "https://dailycaller.com/2026/12/09/lawmakers-could-cut-off-iran-war-funding",
+              "tid": 1796851121.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "Vox",
+              "rubrik": "Democrats want to end gerrymandering. Can they agree on how?",
+              "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
+              "tid": 1796838326.0,
+              "lutning": "vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
+      "kallor": [
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-democrats-vowed-end-iran-war-now-their-time",
+          "tid": 1796863591.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Lawmakers May Actually Be Able To End The Iran War Sooner Than Later",
+          "url": "https://dailycaller.com/2026/12/09/lawmakers-could-cut-off-iran-war-funding",
+          "tid": 1796851121.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Vox",
+          "rubrik": "Democrats want to end gerrymandering. Can they agree on how?",
+          "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
+          "tid": 1796838326.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Iraq proposes regional diplomatic initiative to end Iran war",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/",
+          "tid": 1796807182.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "d6b668fbba",
       "amnen": [
         "asien",
@@ -2019,7 +2375,7 @@
         "regioner": {
           "asien": 2
         },
-        "timmar": 74,
+        "timmar": 75,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2106,156 +2462,38 @@
       "data": null
     },
     {
-      "id": "670648fecc",
+      "id": "ae425dc36a",
       "amnen": [
-        "geopolitik"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 28.4,
-      "vikt": {
-        "bredd": 0.306,
-        "regioner": {
-          "mellanostern": 2,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T00:46:31+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.539,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
-              "url": "https://www.al-monitor.com/originals/2026/12/us-democrats-vowed-end-iran-war-now-their-time",
-              "tid": 1796863591.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Iraq proposes regional diplomatic initiative to end Iran war",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/",
-              "tid": 1796807182.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Vox",
-              "land": "US",
-              "rubrik": "Democrats want to end gerrymandering. Can they agree on how?",
-              "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
-              "tid": 1796838326.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
-      "kallor": [
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "US Democrats vowed to end the Iran war. Is now their time?",
-          "url": "https://www.al-monitor.com/originals/2026/12/us-democrats-vowed-end-iran-war-now-their-time",
-          "tid": 1796863591.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Vox",
-          "rubrik": "Democrats want to end gerrymandering. Can they agree on how?",
-          "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
-          "tid": 1796838326.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Iraq proposes regional diplomatic initiative to end Iran war",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/",
-          "tid": 1796807182.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "657d9f3727",
-      "amnen": [],
       "amnen_sektion": [],
-      "poang": 28.4,
+      "poang": 28.2,
       "vikt": {
-        "bredd": 0.306,
+        "bredd": 0.2,
         "regioner": {
-          "europa": 5,
-          "asien": 1
+          "europa": 1,
+          "afrika": 1
         },
-        "timmar": 96,
+        "timmar": 59,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "samarbete"
+        ]
       },
       "maste": false,
-      "antal_kallor": 6,
+      "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-10T11:12:17+00:00",
+      "senast": "2026-12-10T13:27:02+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.563,
+      "sammanhang": 0.26,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
+          "afrika",
           "europa"
         ],
         "per_region": {
@@ -2263,67 +2501,35 @@
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "🔴 Live: Russia ready to work with next French president, says Putin",
-              "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
-              "tid": 1796901137.0,
+              "rubrik": "UN Security Council steps up search for Guterres's successor",
+              "url": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
+              "tid": 1796909222.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Putin admits Russia may not be able to repair the Crimean Bridge in time for next summer’s tourist season",
-              "url": "https://meduza.io/en/news/2026/12/10/putin-admits-russia-may-not-be-able-to-repair-the-crimean-bridge-in-time-for-next-summer-s-tourist-season",
-              "tid": 1796899499.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "Kaliningrad, the Russian stronghold at the heart of Putin’s plot against Europe",
-              "url": "https://english.elpais.com/international/2026-12-10/kaliningrad-the-russian-stronghold-at-the-heart-of-putins-plot-against-europe.html",
-              "tid": 1796899178.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "Putin’s plan to fracture the West is working, Zelenskyy warns",
-              "url": "https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1796880300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Putin annual Q&A: Russian president warns potential aggressors of ‘certain destruction’",
-              "url": "https://rt-english.com/news/649908-putin-annual-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796893911.0,
-              "statskontrollerad": true
             }
           ],
-          "asien": [
+          "afrika": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Putin says he expects Russia to gain full control of Donetsk region in eastern Ukraine",
-              "url": "https://www.straitstimes.com/world/europe/putin-says-he-expects-russia-to-gain-full-control-of-donetsk-region-in-eastern-ukraine",
-              "tid": 1796897235.0,
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Congo-Kinshasa: WHO DG's Remarks at UN Security Council Briefing on Ebola in the DRC",
+              "url": "https://allafrica.com/stories/202612090626.html",
+              "tid": 1796847274.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "🔴 Live: Russia ready to work with next French president, says Putin",
+      "reserv_rubrik": "UN Security Council steps up search for Guterres's successor",
       "kallor": [
         {
           "namn": "France 24",
-          "rubrik": "🔴 Live: Russia ready to work with next French president, says Putin",
-          "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
-          "tid": 1796901137.0,
+          "rubrik": "UN Security Council steps up search for Guterres's successor",
+          "url": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
+          "tid": 1796909222.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -2332,155 +2538,15 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Meduza",
-          "rubrik": "Putin admits Russia may not be able to repair the Crimean Bridge in time for next summer’s tourist season",
-          "url": "https://meduza.io/en/news/2026/12/10/putin-admits-russia-may-not-be-able-to-repair-the-crimean-bridge-in-time-for-next-summer-s-tourist-season",
-          "tid": 1796899499.0,
+          "namn": "AllAfrica",
+          "rubrik": "Congo-Kinshasa: WHO DG's Remarks at UN Security Council Briefing on Ebola in the DRC",
+          "url": "https://allafrica.com/stories/202612090626.html",
+          "tid": 1796847274.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "LV",
-          "region": "europa",
+          "land": "INT",
+          "region": "afrika",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País (English)",
-          "rubrik": "Kaliningrad, the Russian stronghold at the heart of Putin’s plot against Europe",
-          "url": "https://english.elpais.com/international/2026-12-10/kaliningrad-the-russian-stronghold-at-the-heart-of-putins-plot-against-europe.html",
-          "tid": 1796899178.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Putin says he expects Russia to gain full control of Donetsk region in eastern Ukraine",
-          "url": "https://www.straitstimes.com/world/europe/putin-says-he-expects-russia-to-gain-full-control-of-donetsk-region-in-eastern-ukraine",
-          "tid": 1796897235.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Politico Europe",
-          "rubrik": "Putin’s plan to fracture the West is working, Zelenskyy warns",
-          "url": "https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1796880300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Putin annual Q&A: Russian president warns potential aggressors of ‘certain destruction’",
-          "url": "https://rt-english.com/news/649908-putin-annual-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796893911.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "8012d2e363",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "mellanostern": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T11:13:15+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.621,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "West Bank: Israeli settler kills Palestinian man while he was in army custody",
-              "url": "https://www.middleeasteye.net/news/palestinian-man-killed-settler-while-israeli-custody",
-              "tid": 1796901195.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "When Israeli raids in occupied West Bank homes kill",
-              "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-              "tid": 1796885561.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "West Bank: Israeli settler kills Palestinian man while he was in army custody",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "West Bank: Israeli settler kills Palestinian man while he was in army custody",
-          "url": "https://www.middleeasteye.net/news/palestinian-man-killed-settler-while-israeli-custody",
-          "tid": 1796901195.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "When Israeli raids in occupied West Bank homes kill",
-          "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-          "tid": 1796885561.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
           "statskontrollerad": false
         }
       ],
@@ -2492,13 +2558,12 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
     {
-      "id": "b0deff4f19",
+      "id": "0fd37f8a25",
       "amnen": [
         "latinamerika",
         "usa",
@@ -2622,249 +2687,6 @@
       "data": null
     },
     {
-      "id": "bef36a1106",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 28.0,
-      "vikt": {
-        "bredd": 0.269,
-        "regioner": {
-          "mellanostern": 1,
-          "asien": 1,
-          "usa": 1,
-          "europa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T10:56:29+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.784,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Hezbollah calls day of protest against Lebanon’s government",
-              "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-              "tid": 1796900189.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Hezbollah supporters block roads for hours in show of force against government",
-              "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
-              "tid": 1796838103.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-              "tid": 1796844032.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Hezbollah supporters block roads in Lebanon over explosives case (VIDEOS)",
-              "url": "https://rt-english.com/news/649863-hezbollah-supporters-block-roads-in/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796836514.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Hezbollah calls day of protest against Lebanon’s government",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Hezbollah calls day of protest against Lebanon’s government",
-          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-          "tid": 1796900189.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Hezbollah supporters block roads for hours in show of force against government",
-          "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
-          "tid": 1796838103.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-          "tid": 1796844032.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Hezbollah supporters block roads in Lebanon over explosives case (VIDEOS)",
-          "url": "https://rt-english.com/news/649863-hezbollah-supporters-block-roads-in/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796836514.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "ea9a061291",
-      "amnen": [
-        "afrika",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.7,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "afrika": 2
-        },
-        "timmar": 86,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T07:09:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.57,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Africa: All of Africa Today - December 10, 2026",
-              "url": "https://allafrica.com/stories/202612100173.html",
-              "tid": 1796886568.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
-              "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
-              "tid": 1796815955.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Africa: All of Africa Today - December 10, 2026",
-      "kallor": [
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Africa: All of Africa Today - December 10, 2026",
-          "url": "https://allafrica.com/stories/202612100173.html",
-          "tid": 1796886568.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
-          "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
-          "tid": 1796815955.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "4cbb86bd4d",
       "amnen": [
         "sverige"
@@ -2878,7 +2700,7 @@
         "regioner": {
           "sverige": 5
         },
-        "timmar": 62,
+        "timmar": 63,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3021,455 +2843,6 @@
       "data": null
     },
     {
-      "id": "05f3e7c0a9",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.6,
-      "vikt": {
-        "bredd": 1.262,
-        "regioner": {
-          "asien": 6,
-          "europa": 5,
-          "mellanostern": 3,
-          "afrika": 1,
-          "usa": 4
-        },
-        "timmar": 8,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 19,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T12:56:44+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.64,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-              "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
-              "tid": 1796907404.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Israel government formation voting LIVE updates: Eisenkot's bid to replace Netanyahu faces crucial Knesset vote tonight",
-              "url": "https://www.hindustantimes.com/world-news/israel-government-formation-voting-live-updates-gadi-eisenkot-knesset-vote-netanyahu-united-torah-judaism-latest-news-101796898236423.html",
-              "tid": 1796906535.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Gadi Eisenkot: The understated ex-general set to undo Benjamin Netanyahu’s legacy",
-              "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-the-understated-ex-general-set-to-undo-netanyahus-legacy",
-              "tid": 1796899333.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
-              "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
-              "tid": 1796896972.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "What awaits Eisenkot if he ousts Netanyahu in Israel",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
-              "tid": 1796888433.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
-              "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
-              "tid": 1796887800.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-              "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-              "tid": 1796906678.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Israeli parliament set to vote on Eisenkot coalition government",
-              "url": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government",
-              "tid": 1796904972.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-              "tid": 1796881760.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Israel’s Eisenkot readies for vote to oust Netanyahu",
-              "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
-              "tid": 1796901941.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Israel's Eisenkot to turn page on Netanyahu era with ministers representing break with past",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/10/israel-s-eisenkot-to-turn-page-on-netanyahu-era-with-ministers-representing-break-with-past_6800060_4.html",
-              "tid": 1796895840.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Israel live: Eisenkot faces Knesset vote to form new government",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-              "tid": 1796905800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Eisenkot, unassuming Israeli ex-general ready to unseat Netanyahu",
-              "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-unassuming-israeli-ex-general-ready-unseat-netanyahu",
-              "tid": 1796898623.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Netanyahu 'told to vacate Knesset office' as Eisenkot prepares to take power",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
-              "tid": 1796883694.0,
-              "statskontrollerad": true
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
-              "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
-              "tid": 1796901283.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Eisenkot's incoming government vows major break from Netanyahu's policies",
-              "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
-              "tid": 1796897705.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Vox",
-              "land": "US",
-              "rubrik": "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change?",
-              "url": "https://www.vox.com/politics/513645/eisenkot-netanyahu-israel-government-west-bank-gaza",
-              "tid": 1796829300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Israeli parliament expected to oust Netanyahu and install new government today",
-              "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
-              "tid": 1796896800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-              "tid": 1796845122.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": "mest_bla"
-      },
-      "reserv_rubrik": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-      "kallor": [
-        {
-          "namn": "The Hindu",
-          "rubrik": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-          "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
-          "tid": 1796907404.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-          "tid": 1796906678.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Israel government formation voting LIVE updates: Eisenkot's bid to replace Netanyahu faces crucial Knesset vote tonight",
-          "url": "https://www.hindustantimes.com/world-news/israel-government-formation-voting-live-updates-gadi-eisenkot-knesset-vote-netanyahu-united-torah-judaism-latest-news-101796898236423.html",
-          "tid": 1796906535.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Israel live: Eisenkot faces Knesset vote to form new government",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-          "tid": 1796905800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Israeli parliament set to vote on Eisenkot coalition government",
-          "url": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government",
-          "tid": 1796904972.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
-          "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
-          "tid": 1796901283.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Gadi Eisenkot: The understated ex-general set to undo Benjamin Netanyahu’s legacy",
-          "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-the-understated-ex-general-set-to-undo-netanyahus-legacy",
-          "tid": 1796899333.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Eisenkot, unassuming Israeli ex-general ready to unseat Netanyahu",
-          "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-unassuming-israeli-ex-general-ready-unseat-netanyahu",
-          "tid": 1796898623.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Eisenkot's incoming government vows major break from Netanyahu's policies",
-          "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
-          "tid": 1796897705.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
-          "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
-          "tid": 1796896972.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "What awaits Eisenkot if he ousts Netanyahu in Israel",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
-          "tid": 1796888433.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
-          "tid": 1796887800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-          "tid": 1796881760.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Vox",
-          "rubrik": "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change?",
-          "url": "https://www.vox.com/politics/513645/eisenkot-netanyahu-israel-government-west-bank-gaza",
-          "tid": 1796829300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Israel’s Eisenkot readies for vote to oust Netanyahu",
-          "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
-          "tid": 1796901941.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Israeli parliament expected to oust Netanyahu and install new government today",
-          "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
-          "tid": 1796896800.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Israel's Eisenkot to turn page on Netanyahu era with ministers representing break with past",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/10/israel-s-eisenkot-to-turn-page-on-netanyahu-era-with-ministers-representing-break-with-past_6800060_4.html",
-          "tid": 1796895840.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-          "tid": 1796845122.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Netanyahu 'told to vacate Knesset office' as Eisenkot prepares to take power",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
-          "tid": 1796883694.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "813b6c7328",
       "amnen": [
         "usa"
@@ -3477,14 +2850,14 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 27.5,
+      "poang": 27.6,
       "vikt": {
         "bredd": 0.306,
         "regioner": {
           "mellanostern": 2,
           "usa": 1
         },
-        "timmar": 79,
+        "timmar": 80,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3571,6 +2944,325 @@
           "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
           "tid": 1796823210.0,
           "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "536389c574",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.4,
+      "vikt": {
+        "bredd": 0.487,
+        "regioner": {
+          "asien": 1,
+          "mellanostern": 3
+        },
+        "timmar": 50,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T05:32:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.714,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US-Iran status quo will continue for now: Marco Rubio",
+              "url": "https://www.straitstimes.com/world/united-states/us-iran-status-quo-will-continue-for-now-marco-rubio-says",
+              "tid": 1796880720.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Rubio says US pressure will leave Iran unable to pay its security forces",
+              "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
+              "tid": 1796850703.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Rubio says US economic pressure against Iran will continue ‘for the foreseeable future’",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
+              "tid": 1796846447.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Rubio says US pressure on Iran will continue and blames Tehran for any humanitarian suffering",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/09/marco-rubio-iran-zelenskyy/",
+              "tid": 1796853072.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US-Iran status quo will continue for now: Marco Rubio",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US-Iran status quo will continue for now: Marco Rubio",
+          "url": "https://www.straitstimes.com/world/united-states/us-iran-status-quo-will-continue-for-now-marco-rubio-says",
+          "tid": 1796880720.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Rubio says US pressure will leave Iran unable to pay its security forces",
+          "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
+          "tid": 1796850703.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Rubio says US economic pressure against Iran will continue ‘for the foreseeable future’",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
+          "tid": 1796846447.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Rubio says US pressure on Iran will continue and blames Tehran for any humanitarian suffering",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/09/marco-rubio-iran-zelenskyy/",
+          "tid": 1796853072.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "f4ebdb8ce2",
+      "amnen": [
+        "halvledare"
+      ],
+      "amnen_sektion": [
+        "halvledare"
+      ],
+      "poang": 27.3,
+      "vikt": {
+        "bredd": 0.178,
+        "regioner": {
+          "asien": 2,
+          "usa": 3
+        },
+        "timmar": 50,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T09:01:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.631,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
+              "url": "https://www.straitstimes.com/world/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal",
+              "tid": 1796893260.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
+              "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
+              "tid": 1796840277.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+              "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+              "tid": 1796817600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+              "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+              "tid": 1796828220.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+              "tid": 1796824465.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+              "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+              "tid": 1796828220.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+              "tid": 1796824465.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
+          "url": "https://www.straitstimes.com/world/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal",
+          "tid": 1796893260.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
+          "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
+          "tid": 1796840277.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+          "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+          "tid": 1796817600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+          "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+          "tid": 1796828220.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "tid": 1796824465.0,
+          "betalvagg": true,
           "typ": "media",
           "land": "US",
           "region": "usa",
@@ -3792,143 +3484,6 @@
       "data": null
     },
     {
-      "id": "536389c574",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.487,
-        "regioner": {
-          "asien": 1,
-          "mellanostern": 3
-        },
-        "timmar": 49,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T05:32:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.714,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US-Iran status quo will continue for now: Marco Rubio",
-              "url": "https://www.straitstimes.com/world/united-states/us-iran-status-quo-will-continue-for-now-marco-rubio-says",
-              "tid": 1796880720.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Rubio says US pressure will leave Iran unable to pay its security forces",
-              "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
-              "tid": 1796850703.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Rubio says US economic pressure against Iran will continue ‘for the foreseeable future’",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
-              "tid": 1796846447.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Rubio says US pressure on Iran will continue and blames Tehran for any humanitarian suffering",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/09/marco-rubio-iran-zelenskyy/",
-              "tid": 1796853072.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US-Iran status quo will continue for now: Marco Rubio",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US-Iran status quo will continue for now: Marco Rubio",
-          "url": "https://www.straitstimes.com/world/united-states/us-iran-status-quo-will-continue-for-now-marco-rubio-says",
-          "tid": 1796880720.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Rubio says US pressure will leave Iran unable to pay its security forces",
-          "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
-          "tid": 1796850703.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Rubio says US economic pressure against Iran will continue ‘for the foreseeable future’",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
-          "tid": 1796846447.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Rubio says US pressure on Iran will continue and blames Tehran for any humanitarian suffering",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/09/marco-rubio-iran-zelenskyy/",
-          "tid": 1796853072.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "f955706b8c",
       "amnen": [],
       "amnen_sektion": [],
@@ -4091,188 +3646,6 @@
       "data": null
     },
     {
-      "id": "f4ebdb8ce2",
-      "amnen": [
-        "halvledare"
-      ],
-      "amnen_sektion": [
-        "halvledare"
-      ],
-      "poang": 27.2,
-      "vikt": {
-        "bredd": 0.178,
-        "regioner": {
-          "asien": 2,
-          "usa": 3
-        },
-        "timmar": 49,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T09:01:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.631,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-              "url": "https://www.straitstimes.com/world/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal",
-              "tid": 1796893260.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
-              "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
-              "tid": 1796840277.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-              "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-              "tid": 1796817600.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-              "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
-              "tid": 1796828220.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-              "tid": 1796824465.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-              "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
-              "tid": 1796828220.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-              "tid": 1796824465.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-          "url": "https://www.straitstimes.com/world/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal",
-          "tid": 1796893260.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
-          "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
-          "tid": 1796840277.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-          "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-          "tid": 1796817600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-          "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
-          "tid": 1796828220.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "tid": 1796824465.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "c4babdfcf8",
       "amnen": [
         "varlden"
@@ -4285,7 +3658,7 @@
           "europa": 1,
           "asien": 1
         },
-        "timmar": 56,
+        "timmar": 57,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4478,19 +3851,692 @@
       "data": null
     },
     {
+      "id": "54d2069442",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.335,
+        "regioner": {
+          "mellanostern": 1,
+          "usa": 1,
+          "latinamerika": 1,
+          "europa": 1
+        },
+        "timmar": 65,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T01:12:46+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.61,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "US House votes to avert shutdown as Senate fails to advance its own package",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package",
+              "tid": 1796863591.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Senate Dems block government funding package just days before shutdown deadline",
+              "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline",
+              "tid": 1796860636.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "House of Representatives approves a budget plan to prevent a US government shutdown",
+              "url": "https://english.elpais.com/usa/2026-12-09/house-of-representatives-approves-a-budget-plan-to-prevent-a-us-government-shutdown.html",
+              "tid": 1796849206.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "US Senate fails to advance funding bill as government shutdown looms",
+              "url": "https://rt-english.com/news/649898-senate-fails-stopgap-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1796865166.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US House votes to avert shutdown as Senate fails to advance its own package",
+      "kallor": [
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "US House votes to avert shutdown as Senate fails to advance its own package",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package",
+          "tid": 1796863591.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Senate Dems block government funding package just days before shutdown deadline",
+          "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline",
+          "tid": 1796860636.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "House of Representatives approves a budget plan to prevent a US government shutdown",
+          "url": "https://english.elpais.com/usa/2026-12-09/house-of-representatives-approves-a-budget-plan-to-prevent-a-us-government-shutdown.html",
+          "tid": 1796849206.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "US Senate fails to advance funding bill as government shutdown looms",
+          "url": "https://rt-english.com/news/649898-senate-fails-stopgap-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1796865166.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "0c6924f512",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.9,
+      "vikt": {
+        "bredd": 1.146,
+        "regioner": {
+          "europa": 6,
+          "asien": 6,
+          "mellanostern": 3,
+          "usa": 3
+        },
+        "timmar": 9,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 18,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T13:47:01+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.638,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+              "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+              "tid": 1796910421.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Israel: Who's who in Gadi Eisenkot's proposed government",
+              "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+              "tid": 1796909443.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796881760.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Israel’s Eisenkot readies for vote to oust Netanyahu",
+              "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
+              "tid": 1796901941.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Israel's Eisenkot to turn page on Netanyahu era with ministers representing break with past",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/10/israel-s-eisenkot-to-turn-page-on-netanyahu-era-with-ministers-representing-break-with-past_6800060_4.html",
+              "tid": 1796895840.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Longtime Netanyahu ally strikes deal with rival Eisenkot",
+              "url": "https://rt-english.com/news/649899-eisenkot-utj-strike-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1796873643.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+              "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+              "tid": 1796907404.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Israel government formation voting LIVE updates: ‘Faced such challenges before,’ says Netanyahu ahead of Knesset vote",
+              "url": "https://www.hindustantimes.com/world-news/israel-government-formation-voting-live-updates-gadi-eisenkot-knesset-vote-netanyahu-united-torah-judaism-latest-news-101796898236423.html",
+              "tid": 1796906535.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Gadi Eisenkot: The understated ex-general set to undo Benjamin Netanyahu’s legacy",
+              "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-the-understated-ex-general-set-to-undo-netanyahus-legacy",
+              "tid": 1796899333.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+              "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+              "tid": 1796896972.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "What awaits Eisenkot if he ousts Netanyahu in Israel",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
+              "tid": 1796888433.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+              "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
+              "tid": 1796887800.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+              "tid": 1796905800.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Eisenkot, unassuming Israeli ex-general ready to unseat Netanyahu",
+              "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-unassuming-israeli-ex-general-ready-unseat-netanyahu",
+              "tid": 1796898623.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Netanyahu 'told to vacate Knesset office' as Eisenkot prepares to take power",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
+              "tid": 1796883694.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+              "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+              "tid": 1796897705.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Israeli parliament expected to oust Netanyahu and install new government today",
+              "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+              "tid": 1796896800.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+              "tid": 1796845122.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+      "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+          "tid": 1796910421.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Israel: Who's who in Gadi Eisenkot's proposed government",
+          "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+          "tid": 1796909443.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+          "tid": 1796907404.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Israel government formation voting LIVE updates: ‘Faced such challenges before,’ says Netanyahu ahead of Knesset vote",
+          "url": "https://www.hindustantimes.com/world-news/israel-government-formation-voting-live-updates-gadi-eisenkot-knesset-vote-netanyahu-united-torah-judaism-latest-news-101796898236423.html",
+          "tid": 1796906535.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+          "tid": 1796905800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Gadi Eisenkot: The understated ex-general set to undo Benjamin Netanyahu’s legacy",
+          "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-the-understated-ex-general-set-to-undo-netanyahus-legacy",
+          "tid": 1796899333.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Eisenkot, unassuming Israeli ex-general ready to unseat Netanyahu",
+          "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-unassuming-israeli-ex-general-ready-unseat-netanyahu",
+          "tid": 1796898623.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+          "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+          "tid": 1796897705.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+          "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+          "tid": 1796896972.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "What awaits Eisenkot if he ousts Netanyahu in Israel",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
+          "tid": 1796888433.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
+          "tid": 1796887800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796881760.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Israel’s Eisenkot readies for vote to oust Netanyahu",
+          "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
+          "tid": 1796901941.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Israeli parliament expected to oust Netanyahu and install new government today",
+          "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+          "tid": 1796896800.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Israel's Eisenkot to turn page on Netanyahu era with ministers representing break with past",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/10/israel-s-eisenkot-to-turn-page-on-netanyahu-era-with-ministers-representing-break-with-past_6800060_4.html",
+          "tid": 1796895840.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "tid": 1796845122.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Netanyahu 'told to vacate Knesset office' as Eisenkot prepares to take power",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/",
+          "tid": 1796883694.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Longtime Netanyahu ally strikes deal with rival Eisenkot",
+          "url": "https://rt-english.com/news/649899-eisenkot-utj-strike-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1796873643.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "0c62a712da",
+      "amnen": [
+        "asien",
+        "marknader"
+      ],
+      "amnen_sektion": [
+        "marknader"
+      ],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T01:11:32+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.602,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "Taiwan shares open higher",
+              "url": "https://focustaiwan.tw/business/202612100001",
+              "tid": 1796865092.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
+              "url": "https://en.yna.co.kr/view/AEN20261210002151320",
+              "tid": 1796862513.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Taiwan shares open higher",
+      "kallor": [
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "Taiwan shares open higher",
+          "url": "https://focustaiwan.tw/business/202612100001",
+          "tid": 1796865092.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Yonhap",
+          "rubrik": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
+          "url": "https://en.yna.co.kr/view/AEN20261210002151320",
+          "tid": 1796862513.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "0ad2023074",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 26.3,
+      "poang": 26.4,
       "vikt": {
         "bredd": 0.202,
         "regioner": {
           "afrika": 1,
           "asien": 1
         },
-        "timmar": 37,
+        "timmar": 38,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4580,137 +4626,19 @@
       "data": null
     },
     {
-      "id": "c38da2ab67",
-      "amnen": [
-        "noje"
-      ],
-      "amnen_sektion": [
-        "noje"
-      ],
-      "poang": 25.5,
-      "vikt": {
-        "bredd": 0.231,
-        "regioner": {
-          "sverige": 3
-        },
-        "timmar": 59,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T14:21:18+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.947,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "Författaren Torbjörn Säfve är död",
-              "url": "https://www.expressen.se/noje/forfattaren-torbjorn-safve-ar-dod/",
-              "tid": 1796824166.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Författaren Torbjörn Säfve är död",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/xJ3BzQ/forfattaren-torbjorn-safve-ar-dod?utm_medium=rss",
-              "tid": 1796823730.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Författaren Torbjörn Säfve är död – blev 85 år",
-              "url": "https://www.dn.se/kultur/forfattaren-torbjorn-safve-ar-dod-blev-85-ar/",
-              "tid": 1796826078.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Författaren Torbjörn Säfve är död",
-      "kallor": [
-        {
-          "namn": "Expressen Nöje",
-          "rubrik": "Författaren Torbjörn Säfve är död",
-          "url": "https://www.expressen.se/noje/forfattaren-torbjorn-safve-ar-dod/",
-          "tid": 1796824166.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Författaren Torbjörn Säfve är död",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/xJ3BzQ/forfattaren-torbjorn-safve-ar-dod?utm_medium=rss",
-          "tid": 1796823730.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Författaren Torbjörn Säfve är död – blev 85 år",
-          "url": "https://www.dn.se/kultur/forfattaren-torbjorn-safve-ar-dod-blev-85-ar/",
-          "tid": 1796826078.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "17669ebf33",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 25.2,
+      "poang": 25.4,
       "vikt": {
         "bredd": 0.175,
         "regioner": {
           "europa": 1,
           "asien": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4826,14 +4754,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.1,
+      "poang": 24.3,
       "vikt": {
         "bredd": 0.454,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 25,
+        "timmar": 26,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4948,13 +4876,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.0,
+      "poang": 24.2,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5046,14 +4974,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 23.8,
+      "poang": 24.0,
       "vikt": {
         "bredd": 0.19,
         "regioner": {
           "afrika": 1,
           "europa": 1
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5150,13 +5078,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.6,
+      "poang": 21.8,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5248,13 +5176,13 @@
         "noje",
         "sverige"
       ],
-      "poang": 21.0,
+      "poang": 21.2,
       "vikt": {
         "bredd": 0.231,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5362,14 +5290,14 @@
       "id": "c67dc2c8db",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 20.7,
+      "poang": 21.1,
       "vikt": {
         "bredd": 0.224,
         "regioner": {
           "asien": 3,
           "europa": 1
         },
-        "timmar": 9,
+        "timmar": 10,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5504,13 +5432,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.4,
+      "poang": 20.6,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5604,13 +5532,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.0,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5704,13 +5632,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 16.9,
+      "poang": 17.3,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5789,6 +5717,105 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "6b9ea4ab05",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 16.0,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 7,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T07:59:59+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Ronan Keating till ”Bingolotto”",
+              "url": "https://www.expressen.se/noje/tv-och-streaming/ronan-keating-till-bingolotto/",
+              "tid": 1796889599.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Ronan Keating till ”Bingolotto”",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/4E1pOG/ronan-keating-till-bingolotto?utm_medium=rss",
+              "tid": 1796882511.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ronan Keating till ”Bingolotto”",
+      "kallor": [
+        {
+          "namn": "Expressen Nöje",
+          "rubrik": "Ronan Keating till ”Bingolotto”",
+          "url": "https://www.expressen.se/noje/tv-och-streaming/ronan-keating-till-bingolotto/",
+          "tid": 1796889599.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Ronan Keating till ”Bingolotto”",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/4E1pOG/ronan-keating-till-bingolotto?utm_medium=rss",
+          "tid": 1796882511.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
       ],
       "data": null
     },
@@ -5876,16 +5903,16 @@
       "data": null
     },
     {
-      "id": "b16962c6d1",
+      "id": "f4a7c850dd",
       "amnen": [
-        "mellanostern"
+        "afrika"
       ],
       "amnen_sektion": [],
       "poang": 12.9,
       "vikt": {
         "bredd": 0.143,
         "regioner": {
-          "mellanostern": 1
+          "afrika": 1
         },
         "timmar": 1,
         "konsekvens": null,
@@ -5898,7 +5925,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-09T20:38:43+00:00",
+      "senast": "2026-12-10T13:52:28+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5906,16 +5933,16 @@
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "mellanostern"
+          "afrika"
         ],
         "per_region": {
-          "mellanostern": [
+          "afrika": [
             {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Fundraiser to rebuild burnt mosques in Texas surpasses $1m",
-              "url": "https://www.middleeasteye.net/news/fundraiser-to-rebuild-burnt-mosques-in-texas-surpasses-1m",
-              "tid": 1796848723.0,
+              "kalla": "Premium Times",
+              "land": "NG",
+              "rubrik": "Nigerian govt not persecuting Christians, top US official says",
+              "url": "https://www.premiumtimesng.com/news/top-news/931487-nigerian-govt-not-persecuting-christians-top-us-official-says.html",
+              "tid": 1796910748.0,
               "statskontrollerad": false
             }
           ]
@@ -5925,17 +5952,17 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Fundraiser to rebuild burnt mosques in Texas surpasses $1m",
+      "reserv_rubrik": "Nigerian govt not persecuting Christians, top US official says",
       "kallor": [
         {
-          "namn": "Middle East Eye",
-          "rubrik": "Fundraiser to rebuild burnt mosques in Texas surpasses $1m",
-          "url": "https://www.middleeasteye.net/news/fundraiser-to-rebuild-burnt-mosques-in-texas-surpasses-1m",
-          "tid": 1796848723.0,
+          "namn": "Premium Times",
+          "rubrik": "Nigerian govt not persecuting Christians, top US official says",
+          "url": "https://www.premiumtimesng.com/news/top-news/931487-nigerian-govt-not-persecuting-christians-top-us-official-says.html",
+          "tid": 1796910748.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
+          "land": "NG",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         }
@@ -6033,7 +6060,7 @@
       "data": null
     },
     {
-      "id": "99f847c33b",
+      "id": "2af5bb40e7",
       "amnen": [
         "norden",
         "sverige",
@@ -6057,7 +6084,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-10T12:20:10+00:00",
+      "senast": "2026-12-10T14:03:11+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6072,9 +6099,9 @@
             {
               "kalla": "Yle News",
               "land": "FI",
-              "rubrik": "Chancellor of Justice: No conflict for PM in Garden Helsinki, Valmet Automotive cases",
-              "url": "https://yle.fi/a/74-20261749?origin=rss",
-              "tid": 1796905210.0,
+              "rubrik": "Criminal gang took Finnish tests for foreigners seeking citizenship, probe reveals",
+              "url": "https://yle.fi/a/74-20261761?origin=rss",
+              "tid": 1796911391.0,
               "statskontrollerad": false
             }
           ]
@@ -6084,13 +6111,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Chancellor of Justice: No conflict for PM in Garden Helsinki, Valmet Automotive cases",
+      "reserv_rubrik": "Criminal gang took Finnish tests for foreigners seeking citizenship, probe reveals",
       "kallor": [
         {
           "namn": "Yle News",
-          "rubrik": "Chancellor of Justice: No conflict for PM in Garden Helsinki, Valmet Automotive cases",
-          "url": "https://yle.fi/a/74-20261749?origin=rss",
-          "tid": 1796905210.0,
+          "rubrik": "Criminal gang took Finnish tests for foreigners seeking citizenship, probe reveals",
+          "url": "https://yle.fi/a/74-20261761?origin=rss",
+          "tid": 1796911391.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FI",
@@ -6114,7 +6141,7 @@
       "data": null
     },
     {
-      "id": "7b61ec1a7b",
+      "id": "48e06ad2e8",
       "amnen": [
         "norden",
         "sverige",
@@ -6138,7 +6165,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-10T11:33:15+00:00",
+      "senast": "2026-12-10T13:59:13+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6151,11 +6178,11 @@
         "per_region": {
           "norden": [
             {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "Vil granske milliardanbud i prestisjeprosjekt",
-              "url": "https://www.nrk.no/trondelag/hydrogenfergene-i-lofoten-forsinket_-mdg-og-frp-krever-svar-1.18088352",
-              "tid": 1796902395.0,
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Mand får syv års fængsel for drabsforsøg mod ekskone",
+              "url": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
+              "tid": 1796911153.0,
               "statskontrollerad": false
             }
           ]
@@ -6165,16 +6192,16 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Vil granske milliardanbud i prestisjeprosjekt",
+      "reserv_rubrik": "Mand får syv års fængsel for drabsforsøg mod ekskone",
       "kallor": [
         {
-          "namn": "NRK",
-          "rubrik": "Vil granske milliardanbud i prestisjeprosjekt",
-          "url": "https://www.nrk.no/trondelag/hydrogenfergene-i-lofoten-forsinket_-mdg-og-frp-krever-svar-1.18088352",
-          "tid": 1796902395.0,
+          "namn": "DR Nyheder",
+          "rubrik": "Mand får syv års fængsel for drabsforsøg mod ekskone",
+          "url": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
+          "tid": 1796911153.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "NO",
+          "land": "DK",
           "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
@@ -6199,7 +6226,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 48,
+      "artiklar": 51,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -6211,7 +6238,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 91,
+      "artiklar": 96,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6223,19 +6250,19 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 14,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 12,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 20,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6253,7 +6280,7 @@
     {
       "id": "fi",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 3,
       "url": "https://www.fi.se/sv/publicerat/nyheter/"
     },
     {
@@ -6271,7 +6298,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -6319,7 +6346,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -6337,25 +6364,25 @@
     {
       "id": "nato",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 4,
       "url": "https://www.nato.int/cps/en/natohq/news.htm"
     },
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 64,
+      "artiklar": 67,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 38,
+      "artiklar": 39,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -6367,7 +6394,7 @@
     {
       "id": "npr",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://feeds.npr.org/1004/rss.xml"
     },
     {
@@ -6415,13 +6442,13 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 50,
+      "artiklar": 51,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
       "id": "aljazeera",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://www.aljazeera.com/xml/rss/all.xml"
     },
     {
@@ -6437,7 +6464,7 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 21,
       "url": "https://mg.co.za/rss/"
     },
     {
@@ -6449,7 +6476,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 29,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6467,7 +6494,7 @@
     {
       "id": "hf-blog",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 4,
       "url": "https://huggingface.co/blog/feed.xml"
     },
     {
@@ -6479,13 +6506,13 @@
     {
       "id": "deepmind",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://deepmind.google/blog/rss.xml"
     },
     {
       "id": "mit-tr",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 5,
       "url": "https://www.technologyreview.com/feed/"
     },
     {
@@ -6545,7 +6572,7 @@
     {
       "id": "nature",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 6,
       "url": "https://www.nature.com/nature.rss"
     },
     {
@@ -6609,7 +6636,7 @@
     {
       "id": "wired-ai",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 7,
       "url": "https://www.wired.com/feed/tag/ai/latest/rss"
     },
     {
@@ -6668,13 +6695,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 18,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6745,7 +6772,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 29,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6775,19 +6802,19 @@
     {
       "id": "mexnews",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 9,
       "url": "https://mexiconewsdaily.com/feed/"
     },
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 5,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 94,
+      "artiklar": 93,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6817,7 +6844,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 46,
+      "artiklar": 47,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -6978,7 +7005,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 40,
+      "artiklar": 42,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
@@ -6990,7 +7017,7 @@
     {
       "id": "amnesty",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.amnesty.org/en/feed/"
     },
     {
@@ -7014,7 +7041,7 @@
     {
       "id": "mongabay",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 23,
       "url": "https://news.mongabay.com/feed/"
     },
     {
@@ -7025,13 +7052,13 @@
     {
       "id": "yale-e360",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://e360.yale.edu/feed.xml"
     },
     {
       "id": "rns",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 6,
       "url": "https://religionnews.com/feed/"
     },
     {
