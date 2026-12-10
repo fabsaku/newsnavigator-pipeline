@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-10T04:06:28.759836+00:00",
+  "skapad": "2026-12-10T05:06:07.305305+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -36,7 +36,7 @@
       "senast": "2026-12-10T03:30:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsPJLhxPqPJSX4RwxQhX, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsTr8R9ACNjCrWTstqcX, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -155,8 +155,8 @@
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": {
           "rod": [
             {
@@ -333,8 +333,7 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -346,18 +345,18 @@
       "amnen_sektion": [
         "halvledare"
       ],
-      "poang": 35.2,
+      "poang": 35.6,
       "vikt": {
-        "bredd": 1.158,
+        "bredd": 1.184,
         "regioner": {
           "afrika": 1,
-          "usa": 7,
-          "asien": 6,
+          "latinamerika": 2,
+          "asien": 5,
+          "usa": 5,
           "mellanostern": 2,
-          "europa": 2,
-          "latinamerika": 1
+          "europa": 2
         },
-        "timmar": 32,
+        "timmar": 33,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -366,16 +365,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 19,
+      "antal_kallor": 17,
       "har_primarkalla": false,
       "senast": "2026-12-10T05:01:02+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsPJLhTTHmRiNad7UYGS, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsTr8MvCtWXUaUvEqgDn, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.659,
+      "sammanhang": 0.717,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -394,6 +393,66 @@
               "rubrik": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
               "url": "https://www.dailymaverick.co.za/article/2026-12-10-nvidia-slashes-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes/",
               "tid": 1796878862.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible fines over Taiwan sales",
+              "url": "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1796876460.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "David Dorfman, el actor infantil de ‘The Ring’, es uno de los abogados que interrogó a Jensen Huang por el caso Nvidia",
+              "url": "https://elpais.com/gente/2026-12-09/david-dorfman-el-actor-infantil-de-the-ring-es-uno-de-los-abogados-que-interrogo-a-jensen-huang-por-el-caso-nvidia.html",
+              "tid": 1796790600.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+              "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+              "tid": 1796876101.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Nvidia chief Jensen Huang cuts yearly pay to $1",
+              "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
+              "tid": 1796871861.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Nvidia boss Jensen Huang agrees to US$1 salary, forfeits US$189 million in stock",
+              "url": "https://www.straitstimes.com/world/united-states/nvidia-boss-jensen-huang-agrees-to-us1-salary-forfeits-us189-million-in-stock",
+              "tid": 1796856900.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nvidia cuts Jensen Huang's annual base salary to $1; CEO forfeits $189 million in stock awards",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-cuts-jensen-huangs-annual-base-salary-to-1-ceo-forfeits-189-million-in-stock-awards-101796854852346.html",
+              "tid": 1796855727.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
+              "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement",
+              "tid": null,
               "statskontrollerad": false
             }
           ],
@@ -423,14 +482,6 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "Wired AI",
-              "land": "US",
-              "rubrik": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-              "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-              "tid": 1796856359.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "TechCrunch",
               "land": "US",
               "rubrik": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
@@ -439,77 +490,11 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-              "tid": 1796749207.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The Information",
               "land": "US",
               "rubrik": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation",
               "url": "https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation",
               "tid": 1796856462.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Techmeme",
-              "land": "US",
-              "rubrik": "Nvidia 8-K: Jensen Huang's salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch)",
-              "url": "https://www.techmeme.com/261209/p49#a261209p49",
-              "tid": 1796855401.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Nvidia chief Jensen Huang cuts yearly pay to $1",
-              "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
-              "tid": 1796871861.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
-              "url": "https://www.rappler.com/technology/nvidia-slashes-huang-salary-mounting-legal-woes/",
-              "tid": 1796867919.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-              "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
-              "tid": 1796864479.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Nvidia boss Jensen Huang agrees to US$1 salary, forfeits US$189 million in stock",
-              "url": "https://www.straitstimes.com/world/united-states/nvidia-boss-jensen-huang-agrees-to-us1-salary-forfeits-us189-million-in-stock",
-              "tid": 1796856900.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Nvidia cuts Jensen Huang's annual base salary to $1; CEO forfeits $189 million in stock awards",
-              "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-cuts-jensen-huangs-annual-base-salary-to-1-ceo-forfeits-189-million-in-stock-awards-101796854852346.html",
-              "tid": 1796855727.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
-              "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement",
-              "tid": null,
               "statskontrollerad": false
             }
           ],
@@ -546,16 +531,6 @@
               "rubrik": "Nvidia boss Huang agrees to $1 salary, forfeits $189 million in stock",
               "url": "https://www.lemonde.fr/en/international/article/2026/12/10/nvidia-boss-huang-agrees-to-1-salary-forfeits-189-million-in-stock_6799961_4.html",
               "tid": 1796860537.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "David Dorfman, el actor infantil de ‘The Ring’, es uno de los abogados que interrogó a Jensen Huang por el caso Nvidia",
-              "url": "https://elpais.com/gente/2026-12-09/david-dorfman-el-actor-infantil-de-the-ring-es-uno-de-los-abogados-que-interrogo-a-jensen-huang-por-el-caso-nvidia.html",
-              "tid": 1796790600.0,
               "statskontrollerad": false
             }
           ]
@@ -602,6 +577,30 @@
           "typ": "media",
           "land": "ZA",
           "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible fines over Taiwan sales",
+          "url": "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1796876460.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+          "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+          "tid": 1796876101.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -654,30 +653,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Rappler",
-          "rubrik": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
-          "url": "https://www.rappler.com/technology/nvidia-slashes-huang-salary-mounting-legal-woes/",
-          "tid": 1796867919.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PH",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-          "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
-          "tid": 1796864479.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "NPR",
           "rubrik": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
           "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
@@ -698,18 +673,6 @@
           "typ": "media",
           "land": "SG",
           "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Wired AI",
-          "rubrik": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-          "tid": 1796856359.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -762,18 +725,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Tom's Hardware",
-          "rubrik": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-          "tid": 1796749207.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Le Monde (English)",
           "rubrik": "Nvidia boss Huang agrees to $1 salary, forfeits $189 million in stock",
           "url": "https://www.lemonde.fr/en/international/article/2026/12/10/nvidia-boss-huang-agrees-to-1-salary-forfeits-189-million-in-stock_6799961_4.html",
@@ -806,18 +757,6 @@
           "typ": "media",
           "land": "JP",
           "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Techmeme",
-          "rubrik": "Nvidia 8-K: Jensen Huang's salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch)",
-          "url": "https://www.techmeme.com/261209/p49#a261209p49",
-          "tid": 1796855401.0,
-          "betalvagg": false,
-          "typ": "kuraterat",
-          "land": "US",
-          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -877,7 +816,7 @@
       "senast": "2026-12-10T02:40:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsPJLiStPUjM5h2FGgdH, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsTr8MuVms7B4Zvm8SM5, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1128,7 +1067,7 @@
       "senast": "2026-12-10T02:05:53+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsPJLoRF5MLEkqAUgG9a, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011ChsTr8N9zxoLStPyW4T7c, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1226,170 +1165,6 @@
       "data": null
     },
     {
-      "id": "0fcb757a0e",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 29.9,
-      "vikt": {
-        "bredd": 0.158,
-        "regioner": {
-          "usa": 2,
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T00:25:35+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.595,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-              "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-              "tid": 1796862335.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
-              "url": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
-              "tid": 1796761576.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-              "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-              "tid": 1796857623.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US-India trade deal 'very close' but not ready for announcement, says Rubio",
-              "url": "https://www.hindustantimes.com/world-news/us-news/usindia-trade-deal-very-close-but-not-ready-for-announcement-says-marco-rubio-101796854119540.html",
-              "tid": 1796855181.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-              "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-              "tid": 1796862335.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
-              "url": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
-              "tid": 1796761576.0,
-              "lutning": "hoger"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-          "tid": 1796862335.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-          "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-          "tid": 1796857623.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US-India trade deal 'very close' but not ready for announcement, says Rubio",
-          "url": "https://www.hindustantimes.com/world-news/us-news/usindia-trade-deal-very-close-but-not-ready-for-announcement-says-marco-rubio-101796854119540.html",
-          "tid": 1796855181.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
-          "url": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
-          "tid": 1796761576.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "bef36a1106",
       "amnen": [
         "varlden"
@@ -1404,7 +1179,7 @@
           "usa": 1,
           "europa": 1
         },
-        "timmar": 89,
+        "timmar": 90,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1601,7 +1376,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.433,
+      "sammanhang": 0.453,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1620,7 +1395,7 @@
             {
               "kalla": "The National",
               "land": "AE",
-              "rubrik": "UN Water Conference: Day three will focus on building resilient systems to enable lasting action",
+              "rubrik": "UN Water Conference: Day three to focus on building resilient systems to enable lasting action",
               "url": "https://www.thenationalnews.com/climate/2026/12/09/abu-dhabi-un-water-conference-uae/",
               "tid": 1796838268.0,
               "statskontrollerad": true
@@ -1648,7 +1423,7 @@
         },
         {
           "namn": "The National",
-          "rubrik": "UN Water Conference: Day three will focus on building resilient systems to enable lasting action",
+          "rubrik": "UN Water Conference: Day three to focus on building resilient systems to enable lasting action",
           "url": "https://www.thenationalnews.com/climate/2026/12/09/abu-dhabi-un-water-conference-uae/",
           "tid": 1796838268.0,
           "betalvagg": false,
@@ -1673,829 +1448,6 @@
       "data": null
     },
     {
-      "id": "1ff017fe80",
-      "amnen": [
-        "geopolitik",
-        "mellanostern"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "mellanostern": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-08T17:12:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.649,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "US Navy confirms 14 deaths by suicide and 124 attempts since launch of Iran war",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/08/14-us-navy-suicides-iran-war/",
-              "tid": 1796749932.0,
-              "statskontrollerad": true
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Suicide deaths and attempts raise alarm over mental health crisis in US Navy",
-              "url": "https://www.tehrantimes.com/news/532992/Suicide-deaths-and-attempts-raise-alarm-over-mental-health-crisis",
-              "tid": 1796749268.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US Navy confirms 14 deaths by suicide and 124 attempts since launch of Iran war",
-      "kallor": [
-        {
-          "namn": "The National",
-          "rubrik": "US Navy confirms 14 deaths by suicide and 124 attempts since launch of Iran war",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/08/14-us-navy-suicides-iran-war/",
-          "tid": 1796749932.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Suicide deaths and attempts raise alarm over mental health crisis in US Navy",
-          "url": "https://www.tehrantimes.com/news/532992/Suicide-deaths-and-attempts-raise-alarm-over-mental-health-crisis",
-          "tid": 1796749268.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (0)",
-        "bara en region",
-        "spärrord: suicide"
-      ],
-      "data": null
-    },
-    {
-      "id": "813b6c7328",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.423,
-        "regioner": {
-          "asien": 2,
-          "mellanostern": 2,
-          "usa": 1
-        },
-        "timmar": 70,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T02:06:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.727,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
-              "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
-              "tid": 1796868360.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
-              "url": "https://www.straitstimes.com/world/united-states/us-congress-drops-plan-for-closer-israel-military-ties",
-              "tid": 1796840628.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Congress drops plan to merge US and Israeli military elements, with caveats",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats",
-              "tid": 1796855340.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
-              "url": "https://www.al-monitor.com/originals/2026/12/us-congress-backs-more-money-military-drops-plan-closer-israel-ties",
-              "tid": 1796841997.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Defense News",
-              "land": "US",
-              "rubrik": "US-Israel integration measures dropped from defense bill, sources say",
-              "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
-              "tid": 1796823210.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
-      "kallor": [
-        {
-          "namn": "The Japan Times",
-          "rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
-          "tid": 1796868360.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Congress drops plan to merge US and Israeli military elements, with caveats",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats",
-          "tid": 1796855340.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
-          "url": "https://www.al-monitor.com/originals/2026/12/us-congress-backs-more-money-military-drops-plan-closer-israel-ties",
-          "tid": 1796841997.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
-          "url": "https://www.straitstimes.com/world/united-states/us-congress-drops-plan-for-closer-israel-military-ties",
-          "tid": 1796840628.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Defense News",
-          "rubrik": "US-Israel integration measures dropped from defense bill, sources say",
-          "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
-          "tid": 1796823210.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "efb319991e",
-      "amnen": [
-        "halvledare",
-        "latinamerika",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "halvledare",
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 27.9,
-      "vikt": {
-        "bredd": 0.369,
-        "regioner": {
-          "latinamerika": 2,
-          "asien": 1,
-          "usa": 3
-        },
-        "timmar": 37,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-10T03:21:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.589,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "usa"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
-              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
-              "tid": 1796872865.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
-              "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
-              "tid": 1796846626.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
-              "tid": 1796854258.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-              "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-              "tid": 1796847998.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Rubio defends Trump's Venezuela oil deals",
-              "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
-              "tid": 1796844002.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-              "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-              "tid": 1796862917.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-              "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-              "tid": 1796847998.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Rubio defends Trump's Venezuela oil deals",
-              "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
-              "tid": 1796844002.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-              "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-              "tid": 1796862917.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
-      "kallor": [
-        {
-          "namn": "El Tiempo",
-          "rubrik": "Marco Rubio rechazó que un eventual gobierno de María Corina Machado revise los acuerdos petroleros entre Venezuela y EE. UU.: 'Sumamente destructivo'",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263",
-          "tid": 1796872865.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
-          "tid": 1796854258.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-          "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-          "tid": 1796847998.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Marco Rubio: “Sería muy destructivo para Venezuela” no respetar los acuerdos petroleros pactados con EE UU",
-          "url": "https://elpais.com/us/2026-12-09/marco-rubio-seria-muy-destructivo-para-venezuela-no-respetar-los-acuerdos-petroleros-pactados-con-ee-uu.html",
-          "tid": 1796846626.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Rubio defends Trump's Venezuela oil deals",
-          "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
-          "tid": 1796844002.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-          "tid": 1796862917.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "120e70485d",
-      "amnen": [
-        "ai",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "ai"
-      ],
-      "poang": 27.6,
-      "vikt": {
-        "bredd": 0.079,
-        "regioner": {
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 68,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T08:15:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.697,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US National Security Agency working to defend AI companies against foreign spies",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-national-security-agency-working-to-defend-ai-companies-against-foreign-spies-101796801625542.html",
-              "tid": 1796804112.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "NSA says it's collaborating with AI labs against foreign threats",
-              "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
-              "tid": 1796749068.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US National Security Agency working to defend AI companies against foreign spies",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US National Security Agency working to defend AI companies against foreign spies",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-national-security-agency-working-to-defend-ai-companies-against-foreign-spies-101796801625542.html",
-          "tid": 1796804112.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "NSA says it's collaborating with AI labs against foreign threats",
-          "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
-          "tid": 1796749068.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "2c026f70dc",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 27.4,
-      "vikt": {
-        "bredd": 0.211,
-        "regioner": {
-          "asien": 1,
-          "europa": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T19:56:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.545,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
-              "url": "https://www.straitstimes.com/world/europe/russia-linked-disinformation-targets-pro-ukraine-french-presidential-hopefuls-report",
-              "tid": 1796846161.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
-              "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
-              "tid": 1796842741.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-              "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-              "tid": 1796808665.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Western ‘trainers’ in Ukraine are one flex away from creating targets for Russia",
-              "url": "https://rt-english.com/news/649880-eu-ukraine-trainers-targets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796838717.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
-          "url": "https://www.straitstimes.com/world/europe/russia-linked-disinformation-targets-pro-ukraine-french-presidential-hopefuls-report",
-          "tid": 1796846161.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
-          "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
-          "tid": 1796842741.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "tid": 1796808665.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Western ‘trainers’ in Ukraine are one flex away from creating targets for Russia",
-          "url": "https://rt-english.com/news/649880-eu-ukraine-trainers-targets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796838717.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "658229f135",
-      "amnen": [
-        "afrika",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "afrika": 2
-        },
-        "timmar": 78,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T11:32:35+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.57,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
-              "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
-              "tid": 1796815955.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Africa: All of Africa Today - December 9, 2026",
-              "url": "https://allafrica.com/stories/202612090170.html",
-              "tid": 1796799694.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
-      "kallor": [
-        {
-          "namn": "Africanews",
-          "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
-          "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
-          "tid": 1796815955.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Africa: All of Africa Today - December 9, 2026",
-          "url": "https://allafrica.com/stories/202612090170.html",
-          "tid": 1796799694.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "475eacaeaf",
       "amnen": [
         "marknader",
@@ -2505,30 +1457,30 @@
         "marknader",
         "usa"
       ],
-      "poang": 27.3,
+      "poang": 28.2,
       "vikt": {
-        "bredd": 1.009,
+        "bredd": 1.066,
         "regioner": {
           "asien": 7,
-          "europa": 5,
+          "europa": 6,
           "usa": 6,
           "sverige": 1,
           "mellanostern": 1
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 20,
+      "antal_kallor": 21,
       "har_primarkalla": false,
       "senast": "2026-12-10T03:50:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.59,
+      "sammanhang": 0.604,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2575,9 +1527,9 @@
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Fed chief Kevin Warsh says he did not receive Trump aide's email urging rate cuts",
-              "url": "https://www.hindustantimes.com/world-news/us-news/fed-chief-kevin-warsh-says-he-did-not-receive-trump-aides-email-urging-rate-cuts-101796849928880.html",
-              "tid": 1796852446.0,
+              "rubrik": "Trump says Fed is trying to 'kill' US economy with rate hikes",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-fed-is-trying-to-kill-us-economy-with-rate-hikes-101796855737695.html",
+              "tid": 1796856859.0,
               "statskontrollerad": false
             },
             {
@@ -2604,6 +1556,14 @@
               "rubrik": "Trump lashes out at Fed after US interest rate hike",
               "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
               "tid": 1796863140.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Federal Reserve defies Trump with second rate hike",
+              "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
+              "tid": 1796853039.0,
               "statskontrollerad": false
             },
             {
@@ -2839,6 +1799,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump says Fed is trying to 'kill' US economy with rate hikes",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-fed-is-trying-to-kill-us-economy-with-rate-hikes-101796855737695.html",
+          "tid": 1796856859.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Vox",
           "rubrik": "How the Fed’s interest rate hike affects you",
           "url": "https://www.vox.com/today-explained-newsletter/513655/dec-2026-interest-rate-hike",
@@ -2851,6 +1823,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "France 24",
+          "rubrik": "Federal Reserve defies Trump with second rate hike",
+          "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
+          "tid": 1796853039.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Axios",
           "rubrik": "Fed raises rates, sees more to come in '27",
           "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
@@ -2859,18 +1843,6 @@
           "typ": "media",
           "land": "US",
           "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Fed chief Kevin Warsh says he did not receive Trump aide's email urging rate cuts",
-          "url": "https://www.hindustantimes.com/world-news/us-news/fed-chief-kevin-warsh-says-he-did-not-receive-trump-aides-email-urging-rate-cuts-101796849928880.html",
-          "tid": 1796852446.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -3014,7 +1986,645 @@
       },
       "autopilot": [
         "inget utkast",
+        "ingen källkontroll",
+        "troligen hopslagna händelser"
+      ],
+      "data": null
+    },
+    {
+      "id": "813b6c7328",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 28.2,
+      "vikt": {
+        "bredd": 0.423,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 2,
+          "usa": 1
+        },
+        "timmar": 71,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T02:06:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.727,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
+              "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
+              "tid": 1796868360.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
+              "url": "https://www.straitstimes.com/world/united-states/us-congress-drops-plan-for-closer-israel-military-ties",
+              "tid": 1796840628.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Congress drops plan to merge US and Israeli military elements, with caveats",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats",
+              "tid": 1796855340.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-congress-backs-more-money-military-drops-plan-closer-israel-ties",
+              "tid": 1796841997.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Defense News",
+              "land": "US",
+              "rubrik": "US-Israel integration measures dropped from defense bill, sources say",
+              "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
+              "tid": 1796823210.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
+      "kallor": [
+        {
+          "namn": "The Japan Times",
+          "rubrik": "U.S. Congress backs more money for military, drops plan on Israel ties",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
+          "tid": 1796868360.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Congress drops plan to merge US and Israeli military elements, with caveats",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats",
+          "tid": 1796855340.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-congress-backs-more-money-military-drops-plan-closer-israel-ties",
+          "tid": 1796841997.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US Congress backs more money for military, drops plan for closer Israel ties",
+          "url": "https://www.straitstimes.com/world/united-states/us-congress-drops-plan-for-closer-israel-military-ties",
+          "tid": 1796840628.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Defense News",
+          "rubrik": "US-Israel integration measures dropped from defense bill, sources say",
+          "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
+          "tid": 1796823210.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "d7c386a3a2",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.0,
+      "vikt": {
+        "bredd": 0.345,
+        "regioner": {
+          "afrika": 2,
+          "asien": 1
+        },
+        "timmar": 81,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T04:46:20+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.729,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Nigeria: Police Confirm 19 Students Abducted in Kogi Secondary School Attack",
+              "url": "https://allafrica.com/stories/202612100030.html",
+              "tid": 1796877980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Premium Times",
+              "land": "NG",
+              "rubrik": "Kogi School Attack: Police confirm 25 students abducted",
+              "url": "https://www.premiumtimesng.com/news/headlines/931383-kogi-school-attack-police-confirm-25-students-abducted.html",
+              "tid": 1796877859.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Gunmen raid Nigerian school, kidnap 25 students, kill teacher: police",
+              "url": "https://www.hindustantimes.com/world-news/us-news/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-101796846077850.html",
+              "tid": 1796846077.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Nigeria: Police Confirm 19 Students Abducted in Kogi Secondary School Attack",
+      "kallor": [
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Nigeria: Police Confirm 19 Students Abducted in Kogi Secondary School Attack",
+          "url": "https://allafrica.com/stories/202612100030.html",
+          "tid": 1796877980.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Premium Times",
+          "rubrik": "Kogi School Attack: Police confirm 25 students abducted",
+          "url": "https://www.premiumtimesng.com/news/headlines/931383-kogi-school-attack-police-confirm-25-students-abducted.html",
+          "tid": 1796877859.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Gunmen raid Nigerian school, kidnap 25 students, kill teacher: police",
+          "url": "https://www.hindustantimes.com/world-news/us-news/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-101796846077850.html",
+          "tid": 1796846077.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "0fcb757a0e",
+      "amnen": [
+        "asien",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.8,
+      "vikt": {
+        "bredd": 0.176,
+        "regioner": {
+          "asien": 3
+        },
+        "timmar": 56,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T05:01:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.673,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Marco Rubio says trade deals with Canada, India likely need more time",
+              "url": "https://www.straitstimes.com/world/united-states/marco-rubio-says-trade-deals-with-canada-india-likely-need-more-time",
+              "tid": 1796878860.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
+              "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
+              "tid": 1796857623.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US-India trade deal 'very close' but not ready for announcement, says Rubio",
+              "url": "https://www.hindustantimes.com/world-news/us-news/usindia-trade-deal-very-close-but-not-ready-for-announcement-says-marco-rubio-101796854119540.html",
+              "tid": 1796855181.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Marco Rubio says trade deals with Canada, India likely need more time",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Marco Rubio says trade deals with Canada, India likely need more time",
+          "url": "https://www.straitstimes.com/world/united-states/marco-rubio-says-trade-deals-with-canada-india-likely-need-more-time",
+          "tid": 1796878860.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
+          "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
+          "tid": 1796857623.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US-India trade deal 'very close' but not ready for announcement, says Rubio",
+          "url": "https://www.hindustantimes.com/world-news/us-news/usindia-trade-deal-very-close-but-not-ready-for-announcement-says-marco-rubio-101796854119540.html",
+          "tid": 1796855181.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "2c026f70dc",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 27.4,
+      "vikt": {
+        "bredd": 0.211,
+        "regioner": {
+          "asien": 1,
+          "europa": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-09T19:56:01+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.545,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
+              "url": "https://www.straitstimes.com/world/europe/russia-linked-disinformation-targets-pro-ukraine-french-presidential-hopefuls-report",
+              "tid": 1796846161.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+              "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+              "tid": 1796842741.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+              "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+              "tid": 1796808665.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Western ‘trainers’ in Ukraine are one flex away from creating targets for Russia",
+              "url": "https://rt-english.com/news/649880-eu-ukraine-trainers-targets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1796838717.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Russia-linked disinformation targets pro-Ukraine French presidential hopefuls: Report",
+          "url": "https://www.straitstimes.com/world/europe/russia-linked-disinformation-targets-pro-ukraine-french-presidential-hopefuls-report",
+          "tid": 1796846161.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+          "tid": 1796842741.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "tid": 1796808665.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Western ‘trainers’ in Ukraine are one flex away from creating targets for Russia",
+          "url": "https://rt-english.com/news/649880-eu-ukraine-trainers-targets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1796838717.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "658229f135",
+      "amnen": [
+        "afrika",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.3,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "afrika": 2
+        },
+        "timmar": 79,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-09T11:32:35+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.57,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
+              "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
+              "tid": 1796815955.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Africa: All of Africa Today - December 9, 2026",
+              "url": "https://allafrica.com/stories/202612090170.html",
+              "tid": 1796799694.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
+      "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "Pix of the Day, 9th December 2026: UN warns against Africa's role in drug trade",
+          "url": "http://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/",
+          "tid": 1796815955.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Africa: All of Africa Today - December 9, 2026",
+          "url": "https://allafrica.com/stories/202612090170.html",
+          "tid": 1796799694.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
       ],
       "data": null
     },
@@ -3033,7 +2643,7 @@
           "europa": 3,
           "sverige": 1
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3164,13 +2774,13 @@
         "asien"
       ],
       "amnen_sektion": [],
-      "poang": 27.0,
+      "poang": 27.1,
       "vikt": {
         "bredd": 0.176,
         "regioner": {
           "asien": 3
         },
-        "timmar": 47,
+        "timmar": 48,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3181,7 +2791,7 @@
       "maste": false,
       "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-09T18:31:28+00:00",
+      "senast": "2026-12-10T04:11:11+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -3198,7 +2808,7 @@
               "land": "IN",
               "rubrik": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
               "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-              "tid": 1796841088.0,
+              "tid": 1796875871.0,
               "statskontrollerad": false
             },
             {
@@ -3230,7 +2840,7 @@
           "namn": "The Hindu",
           "rubrik": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
           "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-          "tid": 1796841088.0,
+          "tid": 1796875871.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -3271,6 +2881,212 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "efb319991e",
+      "amnen": [
+        "halvledare",
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "halvledare",
+        "usa"
+      ],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.079,
+        "regioner": {
+          "asien": 1,
+          "usa": 1
+        },
+        "timmar": 56,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T00:35:17+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.546,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
+              "tid": 1796854258.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+              "tid": 1796862917.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+      "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "‘Not passing the buck’: Rubio distances from Nvidia scandal, defends Xi-Trump diplomacy",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy",
+          "tid": 1796854258.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+          "tid": 1796862917.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "47dec38e2e",
+      "amnen": [
+        "rymd"
+      ],
+      "amnen_sektion": [
+        "rymd"
+      ],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.095,
+        "regioner": {
+          "europa": 2
+        },
+        "timmar": 54,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-09T17:15:51+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.646,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russia is chasing European satellites, and Europe must catch up",
+              "url": "https://kyivindependent.com/russia-is-chasing-european-satellites-and-europe-must-catch-up/",
+              "tid": 1796836551.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Russia must be part of a united Europe – German MP (VIDEO)",
+              "url": "https://rt-english.com/news/649840-germany-afd-russia-partner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1796769320.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russia is chasing European satellites, and Europe must catch up",
+      "kallor": [
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russia is chasing European satellites, and Europe must catch up",
+          "url": "https://kyivindependent.com/russia-is-chasing-european-satellites-and-europe-must-catch-up/",
+          "tid": 1796836551.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Russia must be part of a united Europe – German MP (VIDEO)",
+          "url": "https://rt-english.com/news/649840-germany-afd-russia-partner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1796769320.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
         "bara en region"
       ],
       "data": null
@@ -3377,102 +3193,378 @@
       "data": null
     },
     {
-      "id": "47dec38e2e",
+      "id": "cb9110b581",
       "amnen": [
-        "rymd"
+        "usa",
+        "varlden"
       ],
       "amnen_sektion": [
-        "rymd"
+        "usa"
       ],
-      "poang": 26.7,
+      "poang": 26.8,
       "vikt": {
-        "bredd": 0.095,
+        "bredd": 0.29,
         "regioner": {
-          "europa": 2
+          "europa": 2,
+          "latinamerika": 1,
+          "usa": 3
         },
-        "timmar": 53,
+        "timmar": 70,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 6,
       "har_primarkalla": false,
-      "senast": "2026-12-09T17:15:51+00:00",
+      "senast": "2026-12-09T18:58:53+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.646,
+      "sammanhang": 0.631,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "europa"
+          "europa",
+          "latinamerika",
+          "usa"
         ],
         "per_region": {
           "europa": [
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russia is chasing European satellites, and Europe must catch up",
-              "url": "https://kyivindependent.com/russia-is-chasing-european-satellites-and-europe-must-catch-up/",
-              "tid": 1796836551.0,
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
+              "url": "https://english.elpais.com/usa/2026-12-09/with-alexandria-ocasio-cortez-out-of-the-race-democratic-progressives-search-for-a-white-house-candidate.html",
+              "tid": 1796808136.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Russia must be part of a united Europe – German MP (VIDEO)",
-              "url": "https://rt-english.com/news/649840-germany-afd-russia-partner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1796769320.0,
-              "statskontrollerad": true
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+              "tid": 1796784875.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
+              "url": "https://english.elpais.com/usa/2026-12-09/with-alexandria-ocasio-cortez-out-of-the-race-democratic-progressives-search-for-a-white-house-candidate.html",
+              "tid": 1796808136.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Why AOC passed on a run for the White House",
+              "url": "https://www.axios.com/2026/12/08/aoc-decision-why-white-house-2028",
+              "tid": 1796760003.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+              "tid": 1796842733.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Why Ocasio-Cortez’s Senate run is a big deal in Democratic politics",
+              "url": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/",
+              "tid": 1796758258.0,
+              "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
-        "usa_blind": null
+        "usa_blind": "mest_bla"
       },
-      "reserv_rubrik": "Russia is chasing European satellites, and Europe must catch up",
+      "reserv_rubrik": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
       "kallor": [
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russia is chasing European satellites, and Europe must catch up",
-          "url": "https://kyivindependent.com/russia-is-chasing-european-satellites-and-europe-must-catch-up/",
-          "tid": 1796836551.0,
+          "namn": "El País (English)",
+          "rubrik": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
+          "url": "https://english.elpais.com/usa/2026-12-09/with-alexandria-ocasio-cortez-out-of-the-race-democratic-progressives-search-for-a-white-house-candidate.html",
+          "tid": 1796808136.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "UA",
+          "land": "ES",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "RT",
-          "rubrik": "Russia must be part of a united Europe – German MP (VIDEO)",
-          "url": "https://rt-english.com/news/649840-germany-afd-russia-partner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1796769320.0,
+          "namn": "El País América",
+          "rubrik": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
+          "url": "https://english.elpais.com/usa/2026-12-09/with-alexandria-ocasio-cortez-out-of-the-race-democratic-progressives-search-for-a-white-house-candidate.html",
+          "tid": 1796808136.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "tid": 1796784875.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
           "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Why AOC passed on a run for the White House",
+          "url": "https://www.axios.com/2026/12/08/aoc-decision-why-white-house-2028",
+          "tid": 1796760003.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+          "tid": 1796842733.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Why Ocasio-Cortez’s Senate run is a big deal in Democratic politics",
+          "url": "https://www.washingtonpost.com/politics/2026/12/08/why-aoc-senate-run-is-big-deal-democratic-politics/",
+          "tid": 1796758258.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 1
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "b8da4c6ebf",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.7,
+      "vikt": {
+        "bredd": 0.139,
+        "regioner": {
+          "usa": 4,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T04:35:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.523,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
+              "url": "https://www.foxnews.com/politics/vance-warns-republicans-risk-losing-young-americans-socialism-details-el-sayed-meeting",
+              "tid": 1796877328.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "JD Vance – self-described ‘procrastinator’ – says he has plenty of time to decide on 2028 run",
+              "url": "https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/",
+              "tid": 1796876456.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Vance says ‘I don’t know’ about 2028 run, details meeting with el Sayed",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4829251/vance-i-dont-know-2028-run-meeting-el-sayed/",
+              "tid": 1796873544.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Vance to Hannity on 2028 presidential run: 'I don't know'",
+              "url": "https://thehill.com/homenews/campaign/6270632-vance-undecided-2028-presidential-run/",
+              "tid": 1796872566.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "JD Vance to weigh 2028 presidential bid in new year: 'I'm a bit of a procrastinator'",
+              "url": "https://www.hindustantimes.com/world-news/us-news/jd-vance-to-weigh-2028-presidential-bid-in-new-year-im-a-bit-of-a-procrastinator-101796858940371.html",
+              "tid": 1796859912.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
+              "url": "https://www.foxnews.com/politics/vance-warns-republicans-risk-losing-young-americans-socialism-details-el-sayed-meeting",
+              "tid": 1796877328.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "New York Post",
+              "rubrik": "JD Vance – self-described ‘procrastinator’ – says he has plenty of time to decide on 2028 run",
+              "url": "https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/",
+              "tid": 1796876456.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Vance says ‘I don’t know’ about 2028 run, details meeting with el Sayed",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4829251/vance-i-dont-know-2028-run-meeting-el-sayed/",
+              "tid": 1796873544.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Vance to Hannity on 2028 presidential run: 'I don't know'",
+              "url": "https://thehill.com/homenews/campaign/6270632-vance-undecided-2028-presidential-run/",
+              "tid": 1796872566.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
+        "usa_blind": "mest_rod"
+      },
+      "reserv_rubrik": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
+      "kallor": [
+        {
+          "namn": "Fox News",
+          "rubrik": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
+          "url": "https://www.foxnews.com/politics/vance-warns-republicans-risk-losing-young-americans-socialism-details-el-sayed-meeting",
+          "tid": 1796877328.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "JD Vance – self-described ‘procrastinator’ – says he has plenty of time to decide on 2028 run",
+          "url": "https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/",
+          "tid": 1796876456.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Washington Examiner",
+          "rubrik": "Vance says ‘I don’t know’ about 2028 run, details meeting with el Sayed",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4829251/vance-i-dont-know-2028-run-meeting-el-sayed/",
+          "tid": 1796873544.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Vance to Hannity on 2028 presidential run: 'I don't know'",
+          "url": "https://thehill.com/homenews/campaign/6270632-vance-undecided-2028-presidential-run/",
+          "tid": 1796872566.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "JD Vance to weigh 2028 presidential bid in new year: 'I'm a bit of a procrastinator'",
+          "url": "https://www.hindustantimes.com/world-news/us-news/jd-vance-to-weigh-2028-presidential-bid-in-new-year-im-a-bit-of-a-procrastinator-101796858940371.html",
+          "tid": 1796859912.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3775,174 +3867,6 @@
       "data": null
     },
     {
-      "id": "81ca9ab578",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 26.4,
-      "vikt": {
-        "bredd": 0.108,
-        "regioner": {
-          "europa": 1,
-          "usa": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T13:14:34+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.661,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
-              "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
-              "tid": 1796822074.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Politico",
-              "land": "US",
-              "rubrik": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-              "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-              "tid": 1796813100.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Vox",
-              "land": "US",
-              "rubrik": "Why Trump is threatening Ukraine and Europe",
-              "url": "https://www.vox.com/the-logoff-newsletter-trump/513675/trump-europe-ukraine-threats-government-shutdown",
-              "tid": 1796769600.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
-              "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
-              "tid": 1796746980.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "Politico",
-              "rubrik": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-              "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-              "tid": 1796813100.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "Vox",
-              "rubrik": "Why Trump is threatening Ukraine and Europe",
-              "url": "https://www.vox.com/the-logoff-newsletter-trump/513675/trump-europe-ukraine-threats-government-shutdown",
-              "tid": 1796769600.0,
-              "lutning": "vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
-              "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
-              "tid": 1796746980.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
-      "kallor": [
-        {
-          "namn": "Meduza",
-          "rubrik": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
-          "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
-          "tid": 1796822074.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Politico",
-          "rubrik": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-          "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-          "tid": 1796813100.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Vox",
-          "rubrik": "Why Trump is threatening Ukraine and Europe",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/513675/trump-europe-ukraine-threats-government-shutdown",
-          "tid": 1796769600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
-          "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
-          "tid": 1796746980.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "413ed8b26f",
       "amnen": [
         "usa"
@@ -4064,6 +3988,122 @@
       "data": null
     },
     {
+      "id": "4cbb86bd4d",
+      "amnen": [
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 25.3,
+      "vikt": {
+        "bredd": 0.246,
+        "regioner": {
+          "sverige": 3
+        },
+        "timmar": 54,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T05:03:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.81,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "David Druid inte tillbaka i Morgonpasset",
+              "url": "https://www.sverigesradio.se/artikel/9359672",
+              "tid": 1796878980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Då är Druid tillbaka i Morgonpasset: ”Inte stolt”",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/4E1kvR/da-ar-druid-tillbaka-i-morgonpasset?utm_medium=rss",
+              "tid": 1796806864.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Då är David Druid tillbaka i ”Morgonpasset”",
+              "url": "https://www.dn.se/kultur/da-ar-david-druid-tillbaka-i-morgonpasset/",
+              "tid": 1796810940.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "David Druid inte tillbaka i Morgonpasset",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "David Druid inte tillbaka i Morgonpasset",
+          "url": "https://www.sverigesradio.se/artikel/9359672",
+          "tid": 1796878980.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Då är Druid tillbaka i Morgonpasset: ”Inte stolt”",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/4E1kvR/da-ar-druid-tillbaka-i-morgonpasset?utm_medium=rss",
+          "tid": 1796806864.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Då är David Druid tillbaka i ”Morgonpasset”",
+          "url": "https://www.dn.se/kultur/da-ar-david-druid-tillbaka-i-morgonpasset/",
+          "tid": 1796810940.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "c38da2ab67",
       "amnen": [
         "noje"
@@ -4071,13 +4111,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 24.8,
+      "poang": 24.9,
       "vikt": {
         "bredd": 0.231,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 50,
+        "timmar": 51,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4187,14 +4227,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 22.7,
+      "poang": 23.0,
       "vikt": {
         "bredd": 0.305,
         "regioner": {
           "europa": 3,
           "afrika": 1
         },
-        "timmar": 12,
+        "timmar": 13,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4332,13 +4372,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.0,
+      "poang": 21.5,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4432,13 +4472,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.3,
+      "poang": 20.6,
       "vikt": {
         "bredd": 0.231,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4550,13 +4590,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.1,
+      "poang": 20.3,
       "vikt": {
         "bredd": 0.231,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 16,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4669,13 +4709,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.9,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4765,13 +4805,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 17.8,
+      "poang": 18.1,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4854,119 +4894,18 @@
       "data": null
     },
     {
-      "id": "c38d6e5287",
-      "amnen": [
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 17.4,
-      "vikt": {
-        "bredd": 0.154,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 10,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T18:02:03+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.104,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Experten: Då kan bitcoin vara värt noll",
-              "url": "https://www.di.se/nyheter/experten-da-kan-bitcoin-vara-vart-noll/",
-              "tid": 1796839323.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Experten om profilernas privata chattar: ”Kan vara falsk marknadsföring”",
-              "url": "https://www.dn.se/sverige/experten-om-profilernas-privata-chattar-kan-vara-falsk-marknadsforing/",
-              "tid": 1796754083.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Experten: Då kan bitcoin vara värt noll",
-      "kallor": [
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Experten: Då kan bitcoin vara värt noll",
-          "url": "https://www.di.se/nyheter/experten-da-kan-bitcoin-vara-vart-noll/",
-          "tid": 1796839323.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Experten om profilernas privata chattar: ”Kan vara falsk marknadsföring”",
-          "url": "https://www.dn.se/sverige/experten-om-profilernas-privata-chattar-kan-vara-falsk-marknadsforing/",
-          "tid": 1796754083.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "4186bb19c0",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 17.3,
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 17.9,
       "vikt": {
-        "bredd": 0.402,
+        "bredd": 0.343,
         "regioner": {
           "mellanostern": 1,
           "afrika": 1,
-          "europa": 1,
-          "asien": 1
+          "europa": 1
         },
-        "timmar": 2,
+        "timmar": 3,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4975,18 +4914,17 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 3,
       "har_primarkalla": false,
       "senast": "2026-12-10T02:30:25+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.479,
+      "sammanhang": 0.443,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "afrika",
-          "asien",
           "europa",
           "mellanostern"
         ],
@@ -5018,16 +4956,6 @@
               "rubrik": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
               "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
               "tid": 1796842200.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "South Africans see Nobel Peace Prize as 'a win over Trump', laureate Pillay says",
-              "url": "https://www.straitstimes.com/world/europe/south-africans-see-nobel-peace-prize-as-a-win-over-trump-laureate-pillay-says",
-              "tid": 1796831906.0,
               "statskontrollerad": false
             }
           ]
@@ -5074,18 +5002,6 @@
           "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "South Africans see Nobel Peace Prize as 'a win over Trump', laureate Pillay says",
-          "url": "https://www.straitstimes.com/world/europe/south-africans-see-nobel-peace-prize-as-a-win-over-trump-laureate-pillay-says",
-          "tid": 1796831906.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
@@ -5109,13 +5025,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 17.2,
+      "poang": 17.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 9,
+        "timmar": 10,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5198,158 +5114,6 @@
       "data": null
     },
     {
-      "id": "26748a086b",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 13.0,
-      "vikt": {
-        "bredd": 0.15,
-        "regioner": {
-          "global": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": true,
-      "senast": "2026-12-09T05:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "global"
-        ],
-        "per_region": {
-          "global": [
-            {
-              "kalla": "arXiv cs.AI",
-              "land": "INT",
-              "rubrik": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-              "url": "https://arxiv.org/abs/2612.12533",
-              "tid": 1796792400.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-      "kallor": [
-        {
-          "namn": "arXiv cs.AI",
-          "rubrik": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-          "url": "https://arxiv.org/abs/2612.12533",
-          "tid": 1796792400.0,
-          "betalvagg": false,
-          "typ": "forskning",
-          "land": "INT",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "94adbd1dd6",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 13.0,
-      "vikt": {
-        "bredd": 0.15,
-        "regioner": {
-          "global": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": true,
-      "senast": "2026-12-09T05:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "global"
-        ],
-        "per_region": {
-          "global": [
-            {
-              "kalla": "arXiv cs.AI",
-              "land": "INT",
-              "rubrik": "How Large Language Models Misrepresent American Climate Opinions",
-              "url": "https://arxiv.org/abs/2512.23889",
-              "tid": 1796792400.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "How Large Language Models Misrepresent American Climate Opinions",
-      "kallor": [
-        {
-          "namn": "arXiv cs.AI",
-          "rubrik": "How Large Language Models Misrepresent American Climate Opinions",
-          "url": "https://arxiv.org/abs/2512.23889",
-          "tid": 1796792400.0,
-          "betalvagg": false,
-          "typ": "forskning",
-          "land": "INT",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "b16962c6d1",
       "amnen": [
         "mellanostern"
@@ -5410,6 +5174,164 @@
           "typ": "media",
           "land": "GB",
           "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "b38bf4c837",
+      "amnen": [
+        "afrika",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 12.9,
+      "vikt": {
+        "bredd": 0.143,
+        "regioner": {
+          "afrika": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-09T11:13:22+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Africa: Burkina Faso's Pioneering Climate Security Strategy Could Boost Sahel Stability",
+              "url": "https://allafrica.com/stories/202612090310.html",
+              "tid": 1796814802.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Africa: Burkina Faso's Pioneering Climate Security Strategy Could Boost Sahel Stability",
+      "kallor": [
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Africa: Burkina Faso's Pioneering Climate Security Strategy Could Boost Sahel Stability",
+          "url": "https://allafrica.com/stories/202612090310.html",
+          "tid": 1796814802.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "f5273db42c",
+      "amnen": [
+        "afrika",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 12.9,
+      "vikt": {
+        "bredd": 0.143,
+        "regioner": {
+          "afrika": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-09T11:12:23+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Zambia: At Chiyobola Dam, a First Look At What Zambia's U.S.$25.1bn Climate Plan Must Deliver",
+              "url": "https://allafrica.com/stories/202612090308.html",
+              "tid": 1796814743.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Zambia: At Chiyobola Dam, a First Look At What Zambia's U.S.$25.1bn Climate Plan Must Deliver",
+      "kallor": [
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Zambia: At Chiyobola Dam, a First Look At What Zambia's U.S.$25.1bn Climate Plan Must Deliver",
+          "url": "https://allafrica.com/stories/202612090308.html",
+          "tid": 1796814743.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         }
@@ -5502,6 +5424,87 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "9c2b4ab7c2",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-10T04:39:21+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+              "url": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303",
+              "tid": 1796877561.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
+          "url": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303",
+          "tid": 1796877561.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
       ],
       "data": null
     },
@@ -5666,94 +5669,13 @@
         "färre än två svenska källor"
       ],
       "data": null
-    },
-    {
-      "id": "536aff1bd3",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-09T22:03:23+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
-              "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13011017#liveblog-embed",
-              "tid": 1796853803.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
-      "kallor": [
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
-          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13011017#liveblog-embed",
-          "tid": 1796853803.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
     }
   ],
   "kallrapport": [
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 40,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -5765,7 +5687,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 82,
+      "artiklar": 84,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5789,7 +5711,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 20,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5837,7 +5759,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -5849,7 +5771,7 @@
     {
       "id": "lemonde",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 14,
       "url": "https://www.lemonde.fr/en/rss/une.xml"
     },
     {
@@ -5873,7 +5795,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 18,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -5897,19 +5819,19 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 72,
+      "artiklar": 70,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 44,
+      "artiklar": 42,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 37,
+      "artiklar": 34,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -5969,7 +5891,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 42,
+      "artiklar": 43,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -6003,7 +5925,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 28,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6014,9 +5936,8 @@
     },
     {
       "id": "arxiv-ai",
-      "ok": true,
-      "artiklar": 474,
-      "url": "https://rss.arxiv.org/rss/cs.AI"
+      "ok": false,
+      "fel": "inga artiklar"
     },
     {
       "id": "hf-blog",
@@ -6039,7 +5960,7 @@
     {
       "id": "mit-tr",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://www.technologyreview.com/feed/"
     },
     {
@@ -6087,7 +6008,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 31,
+      "artiklar": 29,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -6129,7 +6050,7 @@
     {
       "id": "google-ai",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 2,
       "url": "https://blog.google/technology/ai/rss/"
     },
     {
@@ -6146,7 +6067,7 @@
     {
       "id": "nvidia",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://blogs.nvidia.com/feed/"
     },
     {
@@ -6163,7 +6084,7 @@
     {
       "id": "wired-ai",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 5,
       "url": "https://www.wired.com/feed/tag/ai/latest/rss"
     },
     {
@@ -6216,13 +6137,13 @@
     {
       "id": "politico",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 4,
       "url": "https://rss.politico.com/politics-news.xml"
     },
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 18,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
@@ -6251,7 +6172,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 31,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -6299,7 +6220,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 22,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6311,7 +6232,7 @@
     {
       "id": "simon-willison",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 9,
       "url": "https://simonwillison.net/atom/everything/"
     },
     {
@@ -6323,7 +6244,7 @@
     {
       "id": "batimes",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 7,
       "url": "https://www.batimes.com.ar/feed"
     },
     {
@@ -6341,7 +6262,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 87,
+      "artiklar": 86,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6353,7 +6274,7 @@
     {
       "id": "allafrica",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 31,
       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
     },
     {
@@ -6401,7 +6322,7 @@
     {
       "id": "tehrantimes",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 26,
       "url": "https://www.tehrantimes.com/rss"
     },
     {
@@ -6419,7 +6340,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 101,
+      "artiklar": 102,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -6430,9 +6351,8 @@
     },
     {
       "id": "bangkokpost",
-      "ok": true,
-      "artiklar": 10,
-      "url": "https://www.bangkokpost.com/rss/data/topstories.xml"
+      "ok": false,
+      "fel": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "rappler",
@@ -6461,7 +6381,7 @@
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -6491,7 +6411,7 @@
     {
       "id": "notesfrompoland",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://notesfrompoland.com/feed/"
     },
     {
@@ -6538,7 +6458,7 @@
     {
       "id": "hrw",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://www.hrw.org/rss/news"
     },
     {
@@ -6550,7 +6470,7 @@
     {
       "id": "cpj",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://cpj.org/feed/"
     },
     {
@@ -6568,7 +6488,7 @@
     {
       "id": "mongabay",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://news.mongabay.com/feed/"
     },
     {
