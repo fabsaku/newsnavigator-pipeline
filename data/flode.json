@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-14T07:06:09.440339+00:00",
+  "skapad": "2026-12-14T07:56:12.236051+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -7,20 +7,21 @@
       "id": "8cb4d234d1",
       "amnen": [
         "geopolitik",
-        "usa"
+        "usa",
+        "varlden"
       ],
       "amnen_sektion": [
         "geopolitik",
         "usa"
       ],
-      "poang": 37.4,
+      "poang": 36.2,
       "vikt": {
-        "bredd": 0.91,
+        "bredd": 0.795,
         "regioner": {
-          "usa": 2,
           "asien": 2,
           "norden": 2,
-          "europa": 3
+          "europa": 1,
+          "usa": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -31,16 +32,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 6,
       "har_primarkalla": false,
-      "senast": "2026-12-13T18:16:03+00:00",
+      "senast": "2026-12-13T17:41:18+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1CEh6SkwwDa86c44VMR, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1G43AMBGfMQEM6Sp7YU, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.614,
+      "sammanhang": 0.619,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -50,24 +51,6 @@
           "usa"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Zelenskyy Warns Partners Against Welcoming Russia Back As Trump Presses Him To 'Make A Deal'",
-              "url": "https://www.huffpost.com/entry/russia-ukraine-war-zelenskyy-warns-partners_n_6b1edf22e4b0ae36ddeb82e1",
-              "tid": 1797185763.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
-              "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
-              "tid": 1797117300.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
               "kalla": "The Hindu",
@@ -112,44 +95,26 @@
               "url": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf",
               "tid": 1797170100.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "usa": [
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
-              "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
-              "tid": 1797157975.0,
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
+              "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
+              "tid": 1797117300.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump details heated phone call with Zelensky",
-              "url": "https://rt-english.com/news/650085-trump-zelensky-ukraine-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797151827.0,
-              "statskontrollerad": true
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Zelenskyy Warns Partners Against Welcoming Russia Back As Trump Presses Him To 'Make A Deal'",
+      "reserv_rubrik": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
       "kallor": [
-        {
-          "namn": "HuffPost",
-          "rubrik": "Zelenskyy Warns Partners Against Welcoming Russia Back As Trump Presses Him To 'Make A Deal'",
-          "url": "https://www.huffpost.com/entry/russia-ukraine-war-zelenskyy-warns-partners_n_6b1edf22e4b0ae36ddeb82e1",
-          "tid": 1797185763.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
         {
           "namn": "The Hindu",
           "rubrik": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
@@ -211,18 +176,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
-          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
-          "tid": 1797157975.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Washington Post",
           "rubrik": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
           "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
@@ -233,18 +186,6 @@
           "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Trump details heated phone call with Zelensky",
-          "url": "https://rt-english.com/news/650085-trump-zelensky-ukraine-deal/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797151827.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -259,25 +200,26 @@
       "data": null
     },
     {
-      "id": "900e98a6f5",
+      "id": "9c4e01b219",
       "amnen": [
+        "geopolitik",
         "usa"
       ],
       "amnen_sektion": [
+        "geopolitik",
         "usa"
       ],
-      "poang": 34.9,
+      "poang": 32.6,
       "vikt": {
-        "bredd": 1.079,
+        "bredd": 0.434,
         "regioner": {
-          "mellanostern": 1,
-          "asien": 5,
-          "afrika": 1,
-          "latinamerika": 2,
-          "europa": 4,
-          "usa": 2
+          "asien": 1,
+          "europa": 1,
+          "usa": 3,
+          "latinamerika": 1,
+          "mellanostern": 1
         },
-        "timmar": 36,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -286,20 +228,19 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 15,
+      "antal_kallor": 7,
       "har_primarkalla": false,
-      "senast": "2026-12-14T06:46:28+00:00",
+      "senast": "2026-12-14T05:54:33+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1CEh7BTovRPyLQY9kgx, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1G43Aqcon9L4Ue6uxGg, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.554,
+      "sammanhang": 0.588,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika",
           "asien",
           "europa",
           "latinamerika",
@@ -307,65 +248,49 @@
           "usa"
         ],
         "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Trump gathers world leaders in south Florida for G20 summit",
-              "url": "https://www.al-monitor.com/originals/2026/12/trump-gathers-world-leaders-south-florida-g20-summit",
-              "tid": 1797230788.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Trump hosts G20 leaders in Florida as Putin's virtual address sparks tensions",
-              "url": "https://www.hindustantimes.com/world-news/trump-hosts-g20-leaders-in-florida-as-putins-virtual-address-sparks-tensions-101797227718420.html",
-              "tid": 1797227987.0,
+              "rubrik": "Trump-Xi meeting, Iran war, Ukraine: 5 key flashpoints at G20 summit",
+              "url": "https://www.hindustantimes.com/world-news/trump-xi-meeting-iran-war-ukraine-nvidia-5-key-flashpoints-at-g20-summit-101797227356791.html",
+              "tid": 1797227673.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-              "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
-              "tid": 1797219566.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-              "url": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-              "tid": 1797200700.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
-              "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
-              "tid": 1797154440.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Trump says Putin will attend G20 virtually",
-              "url": "https://news.cgtn.com/news/2026-12-13/news-1SPLSG7jstO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797125857.0,
-              "statskontrollerad": true
             }
           ],
-          "afrika": [
+          "europa": [
             {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Kenya: President Ruto Joins World Leaders for Trump-Hosted G20 Summit in Miami",
-              "url": "https://allafrica.com/stories/202612140112.html",
-              "tid": 1797226279.0,
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
+              "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1797222600.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+              "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+              "tid": 1797222320.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Trump stokes drama with G20 invite list: 5 things to know",
+              "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+              "tid": 1797199200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Trump at war: The way forward in Iran",
+              "url": "https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/",
+              "tid": 1797188700.0,
               "statskontrollerad": false
             }
           ],
@@ -377,140 +302,85 @@
               "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-reune-al-g20-en-una-cumbre-que-expone-las-divisiones-entre-las-grandes-economias-que-discutiran-y-por-que-putin-participara-a-distancia-3609052",
               "tid": 1797217800.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "Buenos Aires Times",
-              "land": "AR",
-              "rubrik": "Milei heads to US for G20 leaders summit amid tensions with UK",
-              "url": "https://www.batimes.com.ar/news/world/milei-heads-to-us-for-g20-leaders-summit-amid-tensions-with-uk.phtml",
-              "tid": 1797171089.0,
-              "statskontrollerad": false
             }
           ],
-          "europa": [
+          "mellanostern": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "World leaders prepare for G20 summit in Miami",
-              "url": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797213060.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-              "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-              "tid": 1797207638.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "World leaders arrive for Trump-hosted G20 in Florida, Putin to join on Zoom",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/14/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom_6802864_4.html",
-              "tid": 1797203017.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump calls for respect for Putin at G20",
-              "url": "https://rt-english.com/news/650096-burnham-promised-confront-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797207702.0,
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Trump’s G20 summit to focus on pageantry, China ties and Iran",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+              "tid": 1797136200.0,
               "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-              "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
-              "tid": 1797196505.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Putin will join G-20 on Zoom, Trump says",
-              "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
-              "tid": 1797172200.0,
-              "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": true,
         "usa": {
-          "rod": [
+          "mitten": [
             {
-              "kalla": "Fox News",
-              "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-              "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
-              "tid": 1797196505.0,
-              "lutning": "hoger"
+              "kalla": "CNBC",
+              "rubrik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+              "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+              "tid": 1797222320.0,
+              "lutning": "mitten"
+            },
+            {
+              "kalla": "The Hill",
+              "rubrik": "Trump stokes drama with G20 invite list: 5 things to know",
+              "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+              "tid": 1797199200.0,
+              "lutning": "mitten"
             }
           ],
-          "bla": [
+          "rod": [
             {
-              "kalla": "The Washington Post",
-              "rubrik": "Putin will join G-20 on Zoom, Trump says",
-              "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
-              "tid": 1797172200.0,
-              "lutning": "lutar_vanster"
+              "kalla": "Washington Examiner",
+              "rubrik": "Trump at war: The way forward in Iran",
+              "url": "https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/",
+              "tid": 1797188700.0,
+              "lutning": "lutar_hoger"
             }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump gathers world leaders in south Florida for G20 summit",
+      "reserv_rubrik": "Trump-Xi meeting, Iran war, Ukraine: 5 key flashpoints at G20 summit",
       "kallor": [
         {
-          "namn": "Al-Monitor",
-          "rubrik": "Trump gathers world leaders in south Florida for G20 summit",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-gathers-world-leaders-south-florida-g20-summit",
-          "tid": 1797230788.0,
+          "namn": "Hindustan Times",
+          "rubrik": "Trump-Xi meeting, Iran war, Ukraine: 5 key flashpoints at G20 summit",
+          "url": "https://www.hindustantimes.com/world-news/trump-xi-meeting-iran-war-ukraine-nvidia-5-key-flashpoints-at-g20-summit-101797227356791.html",
+          "tid": 1797227673.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Politico Europe",
+          "rubrik": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1797222600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+          "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+          "tid": 1797222320.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump hosts G20 leaders in Florida as Putin's virtual address sparks tensions",
-          "url": "https://www.hindustantimes.com/world-news/trump-hosts-g20-leaders-in-florida-as-putins-virtual-address-sparks-tensions-101797227718420.html",
-          "tid": 1797227987.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Kenya: President Ruto Joins World Leaders for Trump-Hosted G20 Summit in Miami",
-          "url": "https://allafrica.com/stories/202612140112.html",
-          "tid": 1797226279.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-          "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
-          "tid": 1797219566.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -527,275 +397,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Deutsche Welle",
-          "rubrik": "World leaders prepare for G20 summit in Miami",
-          "url": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797213060.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-          "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-          "tid": 1797207638.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-          "url": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-          "tid": 1797200700.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-          "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
-          "tid": 1797196505.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Buenos Aires Times",
-          "rubrik": "Milei heads to US for G20 leaders summit amid tensions with UK",
-          "url": "https://www.batimes.com.ar/news/world/milei-heads-to-us-for-g20-leaders-summit-amid-tensions-with-uk.phtml",
-          "tid": 1797171089.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
-          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
-          "tid": 1797154440.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "World leaders arrive for Trump-hosted G20 in Florida, Putin to join on Zoom",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom_6802864_4.html",
-          "tid": 1797203017.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Putin will join G-20 on Zoom, Trump says",
-          "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
-          "tid": 1797172200.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Trump calls for respect for Putin at G20",
-          "url": "https://rt-english.com/news/650096-burnham-promised-confront-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797207702.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Trump says Putin will attend G20 virtually",
-          "url": "https://news.cgtn.com/news/2026-12-13/news-1SPLSG7jstO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797125857.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "0fcafb9099",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 32.2,
-      "vikt": {
-        "bredd": 0.393,
-        "regioner": {
-          "usa": 3,
-          "mellanostern": 2,
-          "europa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T04:47:00+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1CEh6wExxoLJ4YbLE7g, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.607,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-              "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
-              "tid": 1797220751.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
-              "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
-              "tid": 1797217764.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
-              "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
-              "tid": 1797212939.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-              "tid": 1797220329.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
-              "url": "https://www.al-monitor.com/originals/2026/12/g20-gathering-trump-says-he-will-meet-leaders-france-italy-saudi-defense-minister",
-              "tid": 1797209194.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Saudi Arabia urges Trump to avoid escalation with Iran – Axios",
-              "url": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797223620.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-              "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
-              "tid": 1797220751.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
-              "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
-              "tid": 1797217764.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
-              "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
-              "tid": 1797212939.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-      "kallor": [
-        {
           "namn": "The Hill",
-          "rubrik": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-          "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
-          "tid": 1797220751.0,
+          "rubrik": "Trump stokes drama with G20 invite list: 5 things to know",
+          "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+          "tid": 1797199200.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -804,62 +409,26 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-          "tid": 1797220329.0,
+          "namn": "Washington Examiner",
+          "rubrik": "Trump at war: The way forward in Iran",
+          "url": "https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/",
+          "tid": 1797188700.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "QA",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Trump’s G20 summit to focus on pageantry, China ties and Iran",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+          "tid": 1797136200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
           "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
-          "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
-          "tid": 1797217764.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
-          "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
-          "tid": 1797212939.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
-          "url": "https://www.al-monitor.com/originals/2026/12/g20-gathering-trump-says-he-will-meet-leaders-france-italy-saudi-defense-minister",
-          "tid": 1797209194.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Saudi Arabia urges Trump to avoid escalation with Iran – Axios",
-          "url": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797223620.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -901,7 +470,7 @@
       "senast": "2026-12-13T03:47:23+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1CEh6wVyLuPSM1GmHer, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1G43BapUYkECrn3Uz4i, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -998,6 +567,322 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "900e98a6f5",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 30.5,
+      "vikt": {
+        "bredd": 0.725,
+        "regioner": {
+          "asien": 5,
+          "afrika": 1,
+          "mellanostern": 1,
+          "europa": 2,
+          "usa": 2
+        },
+        "timmar": 29,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 11,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T05:59:47+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Ci1G43M1PxZMt5QgdvT4D, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.572,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump hosts G20 leaders in Florida as Putin's virtual address sparks tensions",
+              "url": "https://www.hindustantimes.com/world-news/trump-hosts-g20-leaders-in-florida-as-putins-virtual-address-sparks-tensions-101797227718420.html",
+              "tid": 1797227987.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Burnham will confront Putin at G20 and risk showdown with Trump",
+              "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+              "tid": 1797220740.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+              "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
+              "tid": 1797219566.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+              "url": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+              "tid": 1797200700.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Trump says Putin will attend G20 virtually",
+              "url": "https://news.cgtn.com/news/2026-12-13/news-1SPLSG7jstO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797125857.0,
+              "statskontrollerad": true
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Kenya: President Ruto Joins World Leaders for Trump-Hosted G20 Summit in Miami",
+              "url": "https://allafrica.com/stories/202612140112.html",
+              "tid": 1797226279.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
+              "url": "https://www.al-monitor.com/originals/2026/12/g20-gathering-trump-says-he-will-meet-leaders-france-italy-saudi-defense-minister",
+              "tid": 1797209194.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+              "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+              "tid": 1797207638.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Trump calls for respect for Putin at G20",
+              "url": "https://rt-english.com/news/650096-burnham-promised-confront-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797207702.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+              "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+              "tid": 1797196505.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Putin will join G-20 on Zoom, Trump says",
+              "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
+              "tid": 1797172200.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+              "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+              "tid": 1797196505.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Putin will join G-20 on Zoom, Trump says",
+              "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
+              "tid": 1797172200.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump hosts G20 leaders in Florida as Putin's virtual address sparks tensions",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump hosts G20 leaders in Florida as Putin's virtual address sparks tensions",
+          "url": "https://www.hindustantimes.com/world-news/trump-hosts-g20-leaders-in-florida-as-putins-virtual-address-sparks-tensions-101797227718420.html",
+          "tid": 1797227987.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Kenya: President Ruto Joins World Leaders for Trump-Hosted G20 Summit in Miami",
+          "url": "https://allafrica.com/stories/202612140112.html",
+          "tid": 1797226279.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Burnham will confront Putin at G20 and risk showdown with Trump",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+          "tid": 1797220740.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+          "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
+          "tid": 1797219566.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
+          "url": "https://www.al-monitor.com/originals/2026/12/g20-gathering-trump-says-he-will-meet-leaders-france-italy-saudi-defense-minister",
+          "tid": 1797209194.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+          "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+          "tid": 1797207638.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+          "url": "https://www.straitstimes.com/world/united-states/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+          "tid": 1797200700.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+          "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+          "tid": 1797196505.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Putin will join G-20 on Zoom, Trump says",
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
+          "tid": 1797172200.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Trump calls for respect for Putin at G20",
+          "url": "https://rt-english.com/news/650096-burnham-promised-confront-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797207702.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Trump says Putin will attend G20 virtually",
+          "url": "https://news.cgtn.com/news/2026-12-13/news-1SPLSG7jstO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797125857.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -1268,14 +1153,234 @@
       "data": null
     },
     {
+      "id": "5136d2c265",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.334,
+        "regioner": {
+          "asien": 5,
+          "usa": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 7,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:21:50+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.784,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Trump floats his daughter Ivanka as next US ambassador to UN; she declines",
+              "url": "https://www.dawn.com/news/2051162/trump-floats-his-daughter-ivanka-as-next-us-ambassador-to-un-she-declines",
+              "tid": 1797232910.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump floats daughter Ivanka as next UN ambassador, she declines",
+              "url": "https://www.straitstimes.com/world/united-states/trump-floats-daughter-ivanka-as-next-un-ambassador-she-declines",
+              "tid": 1797226140.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Trump muses about daughter Ivanka as UN ambassador. She says no",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
+              "tid": 1797224283.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. President Donald Trump floats Ivanka as next UN Ambassador, she declines",
+              "url": "https://www.thehindu.com/news/international/us-president-donald-trump-floats-ivanka-as-next-un-ambassador-she-declines/article71812748.ece",
+              "tid": 1797220918.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump suggests Ivanka, Melania for next UN ambassador role; Ivanka says ‘I’m not considering the role’",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-suggests-ivanka-melania-for-next-un-ambassador-role-ivanka-says-i-m-not-considering-the-role-101797218091543.html",
+              "tid": 1797219923.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Ivanka Trump 'not considering' UN ambassador role after president's suggestion",
+              "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+              "tid": 1797220943.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Trump mulls tapping daughter Ivanka for UN ambassador post: ‘Peace all over the world’",
+              "url": "https://nypost.com/2026/12/13/us-news/trump-mulls-tapping-daughter-ivanka-for-un-ambassador-post/",
+              "tid": 1797211236.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Ivanka Trump 'not considering' UN ambassador role after president's suggestion",
+              "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+              "tid": 1797220943.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "New York Post",
+              "rubrik": "Trump mulls tapping daughter Ivanka for UN ambassador post: ‘Peace all over the world’",
+              "url": "https://nypost.com/2026/12/13/us-news/trump-mulls-tapping-daughter-ivanka-for-un-ambassador-post/",
+              "tid": 1797211236.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump floats his daughter Ivanka as next US ambassador to UN; she declines",
+      "kallor": [
+        {
+          "namn": "Dawn",
+          "rubrik": "Trump floats his daughter Ivanka as next US ambassador to UN; she declines",
+          "url": "https://www.dawn.com/news/2051162/trump-floats-his-daughter-ivanka-as-next-us-ambassador-to-un-she-declines",
+          "tid": 1797232910.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump floats daughter Ivanka as next UN ambassador, she declines",
+          "url": "https://www.straitstimes.com/world/united-states/trump-floats-daughter-ivanka-as-next-un-ambassador-she-declines",
+          "tid": 1797226140.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Trump muses about daughter Ivanka as UN ambassador. She says no",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
+          "tid": 1797224283.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Ivanka Trump 'not considering' UN ambassador role after president's suggestion",
+          "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+          "tid": 1797220943.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. President Donald Trump floats Ivanka as next UN Ambassador, she declines",
+          "url": "https://www.thehindu.com/news/international/us-president-donald-trump-floats-ivanka-as-next-un-ambassador-she-declines/article71812748.ece",
+          "tid": 1797220918.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump suggests Ivanka, Melania for next UN ambassador role; Ivanka says ‘I’m not considering the role’",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-suggests-ivanka-melania-for-next-un-ambassador-role-ivanka-says-i-m-not-considering-the-role-101797218091543.html",
+          "tid": 1797219923.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "Trump mulls tapping daughter Ivanka for UN ambassador post: ‘Peace all over the world’",
+          "url": "https://nypost.com/2026/12/13/us-news/trump-mulls-tapping-daughter-ivanka-for-un-ambassador-post/",
+          "tid": 1797211236.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "ce0dc95029",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 28.9,
+      "poang": 28.3,
       "vikt": {
-        "bredd": 0.776,
+        "bredd": 0.719,
         "regioner": {
-          "europa": 3,
+          "europa": 2,
           "asien": 3,
           "mellanostern": 3
         },
@@ -1286,13 +1391,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 8,
       "har_primarkalla": false,
       "senast": "2026-12-13T20:51:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.542,
+      "sammanhang": 0.537,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1316,14 +1421,6 @@
               "rubrik": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
               "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
               "tid": 1797187513.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-              "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-              "tid": 1797166046.0,
               "statskontrollerad": false
             }
           ],
@@ -1380,8 +1477,8 @@
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
@@ -1472,18 +1569,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-          "tid": 1797166046.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The National",
           "rubrik": "Israel's new Foreign Minister Yair Lapid rules out Palestinian state 'in coming years'",
           "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/",
@@ -1503,108 +1588,13 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "1b81df9415",
-      "amnen": [
-        "afrika"
-      ],
-      "amnen_sektion": [],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "afrika": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T05:37:34+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.606,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Premium Times",
-              "land": "NG",
-              "rubrik": "State police: Nigeria has decided who will police the states, but not who will pay for this, By Posi Olatubosun",
-              "url": "https://www.premiumtimesng.com/opinion/932278-state-police-nigeria-has-decided-who-will-police-the-states-but-not-who-will-pay-for-this-by-posi-olatubosun.html",
-              "tid": 1797226654.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Nigeria: Campaign Shooting - Rivers ADC Petitions IGP, INEC, Others, Dismisses Police Denial",
-              "url": "https://allafrica.com/stories/202612140124.html",
-              "tid": 1797226343.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "State police: Nigeria has decided who will police the states, but not who will pay for this, By Posi Olatubosun",
-      "kallor": [
-        {
-          "namn": "Premium Times",
-          "rubrik": "State police: Nigeria has decided who will police the states, but not who will pay for this, By Posi Olatubosun",
-          "url": "https://www.premiumtimesng.com/opinion/932278-state-police-nigeria-has-decided-who-will-police-the-states-but-not-who-will-pay-for-this-by-posi-olatubosun.html",
-          "tid": 1797226654.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Nigeria: Campaign Shooting - Rivers ADC Petitions IGP, INEC, Others, Dismisses Police Denial",
-          "url": "https://allafrica.com/stories/202612140124.html",
-          "tid": 1797226343.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
+        "blind fläck"
       ],
       "data": null
     },
     {
-      "id": "5136d2c265",
+      "id": "6af538d56c",
       "amnen": [
         "usa",
         "varlden"
@@ -2090,6 +2080,132 @@
       "data": null
     },
     {
+      "id": "56576d41db",
+      "amnen": [
+        "geopolitik",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 27.9,
+      "vikt": {
+        "bredd": 0.259,
+        "regioner": {
+          "asien": 1,
+          "afrika": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:32:25+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.833,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Somali Airlines takes wing again, 35 years after ceasing operations",
+              "url": "https://www.thehindu.com/news/international/somali-airlines-takes-wing-again-35-years-after-ceasing-operations/article71813110.ece",
+              "tid": 1797233545.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Somalia: Somali Airlines Back In The Sky After 35-Year Break",
+              "url": "https://allafrica.com/stories/202612140130.html",
+              "tid": 1797229317.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Somali Airlines back in the sky after 35-year break",
+              "url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797204540.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Somali Airlines takes wing again, 35 years after ceasing operations",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "Somali Airlines takes wing again, 35 years after ceasing operations",
+          "url": "https://www.thehindu.com/news/international/somali-airlines-takes-wing-again-35-years-after-ceasing-operations/article71813110.ece",
+          "tid": 1797233545.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Somalia: Somali Airlines Back In The Sky After 35-Year Break",
+          "url": "https://allafrica.com/stories/202612140130.html",
+          "tid": 1797229317.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Somali Airlines back in the sky after 35-year break",
+          "url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797204540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "49f0e2a7b5",
       "amnen": [
         "geopolitik",
@@ -2103,8 +2219,8 @@
       "vikt": {
         "bredd": 0.255,
         "regioner": {
-          "usa": 4,
           "asien": 2,
+          "usa": 4,
           "europa": 1
         },
         "timmar": 96,
@@ -2116,7 +2232,7 @@
       "maste": false,
       "antal_kallor": 7,
       "har_primarkalla": false,
-      "senast": "2026-12-14T06:27:40+00:00",
+      "senast": "2026-12-14T07:19:01+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -2129,6 +2245,24 @@
           "usa"
         ],
         "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Getting very close with India: Donald Trump on trade deal",
+              "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+              "tid": 1797232741.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "India and Canada announce trade deal and new security partnership",
+              "url": "https://www.hindustantimes.com/world-news/india-and-canada-announce-trade-deal-and-new-security-partnership-101797213221919.html",
+              "tid": 1797213951.0,
+              "statskontrollerad": false
+            }
+          ],
           "usa": [
             {
               "kalla": "CNBC",
@@ -2160,24 +2294,6 @@
               "rubrik": "Canada and India Reach Sweeping Trade Deal",
               "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
               "tid": 1797117759.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Getting very close with India: Donald Trump on trade deal",
-              "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
-              "tid": 1797222278.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "India and Canada announce trade deal and new security partnership",
-              "url": "https://www.hindustantimes.com/world-news/india-and-canada-announce-trade-deal-and-new-security-partnership-101797213221919.html",
-              "tid": 1797213951.0,
               "statskontrollerad": false
             }
           ],
@@ -2230,8 +2346,20 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "reserv_rubrik": "Getting very close with India: Donald Trump on trade deal",
       "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "Getting very close with India: Donald Trump on trade deal",
+          "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+          "tid": 1797232741.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "CNBC",
           "rubrik": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
@@ -2241,18 +2369,6 @@
           "typ": "media",
           "land": "US",
           "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Getting very close with India: Donald Trump on trade deal",
-          "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
-          "tid": 1797222278.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -2319,7 +2435,7 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 2,
+        "sv": 1,
         "en": 3
       },
       "autopilot": [
@@ -2435,6 +2551,171 @@
       "data": null
     },
     {
+      "id": "0fcafb9099",
+      "amnen": [
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 27.6,
+      "vikt": {
+        "bredd": 0.23,
+        "regioner": {
+          "mellanostern": 1,
+          "usa": 2,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T04:47:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.623,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+              "tid": 1797220329.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+              "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+              "tid": 1797217764.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+              "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+              "tid": 1797212939.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Saudi Arabia urges Trump to avoid escalation with Iran – Axios",
+              "url": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797223620.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+              "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+              "tid": 1797217764.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+              "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+              "tid": 1797212939.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+          "tid": 1797220329.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+          "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+          "tid": 1797217764.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+          "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+          "tid": 1797212939.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Saudi Arabia urges Trump to avoid escalation with Iran – Axios",
+          "url": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797223620.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "fb74658b6c",
       "amnen": [
         "halvledare",
@@ -2523,6 +2804,103 @@
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "1275503742",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.3,
+      "vikt": {
+        "bredd": 0.202,
+        "regioner": {
+          "mellanostern": 1,
+          "asien": 1
+        },
+        "timmar": 95,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:46:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+              "url": "https://www.al-monitor.com/originals/2026/12/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand",
+              "tid": 1797234388.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Pro-Hezbollah protesters block roads near Lebanon’s central bank as rallies expand",
+              "url": "https://www.straitstimes.com/world/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand",
+              "tid": 1797232539.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+      "kallor": [
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+          "url": "https://www.al-monitor.com/originals/2026/12/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand",
+          "tid": 1797234388.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Pro-Hezbollah protesters block roads near Lebanon’s central bank as rallies expand",
+          "url": "https://www.straitstimes.com/world/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand",
+          "tid": 1797232539.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -2639,191 +3017,7 @@
       "data": null
     },
     {
-      "id": "c38da2ab67",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.465,
-        "regioner": {
-          "asien": 2,
-          "europa": 1,
-          "sverige": 2,
-          "latinamerika": 1
-        },
-        "timmar": 51,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-13T17:42:09+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.817,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "sverige"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "RNZ",
-              "land": "NZ",
-              "rubrik": "Six Million Dollar Man star Lee Majors dies",
-              "url": "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies",
-              "tid": 1797183729.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dead at 87",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
-              "tid": 1797179432.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "TV actor Lee Majors dies aged 87",
-              "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797180192.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "Skådespelaren Lee Majors är död – blev 87 år",
-              "url": "https://www.expressen.se/noje/skadespelaren-lee-majors-ar-dod-blev-87-ar/",
-              "tid": 1797178517.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Actionhjälten Lee Majors död",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/z0gRwq/skadespelaren-lee-majors-dod?utm_medium=rss",
-              "tid": 1797172480.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
-              "url": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
-              "tid": 1797174633.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Six Million Dollar Man star Lee Majors dies",
-      "kallor": [
-        {
-          "namn": "RNZ",
-          "rubrik": "Six Million Dollar Man star Lee Majors dies",
-          "url": "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies",
-          "tid": 1797183729.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NZ",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "TV actor Lee Majors dies aged 87",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797180192.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dead at 87",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
-          "tid": 1797179432.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Expressen Nöje",
-          "rubrik": "Skådespelaren Lee Majors är död – blev 87 år",
-          "url": "https://www.expressen.se/noje/skadespelaren-lee-majors-ar-dod-blev-87-ar/",
-          "tid": 1797178517.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
-          "url": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
-          "tid": 1797174633.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Actionhjälten Lee Majors död",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/z0gRwq/skadespelaren-lee-majors-dod?utm_medium=rss",
-          "tid": 1797172480.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "5728fbb2f4",
+      "id": "0f64107820",
       "amnen": [],
       "amnen_sektion": [],
       "poang": 27.2,
@@ -2935,444 +3129,6 @@
       "relevans": {
         "sv": 2,
         "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "69925680e7",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.2,
-      "vikt": {
-        "bredd": 1.062,
-        "regioner": {
-          "europa": 2,
-          "asien": 4,
-          "latinamerika": 2,
-          "mellanostern": 2,
-          "usa": 5,
-          "sverige": 1
-        },
-        "timmar": 12,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 16,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T05:17:58+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.64,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Trump to host new Israeli PM in Florida next week",
-              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797225478.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-              "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-              "tid": 1797196079.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
-              "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
-              "tid": 1797221380.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
-              "url": "https://www.straitstimes.com/world/united-states/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
-              "tid": 1797193692.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Israel’s Eisenkot set for possible first meeting with Trump in Florida next week: Report",
-              "url": "https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html",
-              "tid": 1797191231.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump to host new Israeli PM Eisenkot at Mar-a-Lago, officials say",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
-              "tid": 1797188701.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "Donald Trump recibirá la próxima semana al nuevo primer ministro de Israel, Gadi Eisenkot, en EE. UU. para discutir posibles ataques contra Irán",
-              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-recibira-la-proxima-semana-al-nuevo-primer-ministro-de-israel-gadi-eisenkot-en-ee-uu-para-discutir-posibles-ataques-contra-iran-3609091",
-              "tid": 1797211681.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Trump recibirá al nuevo primer ministro israelí, Eisenkot, en Mar-a-Lago este mes",
-              "url": "https://elpais.com/us/2026-12-13/trump-recibira-al-nuevo-primer-ministro-israeli-eisenkot-en-mar-a-lago-este-mes.html",
-              "tid": 1797201445.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-              "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-              "tid": 1797206757.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Trump to hold talks with Eisenkot in Mar-a-Lago next week",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
-              "tid": 1797199222.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Trump to meet with Eisenkot next week",
-              "url": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
-              "tid": 1797193163.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
-              "url": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
-              "tid": 1797192801.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-              "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-              "tid": 1797187047.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
-              "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
-              "tid": 1797195269.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
-              "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
-              "tid": 1797193560.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Källor: Eisenkot till Trump i Florida",
-              "url": "https://www.di.se/nyheter/kallor-eisenkot-till-trump-i-florida/",
-              "tid": 1797197654.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Trump to meet with Eisenkot next week",
-              "url": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
-              "tid": 1797193163.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
-              "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
-              "tid": 1797193560.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
-              "url": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
-              "tid": 1797192801.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-              "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-              "tid": 1797187047.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
-              "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
-              "tid": 1797195269.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump to host new Israeli PM in Florida next week",
-      "kallor": [
-        {
-          "namn": "BBC World",
-          "rubrik": "Trump to host new Israeli PM in Florida next week",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797225478.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
-          "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
-          "tid": 1797221380.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El Tiempo",
-          "rubrik": "Donald Trump recibirá la próxima semana al nuevo primer ministro de Israel, Gadi Eisenkot, en EE. UU. para discutir posibles ataques contra Irán",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-recibira-la-proxima-semana-al-nuevo-primer-ministro-de-israel-gadi-eisenkot-en-ee-uu-para-discutir-posibles-ataques-contra-iran-3609091",
-          "tid": 1797211681.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-          "tid": 1797206757.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Trump recibirá al nuevo primer ministro israelí, Eisenkot, en Mar-a-Lago este mes",
-          "url": "https://elpais.com/us/2026-12-13/trump-recibira-al-nuevo-primer-ministro-israeli-eisenkot-en-mar-a-lago-este-mes.html",
-          "tid": 1797201445.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Trump to hold talks with Eisenkot in Mar-a-Lago next week",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
-          "tid": 1797199222.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-          "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-          "tid": 1797196079.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
-          "url": "https://www.straitstimes.com/world/united-states/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
-          "tid": 1797193692.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Trump to meet with Eisenkot next week",
-          "url": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
-          "tid": 1797193163.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
-          "url": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
-          "tid": 1797192801.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Israel’s Eisenkot set for possible first meeting with Trump in Florida next week: Report",
-          "url": "https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html",
-          "tid": 1797191231.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump to host new Israeli PM Eisenkot at Mar-a-Lago, officials say",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
-          "tid": 1797188701.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-          "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-          "tid": 1797187047.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Källor: Eisenkot till Trump i Florida",
-          "url": "https://www.di.se/nyheter/kallor-eisenkot-till-trump-i-florida/",
-          "tid": 1797197654.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
-          "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
-          "tid": 1797195269.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
-          "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
-          "tid": 1797193560.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -3728,296 +3484,6 @@
       "data": null
     },
     {
-      "id": "86198e4d20",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.72,
-        "regioner": {
-          "sverige": 2,
-          "afrika": 1,
-          "asien": 4,
-          "usa": 1,
-          "europa": 3
-        },
-        "timmar": 13,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 11,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T05:42:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.725,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Burnham: Jag kommer stanna och pressa Putin",
-              "url": "https://www.sverigesradio.se/artikel/9361901",
-              "tid": 1797226920.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Burnham lovar att fördöma Putins agerande under G20",
-              "url": "https://www.di.se/nyheter/burnham-lovar-att-fordoma-putins-agerande-under-g20/",
-              "tid": 1797224526.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Daily Maverick",
-              "land": "ZA",
-              "rubrik": "UK’s Burnham vows to call out Putin over Ukraine at G20",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-14-uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/",
-              "tid": 1797222895.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Burnham will confront Putin at G20 and risk showdown with Trump",
-              "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
-              "tid": 1797220740.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
-              "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
-              "tid": 1797219662.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "UK’s Burnham brings AI safety push to G20, vows to ‘call out’ Russia",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3377920/uks-andy-burnham-arrives-g20-miami-ai-aims-challenge-putin",
-              "tid": 1797199272.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "British PM Burnham vows to call out Putin over Ukraine at G20",
-              "url": "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20",
-              "tid": 1797192275.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-              "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-              "tid": 1797216974.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Burnham will call out Putin if he joins G20 via video",
-              "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797211118.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "Burnham says he will try to confront Putin over video call at G20",
-              "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1797192060.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-              "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-              "tid": 1797192012.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Burnham: Jag kommer stanna och pressa Putin",
-      "kallor": [
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Burnham: Jag kommer stanna och pressa Putin",
-          "url": "https://www.sverigesradio.se/artikel/9361901",
-          "tid": 1797226920.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Daily Maverick",
-          "rubrik": "UK’s Burnham vows to call out Putin over Ukraine at G20",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-14-uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/",
-          "tid": 1797222895.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ZA",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Burnham will confront Putin at G20 and risk showdown with Trump",
-          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
-          "tid": 1797220740.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
-          "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
-          "tid": 1797219662.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-          "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-          "tid": 1797216974.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Burnham will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797211118.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "UK’s Burnham brings AI safety push to G20, vows to ‘call out’ Russia",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377920/uks-andy-burnham-arrives-g20-miami-ai-aims-challenge-putin",
-          "tid": 1797199272.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "British PM Burnham vows to call out Putin over Ukraine at G20",
-          "url": "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20",
-          "tid": 1797192275.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Politico Europe",
-          "rubrik": "Burnham says he will try to confront Putin over video call at G20",
-          "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1797192060.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-          "tid": 1797192012.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Burnham lovar att fördöma Putins agerande under G20",
-          "url": "https://www.di.se/nyheter/burnham-lovar-att-fordoma-putins-agerande-under-g20/",
-          "tid": 1797224526.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "50972be9bf",
       "amnen": [],
       "amnen_sektion": [],
@@ -4159,21 +3625,15 @@
       "data": null
     },
     {
-      "id": "657d9f3727",
-      "amnen": [
-        "energi",
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "energi",
-        "geopolitik"
-      ],
+      "id": "35b5f7eff7",
+      "amnen": [],
+      "amnen_sektion": [],
       "poang": 26.9,
       "vikt": {
-        "bredd": 0.165,
+        "bredd": 0.162,
         "regioner": {
-          "asien": 2,
-          "europa": 1
+          "usa": 2,
+          "asien": 2
         },
         "timmar": 96,
         "konsekvens": null,
@@ -4182,46 +3642,54 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-14T04:11:33+00:00",
+      "senast": "2026-12-13T12:45:12+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.789,
+      "sammanhang": 0.495,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa"
+          "usa"
         ],
         "per_region": {
-          "asien": [
+          "usa": [
             {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Russia deploys new Sarmat nuclear missile",
-              "url": "https://www.dawn.com/news/2051094/russia-deploys-new-sarmat-nuclear-missile",
-              "tid": 1797221493.0,
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+              "tid": 1797165912.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Putin says Russia has put Sarmat nuclear missile into operational service: TASS",
-              "url": "https://www.straitstimes.com/world/europe/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass",
-              "tid": 1797151800.0,
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+              "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+              "tid": 1797115022.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "asien": [
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
-              "url": "https://kyivindependent.com/ukraine-war-latest-russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
-              "tid": 1797179866.0,
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "91-year-old woman deadlifts 50 kg in senior fitness challenge",
+              "url": "https://focustaiwan.tw/sports/202612130012",
+              "tid": 1797162913.0,
               "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "World's oldest living person dies at 117",
+              "url": "https://news.cgtn.com/news/2026-12-13/World-s-oldest-living-person-dies-at-117-1SQ7qvHLyi4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797149568.0,
+              "statskontrollerad": true
             }
           ]
         },
@@ -4230,49 +3698,61 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Russia deploys new Sarmat nuclear missile",
+      "reserv_rubrik": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
       "kallor": [
         {
-          "namn": "Dawn",
-          "rubrik": "Russia deploys new Sarmat nuclear missile",
-          "url": "https://www.dawn.com/news/2051094/russia-deploys-new-sarmat-nuclear-missile",
-          "tid": 1797221493.0,
+          "namn": "NPR",
+          "rubrik": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+          "tid": 1797165912.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "PK",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "91-year-old woman deadlifts 50 kg in senior fitness challenge",
+          "url": "https://focustaiwan.tw/sports/202612130012",
+          "tid": 1797162913.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
           "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+          "tid": 1797115022.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
-          "url": "https://kyivindependent.com/ukraine-war-latest-russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
-          "tid": 1797179866.0,
+          "namn": "CGTN",
+          "rubrik": "World's oldest living person dies at 117",
+          "url": "https://news.cgtn.com/news/2026-12-13/World-s-oldest-living-person-dies-at-117-1SQ7qvHLyi4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797149568.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Putin says Russia has put Sarmat nuclear missile into operational service: TASS",
-          "url": "https://www.straitstimes.com/world/europe/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass",
-          "tid": 1797151800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
+          "land": "CN",
           "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -4424,52 +3904,86 @@
       "data": null
     },
     {
-      "id": "35b5f7eff7",
-      "amnen": [
-        "asien"
-      ],
+      "id": "c38da2ab67",
+      "amnen": [],
       "amnen_sektion": [],
-      "poang": 26.6,
+      "poang": 26.7,
       "vikt": {
-        "bredd": 0.129,
+        "bredd": 0.407,
         "regioner": {
-          "asien": 2
+          "asien": 1,
+          "europa": 1,
+          "sverige": 2,
+          "latinamerika": 1
         },
-        "timmar": 96,
+        "timmar": 51,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-14T02:52:17+00:00",
+      "senast": "2026-12-13T17:42:09+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.244,
+      "sammanhang": 0.807,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien"
+          "asien",
+          "europa",
+          "latinamerika",
+          "sverige"
         ],
         "per_region": {
           "asien": [
             {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Woman charged with murder after 28-year-old partner's death in hospital",
-              "url": "https://www.abc.net.au/news/2026-12-14/woman-charged-with-murder-after-partner-death-minyerri-nt/107495940",
-              "tid": 1797216737.0,
+              "kalla": "RNZ",
+              "land": "NZ",
+              "rubrik": "Six Million Dollar Man star Lee Majors dies",
+              "url": "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies",
+              "tid": 1797183729.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "TV actor Lee Majors dies aged 87",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797180192.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Skådespelaren Lee Majors är död – blev 87 år",
+              "url": "https://www.expressen.se/noje/skadespelaren-lee-majors-ar-dod-blev-87-ar/",
+              "tid": 1797178517.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Focus Taiwan",
-              "land": "TW",
-              "rubrik": "91-year-old woman deadlifts 50 kg in senior fitness challenge",
-              "url": "https://focustaiwan.tw/sports/202612130012",
-              "tid": 1797162913.0,
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Actionhjälten Lee Majors död",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/z0gRwq/skadespelaren-lee-majors-dod?utm_medium=rss",
+              "tid": 1797172480.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
+              "url": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
+              "tid": 1797174633.0,
               "statskontrollerad": false
             }
           ]
@@ -4479,145 +3993,77 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Woman charged with murder after 28-year-old partner's death in hospital",
+      "reserv_rubrik": "Six Million Dollar Man star Lee Majors dies",
       "kallor": [
         {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Woman charged with murder after 28-year-old partner's death in hospital",
-          "url": "https://www.abc.net.au/news/2026-12-14/woman-charged-with-murder-after-partner-death-minyerri-nt/107495940",
-          "tid": 1797216737.0,
+          "namn": "RNZ",
+          "rubrik": "Six Million Dollar Man star Lee Majors dies",
+          "url": "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies",
+          "tid": 1797183729.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AU",
+          "land": "NZ",
           "region": "asien",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Focus Taiwan",
-          "rubrik": "91-year-old woman deadlifts 50 kg in senior fitness challenge",
-          "url": "https://focustaiwan.tw/sports/202612130012",
-          "tid": 1797162913.0,
+          "namn": "BBC World",
+          "rubrik": "TV actor Lee Majors dies aged 87",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797180192.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "TW",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region",
-        "spärrord: charged, murder"
-      ],
-      "data": null
-    },
-    {
-      "id": "7665ea1e28",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 25.2,
-      "vikt": {
-        "bredd": 0.202,
-        "regioner": {
-          "mellanostern": 1,
-          "asien": 1
-        },
-        "timmar": 29,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "religion"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-13T21:55:19+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.553,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-              "tid": 1797198919.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Milwaukee mosque shooting victim David Alston’s sister recalls their heartbreaking last phone call",
-              "url": "https://www.hindustantimes.com/world-news/us-news/milwaukee-mosque-shooting-victim-david-alston-s-sister-recalls-their-heartbreaking-last-phone-call-101797183345023.html",
-              "tid": 1797184391.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-          "tid": 1797198919.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Milwaukee mosque shooting victim David Alston’s sister recalls their heartbreaking last phone call",
-          "url": "https://www.hindustantimes.com/world-news/us-news/milwaukee-mosque-shooting-victim-david-alston-s-sister-recalls-their-heartbreaking-last-phone-call-101797183345023.html",
-          "tid": 1797184391.0,
+          "namn": "Expressen Nöje",
+          "rubrik": "Skådespelaren Lee Majors är död – blev 87 år",
+          "url": "https://www.expressen.se/noje/skadespelaren-lee-majors-ar-dod-blev-87-ar/",
+          "tid": 1797178517.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Muere Lee Majors, estrella de ‘El hombre de los seis millones de dólares’, a los 87 años",
+          "url": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
+          "tid": 1797174633.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Actionhjälten Lee Majors död",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/z0gRwq/skadespelaren-lee-majors-dod?utm_medium=rss",
+          "tid": 1797172480.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
           "agare": "privat",
           "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 3,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -4819,6 +4265,431 @@
       "data": null
     },
     {
+      "id": "e4b6d04fbe",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 21.0,
+      "vikt": {
+        "bredd": 0.472,
+        "regioner": {
+          "afrika": 1,
+          "asien": 2,
+          "mellanostern": 1,
+          "europa": 1
+        },
+        "timmar": 5,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T08:49:11+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.667,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-14-one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india/",
+              "tid": 1797238151.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+              "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+              "tid": 1797232160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "India coal mine explosion kills two and leaves at least 53 workers trapped",
+              "url": "https://www.channelnewsasia.com/asia/india-coal-mine-explosion-west-bengal-6714236",
+              "tid": 1797231240.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Search underway for dozens trapped by India mine blast",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+              "tid": 1797230903.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "About 40 Indian miners trapped after explosion in coal mine",
+              "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+              "tid": 1797196038.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+      "kallor": [
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india/",
+          "tid": 1797238151.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+          "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+          "tid": 1797232160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "India coal mine explosion kills two and leaves at least 53 workers trapped",
+          "url": "https://www.channelnewsasia.com/asia/india-coal-mine-explosion-west-bengal-6714236",
+          "tid": 1797231240.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Search underway for dozens trapped by India mine blast",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+          "tid": 1797230903.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "About 40 Indian miners trapped after explosion in coal mine",
+          "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+          "tid": 1797196038.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "a993b1343c",
+      "amnen": [
+        "marknader",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "marknader"
+      ],
+      "poang": 17.6,
+      "vikt": {
+        "bredd": 0.605,
+        "regioner": {
+          "afrika": 1,
+          "europa": 3,
+          "mellanostern": 1,
+          "asien": 2,
+          "usa": 2
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "religion"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T08:41:56+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.473,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-14-australia-marks-anniversary-of-deadly-bondi-shooting-with-tributes-calls-for-unity/",
+              "tid": 1797237716.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
+              "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+              "tid": 1797234517.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
+              "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
+              "tid": 1797205032.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "A year on from Bondi shooting, a divided Australia looks for hope",
+              "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+              "tid": 1797188562.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
+              "tid": 1797228240.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism",
+              "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
+              "tid": 1797211320.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Australia flies flags at half-mast one year since Bondi shootings",
+              "url": "https://www.hindustantimes.com/world-news/us-news/australia-flies-flags-at-half-mast-one-year-since-bondi-shootings-101797193904678.html",
+              "tid": 1797193904.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Human Rights Watch",
+              "land": "US",
+              "rubrik": "One Year Anniversary of Bondi Attack on Australia’s Jewish Community",
+              "url": "https://www.hrw.org/news/2026/12/13/one-year-anniversary-of-bondi-attack-on-australias-jewish-community",
+              "tid": 1797188400.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "A Year After Bondi Massacre, Australia Struggles for Unity",
+              "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+              "tid": 1797145542.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+      "kallor": [
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-australia-marks-anniversary-of-deadly-bondi-shooting-with-tributes-calls-for-unity/",
+          "tid": 1797237716.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
+          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+          "tid": 1797234517.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
+          "tid": 1797228240.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
+          "tid": 1797211320.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
+          "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
+          "tid": 1797205032.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Australia flies flags at half-mast one year since Bondi shootings",
+          "url": "https://www.hindustantimes.com/world-news/us-news/australia-flies-flags-at-half-mast-one-year-since-bondi-shootings-101797193904678.html",
+          "tid": 1797193904.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "tid": 1797188562.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Human Rights Watch",
+          "rubrik": "One Year Anniversary of Bondi Attack on Australia’s Jewish Community",
+          "url": "https://www.hrw.org/news/2026/12/13/one-year-anniversary-of-bondi-attack-on-australias-jewish-community",
+          "tid": 1797188400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "tid": 1797145542.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "4f4648911f",
       "amnen": [
         "noje"
@@ -4971,86 +4842,6 @@
           "namn": "arXiv cs.AI",
           "rubrik": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
           "url": "https://arxiv.org/abs/2612.17412",
-          "tid": 1797224400.0,
-          "betalvagg": false,
-          "typ": "forskning",
-          "land": "INT",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "9836a66b30",
-      "amnen": [
-        "robotik"
-      ],
-      "amnen_sektion": [
-        "robotik"
-      ],
-      "poang": 13.0,
-      "vikt": {
-        "bredd": 0.15,
-        "regioner": {
-          "global": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": true,
-      "senast": "2026-12-14T05:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "global"
-        ],
-        "per_region": {
-          "global": [
-            {
-              "kalla": "arXiv cs.AI",
-              "land": "INT",
-              "rubrik": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
-              "url": "https://arxiv.org/abs/2612.17438",
-              "tid": 1797224400.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
-      "kallor": [
-        {
-          "namn": "arXiv cs.AI",
-          "rubrik": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
-          "url": "https://arxiv.org/abs/2612.17438",
           "tid": 1797224400.0,
           "betalvagg": false,
           "typ": "forskning",
@@ -5239,7 +5030,7 @@
       "data": null
     },
     {
-      "id": "818371ef8b",
+      "id": "645e31037d",
       "amnen": [
         "norden",
         "sverige",
@@ -5263,7 +5054,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-14T06:51:34+00:00",
+      "senast": "2026-12-14T07:29:33+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5278,9 +5069,9 @@
             {
               "kalla": "DR Nyheder",
               "land": "DK",
-              "rubrik": "Rekordmange pensionister i arbejde",
-              "url": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
-              "tid": 1797231094.0,
+              "rubrik": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
+              "url": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
+              "tid": 1797233373.0,
               "statskontrollerad": false
             }
           ]
@@ -5290,13 +5081,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Rekordmange pensionister i arbejde",
+      "reserv_rubrik": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
       "kallor": [
         {
           "namn": "DR Nyheder",
-          "rubrik": "Rekordmange pensionister i arbejde",
-          "url": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
-          "tid": 1797231094.0,
+          "rubrik": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
+          "url": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
+          "tid": 1797233373.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DK",
@@ -5320,87 +5111,7 @@
       "data": null
     },
     {
-      "id": "bc4ef55c6e",
-      "amnen": [
-        "norden",
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T06:44:04+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Filmmaking in Iceland saved for now, but future 'must be secured'",
-              "url": "https://www.ruv.is/english/2026-12-14-filmmaking-in-iceland-saved-for-now-but-future-must-be-secured-495900/",
-              "tid": 1797230644.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Filmmaking in Iceland saved for now, but future 'must be secured'",
-      "kallor": [
-        {
-          "namn": "RÚV English",
-          "rubrik": "Filmmaking in Iceland saved for now, but future 'must be secured'",
-          "url": "https://www.ruv.is/english/2026-12-14-filmmaking-in-iceland-saved-for-now-but-future-must-be-secured-495900/",
-          "tid": 1797230644.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IS",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "d65e3a1b0a",
+      "id": "54dc21f092",
       "amnen": [
         "norden",
         "sverige",
@@ -5424,248 +5135,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-14T06:37:07+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "Finland shivers ahead of thaw",
-              "url": "https://yle.fi/a/74-20262190?origin=rss",
-              "tid": 1797230227.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Finland shivers ahead of thaw",
-      "kallor": [
-        {
-          "namn": "Yle News",
-          "rubrik": "Finland shivers ahead of thaw",
-          "url": "https://yle.fi/a/74-20262190?origin=rss",
-          "tid": 1797230227.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FI",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "0bbe29b987",
-      "amnen": [
-        "norden",
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T06:36:44+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Three and a half years in prison and ISK 1.7 billion fine for tax evasion",
-              "url": "https://www.ruv.is/english/2026-12-14-three-and-a-half-years-in-prison-and-isk-17-billion-fine-for-tax-evasion-495899/",
-              "tid": 1797230204.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Three and a half years in prison and ISK 1.7 billion fine for tax evasion",
-      "kallor": [
-        {
-          "namn": "RÚV English",
-          "rubrik": "Three and a half years in prison and ISK 1.7 billion fine for tax evasion",
-          "url": "https://www.ruv.is/english/2026-12-14-three-and-a-half-years-in-prison-and-isk-17-billion-fine-for-tax-evasion-495899/",
-          "tid": 1797230204.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IS",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "2c1b547e01",
-      "amnen": [
-        "norden",
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T06:30:32+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Icelandic expert: cybercrime 'bigger than global drugs trade'",
-              "url": "https://www.ruv.is/english/2026-12-14-icelandic-expert-cybercrime-bigger-than-global-drugs-trade-495898/",
-              "tid": 1797229832.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Icelandic expert: cybercrime 'bigger than global drugs trade'",
-      "kallor": [
-        {
-          "namn": "RÚV English",
-          "rubrik": "Icelandic expert: cybercrime 'bigger than global drugs trade'",
-          "url": "https://www.ruv.is/english/2026-12-14-icelandic-expert-cybercrime-bigger-than-global-drugs-trade-495898/",
-          "tid": 1797229832.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IS",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "a4b5180679",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-14T05:59:04+00:00",
+      "senast": "2026-12-14T07:28:31+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5680,9 +5150,9 @@
             {
               "kalla": "DR Nyheder",
               "land": "DK",
-              "rubrik": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
-              "url": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
-              "tid": 1797227944.0,
+              "rubrik": "'Næsten sikkert', at Rusland stod bag cyberangreb",
+              "url": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
+              "tid": 1797233311.0,
               "statskontrollerad": false
             }
           ]
@@ -5692,13 +5162,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
+      "reserv_rubrik": "'Næsten sikkert', at Rusland stod bag cyberangreb",
       "kallor": [
         {
           "namn": "DR Nyheder",
-          "rubrik": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
-          "url": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
-          "tid": 1797227944.0,
+          "rubrik": "'Næsten sikkert', at Rusland stod bag cyberangreb",
+          "url": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
+          "tid": 1797233311.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DK",
@@ -5722,12 +5192,333 @@
       "data": null
     },
     {
-      "id": "c8afec4286",
+      "id": "0760a97c72",
       "amnen": [
-        "noje"
+        "norden",
+        "sverige"
       ],
       "amnen_sektion": [
-        "noje"
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:15:26+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "RÚV English",
+              "land": "IS",
+              "rubrik": "Heiða Guðný shears sheep in Sweden",
+              "url": "https://www.ruv.is/english/2026-12-14-heida-gudny-shears-sheep-in-sweden-495907/",
+              "tid": 1797232526.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Heiða Guðný shears sheep in Sweden",
+      "kallor": [
+        {
+          "namn": "RÚV English",
+          "rubrik": "Heiða Guðný shears sheep in Sweden",
+          "url": "https://www.ruv.is/english/2026-12-14-heida-gudny-shears-sheep-in-sweden-495907/",
+          "tid": 1797232526.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IS",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "3fa6e4dca2",
+      "amnen": [
+        "norden",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:11:44+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "RÚV English",
+              "land": "IS",
+              "rubrik": "Environment association critical of minister's 'hollow' claims",
+              "url": "https://www.ruv.is/english/2026-12-14-environment-association-critical-of-ministers-hollow-claims-495906/",
+              "tid": 1797232304.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Environment association critical of minister's 'hollow' claims",
+      "kallor": [
+        {
+          "namn": "RÚV English",
+          "rubrik": "Environment association critical of minister's 'hollow' claims",
+          "url": "https://www.ruv.is/english/2026-12-14-environment-association-critical-of-ministers-hollow-claims-495906/",
+          "tid": 1797232304.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IS",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "37916625e9",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:01:29+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "SSB: Ingen rentekutt før neste høst",
+              "url": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
+              "tid": 1797231689.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "SSB: Ingen rentekutt før neste høst",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "SSB: Ingen rentekutt før neste høst",
+          "url": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
+          "tid": 1797231689.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "7e7ea46ddb",
+      "amnen": [
+        "norden",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-14T07:01:27+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "RÚV English",
+              "land": "IS",
+              "rubrik": "Opposition says assumptions underlying budget bill no longer hold",
+              "url": "https://www.ruv.is/english/2026-12-14-opposition-says-assumptions-underlying-budget-bill-no-longer-hold-495904/",
+              "tid": 1797231687.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Opposition says assumptions underlying budget bill no longer hold",
+      "kallor": [
+        {
+          "namn": "RÚV English",
+          "rubrik": "Opposition says assumptions underlying budget bill no longer hold",
+          "url": "https://www.ruv.is/english/2026-12-14-opposition-says-assumptions-underlying-budget-bill-no-longer-hold-495904/",
+          "tid": 1797231687.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IS",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "9733812954",
+      "amnen": [
+        "spel"
+      ],
+      "amnen_sektion": [
+        "spel"
       ],
       "poang": 9.3,
       "vikt": {
@@ -5744,7 +5535,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-14T05:00:00+00:00",
+      "senast": "2026-12-14T06:52:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5757,11 +5548,11 @@
         "per_region": {
           "sverige": [
             {
-              "kalla": "Expressen Nöje",
+              "kalla": "FZ",
               "land": "SE",
-              "rubrik": "Han skulle ha spelat Sune i ”Sunes jul” – stoppades av Ingmar Bergman",
-              "url": "https://www.expressen.se/noje/tv-och-streaming/han-skulle-ha-spelat-sune-i-sunes-jul-stoppades-av-ingmar-bergman-/",
-              "tid": 1797224400.0,
+              "rubrik": "Knights of the Old Republic Remake ska inte \"ta narrativet i en ny riktning\"",
+              "url": "https://www.fz.se/nyhet/303832-knights-of-the-old-republic-remake-ska-inte-ta-narrativet-i-en-ny-riktning",
+              "tid": 1797231120.0,
               "statskontrollerad": false
             }
           ]
@@ -5771,13 +5562,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Han skulle ha spelat Sune i ”Sunes jul” – stoppades av Ingmar Bergman",
+      "reserv_rubrik": "Knights of the Old Republic Remake ska inte \"ta narrativet i en ny riktning\"",
       "kallor": [
         {
-          "namn": "Expressen Nöje",
-          "rubrik": "Han skulle ha spelat Sune i ”Sunes jul” – stoppades av Ingmar Bergman",
-          "url": "https://www.expressen.se/noje/tv-och-streaming/han-skulle-ha-spelat-sune-i-sunes-jul-stoppades-av-ingmar-bergman-/",
-          "tid": 1797224400.0,
+          "namn": "FZ",
+          "rubrik": "Knights of the Old Republic Remake ska inte \"ta narrativet i en ny riktning\"",
+          "url": "https://www.fz.se/nyhet/303832-knights-of-the-old-republic-remake-ska-inte-ta-narrativet-i-en-ny-riktning",
+          "tid": 1797231120.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5800,7 +5591,7 @@
       "data": null
     },
     {
-      "id": "0045bdce5f",
+      "id": "256ce9e638",
       "amnen": [
         "noje"
       ],
@@ -5822,7 +5613,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-13T22:32:30+00:00",
+      "senast": "2026-12-14T06:00:16+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5835,11 +5626,11 @@
         "per_region": {
           "sverige": [
             {
-              "kalla": "Expressen Nöje",
+              "kalla": "Aftonbladet Nöjesbladet",
               "land": "SE",
-              "rubrik": "Bianca Ingrossos miljonklapp inför jul",
-              "url": "https://www.expressen.se/noje/bianca-ingrossos-miljonklapp-infor-jul/",
-              "tid": 1797201150.0,
+              "rubrik": "Helena Paparizou turnerar med ”Disco inferno”",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/Ebw4ea/helena-paparizou-turnerar-med-disco-inferno?utm_medium=rss",
+              "tid": 1797228016.0,
               "statskontrollerad": false
             }
           ]
@@ -5849,13 +5640,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Bianca Ingrossos miljonklapp inför jul",
+      "reserv_rubrik": "Helena Paparizou turnerar med ”Disco inferno”",
       "kallor": [
         {
-          "namn": "Expressen Nöje",
-          "rubrik": "Bianca Ingrossos miljonklapp inför jul",
-          "url": "https://www.expressen.se/noje/bianca-ingrossos-miljonklapp-infor-jul/",
-          "tid": 1797201150.0,
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Helena Paparizou turnerar med ”Disco inferno”",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/Ebw4ea/helena-paparizou-turnerar-med-disco-inferno?utm_medium=rss",
+          "tid": 1797228016.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5882,7 +5673,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 21,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -5906,7 +5697,7 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 3,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
@@ -5918,7 +5709,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5954,7 +5745,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 12,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -5966,7 +5757,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 21,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -5996,7 +5787,7 @@
     {
       "id": "dw",
       "ok": true,
-      "artiklar": 21,
+      "artiklar": 22,
       "url": "https://rss.dw.com/rdf/rss-en-all"
     },
     {
@@ -6026,19 +5817,19 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 27,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 18,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -6098,7 +5889,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 54,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -6120,7 +5911,7 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://mg.co.za/rss/"
     },
     {
@@ -6174,7 +5965,7 @@
     {
       "id": "verge",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://www.theverge.com/rss/index.xml"
     },
     {
@@ -6210,19 +6001,19 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 14,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 13,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -6316,7 +6107,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 11,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -6351,13 +6142,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 11,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 1,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6379,9 +6170,8 @@
     },
     {
       "id": "reason",
-      "ok": true,
-      "artiklar": 5,
-      "url": "https://reason.com/latest/feed/"
+      "ok": false,
+      "fel": "HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "nypost",
@@ -6392,7 +6182,7 @@
     {
       "id": "daily-caller",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 6,
       "url": "https://dailycaller.com/feed/"
     },
     {
@@ -6428,7 +6218,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 14,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6452,7 +6242,7 @@
     {
       "id": "batimes",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://www.batimes.com.ar/feed"
     },
     {
@@ -6470,7 +6260,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 61,
+      "artiklar": 60,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6482,13 +6272,13 @@
     {
       "id": "allafrica",
       "ok": true,
-      "artiklar": 31,
+      "artiklar": 29,
       "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
     },
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 31,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6505,13 +6295,14 @@
     },
     {
       "id": "nation-ke",
-      "ok": false,
-      "fel": "HTTP Error 404: Not Found"
+      "ok": true,
+      "artiklar": 25,
+      "url": "https://nation.africa/kenya/rss.xml"
     },
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 48,
+      "artiklar": 49,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6523,7 +6314,7 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://www.al-monitor.com/rss"
     },
     {
@@ -6547,13 +6338,13 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 71,
+      "artiklar": 76,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
       "id": "dawn",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 26,
       "url": "https://www.dawn.com/feeds/home"
     },
     {
@@ -6583,13 +6374,13 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 14,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 11,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -6660,7 +6451,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 20,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
