@@ -1,60 +1,138 @@
 {
-  "skapad": "2026-12-20T20:06:31.100896+00:00",
+  "skapad": "2026-12-20T21:06:39.078197+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
     {
-      "id": "5e84f32ef9",
-      "amnen": [
-        "varlden"
-      ],
+      "id": "50972be9bf",
+      "amnen": [],
       "amnen_sektion": [],
-      "poang": 33.8,
+      "poang": 37.2,
       "vikt": {
-        "bredd": 0.548,
+        "bredd": 1.418,
         "regioner": {
+          "usa": 5,
+          "asien": 6,
+          "mellanostern": 4,
           "latinamerika": 1,
-          "mellanostern": 1,
-          "afrika": 1,
-          "asien": 2,
-          "usa": 1
+          "europa": 5
         },
-        "timmar": 96,
+        "timmar": 56,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "samarbete"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 6,
+      "antal_kallor": 21,
       "har_primarkalla": false,
-      "senast": "2026-12-20T18:15:25+00:00",
+      "senast": "2026-12-20T20:33:55+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDabc7VVbrP44EbPyd2E, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDfBZfZ7pyWG7Tm46WaU, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.665,
+      "sammanhang": 0.537,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika",
           "asien",
+          "europa",
           "latinamerika",
           "mellanostern",
           "usa"
         ],
         "per_region": {
-          "latinamerika": [
+          "usa": [
             {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "WHO Chief in Beni Area, Urges Ebola Truce",
-              "url": "https://www.riotimesonline.com/who-chief-beni-ebola-truce-congo/",
-              "tid": 1797790525.0,
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+              "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+              "tid": 1797798835.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+              "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+              "tid": 1797731802.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+              "tid": 1797784474.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+              "tid": 1797784320.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+              "tid": 1797782400.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "New Israeli prime minister condemns violent pro-Netanyahu protests",
+              "url": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
+              "tid": 1797796907.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Two teenagers arrested over arson attack on police car during anti-govt protests in Israel",
+              "url": "https://www.hindustantimes.com/world-news/two-teenagers-arrested-over-arson-attack-on-police-car-during-anti-govt-protests-in-israel-101797786981708.html",
+              "tid": 1797787182.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+              "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+              "tid": 1797774368.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+              "url": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
+              "tid": 1797771434.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Israel PM vows no ‘surrender’ after violent anti-government protests",
+              "url": "https://www.straitstimes.com/world/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+              "tid": 1797757945.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+              "tid": 1797718035.0,
               "statskontrollerad": false
             }
           ],
@@ -62,75 +140,167 @@
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-              "tid": 1797788357.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
-              "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
-              "tid": 1797751657.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-              "url": "https://www.hindustantimes.com/world-news/us-news/whos-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-101797708949553.html",
-              "tid": 1797708949.0,
+              "rubrik": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+              "tid": 1797791129.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-              "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-              "tid": 1797690519.0,
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Israel PM vows no 'surrender' after violent anti-government protests",
+              "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+              "tid": 1797759026.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Netanyahu fuels street violence and civil war fears to topple Eisenkot",
+              "url": "https://www.tehrantimes.com/news/533359/Netanyahu-fuels-street-violence-and-civil-war-fears-to-topple",
+              "tid": 1797781060.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Dozens of Israeli police officers injured in Netanyahu-backed protests",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
+              "tid": 1797744040.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Primer ministro de Israel, Gadi Eisenkot, responde a los disturbios tras las protestas convocadas por Netanyahu: 'No cederemos a la violencia'",
+              "url": "https://www.eltiempo.com/mundo/medio-oriente/primer-ministro-de-israel-gadi-eisenkot-responde-a-los-disturbios-tras-las-protestas-convocadas-por-netanyahu-no-cederemos-a-la-violencia-3610756",
+              "tid": 1797785528.0,
               "statskontrollerad": false
             }
           ],
-          "usa": [
+          "europa": [
             {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-              "tid": 1797780399.0,
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "tid": 1797781920.0,
               "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+              "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797779700.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797765262.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Dozens injured in Israel as anti-government protests turn violent",
+              "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+              "tid": 1797756119.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Netanyahu riles up protesters to ‘bring down’ Israeli government (VIDEOS)",
+              "url": "https://rt-english.com/news/650357-netanyahu-israel-protests-clashes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797722101.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+              "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+              "tid": 1797798835.0,
+              "lutning": "lutar_hoger"
+            },
+            {
+              "kalla": "Fox News",
+              "rubrik": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+              "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+              "tid": 1797731802.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+              "tid": 1797784474.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+              "tid": 1797782400.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+              "tid": 1797784320.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "WHO Chief in Beni Area, Urges Ebola Truce",
+      "reserv_rubrik": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
       "kallor": [
         {
-          "namn": "The Rio Times",
-          "rubrik": "WHO Chief in Beni Area, Urges Ebola Truce",
-          "url": "https://www.riotimesonline.com/who-chief-beni-ebola-truce-congo/",
-          "tid": 1797790525.0,
+          "namn": "Washington Examiner",
+          "rubrik": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+          "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+          "tid": 1797798835.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
+          "namn": "ABC News (Australien)",
+          "rubrik": "New Israeli prime minister condemns violent pro-Netanyahu protests",
+          "url": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
+          "tid": 1797796907.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Al Jazeera",
-          "rubrik": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-          "tid": 1797788357.0,
+          "rubrik": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+          "tid": 1797791129.0,
           "betalvagg": false,
           "typ": "media",
           "land": "QA",
@@ -139,22 +309,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Africanews",
-          "rubrik": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
-          "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
-          "tid": 1797751657.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
-          "rubrik": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-          "url": "https://www.hindustantimes.com/world-news/us-news/whos-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-101797708949553.html",
-          "tid": 1797708949.0,
+          "rubrik": "Two teenagers arrested over arson attack on police car during anti-govt protests in Israel",
+          "url": "https://www.hindustantimes.com/world-news/two-teenagers-arrested-over-arson-attack-on-police-car-during-anti-govt-protests-in-israel-101797786981708.html",
+          "tid": 1797787182.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -163,10 +321,118 @@
           "statskontrollerad": false
         },
         {
+          "namn": "El Tiempo",
+          "rubrik": "Primer ministro de Israel, Gadi Eisenkot, responde a los disturbios tras las protestas convocadas por Netanyahu: 'No cederemos a la violencia'",
+          "url": "https://www.eltiempo.com/mundo/medio-oriente/primer-ministro-de-israel-gadi-eisenkot-responde-a-los-disturbios-tras-las-protestas-convocadas-por-netanyahu-no-cederemos-a-la-violencia-3610756",
+          "tid": 1797785528.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CO",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "tid": 1797781920.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797779700.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+          "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+          "tid": 1797774368.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+          "url": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "tid": 1797771434.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797765262.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "url": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "tid": 1797759026.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Israel PM vows no ‘surrender’ after violent anti-government protests",
+          "url": "https://www.straitstimes.com/world/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "tid": 1797757945.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+          "tid": 1797731802.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "South China Morning Post",
-          "rubrik": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-          "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-          "tid": 1797690519.0,
+          "rubrik": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+          "tid": 1797718035.0,
           "betalvagg": false,
           "typ": "media",
           "land": "HK",
@@ -176,15 +442,87 @@
         },
         {
           "namn": "The New York Times",
-          "rubrik": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-          "tid": 1797780399.0,
+          "rubrik": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "tid": 1797784474.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
           "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+          "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+          "tid": 1797784320.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+          "tid": 1797782400.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Dozens injured in Israel as anti-government protests turn violent",
+          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+          "tid": 1797756119.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Netanyahu fuels street violence and civil war fears to topple Eisenkot",
+          "url": "https://www.tehrantimes.com/news/533359/Netanyahu-fuels-street-violence-and-civil-war-fears-to-topple",
+          "tid": 1797781060.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Dozens of Israeli police officers injured in Netanyahu-backed protests",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
+          "tid": 1797744040.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Netanyahu riles up protesters to ‘bring down’ Israeli government (VIDEOS)",
+          "url": "https://rt-english.com/news/650357-netanyahu-israel-protests-clashes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797722101.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -195,7 +533,8 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "troligen hopslagna händelser",
+        "spärrord: arrested, teenagers"
       ],
       "data": null
     },
@@ -228,7 +567,7 @@
       "senast": "2026-12-20T16:46:28+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDabc6jvXHHK92Jd2cum, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDfBZf4c8KFrjCoyvf2Z, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -495,7 +834,7 @@
       "senast": "2026-12-20T11:26:46+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDabc615jFzcnTLR9XZg, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDfBZeKMi6cscMjne3nV, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -658,15 +997,290 @@
       "data": null
     },
     {
+      "id": "c428d66448",
+      "amnen": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "poang": 31.4,
+      "vikt": {
+        "bredd": 0.315,
+        "regioner": {
+          "usa": 4,
+          "asien": 4
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 8,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T21:05:06+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDfBZep8AQNnndHa3aJB, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.731,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "US Senate passes new chip export controls",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+              "tid": 1797800706.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "tid": 1797797174.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
+              "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+              "tid": 1797786131.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+              "tid": 1797786300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Techmeme",
+              "land": "US",
+              "rubrik": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+              "url": "https://www.techmeme.com/261220/p14#a261220p14",
+              "tid": 1797787501.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus",
+              "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china-putting-nvidia-and-chip-sales-in-focus-101797790370906.html",
+              "tid": 1797792317.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+              "tid": 1797787873.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+              "tid": 1797786331.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+              "tid": 1797783082.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "tid": 1797797174.0,
+              "lutning": "mitten"
+            },
+            {
+              "kalla": "The Hill",
+              "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
+              "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+              "tid": 1797786131.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+              "tid": 1797786300.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US Senate passes new chip export controls",
+      "kallor": [
+        {
+          "namn": "TechCrunch",
+          "rubrik": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "tid": 1797800706.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "tid": 1797797174.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china-putting-nvidia-and-chip-sales-in-focus-101797790370906.html",
+          "tid": 1797792317.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "tid": 1797787873.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "tid": 1797786331.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+          "tid": 1797786131.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+          "tid": 1797783082.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+          "tid": 1797786300.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Techmeme",
+          "rubrik": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+          "url": "https://www.techmeme.com/261220/p14#a261220p14",
+          "tid": 1797787501.0,
+          "betalvagg": false,
+          "typ": "kuraterat",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "7d08cc62b4",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 31.2,
+      "poang": 31.1,
       "vikt": {
-        "bredd": 0.593,
+        "bredd": 0.581,
         "regioner": {
-          "europa": 5,
           "asien": 5,
+          "europa": 5,
           "usa": 1
         },
         "timmar": 96,
@@ -678,14 +1292,11 @@
       "maste": false,
       "antal_kallor": 11,
       "har_primarkalla": false,
-      "senast": "2026-12-20T19:04:00+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiDabc7EbofgLzac6RZEf, path: /v1/messages, type: authentication_error)"
-      },
+      "senast": "2026-12-20T20:36:16+00:00",
+      "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.687,
+      "sammanhang": 0.685,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -694,6 +1305,48 @@
           "usa"
         ],
         "per_region": {
+          "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+              "tid": 1797798976.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+              "url": "https://www.channelnewsasia.com/world/ukraine-strikes-halt-transport-crimean-bridge-6728171",
+              "tid": 1797785836.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+              "url": "https://www.straitstimes.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says",
+              "tid": 1797777032.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Ukraine launches fresh attack on Crimea bridge, second such strike in two days",
+              "url": "https://www.hindustantimes.com/world-news/ukraine-launches-fresh-attack-on-crimea-bridge-second-such-strike-in-two-days-101797752481713.html",
+              "tid": 1797757572.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Ukraine hits Crimea bridge to Russia with fresh strike",
+              "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+              "tid": 1797754874.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
             {
               "kalla": "Deutsche Welle",
@@ -736,48 +1389,6 @@
               "statskontrollerad": false
             }
           ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-              "url": "https://www.channelnewsasia.com/world/ukraine-strikes-halt-transport-crimean-bridge-6728171",
-              "tid": 1797785836.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
-              "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-              "tid": 1797778635.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-              "url": "https://www.straitstimes.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says",
-              "tid": 1797777032.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Ukraine launches fresh attack on Crimea bridge, second such strike in two days",
-              "url": "https://www.hindustantimes.com/world-news/ukraine-launches-fresh-attack-on-crimea-bridge-second-such-strike-in-two-days-101797752481713.html",
-              "tid": 1797757572.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Ukraine hits Crimea bridge to Russia with fresh strike",
-              "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
-              "tid": 1797754874.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
               "kalla": "The New York Times",
@@ -789,13 +1400,25 @@
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "reserv_rubrik": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
       "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+          "tid": 1797798976.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "Deutsche Welle",
           "rubrik": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
@@ -854,18 +1477,6 @@
           "land": "GB",
           "region": "europa",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
-          "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-          "tid": 1797778635.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -936,7 +1547,8 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -1063,258 +1675,6 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (2)",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "c428d66448",
-      "amnen": [
-        "ai",
-        "halvledare",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "halvledare",
-        "usa"
-      ],
-      "poang": 30.3,
-      "vikt": {
-        "bredd": 0.295,
-        "regioner": {
-          "usa": 3,
-          "asien": 4
-        },
-        "timmar": 76,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 7,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T19:06:43+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.737,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-              "tid": 1797793603.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
-              "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-              "tid": 1797786131.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
-              "tid": 1797786300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Techmeme",
-              "land": "US",
-              "rubrik": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-              "url": "https://www.techmeme.com/261220/p14#a261220p14",
-              "tid": 1797787501.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china-putting-nvidia-and-chip-sales-in-focus-101797790370906.html",
-              "tid": 1797792317.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-              "tid": 1797787873.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-              "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-              "tid": 1797786331.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-              "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-              "tid": 1797783082.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-              "tid": 1797793603.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Hill",
-              "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
-              "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-              "tid": 1797786131.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
-              "tid": 1797786300.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-          "tid": 1797793603.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china-putting-nvidia-and-chip-sales-in-focus-101797790370906.html",
-          "tid": 1797792317.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-          "tid": 1797787873.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-          "tid": 1797786331.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Senate unanimously passes chip bills amid Nvidia fallout",
-          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-          "tid": 1797786131.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-          "tid": 1797783082.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
-          "tid": 1797786300.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Techmeme",
-          "rubrik": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-          "url": "https://www.techmeme.com/261220/p14#a261220p14",
-          "tid": 1797787501.0,
-          "betalvagg": false,
-          "typ": "kuraterat",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
       ],
       "data": null
     },
@@ -1468,415 +1828,10 @@
       "data": null
     },
     {
-      "id": "39d88458e2",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 30.0,
-      "vikt": {
-        "bredd": 1.219,
-        "regioner": {
-          "mellanostern": 4,
-          "asien": 6,
-          "europa": 4,
-          "usa": 3
-        },
-        "timmar": 16,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 17,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T19:36:20+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.724,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-              "tid": 1797795177.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-              "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
-              "tid": 1797770790.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Hezbollah chief to make televised address near PM headquarters in central Beirut",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
-              "tid": 1797734693.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-              "tid": 1797781393.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-              "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks-101797792335364.html",
-              "tid": 1797792334.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-              "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
-              "tid": 1797784047.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-              "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
-              "tid": 1797783840.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Gunfire kills two, wounds several at largest Hezbollah rally in Beirut",
-              "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-              "tid": 1797771128.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-              "tid": 1797770668.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "2 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
-              "url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-biggest-beirut-rally-yet-against-governments-disarmament-push",
-              "tid": 1797769271.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797789428.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-              "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797781200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-              "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-              "tid": 1797781020.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-              "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-              "tid": 1797795380.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-              "tid": 1797774094.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-              "tid": 1797788726.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-              "tid": 1797788100.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": "mest_bla"
-      },
-      "reserv_rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-          "tid": 1797795177.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-          "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks-101797792335364.html",
-          "tid": 1797792334.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797789428.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-          "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
-          "tid": 1797784047.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-          "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
-          "tid": 1797783840.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797781200.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-          "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-          "tid": 1797781020.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "tid": 1797774094.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Gunfire kills two, wounds several at largest Hezbollah rally in Beirut",
-          "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-          "tid": 1797771128.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-          "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
-          "tid": 1797770790.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-          "tid": 1797770668.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "2 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
-          "url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-biggest-beirut-rally-yet-against-governments-disarmament-push",
-          "tid": 1797769271.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Hezbollah chief to make televised address near PM headquarters in central Beirut",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
-          "tid": 1797734693.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-          "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-          "tid": 1797795380.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "tid": 1797788726.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-          "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-          "tid": 1797788100.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-          "tid": 1797781393.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "5ba1564227",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.7,
+      "poang": 29.9,
       "vikt": {
         "bredd": 0.805,
         "regioner": {
@@ -1884,7 +1839,7 @@
           "asien": 3,
           "europa": 1
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2096,104 +2051,6 @@
       "data": null
     },
     {
-      "id": "9cfa4b0405",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 29.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-19T16:47:30+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.9,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "UN extends peacekeeping mission in Congo for year",
-              "url": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece",
-              "tid": 1797698850.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "UN Security Council extends peacekeeping mission's mandate in DR Congo",
-              "url": "https://newsaf.cgtn.com/news/2026-12-19/UN-Security-Council-extends-peacekeeping-mission-s-mandate-in-DR-Congo-1T07K9fL9kI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797668336.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "UN extends peacekeeping mission in Congo for year",
-      "kallor": [
-        {
-          "namn": "The Hindu",
-          "rubrik": "UN extends peacekeeping mission in Congo for year",
-          "url": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece",
-          "tid": 1797698850.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "UN Security Council extends peacekeeping mission's mandate in DR Congo",
-          "url": "https://newsaf.cgtn.com/news/2026-12-19/UN-Security-Council-extends-peacekeeping-mission-s-mandate-in-DR-Congo-1T07K9fL9kI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797668336.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "5be8dc0cc1",
       "amnen": [
         "varlden"
@@ -2293,6 +2150,252 @@
       "data": null
     },
     {
+      "id": "5e84f32ef9",
+      "amnen": [
+        "geopolitik",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.365,
+        "regioner": {
+          "mellanostern": 1,
+          "afrika": 1,
+          "asien": 1,
+          "usa": 1
+        },
+        "timmar": 44,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T17:39:17+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.655,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+              "tid": 1797788357.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+              "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+              "tid": 1797751657.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+              "url": "https://www.hindustantimes.com/world-news/us-news/whos-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-101797708949553.html",
+              "tid": 1797708949.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+              "tid": 1797780399.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+          "tid": 1797788357.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+          "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+          "tid": 1797751657.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+          "url": "https://www.hindustantimes.com/world-news/us-news/whos-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-101797708949553.html",
+          "tid": 1797708949.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+          "tid": 1797780399.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "9c7c18121e",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.2,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "mellanostern": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T20:19:08+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.677,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Who is Iran’s new oil minister, Hamid Bovard?",
+              "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+              "tid": 1797797948.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Iran's parliament approves Hamid Bovard as oil minister",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+              "tid": 1797761328.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Who is Iran’s new oil minister, Hamid Bovard?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+          "tid": 1797797948.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Iran's parliament approves Hamid Bovard as oil minister",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+          "tid": 1797761328.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "f385be5a80",
       "amnen": [
         "latinamerika",
@@ -2388,6 +2491,371 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "39d88458e2",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.1,
+      "vikt": {
+        "bredd": 1.006,
+        "regioner": {
+          "mellanostern": 3,
+          "asien": 5,
+          "europa": 4,
+          "usa": 3
+        },
+        "timmar": 17,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 15,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T19:36:20+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.759,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+              "tid": 1797795177.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+              "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+              "tid": 1797770790.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+              "tid": 1797781393.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+              "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks-101797792335364.html",
+              "tid": 1797792334.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+              "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+              "tid": 1797784047.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+              "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
+              "tid": 1797783840.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+              "tid": 1797770668.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "1 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
+              "url": "https://www.straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
+              "tid": 1797769271.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797789428.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+              "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797781200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+              "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+              "tid": 1797781020.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+              "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+              "tid": 1797795380.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+              "tid": 1797774094.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+              "tid": 1797788726.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+              "tid": 1797788100.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Beirut shooting leaves one person dead after Hezbollah rally",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+          "tid": 1797795177.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+          "url": "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks-101797792335364.html",
+          "tid": 1797792334.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797789428.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+          "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+          "tid": 1797784047.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "url": "https://www.channelnewsasia.com/world/hezbollah-largest-anti-government-rally-one-killed-6728131",
+          "tid": 1797783840.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797781200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+          "tid": 1797781020.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "tid": 1797774094.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+          "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+          "tid": 1797770790.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+          "tid": 1797770668.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "1 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
+          "url": "https://www.straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
+          "tid": 1797769271.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+          "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+          "tid": 1797795380.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "tid": 1797788726.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Hezbollah supporters hold mass protest in Beirut",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+          "tid": 1797788100.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+          "tid": 1797781393.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -2496,19 +2964,17 @@
       "data": null
     },
     {
-      "id": "0d45e398b2",
+      "id": "aaf4aea4e5",
       "amnen": [
-        "usa"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "usa"
-      ],
+      "amnen_sektion": [],
       "poang": 27.9,
       "vikt": {
-        "bredd": 0.256,
+        "bredd": 0.261,
         "regioner": {
-          "usa": 4,
-          "asien": 3
+          "asien": 2,
+          "mellanostern": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -2517,152 +2983,61 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 7,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-20T17:27:52+00:00",
+      "senast": "2026-12-20T20:47:55+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.846,
+      "sammanhang": 0.806,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "usa"
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Senate votes to ban sexual relationships between senators and staff",
-              "url": "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
-              "tid": 1797782890.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Senate passes resolution banning sexual relationships between senators, staff",
-              "url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
-              "tid": 1797777603.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-              "tid": 1797787672.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Senators pass rule barring sexual relationships with staffers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-              "tid": 1797776448.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "US Senate amends rules to prohibit senators from having sexual relations with staff",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-amends-rules-to-prohibit-senators-from-having-sexual-relations-with-staff-101797762710364.html",
-              "tid": 1797764588.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "A new rule bans sexual relations between U.S. senators and staff",
-              "url": "https://www.thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece",
-              "tid": 1797762840.0,
+              "rubrik": "A baby dies of hypothermia in Gaza, and other Mideast news",
+              "url": "https://www.hindustantimes.com/world-news/us-news/a-baby-dies-of-hypothermia-in-gaza-and-other-mideast-news-101797799675930.html",
+              "tid": 1797799675.0,
               "statskontrollerad": false
             },
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "A new rule bans sexual relations between US senators and staff",
-              "url": "https://www.straitstimes.com/world/united-states/a-new-rule-bans-sexual-relations-between-us-senators-and-staff",
-              "tid": 1797761400.0,
+              "rubrik": "Newborn baby dies from cold in Gaza, says health ministry",
+              "url": "https://www.straitstimes.com/world/middle-east/newborn-baby-dies-from-cold-in-gaza-says-health-ministry",
+              "tid": 1797710940.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Fourth baby dies from severe cold in Gaza",
+              "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+              "tid": 1797782529.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Senate votes to ban sexual relationships between senators and staff",
-              "url": "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
-              "tid": 1797782890.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Senate passes resolution banning sexual relationships between senators, staff",
-              "url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
-              "tid": 1797777603.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-              "tid": 1797787672.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Senators pass rule barring sexual relationships with staffers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-              "tid": 1797776448.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Senate votes to ban sexual relationships between senators and staff",
+      "reserv_rubrik": "A baby dies of hypothermia in Gaza, and other Mideast news",
       "kallor": [
         {
-          "namn": "Washington Examiner",
-          "rubrik": "Senate votes to ban sexual relationships between senators and staff",
-          "url": "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
-          "tid": 1797782890.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Senate passes resolution banning sexual relationships between senators, staff",
-          "url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
-          "tid": 1797777603.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
-          "rubrik": "US Senate amends rules to prohibit senators from having sexual relations with staff",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-amends-rules-to-prohibit-senators-from-having-sexual-relations-with-staff-101797762710364.html",
-          "tid": 1797764588.0,
+          "rubrik": "A baby dies of hypothermia in Gaza, and other Mideast news",
+          "url": "https://www.hindustantimes.com/world-news/us-news/a-baby-dies-of-hypothermia-in-gaza-and-other-mideast-news-101797799675930.html",
+          "tid": 1797799675.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2671,212 +3046,39 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Hindu",
-          "rubrik": "A new rule bans sexual relations between U.S. senators and staff",
-          "url": "https://www.thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece",
-          "tid": 1797762840.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Fourth baby dies from severe cold in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+          "tid": 1797782529.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "A new rule bans sexual relations between US senators and staff",
-          "url": "https://www.straitstimes.com/world/united-states/a-new-rule-bans-sexual-relations-between-us-senators-and-staff",
-          "tid": 1797761400.0,
+          "rubrik": "Newborn baby dies from cold in Gaza, says health ministry",
+          "url": "https://www.straitstimes.com/world/middle-east/newborn-baby-dies-from-cold-in-gaza-says-health-ministry",
+          "tid": 1797710940.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-          "tid": 1797787672.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Senators pass rule barring sexual relationships with staffers",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-          "tid": 1797776448.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "spärrord: sexual",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "d974da46b4",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.8,
-      "vikt": {
-        "bredd": 0.251,
-        "regioner": {
-          "asien": 1,
-          "latinamerika": 1,
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T19:46:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.726,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
-              "tid": 1797795988.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Trump Says Election Report Stays Classified",
-              "url": "https://www.riotimesonline.com/trump-election-fraud-interference-report-classified-2026/",
-              "tid": 1797790259.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
-              "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-              "tid": 1797783012.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Trump submits report on election fraud",
-              "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
-              "tid": 1797778591.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
-          "tid": 1797795988.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Rio Times",
-          "rubrik": "Trump Says Election Report Stays Classified",
-          "url": "https://www.riotimesonline.com/trump-election-fraud-interference-report-classified-2026/",
-          "tid": 1797790259.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-          "tid": 1797783012.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Trump submits report on election fraud",
-          "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
-          "tid": 1797778591.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2884,14 +3086,14 @@
       "id": "acc2cdba0f",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.7,
+      "poang": 27.8,
       "vikt": {
         "bredd": 0.345,
         "regioner": {
           "asien": 1,
           "mellanostern": 2
         },
-        "timmar": 75,
+        "timmar": 76,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2999,7 +3201,7 @@
       "data": null
     },
     {
-      "id": "cebf6c8f78",
+      "id": "dbc15981e1",
       "amnen": [
         "usa",
         "varlden"
@@ -3007,12 +3209,12 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 27.2,
+      "poang": 27.3,
       "vikt": {
-        "bredd": 0.19,
+        "bredd": 0.203,
         "regioner": {
           "mellanostern": 1,
-          "europa": 1
+          "usa": 3
         },
         "timmar": 96,
         "konsekvens": null,
@@ -3021,53 +3223,95 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-20T15:55:49+00:00",
+      "senast": "2026-12-20T20:40:02+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.571,
+      "sammanhang": 0.836,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "europa",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "mellanostern": [
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-              "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-              "tid": 1797782149.0,
+              "rubrik": "Local New York governments sue Trump over Lake Ontario name change",
+              "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+              "tid": 1797799202.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "usa": [
             {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump threatens to pull US troops from South Korea",
-              "url": "https://rt-english.com/news/650358-trump-troops-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797726074.0,
-              "statskontrollerad": true
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Upstate NY governments sue Trump over Lake Ontario rebrand to Lake America",
+              "url": "https://nypost.com/2026/12/20/us-news/upstate-ny-governments-sue-trump-over-lake-ontario-rebrand-to-lake-america/",
+              "tid": 1797789876.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+              "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+              "tid": 1797783803.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+              "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+              "tid": 1797699174.0,
+              "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "New York Post",
+              "rubrik": "Upstate NY governments sue Trump over Lake Ontario rebrand to Lake America",
+              "url": "https://nypost.com/2026/12/20/us-news/upstate-ny-governments-sue-trump-over-lake-ontario-rebrand-to-lake-america/",
+              "tid": 1797789876.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+              "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+              "tid": 1797783803.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+              "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+              "tid": 1797699174.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "reserv_rubrik": "Local New York governments sue Trump over Lake Ontario name change",
       "kallor": [
         {
           "namn": "Al Jazeera",
-          "rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-          "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-          "tid": 1797782149.0,
+          "rubrik": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "tid": 1797799202.0,
           "betalvagg": false,
           "typ": "media",
           "land": "QA",
@@ -3076,28 +3320,51 @@
           "statskontrollerad": false
         },
         {
-          "namn": "RT",
-          "rubrik": "Trump threatens to pull US troops from South Korea",
-          "url": "https://rt-english.com/news/650358-trump-troops-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797726074.0,
+          "namn": "New York Post",
+          "rubrik": "Upstate NY governments sue Trump over Lake Ontario rebrand to Lake America",
+          "url": "https://nypost.com/2026/12/20/us-news/upstate-ny-governments-sue-trump-over-lake-ontario-rebrand-to-lake-america/",
+          "tid": 1797789876.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+          "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+          "tid": 1797783803.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+          "tid": 1797699174.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "blind fläck"
       ],
       "data": null
     },
@@ -3109,7 +3376,7 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 27.2,
+      "poang": 27.3,
       "vikt": {
         "bredd": 0.511,
         "regioner": {
@@ -3118,7 +3385,7 @@
           "asien": 4,
           "sverige": 1
         },
-        "timmar": 45,
+        "timmar": 46,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3423,6 +3690,109 @@
       "data": null
     },
     {
+      "id": "cebf6c8f78",
+      "amnen": [
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 27.2,
+      "vikt": {
+        "bredd": 0.19,
+        "regioner": {
+          "mellanostern": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T15:55:49+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.571,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+              "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+              "tid": 1797782149.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Trump threatens to pull US troops from South Korea",
+              "url": "https://rt-english.com/news/650358-trump-troops-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797726074.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+          "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+          "tid": 1797782149.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Trump threatens to pull US troops from South Korea",
+          "url": "https://rt-english.com/news/650358-trump-troops-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797726074.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "7740c68baa",
       "amnen": [
         "latinamerika",
@@ -3523,127 +3893,6 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "5289aa9eef",
-      "amnen": [
-        "energi"
-      ],
-      "amnen_sektion": [
-        "energi"
-      ],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.164,
-        "regioner": {
-          "asien": 1,
-          "europa": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T19:25:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.534,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "As Russia threatens assault, Ukraine's Zaporizhzhia faces Christmas under anti-drone nets",
-              "url": "https://www.hindustantimes.com/world-news/us-news/as-russia-threatens-assault-ukraine-s-zaporizhzhia-faces-christmas-under-anti-drone-nets-101797794706059.html",
-              "tid": 1797794705.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
-              "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
-              "tid": 1797783073.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-              "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797713220.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "As Russia threatens assault, Ukraine's Zaporizhzhia faces Christmas under anti-drone nets",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "As Russia threatens assault, Ukraine's Zaporizhzhia faces Christmas under anti-drone nets",
-          "url": "https://www.hindustantimes.com/world-news/us-news/as-russia-threatens-assault-ukraine-s-zaporizhzhia-faces-christmas-under-anti-drone-nets-101797794706059.html",
-          "tid": 1797794705.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
-          "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
-          "tid": 1797783073.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797713220.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
       ],
       "data": null
     },
@@ -3890,6 +4139,130 @@
       "data": null
     },
     {
+      "id": "d974da46b4",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 26.6,
+      "vikt": {
+        "bredd": 0.126,
+        "regioner": {
+          "asien": 1,
+          "europa": 1,
+          "usa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T19:46:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.837,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
+              "tid": 1797795988.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+              "tid": 1797783012.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Trump submits report on election fraud",
+              "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
+              "tid": 1797778591.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
+          "tid": 1797795988.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "tid": 1797783012.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Trump submits report on election fraud",
+          "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
+          "tid": 1797778591.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "71e60b4067",
       "amnen": [
         "latinamerika",
@@ -4091,102 +4464,6 @@
       "data": null
     },
     {
-      "id": "009b749718",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T00:54:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.614,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Japan’s new security documents well-received in U.S.",
-              "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
-              "tid": 1797728040.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Japan's security overhaul draws fire at home and abroad",
-              "url": "https://news.cgtn.com/news/2026-12-19/Japan-s-security-overhaul-draws-fire-at-home-and-abroad-1T0cBDYdNnO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797686198.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Japan’s new security documents well-received in U.S.",
-      "kallor": [
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Japan’s new security documents well-received in U.S.",
-          "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
-          "tid": 1797728040.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Japan's security overhaul draws fire at home and abroad",
-          "url": "https://news.cgtn.com/news/2026-12-19/Japan-s-security-overhaul-draws-fire-at-home-and-abroad-1T0cBDYdNnO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797686198.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "0fb6f1b66a",
       "amnen": [
         "latinamerika",
@@ -4195,14 +4472,14 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 23.7,
+      "poang": 23.9,
       "vikt": {
         "bredd": 0.2,
         "regioner": {
           "mellanostern": 1,
           "europa": 1
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4300,13 +4577,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 23.5,
+      "poang": 23.8,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4400,13 +4677,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.2,
+      "poang": 19.5,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4494,14 +4771,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 18.7,
+      "poang": 19.2,
       "vikt": {
         "bredd": 0.116,
         "regioner": {
           "europa": 1,
           "asien": 1
         },
-        "timmar": 7,
+        "timmar": 8,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4598,14 +4875,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 16.2,
+      "poang": 17.2,
       "vikt": {
         "bredd": 0.469,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4691,6 +4968,102 @@
           "rubrik": "Norge lämnar in protest efter missad EM-medalj",
           "url": "https://www.dn.se/sport/norge-lamnar-in-protest-efter-missad-em-medalj/",
           "tid": 1797790374.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "d0f747e075",
+      "amnen": [
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 13.2,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T18:53:12+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Ikea drabbat av dataläcka",
+              "url": "https://www.sverigesradio.se/artikel/9368858",
+              "tid": 1797792660.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Ikea drabbat av dataläcka",
+              "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka/",
+              "tid": 1797792792.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ikea drabbat av dataläcka",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Ikea drabbat av dataläcka",
+          "url": "https://www.sverigesradio.se/artikel/9368858",
+          "tid": 1797792660.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Ikea drabbat av dataläcka",
+          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka/",
+          "tid": 1797792792.0,
           "betalvagg": true,
           "typ": "media",
           "land": "SE",
@@ -5037,103 +5410,7 @@
       "data": null
     },
     {
-      "id": "d0f747e075",
-      "amnen": [
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.9,
-      "vikt": {
-        "bredd": 0.169,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 2,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T18:53:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Ikea drabbat av dataläcka",
-              "url": "https://www.sverigesradio.se/artikel/9368858",
-              "tid": 1797792660.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Ikea drabbat av dataläcka",
-              "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka/",
-              "tid": 1797792792.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Ikea drabbat av dataläcka",
-      "kallor": [
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Ikea drabbat av dataläcka",
-          "url": "https://www.sverigesradio.se/artikel/9368858",
-          "tid": 1797792660.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Ikea drabbat av dataläcka",
-          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka/",
-          "tid": 1797792792.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "f6a1034409",
+      "id": "a1036f3621",
       "amnen": [
         "norden",
         "sverige",
@@ -5157,7 +5434,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-20T19:46:18+00:00",
+      "senast": "2026-12-20T20:24:12+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5172,9 +5449,9 @@
             {
               "kalla": "NRK",
               "land": "NO",
-              "rubrik": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
-              "url": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
-              "tid": 1797795978.0,
+              "rubrik": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
+              "url": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
+              "tid": 1797798252.0,
               "statskontrollerad": false
             }
           ]
@@ -5184,13 +5461,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
+      "reserv_rubrik": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
       "kallor": [
         {
           "namn": "NRK",
-          "rubrik": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
-          "url": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
-          "tid": 1797795978.0,
+          "rubrik": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
+          "url": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
+          "tid": 1797798252.0,
           "betalvagg": false,
           "typ": "media",
           "land": "NO",
@@ -5543,7 +5820,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 73,
+      "artiklar": 71,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5566,7 +5843,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 37,
+      "artiklar": 39,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5626,7 +5903,7 @@
     {
       "id": "lemonde",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 11,
       "url": "https://www.lemonde.fr/en/rss/une.xml"
     },
     {
@@ -5674,7 +5951,7 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 37,
+      "artiklar": 38,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -5710,7 +5987,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 21,
+      "artiklar": 22,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -5774,13 +6051,13 @@
     {
       "id": "cgtn",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 14,
       "url": "https://www.cgtn.com/subscribe/rss/section/world.xml"
     },
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 14,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -5833,7 +6110,7 @@
     {
       "id": "techcrunch",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://techcrunch.com/feed/"
     },
     {
@@ -5863,7 +6140,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 12,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -5944,7 +6221,7 @@
     {
       "id": "cyberscoop",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://cyberscoop.com/feed/"
     },
     {
@@ -5962,7 +6239,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 6,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -6003,7 +6280,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6091,9 +6368,8 @@
     },
     {
       "id": "mercopress",
-      "ok": true,
-      "artiklar": 3,
-      "url": "https://en.mercopress.com/rss"
+      "ok": false,
+      "fel": "<unknown>:2:0: syntax error"
     },
     {
       "id": "batimes",
@@ -6151,13 +6427,14 @@
     },
     {
       "id": "nation-ke",
-      "ok": false,
-      "fel": "HTTP Error 404: Not Found"
+      "ok": true,
+      "artiklar": 25,
+      "url": "https://nation.africa/kenya/rss.xml"
     },
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 38,
+      "artiklar": 37,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6305,7 +6582,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 18,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
