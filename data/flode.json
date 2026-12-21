@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-21T09:06:40.302562+00:00",
+  "skapad": "2026-12-21T10:06:28.652352+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -29,7 +29,7 @@
       "senast": "2026-12-21T03:20:39+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67qK878sFqtXxQvKS, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEgedBXFe2ThY3BUBSQM, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -355,89 +355,192 @@
       "data": null
     },
     {
-      "id": "841b24b074",
+      "id": "c428d66448",
       "amnen": [
-        "varlden"
+        "halvledare",
+        "usa"
       ],
-      "amnen_sektion": [],
-      "poang": 30.9,
+      "amnen_sektion": [
+        "halvledare",
+        "usa"
+      ],
+      "poang": 33.7,
       "vikt": {
-        "bredd": 0.259,
+        "bredd": 0.688,
         "regioner": {
-          "europa": 1,
-          "asien": 1,
-          "mellanostern": 1
+          "europa": 2,
+          "asien": 4,
+          "latinamerika": 1,
+          "mellanostern": 1,
+          "usa": 4
         },
-        "timmar": 96,
+        "timmar": 68,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "rattigheter"
+          "teknik"
         ]
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 12,
       "har_primarkalla": false,
-      "senast": "2026-12-20T17:53:47+00:00",
+      "senast": "2026-12-21T09:50:19+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67p4wmMThQkW3QRxr, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEgedBmJG7WUruCXt5Kk, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.799,
+      "sammanhang": 0.665,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "mellanostern"
+          "latinamerika",
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "europa": [
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-              "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-              "tid": 1797789227.0,
+              "rubrik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+              "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+              "tid": 1797846619.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Markets shrug off US export control legislation on chip sales to China – business live",
+              "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+              "tid": 1797845352.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "New US chip export Bill will tighten the screws on South-east Asia",
+              "url": "https://www.straitstimes.com/world/united-states/new-us-chip-export-bill-will-tighten-the-screws-on-south-east-asia",
+              "tid": 1797845400.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "US Senate passes export-control legislation amid Nvidia concerns",
+              "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
+              "tid": 1797844892.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US Senate approves new export controls amid controversy over Nvidia chips reaching China",
+              "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html",
+              "tid": 1797804526.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The Hindu",
               "land": "IN",
-              "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
-              "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
-              "tid": 1797760192.0,
+              "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+              "tid": 1797786331.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822540.0,
               "statskontrollerad": false
             }
           ],
           "mellanostern": [
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-              "tid": 1797769725.0,
-              "statskontrollerad": true
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US Senate passes chip export controls amid Nvidia scandal",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+              "tid": 1797817588.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "US Senate passes new chip export controls",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+              "tid": 1797800706.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "tid": 1797797174.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+              "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+              "tid": 1797840015.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+              "tid": 1797786300.0,
+              "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "tid": 1797797174.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+              "tid": 1797786300.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "reserv_rubrik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
       "kallor": [
         {
           "namn": "France 24",
-          "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-          "tid": 1797789227.0,
+          "rubrik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+          "tid": 1797846619.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -446,10 +549,70 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Hindu",
-          "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
-          "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
-          "tid": 1797760192.0,
+          "namn": "The Straits Times",
+          "rubrik": "New US chip export Bill will tighten the screws on South-east Asia",
+          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-export-bill-will-tighten-the-screws-on-south-east-asia",
+          "tid": 1797845400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Markets shrug off US export control legislation on chip sales to China – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+          "tid": 1797845352.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331",
+          "tid": 1797844892.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797822540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "US Senate passes chip export controls amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "tid": 1797817588.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US Senate approves new export controls amid controversy over Nvidia chips reaching China",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html",
+          "tid": 1797804526.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -458,45 +621,87 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The National",
-          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-          "tid": 1797769725.0,
+          "namn": "TechCrunch",
+          "rubrik": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "tid": 1797800706.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "tid": 1797797174.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "tid": 1797786331.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+          "tid": 1797840015.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Senate passes chip export control bill in wake of Nvidia controversy",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+          "tid": 1797786300.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
     {
       "id": "7d08cc62b4",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 30.5,
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 31.0,
       "vikt": {
-        "bredd": 0.524,
+        "bredd": 0.57,
         "regioner": {
-          "asien": 5,
-          "europa": 4,
+          "europa": 6,
+          "asien": 4,
           "usa": 1
         },
         "timmar": 96,
@@ -506,16 +711,16 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 11,
       "har_primarkalla": false,
-      "senast": "2026-12-21T06:51:11+00:00",
+      "senast": "2026-12-21T09:41:29+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67q57qUrs1YVngEw2, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEgedBmDe4mK9omioyeo, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.679,
+      "sammanhang": 0.664,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -524,15 +729,57 @@
           "usa"
         ],
         "per_region": {
-          "asien": [
+          "europa": [
             {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Ukraine stages new attack on Crimea bridge",
-              "url": "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146",
-              "tid": 1797835871.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797846089.0,
               "statskontrollerad": false
             },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Ukraine strikes Crimea bridge again",
+              "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+              "tid": 1797845217.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Train traffic on Crimean Bridge resumes after being halted by Ukrainian strike",
+              "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike",
+              "tid": 1797844750.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+              "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797793440.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+              "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
+              "tid": 1797791353.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+              "tid": 1797780495.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
             {
               "kalla": "South China Morning Post",
               "land": "HK",
@@ -566,40 +813,6 @@
               "statskontrollerad": false
             }
           ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797834754.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-              "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797793440.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
-              "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
-              "tid": 1797791353.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-              "tid": 1797780495.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
               "kalla": "The New York Times",
@@ -616,30 +829,42 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Ukraine stages new attack on Crimea bridge",
+      "reserv_rubrik": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "kallor": [
         {
-          "namn": "CNA",
-          "rubrik": "Ukraine stages new attack on Crimea bridge",
-          "url": "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146",
-          "tid": 1797835871.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
           "namn": "BBC World",
-          "rubrik": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "rubrik": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797834754.0,
+          "tid": 1797846089.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Ukraine strikes Crimea bridge again",
+          "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+          "tid": 1797845217.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Train traffic on Crimean Bridge resumes after being halted by Ukrainian strike",
+          "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike",
+          "tid": 1797844750.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -752,172 +977,130 @@
       "data": null
     },
     {
-      "id": "39668839ae",
+      "id": "841b24b074",
       "amnen": [
-        "geopolitik",
-        "latinamerika"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "geopolitik",
-        "latinamerika"
-      ],
-      "poang": 29.8,
+      "amnen_sektion": [],
+      "poang": 30.9,
       "vikt": {
-        "bredd": 0.15,
+        "bredd": 0.259,
         "regioner": {
           "europa": 1,
-          "usa": 2,
-          "asien": 1
+          "asien": 1,
+          "mellanostern": 1
         },
         "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "samarbete"
+          "rattigheter"
         ]
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-21T02:25:42+00:00",
+      "senast": "2026-12-20T17:53:47+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67pa3nEJQv8brv88o, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEgedEkNPZoksRMoj67W, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.795,
+      "sammanhang": 0.799,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "usa"
+          "mellanostern"
         ],
         "per_region": {
           "europa": [
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-              "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
-              "tid": 1797819942.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-              "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-              "tid": 1797783100.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-              "tid": 1797775960.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+              "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+              "tid": 1797789227.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
-              "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
-              "tid": 1797766786.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
+              "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+              "tid": 1797760192.0,
               "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+              "tid": 1797769725.0,
+              "statskontrollerad": true
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-              "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-              "tid": 1797783100.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-              "tid": 1797775960.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+      "reserv_rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
       "kallor": [
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-          "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
-          "tid": 1797819942.0,
+          "namn": "France 24",
+          "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+          "tid": 1797789227.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "UA",
+          "land": "FR",
           "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-          "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-          "tid": 1797783100.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "tid": 1797775960.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
-          "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
-          "tid": 1797766786.0,
+          "namn": "The Hindu",
+          "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
+          "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+          "tid": 1797760192.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+          "tid": 1797769725.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 3
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
         "blind fläck"
       ],
       "data": null
@@ -926,7 +1109,7 @@
       "id": "5ba1564227",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.8,
+      "poang": 29.9,
       "vikt": {
         "bredd": 0.603,
         "regioner": {
@@ -934,7 +1117,7 @@
           "asien": 2,
           "mellanostern": 3
         },
-        "timmar": 33,
+        "timmar": 34,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1107,109 +1290,170 @@
       "data": null
     },
     {
-      "id": "b90e122d34",
+      "id": "39668839ae",
       "amnen": [
-        "halvledare",
-        "usa",
-        "varlden"
+        "geopolitik",
+        "latinamerika"
       ],
       "amnen_sektion": [
-        "halvledare",
-        "usa"
+        "geopolitik",
+        "latinamerika"
       ],
-      "poang": 29.4,
+      "poang": 29.8,
       "vikt": {
-        "bredd": 0.106,
+        "bredd": 0.15,
         "regioner": {
-          "asien": 1,
-          "europa": 1
+          "europa": 1,
+          "usa": 2,
+          "asien": 1
         },
         "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "teknik"
+          "samarbete"
         ]
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-21T08:37:10+00:00",
+      "senast": "2026-12-21T02:25:42+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.749,
+      "sammanhang": 0.795,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa"
+          "europa",
+          "usa"
         ],
         "per_region": {
-          "asien": [
+          "europa": [
             {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy-101797841971046.html",
-              "tid": 1797842230.0,
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+              "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+              "tid": 1797819942.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "usa": [
             {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump sparks backlash by referring to Taiwan as China",
-              "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797784832.0,
-              "statskontrollerad": true
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+              "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+              "tid": 1797783100.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+              "tid": 1797775960.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+              "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+              "tid": 1797766786.0,
+              "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+              "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+              "tid": 1797783100.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+              "tid": 1797775960.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+      "reserv_rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
       "kallor": [
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy-101797841971046.html",
-          "tid": 1797842230.0,
+          "namn": "The Kyiv Independent",
+          "rubrik": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+          "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+          "tid": 1797819942.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "UA",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "RT",
-          "rubrik": "Trump sparks backlash by referring to Taiwan as China",
-          "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797784832.0,
+          "namn": "Fox News",
+          "rubrik": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+          "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+          "tid": 1797783100.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "tid": 1797775960.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+          "url": "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+          "tid": 1797766786.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "blind fläck"
       ],
       "data": null
     },
@@ -1309,325 +1553,6 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "0c7e05ade4",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 28.5,
-      "vikt": {
-        "bredd": 0.323,
-        "regioner": {
-          "europa": 3,
-          "sverige": 1,
-          "asien": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T09:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.696,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "sverige"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
-              "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797843600.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
-              "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797829017.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
-              "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
-              "tid": 1797764427.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
-              "url": "https://www.sverigesradio.se/artikel/9368974",
-              "tid": 1797839760.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
-              "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
-              "tid": 1797837420.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
-          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797843600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
-          "url": "https://www.sverigesradio.se/artikel/9368974",
-          "tid": 1797839760.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
-          "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
-          "tid": 1797837420.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
-          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797829017.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
-          "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
-          "tid": 1797764427.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "c67db9b2db",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.292,
-        "regioner": {
-          "europa": 1,
-          "asien": 4
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T08:58:14+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.764,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
-              "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
-              "tid": 1797843494.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-              "url": "https://www.channelnewsasia.com/asia/bangladesh-tightens-security-ahead-hasina-possible-return-6729096",
-              "tid": 1797842049.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
-              "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
-              "tid": 1797840124.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-              "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
-              "tid": 1797832577.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
-              "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
-              "tid": 1797789227.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
-      "kallor": [
-        {
-          "namn": "France 24",
-          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
-          "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
-          "tid": 1797843494.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-          "url": "https://www.channelnewsasia.com/asia/bangladesh-tightens-security-ahead-hasina-possible-return-6729096",
-          "tid": 1797842049.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
-          "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
-          "tid": 1797840124.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-          "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
-          "tid": 1797832577.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
-          "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
-          "tid": 1797789227.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
       ],
       "data": null
     },
@@ -1819,6 +1744,148 @@
       "data": null
     },
     {
+      "id": "0c7e05ade4",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.9,
+      "vikt": {
+        "bredd": 0.265,
+        "regioner": {
+          "europa": 2,
+          "sverige": 1,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.691,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "sverige"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+              "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797843600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
+              "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797829017.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
+              "url": "https://www.sverigesradio.se/artikel/9368974",
+              "tid": 1797839760.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+              "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+              "tid": 1797837420.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797843600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
+          "url": "https://www.sverigesradio.se/artikel/9368974",
+          "tid": 1797839760.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+          "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+          "tid": 1797837420.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797829017.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "80768e496e",
       "amnen": [],
       "amnen_sektion": [],
@@ -1940,21 +2007,159 @@
       "data": null
     },
     {
-      "id": "d927e27a73",
-      "amnen": [
-        "geopolitik",
-        "varlden"
+      "id": "c67db9b2db",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.6,
+      "vikt": {
+        "bredd": 0.234,
+        "regioner": {
+          "europa": 1,
+          "asien": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T08:58:14+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.986,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
+              "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+              "tid": 1797843494.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
+              "url": "https://www.channelnewsasia.com/asia/bangladesh-tightens-security-ahead-hasina-possible-return-6729096",
+              "tid": 1797842049.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
+              "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+              "tid": 1797840124.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
+              "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
+              "tid": 1797832577.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
+          "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+          "tid": 1797843494.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
+          "url": "https://www.channelnewsasia.com/asia/bangladesh-tightens-security-ahead-hasina-possible-return-6729096",
+          "tid": 1797842049.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
+          "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+          "tid": 1797840124.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
+          "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
+          "tid": 1797832577.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
       ],
-      "amnen_sektion": [
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "ad3cb31f54",
+      "amnen": [
+        "energi",
         "geopolitik"
       ],
-      "poang": 27.8,
+      "amnen_sektion": [
+        "energi",
+        "geopolitik"
+      ],
+      "poang": 27.5,
       "vikt": {
-        "bredd": 0.249,
+        "bredd": 0.222,
         "regioner": {
-          "mellanostern": 1,
+          "usa": 1,
           "asien": 1,
-          "europa": 1
+          "mellanostern": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -1965,46 +2170,46 @@
       "maste": false,
       "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-21T02:59:10+00:00",
+      "senast": "2026-12-21T09:25:17+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.624,
+      "sammanhang": 0.717,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
-          "mellanostern": [
+          "usa": [
             {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-              "tid": 1797811200.0,
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+              "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
+              "tid": 1797801222.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Army spokesman: Iran can target US interests beyond West Asia",
-              "url": "https://news.cgtn.com/news/2026-12-21/Army-spokesman-Iran-can-target-US-interests-beyond-West-Asia-1T31zmIpGso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797821950.0,
-              "statskontrollerad": true
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Iran to shut government on Dec 22 over gas shortages",
+              "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+              "tid": 1797790397.0,
+              "statskontrollerad": false
             }
           ],
-          "europa": [
+          "mellanostern": [
             {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Iran ready to use force to lift US blockade – commander",
-              "url": "https://rt-english.com/news/650367-iran-us-blockade-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797771164.0,
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Iran shuts government offices again as war-hit energy supplies come under strain",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/",
+              "tid": 1797845117.0,
               "statskontrollerad": true
             }
           ]
@@ -2014,41 +2219,41 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
+      "reserv_rubrik": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
       "kallor": [
         {
-          "namn": "Al Jazeera",
-          "rubrik": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-          "tid": 1797811200.0,
+          "namn": "Washington Examiner",
+          "rubrik": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+          "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
+          "tid": 1797801222.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "CGTN",
-          "rubrik": "Army spokesman: Iran can target US interests beyond West Asia",
-          "url": "https://news.cgtn.com/news/2026-12-21/Army-spokesman-Iran-can-target-US-interests-beyond-West-Asia-1T31zmIpGso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797821950.0,
+          "namn": "The Straits Times",
+          "rubrik": "Iran to shut government on Dec 22 over gas shortages",
+          "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+          "tid": 1797790397.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "CN",
+          "land": "SG",
           "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "agare": "privat",
+          "statskontrollerad": false
         },
         {
-          "namn": "RT",
-          "rubrik": "Iran ready to use force to lift US blockade – commander",
-          "url": "https://rt-english.com/news/650367-iran-us-blockade-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797771164.0,
+          "namn": "The National",
+          "rubrik": "Iran shuts government offices again as war-hit energy supplies come under strain",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/",
+          "tid": 1797845117.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
-          "region": "europa",
+          "land": "AE",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -2061,8 +2266,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
+        "färre än tre oberoende källor (2)",
         "blind fläck"
       ],
       "data": null
@@ -2218,7 +2422,7 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 27.1,
+      "poang": 27.2,
       "vikt": {
         "bredd": 0.267,
         "regioner": {
@@ -2226,7 +2430,7 @@
           "europa": 1,
           "asien": 2
         },
-        "timmar": 79,
+        "timmar": 80,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2355,264 +2559,7 @@
       "data": null
     },
     {
-      "id": "328845111d",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.235,
-        "regioner": {
-          "asien": 4
-        },
-        "timmar": 83,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T04:48:43+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.794,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-              "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-              "tid": 1797828523.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
-              "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
-              "tid": 1797827943.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Marcos picks Tito Sotto as vice president",
-              "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/",
-              "tid": 1797821340.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
-              "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-      "kallor": [
-        {
-          "namn": "The Hindu",
-          "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-          "tid": 1797828523.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
-          "tid": 1797827943.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Rappler",
-          "rubrik": "Marcos picks Tito Sotto as vice president",
-          "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/",
-          "tid": 1797821340.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PH",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
-          "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "039ab32015",
-      "amnen": [
-        "marknader"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.156,
-        "regioner": {
-          "asien": 1,
-          "sverige": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:40:08+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.71,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "RFK Jr has no plans to run for US president in 2028, signals support for JD Vance: Report",
-              "url": "https://www.hindustantimes.com/world-news/us-news/rfk-jr-has-no-plans-to-run-for-us-president-in-2028-signals-support-for-jd-vance-report-101797818349138.html",
-              "tid": 1797819081.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Uppgifter: Kennedy stödjer JD Vance i presidentvalet",
-              "url": "https://www.di.se/live/uppgifter-kennedy-stodjer-jd-vance-i-presidentvalet/",
-              "tid": 1797838808.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Health Secretary Robert F. Kennedy Jr. has told administration associates that he doesn’t intend to run for president in 2028; instead, he is showing signs of backing Vice President JD Vance",
-              "url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=rss_socialpoliticsfeed",
-              "tid": 1797814800.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "RFK Jr has no plans to run for US president in 2028, signals support for JD Vance: Report",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "RFK Jr has no plans to run for US president in 2028, signals support for JD Vance: Report",
-          "url": "https://www.hindustantimes.com/world-news/us-news/rfk-jr-has-no-plans-to-run-for-us-president-in-2028-signals-support-for-jd-vance-report-101797818349138.html",
-          "tid": 1797819081.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Uppgifter: Kennedy stödjer JD Vance i presidentvalet",
-          "url": "https://www.di.se/live/uppgifter-kennedy-stodjer-jd-vance-i-presidentvalet/",
-          "tid": 1797838808.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Health Secretary Robert F. Kennedy Jr. has told administration associates that he doesn’t intend to run for president in 2028; instead, he is showing signs of backing Vice President JD Vance",
-          "url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=rss_socialpoliticsfeed",
-          "tid": 1797814800.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "dd73dcb98c",
+      "id": "6cc59befab",
       "amnen": [
         "geopolitik"
       ],
@@ -2760,7 +2707,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.87,
+      "sammanhang": 0.873,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2773,7 +2720,7 @@
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Upstate New York governments sue Trump over renaming Lake Ontario",
+              "rubrik": "Upstate New York governments sue Trump over renaming of Lake Ontario",
               "url": "https://www.straitstimes.com/world/united-states/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
               "tid": 1797824340.0,
               "statskontrollerad": false
@@ -2805,11 +2752,11 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "reserv_rubrik": "Upstate New York governments sue Trump over renaming of Lake Ontario",
       "kallor": [
         {
           "namn": "The Straits Times",
-          "rubrik": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "rubrik": "Upstate New York governments sue Trump over renaming of Lake Ontario",
           "url": "https://www.straitstimes.com/world/united-states/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
           "tid": 1797824340.0,
           "betalvagg": false,
@@ -3056,6 +3003,121 @@
       "data": null
     },
     {
+      "id": "328845111d",
+      "amnen": [
+        "asien"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.176,
+        "regioner": {
+          "asien": 3
+        },
+        "timmar": 84,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T04:48:43+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.793,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+              "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+              "tid": 1797828523.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
+              "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+              "tid": 1797827943.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+              "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
+              "tid": null,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+          "tid": 1797828523.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+          "tid": 1797827943.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nikkei Asia",
+          "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+          "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
+          "tid": null,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "8df5da7a33",
       "amnen": [
         "asien"
@@ -3148,154 +3210,6 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (2)",
         "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "0fb6f1b66a",
-      "amnen": [
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 26.4,
-      "vikt": {
-        "bredd": 0.268,
-        "regioner": {
-          "europa": 2,
-          "mellanostern": 1,
-          "usa": 1
-        },
-        "timmar": 33,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:49:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.619,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-              "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-              "tid": 1797828676.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Chile suspends Anglo American copper mine after pollution spill",
-              "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797715800.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Copper mine in Chile still spilling contaminated water into river",
-              "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-              "tid": 1797822923.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill",
-              "url": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_worldnews",
-              "tid": 1797839340.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "kallor": [
-        {
-          "namn": "The Guardian",
-          "rubrik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "tid": 1797828676.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Copper mine in Chile still spilling contaminated water into river",
-          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-          "tid": 1797822923.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Chile suspends Anglo American copper mine after pollution spill",
-          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797715800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill",
-          "url": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_worldnews",
-          "tid": 1797839340.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
       ],
       "data": null
     },
@@ -3397,6 +3311,208 @@
       "data": null
     },
     {
+      "id": "d927e27a73",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.4,
+      "vikt": {
+        "bredd": 0.106,
+        "regioner": {
+          "asien": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T02:59:10+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.601,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Army spokesman: Iran can target US interests beyond West Asia",
+              "url": "https://news.cgtn.com/news/2026-12-21/Army-spokesman-Iran-can-target-US-interests-beyond-West-Asia-1T31zmIpGso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797821950.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Iran ready to use force to lift US blockade – commander",
+              "url": "https://rt-english.com/news/650367-iran-us-blockade-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797771164.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Army spokesman: Iran can target US interests beyond West Asia",
+      "kallor": [
+        {
+          "namn": "CGTN",
+          "rubrik": "Army spokesman: Iran can target US interests beyond West Asia",
+          "url": "https://news.cgtn.com/news/2026-12-21/Army-spokesman-Iran-can-target-US-interests-beyond-West-Asia-1T31zmIpGso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797821950.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Iran ready to use force to lift US blockade – commander",
+          "url": "https://rt-english.com/news/650367-iran-us-blockade-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797771164.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (0)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "d974da46b4",
+      "amnen": [
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 26.4,
+      "vikt": {
+        "bredd": 0.106,
+        "regioner": {
+          "asien": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T19:46:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.822,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
+              "tid": 1797795988.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+              "tid": 1797783012.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
+          "tid": 1797795988.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "tid": 1797783012.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
       "id": "118608b871",
       "amnen": [
         "norden",
@@ -3406,13 +3522,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 26.1,
+      "poang": 26.2,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3499,121 +3615,19 @@
       "data": null
     },
     {
-      "id": "6f617f2574",
-      "amnen": [
-        "asien",
-        "halvledare",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "halvledare"
-      ],
-      "poang": 26.0,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 42,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:58:48+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.563,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-              "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-              "tid": 1797839928.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US chip row damaged Singapore’s reputation, minister says",
-              "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-              "tid": 1797837017.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-          "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-          "tid": 1797839928.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US chip row damaged Singapore’s reputation, minister says",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-          "tid": 1797837017.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "1b2d33f7e5",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 25.8,
+      "poang": 26.0,
       "vikt": {
         "bredd": 0.184,
         "regioner": {
           "latinamerika": 1,
           "asien": 1
         },
-        "timmar": 35,
+        "timmar": 36,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3710,14 +3724,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.5,
+      "poang": 22.7,
       "vikt": {
         "bredd": 0.469,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 16,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3819,6 +3833,104 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "eea47609e6",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 13.2,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T07:13:13+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.987,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+              "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
+              "tid": 1797837193.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Rekordmånga barn får obesitasläkemedel",
+              "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
+              "tid": 1797829215.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+          "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
+          "tid": 1797837193.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Rekordmånga barn får obesitasläkemedel",
+          "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
+          "tid": 1797829215.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: barn"
       ],
       "data": null
     },
@@ -4063,34 +4175,113 @@
       "data": null
     },
     {
-      "id": "eea47609e6",
+      "id": "937b450d99",
       "amnen": [
-        "sverige",
-        "varlden"
+        "afrika"
       ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.9,
+      "amnen_sektion": [],
+      "poang": 12.9,
       "vikt": {
-        "bredd": 0.169,
+        "bredd": 0.143,
         "regioner": {
-          "sverige": 2
+          "afrika": 1
         },
-        "timmar": 2,
+        "timmar": 1,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "miljo"
+        ]
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-21T07:13:13+00:00",
+      "senast": "2026-12-21T05:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.987,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "For resilience, women turn to climate-smart agriculture",
+              "url": "https://nation.africa/kenya/business/seeds-of-gold/for-resilience-women-turn-to-climate-smart-agriculture--11255226",
+              "tid": 1797829200.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "For resilience, women turn to climate-smart agriculture",
+      "kallor": [
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "For resilience, women turn to climate-smart agriculture",
+          "url": "https://nation.africa/kenya/business/seeds-of-gold/for-resilience-women-turn-to-climate-smart-agriculture--11255226",
+          "tid": 1797829200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "5c2c3fd96e",
+      "amnen": [
+        "spel"
+      ],
+      "amnen_sektion": [
+        "spel"
+      ],
+      "poang": 12.3,
+      "vikt": {
+        "bredd": 0.077,
+        "regioner": {
+          "sverige": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:03:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4099,48 +4290,28 @@
         "per_region": {
           "sverige": [
             {
-              "kalla": "SVT Nyheter",
+              "kalla": "FZ",
               "land": "SE",
-              "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
-              "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
-              "tid": 1797837193.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Rekordmånga barn får obesitasläkemedel",
-              "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
-              "tid": 1797829215.0,
+              "rubrik": "På tisdag blir det Nintendo Direct med Zelda-filmen",
+              "url": "https://www.fz.se/nyhet/303874-pa-tisdag-blir-det-nintendo-direct-med-zelda-filmen",
+              "tid": 1797843780.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "bara_i_sverige",
+        "blind_flack": null,
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+      "reserv_rubrik": "På tisdag blir det Nintendo Direct med Zelda-filmen",
       "kallor": [
         {
-          "namn": "SVT Nyheter",
-          "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
-          "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
-          "tid": 1797837193.0,
+          "namn": "FZ",
+          "rubrik": "På tisdag blir det Nintendo Direct med Zelda-filmen",
+          "url": "https://www.fz.se/nyhet/303874-pa-tisdag-blir-det-nintendo-direct-med-zelda-filmen",
+          "tid": 1797843780.0,
           "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Rekordmånga barn får obesitasläkemedel",
-          "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
-          "tid": 1797829215.0,
-          "betalvagg": true,
           "typ": "media",
           "land": "SE",
           "region": "sverige",
@@ -4150,85 +4321,6 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: barn"
-      ],
-      "data": null
-    },
-    {
-      "id": "7b430ad78c",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T08:54:52+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
-              "url": "https://yle.fi/a/74-20263433?origin=rss",
-              "tid": 1797843292.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
-      "kallor": [
-        {
-          "namn": "Yle News",
-          "rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
-          "url": "https://yle.fi/a/74-20263433?origin=rss",
-          "tid": 1797843292.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FI",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
         "sv": 2,
         "en": 0
       },
@@ -4236,37 +4328,36 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
+        "bara en region"
       ],
       "data": null
     },
     {
-      "id": "4146e16045",
+      "id": "a20f106c18",
       "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
+        "sverige"
       ],
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 11.5,
+      "poang": 12.3,
       "vikt": {
-        "bredd": 0.3,
+        "bredd": 0.077,
         "regioner": {
-          "norden": 1
+          "sverige": 1
         },
         "timmar": 1,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "teknik"
+        ]
       },
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-21T08:52:12+00:00",
+      "senast": "2026-12-21T09:07:53+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -4274,16 +4365,16 @@
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "norden"
+          "sverige"
         ],
         "per_region": {
-          "norden": [
+          "sverige": [
             {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
-              "url": "https://www.nrk.no/artikkel/bekrefter-protest-etter-var-drama-vi-gratulerer-ungarn-med-bronsen-1536620",
-              "tid": 1797843132.0,
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Saab tar miljardorder för att vidareutveckla Gripen",
+              "url": "https://www.di.se/live/saab-tar-miljardorder-for-att-vidareutveckla-gripen/",
+              "tid": 1797844073.0,
               "statskontrollerad": false
             }
           ]
@@ -4293,261 +4384,18 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
+      "reserv_rubrik": "Saab tar miljardorder för att vidareutveckla Gripen",
       "kallor": [
         {
-          "namn": "NRK",
-          "rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
-          "url": "https://www.nrk.no/artikkel/bekrefter-protest-etter-var-drama-vi-gratulerer-ungarn-med-bronsen-1536620",
-          "tid": 1797843132.0,
-          "betalvagg": false,
+          "namn": "Dagens industri",
+          "rubrik": "Saab tar miljardorder för att vidareutveckla Gripen",
+          "url": "https://www.di.se/live/saab-tar-miljardorder-for-att-vidareutveckla-gripen/",
+          "tid": 1797844073.0,
+          "betalvagg": true,
           "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "f3753e9d8c",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T08:03:26+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "NRK erfarer: Bare én endring i regjeringen",
-              "url": "https://www.nrk.no/artikkel/nrk-erfarer-bare-en-endring-i-regjeringen-1536621",
-              "tid": 1797840206.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "NRK erfarer: Bare én endring i regjeringen",
-      "kallor": [
-        {
-          "namn": "NRK",
-          "rubrik": "NRK erfarer: Bare én endring i regjeringen",
-          "url": "https://www.nrk.no/artikkel/nrk-erfarer-bare-en-endring-i-regjeringen-1536621",
-          "tid": 1797840206.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "2635f77944",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:51:47+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Forbrugertilliden er i fremgang, men stadig i minus",
-              "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
-              "tid": 1797839507.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Forbrugertilliden er i fremgang, men stadig i minus",
-      "kallor": [
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Forbrugertilliden er i fremgang, men stadig i minus",
-          "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
-          "tid": 1797839507.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "f5b3c25056",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:45:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
-              "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
-              "tid": 1797839101.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
-      "kallor": [
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
-          "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
-          "tid": 1797839101.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
           "statskontrollerad": false
         }
       ],
@@ -4562,7 +4410,409 @@
         "färre än tre oberoende källor (1)",
         "bara en region",
         "färre än två svenska källor",
-        "spärrord: teenageres"
+        "spärrord: gripen"
+      ],
+      "data": null
+    },
+    {
+      "id": "b5e331b37f",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T10:03:06+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Ombudsmand: Systemet svigtede op til indsats død",
+              "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-systemet-svigtede-op-til-indsats-doed",
+              "tid": 1797847386.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ombudsmand: Systemet svigtede op til indsats død",
+      "kallor": [
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "Ombudsmand: Systemet svigtede op til indsats død",
+          "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-systemet-svigtede-op-til-indsats-doed",
+          "tid": 1797847386.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "c204cc2bc0",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:54:25+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Gut under 15 år knivstukken i Harstad – jamaldrande gut mistenkt",
+              "url": "https://www.nrk.no/artikkel/gut-under-15-ar-knivstukken-i-harstad-jamaldrande-gut-mistenkt-1536652",
+              "tid": 1797846865.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Gut under 15 år knivstukken i Harstad – jamaldrande gut mistenkt",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "Gut under 15 år knivstukken i Harstad – jamaldrande gut mistenkt",
+          "url": "https://www.nrk.no/artikkel/gut-under-15-ar-knivstukken-i-harstad-jamaldrande-gut-mistenkt-1536652",
+          "tid": 1797846865.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "587f64482f",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:53:19+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Dømt til 21 års forvaring for drapet på Marita Løfshus Haugen",
+              "url": "https://www.nrk.no/artikkel/domt-til-21-ars-forvaring-for-drapet-pa-marita-lofshus-haugen-1536622",
+              "tid": 1797846799.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Dømt til 21 års forvaring for drapet på Marita Løfshus Haugen",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "Dømt til 21 års forvaring for drapet på Marita Løfshus Haugen",
+          "url": "https://www.nrk.no/artikkel/domt-til-21-ars-forvaring-for-drapet-pa-marita-lofshus-haugen-1536622",
+          "tid": 1797846799.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "97f131b136",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:34:13+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+              "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
+              "tid": 1797845653.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+      "kallor": [
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+          "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
+          "tid": 1797845653.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "737e65337b",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 9.3,
+      "vikt": {
+        "bredd": 0.077,
+        "regioner": {
+          "sverige": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T09:25:52+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Hugo Junhav och Wilma Ljungberg klara för ”Love island” 2027",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/Pvy3x5/love-island-2027-forsta-deltagarna-klara?utm_medium=rss",
+              "tid": 1797845152.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Hugo Junhav och Wilma Ljungberg klara för ”Love island” 2027",
+      "kallor": [
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Hugo Junhav och Wilma Ljungberg klara för ”Love island” 2027",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/Pvy3x5/love-island-2027-forsta-deltagarna-klara?utm_medium=rss",
+          "tid": 1797845152.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
       ],
       "data": null
     },
@@ -4645,7 +4895,7 @@
       "data": null
     },
     {
-      "id": "2eaef7b5bd",
+      "id": "a7fb064bd3",
       "amnen": [
         "noje"
       ],
@@ -4667,7 +4917,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-21T06:00:14+00:00",
+      "senast": "2026-12-21T07:16:59+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -4682,9 +4932,9 @@
             {
               "kalla": "Aftonbladet Nöjesbladet",
               "land": "SE",
-              "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/3B6z6L/sa-blir-julafton-i-tv-med-carina-bergfeldt?utm_medium=rss",
-              "tid": 1797832814.0,
+              "rubrik": "Julens filmer och serier – en ny Harry Potter",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/bkzoXB/julens-filmer-och-serier-en-ny-harry-potter?utm_medium=rss",
+              "tid": 1797837419.0,
               "statskontrollerad": false
             }
           ]
@@ -4694,172 +4944,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+      "reserv_rubrik": "Julens filmer och serier – en ny Harry Potter",
       "kallor": [
         {
           "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/3B6z6L/sa-blir-julafton-i-tv-med-carina-bergfeldt?utm_medium=rss",
-          "tid": 1797832814.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "ae9f8006d5",
-      "amnen": [
-        "noje",
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "noje",
-        "sverige"
-      ],
-      "poang": 9.3,
-      "vikt": {
-        "bredd": 0.077,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T01:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Så gick det sen för deltagarna i ”Allt för Sverige” 2026",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/Xo6Mjx/allt-for-sverige-2026-sa-gick-det-sen?utm_medium=rss",
-              "tid": 1797814800.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Så gick det sen för deltagarna i ”Allt för Sverige” 2026",
-      "kallor": [
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Så gick det sen för deltagarna i ”Allt för Sverige” 2026",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/Xo6Mjx/allt-for-sverige-2026-sa-gick-det-sen?utm_medium=rss",
-          "tid": 1797814800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "dd72562f60",
-      "amnen": [
-        "noje"
-      ],
-      "amnen_sektion": [
-        "noje"
-      ],
-      "poang": 9.3,
-      "vikt": {
-        "bredd": 0.077,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T18:12:38+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Musik som dödar fascister",
-              "url": "https://www.aftonbladet.se/nojesbladet/musik/a/QrxjbA/markus-larsson-om-musik-som-dodar-fascister?utm_medium=rss",
-              "tid": 1797790358.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Musik som dödar fascister",
-      "kallor": [
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Musik som dödar fascister",
-          "url": "https://www.aftonbladet.se/nojesbladet/musik/a/QrxjbA/markus-larsson-om-musik-som-dodar-fascister?utm_medium=rss",
-          "tid": 1797790358.0,
+          "rubrik": "Julens filmer och serier – en ny Harry Potter",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/bkzoXB/julens-filmer-och-serier-en-ny-harry-potter?utm_medium=rss",
+          "tid": 1797837419.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -4886,7 +4977,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 26,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -4898,7 +4989,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 56,
+      "artiklar": 57,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -4910,7 +5001,7 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 5,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
@@ -4922,7 +5013,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 35,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -4988,7 +5079,7 @@
     {
       "id": "france24",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 22,
       "url": "https://www.france24.com/en/rss"
     },
     {
@@ -5006,7 +5097,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -5030,7 +5121,7 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 38,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -5042,19 +5133,19 @@
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 16,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
       "id": "fox",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 28,
       "url": "https://moxie.foxnews.com/google-publisher/world.xml"
     },
     {
       "id": "npr",
       "ok": true,
-      "artiklar": 11,
+      "artiklar": 12,
       "url": "https://feeds.npr.org/1004/rss.xml"
     },
     {
@@ -5136,7 +5227,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -5184,13 +5275,13 @@
     {
       "id": "ars",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://feeds.arstechnica.com/arstechnica/index"
     },
     {
       "id": "techcrunch",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://techcrunch.com/feed/"
     },
     {
@@ -5214,13 +5305,13 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 3,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -5249,7 +5340,7 @@
     {
       "id": "breaking-defense",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://breakingdefense.com/feed/"
     },
     {
@@ -5260,9 +5351,8 @@
     },
     {
       "id": "google-ai",
-      "ok": true,
-      "artiklar": 0,
-      "url": "https://blog.google/technology/ai/rss/"
+      "ok": false,
+      "fel": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "microsoft-ai",
@@ -5319,7 +5409,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -5354,13 +5444,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 11,
+      "artiklar": 12,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -5383,7 +5473,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 7,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -5443,7 +5533,7 @@
     {
       "id": "simon-willison",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://simonwillison.net/atom/everything/"
     },
     {
@@ -5461,7 +5551,7 @@
     {
       "id": "mexnews",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 4,
       "url": "https://mexiconewsdaily.com/feed/"
     },
     {
@@ -5473,7 +5563,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 59,
+      "artiklar": 67,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -5491,7 +5581,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 18,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -5503,7 +5593,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -5515,7 +5605,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 57,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -5586,13 +5676,13 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 14,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -5604,7 +5694,7 @@
     {
       "id": "gdacs",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://www.gdacs.org/xml/rss.xml"
     },
     {
@@ -5616,7 +5706,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 4,
       "url": "https://meduza.io/rss/en/all"
     },
     {
@@ -5675,13 +5765,13 @@
     {
       "id": "amnesty",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://www.amnesty.org/en/feed/"
     },
     {
       "id": "cpj",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://cpj.org/feed/"
     },
     {
@@ -5693,7 +5783,7 @@
     {
       "id": "insideclimate",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 4,
       "url": "https://insideclimatenews.org/feed/"
     },
     {
