@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-21T08:56:12.093127+00:00",
+  "skapad": "2026-12-21T09:06:40.302562+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -7,14 +7,15 @@
       "id": "39d88458e2",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 35.3,
+      "poang": 35.4,
       "vikt": {
-        "bredd": 1.002,
+        "bredd": 1.015,
         "regioner": {
           "europa": 4,
-          "usa": 3,
-          "asien": 5,
-          "mellanostern": 3
+          "asien": 4,
+          "mellanostern": 3,
+          "sverige": 1,
+          "usa": 2
         },
         "timmar": 96,
         "konsekvens": null,
@@ -23,22 +24,23 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 15,
+      "antal_kallor": 14,
       "har_primarkalla": false,
       "senast": "2026-12-21T03:20:39+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEbHoiremtEjZa6vJY22, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67qK878sFqtXxQvKS, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.719,
+      "sammanhang": 0.715,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
           "mellanostern",
+          "sverige",
           "usa"
         ],
         "per_region": {
@@ -76,32 +78,6 @@
               "statskontrollerad": false
             }
           ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-              "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-              "tid": 1797822528.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-              "tid": 1797788726.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-              "tid": 1797788100.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
               "kalla": "The Japan Times",
@@ -125,14 +101,6 @@
               "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
               "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
               "tid": 1797784047.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-              "tid": 1797770668.0,
               "statskontrollerad": false
             },
             {
@@ -169,37 +137,39 @@
               "tid": 1797781393.0,
               "statskontrollerad": true
             }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "rod": [
+          ],
+          "sverige": [
             {
-              "kalla": "Fox News",
-              "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-              "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-              "tid": 1797822528.0,
-              "lutning": "hoger"
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Skottlossning vid protester i Libanon – två döda",
+              "url": "https://www.sverigesradio.se/artikel/9368832",
+              "tid": 1797780300.0,
+              "statskontrollerad": false
             }
           ],
-          "bla": [
+          "usa": [
             {
               "kalla": "The New York Times",
+              "land": "US",
               "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
               "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
               "tid": 1797788726.0,
-              "lutning": "lutar_vanster"
+              "statskontrollerad": false
             },
             {
               "kalla": "The Washington Post",
+              "land": "US",
               "rubrik": "Hezbollah supporters hold mass protest in Beirut",
               "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
               "tid": 1797788100.0,
-              "lutning": "lutar_vanster"
+              "statskontrollerad": false
             }
           ]
         },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
         "usa_blind": null
       },
       "reserv_rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -214,18 +184,6 @@
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-          "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-          "tid": 1797822528.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -301,6 +259,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Skottlossning vid protester i Libanon – två döda",
+          "url": "https://www.sverigesradio.se/artikel/9368832",
+          "tid": 1797780300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Al-Monitor",
           "rubrik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
           "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
@@ -309,18 +279,6 @@
           "typ": "media",
           "land": "US",
           "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-          "tid": 1797770668.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -387,12 +345,141 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
+        "sv": 2,
         "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "841b24b074",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 30.9,
+      "vikt": {
+        "bredd": 0.259,
+        "regioner": {
+          "europa": 1,
+          "asien": 1,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "rattigheter"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-20T17:53:47+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67p4wmMThQkW3QRxr, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.799,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+              "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+              "tid": 1797789227.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
+              "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+              "tid": 1797760192.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+              "tid": 1797769725.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+          "tid": 1797789227.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
+          "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+          "tid": 1797760192.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+          "tid": 1797769725.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
       ],
       "data": null
     },
@@ -404,12 +491,12 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 31.1,
+      "poang": 30.5,
       "vikt": {
-        "bredd": 0.581,
+        "bredd": 0.524,
         "regioner": {
           "asien": 5,
-          "europa": 5,
+          "europa": 4,
           "usa": 1
         },
         "timmar": 96,
@@ -419,16 +506,16 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 11,
+      "antal_kallor": 10,
       "har_primarkalla": false,
       "senast": "2026-12-21T06:51:11+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEbHoj7LT2o2PXDq3iTq, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67q57qUrs1YVngEw2, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.691,
+      "sammanhang": 0.679,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -510,14 +597,6 @@
               "rubrik": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
               "tid": 1797780495.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-              "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-              "tid": 1797763535.0,
               "statskontrollerad": false
             }
           ],
@@ -624,18 +703,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-          "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-          "tid": 1797763535.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
           "rubrik": "Ukraine launches fresh attack on Crimea bridge, second such strike in two days",
           "url": "https://www.hindustantimes.com/world-news/ukraine-launches-fresh-attack-on-crimea-bridge-second-such-strike-in-two-days-101797752481713.html",
@@ -685,135 +752,6 @@
       "data": null
     },
     {
-      "id": "841b24b074",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 30.9,
-      "vikt": {
-        "bredd": 0.259,
-        "regioner": {
-          "europa": 1,
-          "asien": 1,
-          "mellanostern": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T17:53:47+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEbHohrqu22dqXuJbHwh, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.799,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-              "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-              "tid": 1797789227.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
-              "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
-              "tid": 1797760192.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-              "tid": 1797769725.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "kallor": [
-        {
-          "namn": "France 24",
-          "rubrik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-          "tid": 1797789227.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Sudan army drone strike on displacement camp kills 13: Rights group",
-          "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
-          "tid": 1797760192.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-          "tid": 1797769725.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "39668839ae",
       "amnen": [
         "geopolitik",
@@ -845,7 +783,7 @@
       "senast": "2026-12-21T02:25:42+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEbHoiNKfbZNcsL7HEFT, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiEc67pa3nEJQv8brv88o, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -988,7 +926,7 @@
       "id": "5ba1564227",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.7,
+      "poang": 29.8,
       "vikt": {
         "bredd": 0.603,
         "regioner": {
@@ -996,7 +934,7 @@
           "asien": 2,
           "mellanostern": 3
         },
-        "timmar": 32,
+        "timmar": 33,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1375,16 +1313,18 @@
       "data": null
     },
     {
-      "id": "c67db9b2db",
+      "id": "0c7e05ade4",
       "amnen": [
-        "asien"
+        "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.2,
+      "poang": 28.5,
       "vikt": {
-        "bredd": 0.294,
+        "bredd": 0.323,
         "regioner": {
-          "asien": 5
+          "europa": 3,
+          "sverige": 1,
+          "asien": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -1395,17 +1335,187 @@
       "maste": false,
       "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-21T08:34:09+00:00",
+      "senast": "2026-12-21T09:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.663,
+      "sammanhang": 0.696,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien"
+          "asien",
+          "europa",
+          "sverige"
         ],
         "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+              "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797843600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
+              "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797829017.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
+              "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+              "tid": 1797764427.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
+              "url": "https://www.sverigesradio.se/artikel/9368974",
+              "tid": 1797839760.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+              "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+              "tid": 1797837420.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Over 120 migrants found on Thai island in human trafficking probe",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797843600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "240 migranter räddade i Thailand – hölls fångna på öar",
+          "url": "https://www.sverigesradio.se/artikel/9368974",
+          "tid": 1797839760.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+          "url": "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131",
+          "tid": 1797837420.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797829017.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
+          "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+          "tid": 1797764427.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "c67db9b2db",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.2,
+      "vikt": {
+        "bredd": 0.292,
+        "regioner": {
+          "europa": 1,
+          "asien": 4
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T08:58:14+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.764,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
+              "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+              "tid": 1797843494.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
               "kalla": "CNA",
@@ -1438,24 +1548,28 @@
               "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
               "tid": 1797789227.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-              "tid": 1797779268.0,
-              "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
+      "reserv_rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
       "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
+          "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+          "tid": 1797843494.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "CNA",
           "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
@@ -1503,29 +1617,17 @@
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-          "tid": 1797779268.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "bara en region"
+        "blind fläck"
       ],
       "data": null
     },
@@ -2124,7 +2226,7 @@
           "europa": 1,
           "asien": 2
         },
-        "timmar": 78,
+        "timmar": 79,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2264,7 +2366,7 @@
         "regioner": {
           "asien": 4
         },
-        "timmar": 82,
+        "timmar": 83,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2506,6 +2608,125 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "dd73dcb98c",
+      "amnen": [
+        "geopolitik"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "europa": 2,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T08:54:54+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.796,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia",
+              "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+              "tid": 1797843294.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+              "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1797762091.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Russian strikes kill 4, wound 65 in Ukraine's Zaporizhzhia, says Zelensky",
+              "url": "https://www.hindustantimes.com/world-news/russian-strikes-kill-4-wound-65-in-ukraine-zaporizhzhia-7-regions-targeted-overnight-says-zelensky-101797757181919.html",
+              "tid": 1797757241.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia",
+      "kallor": [
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia",
+          "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+          "tid": 1797843294.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Politico Europe",
+          "rubrik": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1797762091.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Russian strikes kill 4, wound 65 in Ukraine's Zaporizhzhia, says Zelensky",
+          "url": "https://www.hindustantimes.com/world-news/russian-strikes-kill-4-wound-65-in-ukraine-zaporizhzhia-7-regions-targeted-overnight-says-zelensky-101797757181919.html",
+          "tid": 1797757241.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -2931,205 +3152,6 @@
       "data": null
     },
     {
-      "id": "73ec7385fb",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 26.4,
-      "vikt": {
-        "bredd": 0.106,
-        "regioner": {
-          "europa": 1,
-          "asien": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T21:47:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.838,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-              "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
-              "tid": 1797803221.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-              "url": "https://www.straitstimes.com/world/europe/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says",
-              "tid": 1797796769.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-      "kallor": [
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-          "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
-          "tid": 1797803221.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-          "url": "https://www.straitstimes.com/world/europe/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says",
-          "tid": 1797796769.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "d974da46b4",
-      "amnen": [
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 26.4,
-      "vikt": {
-        "bredd": 0.106,
-        "regioner": {
-          "asien": 1,
-          "europa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-20T19:46:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.822,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
-              "tid": 1797795988.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
-              "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-              "tid": 1797783012.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
-          "tid": 1797795988.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Trump claims US report on election fraud and foreign interference submitted",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-          "tid": 1797783012.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "0fb6f1b66a",
       "amnen": [
         "latinamerika",
@@ -3138,7 +3160,7 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 26.3,
+      "poang": 26.4,
       "vikt": {
         "bredd": 0.268,
         "regioner": {
@@ -3146,7 +3168,7 @@
           "mellanostern": 1,
           "usa": 1
         },
-        "timmar": 32,
+        "timmar": 33,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3278,19 +3300,15 @@
       "data": null
     },
     {
-      "id": "6cc59befab",
-      "amnen": [
-        "europa",
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 26.2,
+      "id": "73ec7385fb",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.4,
       "vikt": {
-        "bredd": 0.095,
+        "bredd": 0.106,
         "regioner": {
-          "europa": 2
+          "europa": 1,
+          "asien": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -3301,32 +3319,35 @@
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-20T10:21:31+00:00",
+      "senast": "2026-12-20T21:47:01+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.69,
+      "sammanhang": 0.838,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "asien",
           "europa"
         ],
         "per_region": {
           "europa": [
             {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-              "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1797762091.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The Kyiv Independent",
               "land": "UA",
-              "rubrik": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
-              "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
-              "tid": 1797761584.0,
+              "rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+              "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+              "tid": 1797803221.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+              "url": "https://www.straitstimes.com/world/europe/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says",
+              "tid": 1797796769.0,
               "statskontrollerad": false
             }
           ]
@@ -3336,130 +3357,28 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+      "reserv_rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
       "kallor": [
         {
-          "namn": "Politico Europe",
-          "rubrik": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1797762091.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Kyiv Independent",
-          "rubrik": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
-          "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
-          "tid": 1797761584.0,
+          "rubrik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+          "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+          "tid": 1797803221.0,
           "betalvagg": false,
           "typ": "media",
           "land": "UA",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "6f617f2574",
-      "amnen": [
-        "asien",
-        "halvledare",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "halvledare"
-      ],
-      "poang": 25.9,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
         },
-        "timmar": 41,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:58:48+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.563,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-              "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-              "tid": 1797839928.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US chip row damaged Singapore’s reputation, minister says",
-              "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-              "tid": 1797837017.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-      "kallor": [
         {
-          "namn": "CNA",
-          "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-          "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-          "tid": 1797839928.0,
+          "namn": "The Straits Times",
+          "rubrik": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "url": "https://www.straitstimes.com/world/europe/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says",
+          "tid": 1797796769.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US chip row damaged Singapore’s reputation, minister says",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-          "tid": 1797837017.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -3473,8 +3392,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
@@ -3488,13 +3406,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 25.9,
+      "poang": 26.1,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3581,19 +3499,121 @@
       "data": null
     },
     {
+      "id": "6f617f2574",
+      "amnen": [
+        "asien",
+        "halvledare",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "halvledare"
+      ],
+      "poang": 26.0,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 42,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T07:58:48+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.563,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
+              "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
+              "tid": 1797839928.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US chip row damaged Singapore’s reputation, minister says",
+              "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+              "tid": 1797837017.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
+      "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
+          "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
+          "tid": 1797839928.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "US chip row damaged Singapore’s reputation, minister says",
+          "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+          "tid": 1797837017.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "1b2d33f7e5",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 25.7,
+      "poang": 25.8,
       "vikt": {
         "bredd": 0.184,
         "regioner": {
           "latinamerika": 1,
           "asien": 1
         },
-        "timmar": 34,
+        "timmar": 35,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3690,14 +3710,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.2,
+      "poang": 22.5,
       "vikt": {
         "bredd": 0.469,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4043,6 +4063,185 @@
       "data": null
     },
     {
+      "id": "eea47609e6",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.9,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 2,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T07:13:13+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.987,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+              "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
+              "tid": 1797837193.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Rekordmånga barn får obesitasläkemedel",
+              "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
+              "tid": 1797829215.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Rekordmånga barn och unga får obesitasläkemedel",
+          "url": "https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel",
+          "tid": 1797837193.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Rekordmånga barn får obesitasläkemedel",
+          "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel/",
+          "tid": 1797829215.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: barn"
+      ],
+      "data": null
+    },
+    {
+      "id": "7b430ad78c",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T08:54:52+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "Yle News",
+              "land": "FI",
+              "rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
+              "url": "https://yle.fi/a/74-20263433?origin=rss",
+              "tid": 1797843292.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
+      "kallor": [
+        {
+          "namn": "Yle News",
+          "rubrik": "Bankruptcies jump in November as insolvencies continue to rise in Finland",
+          "url": "https://yle.fi/a/74-20263433?origin=rss",
+          "tid": 1797843292.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FI",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
       "id": "4146e16045",
       "amnen": [
         "norden",
@@ -4082,8 +4281,8 @@
             {
               "kalla": "NRK",
               "land": "NO",
-              "rubrik": "EM-dramaet: Bekrefter protest",
-              "url": "https://www.nrk.no/artikkel/em-dramaet-bekrefter-protest-1536620",
+              "rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
+              "url": "https://www.nrk.no/artikkel/bekrefter-protest-etter-var-drama-vi-gratulerer-ungarn-med-bronsen-1536620",
               "tid": 1797843132.0,
               "statskontrollerad": false
             }
@@ -4094,12 +4293,12 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "EM-dramaet: Bekrefter protest",
+      "reserv_rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
       "kallor": [
         {
           "namn": "NRK",
-          "rubrik": "EM-dramaet: Bekrefter protest",
-          "url": "https://www.nrk.no/artikkel/em-dramaet-bekrefter-protest-1536620",
+          "rubrik": "Bekrefter protest etter VAR-drama: – Vi gratulerer Ungarn med bronsen",
+          "url": "https://www.nrk.no/artikkel/bekrefter-protest-etter-var-drama-vi-gratulerer-ungarn-med-bronsen-1536620",
           "tid": 1797843132.0,
           "betalvagg": false,
           "typ": "media",
@@ -4124,7 +4323,7 @@
       "data": null
     },
     {
-      "id": "5eedecf27d",
+      "id": "f3753e9d8c",
       "amnen": [
         "norden",
         "sverige",
@@ -4163,8 +4362,8 @@
             {
               "kalla": "NRK",
               "land": "NO",
-              "rubrik": "Statsministeren varsler endringer i regjeringen",
-              "url": "https://www.nrk.no/artikkel/statsministeren-varsler-endringer-i-regjeringen-1536621",
+              "rubrik": "NRK erfarer: Bare én endring i regjeringen",
+              "url": "https://www.nrk.no/artikkel/nrk-erfarer-bare-en-endring-i-regjeringen-1536621",
               "tid": 1797840206.0,
               "statskontrollerad": false
             }
@@ -4175,12 +4374,12 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Statsministeren varsler endringer i regjeringen",
+      "reserv_rubrik": "NRK erfarer: Bare én endring i regjeringen",
       "kallor": [
         {
           "namn": "NRK",
-          "rubrik": "Statsministeren varsler endringer i regjeringen",
-          "url": "https://www.nrk.no/artikkel/statsministeren-varsler-endringer-i-regjeringen-1536621",
+          "rubrik": "NRK erfarer: Bare én endring i regjeringen",
+          "url": "https://www.nrk.no/artikkel/nrk-erfarer-bare-en-endring-i-regjeringen-1536621",
           "tid": 1797840206.0,
           "betalvagg": false,
           "typ": "media",
@@ -4364,168 +4563,6 @@
         "bara en region",
         "färre än två svenska källor",
         "spärrord: teenageres"
-      ],
-      "data": null
-    },
-    {
-      "id": "bd1de931ec",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:17:47+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Holdkammerat hylder NHL-dansker efter debut",
-              "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
-              "tid": 1797837467.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Holdkammerat hylder NHL-dansker efter debut",
-      "kallor": [
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Holdkammerat hylder NHL-dansker efter debut",
-          "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
-          "tid": 1797837467.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "cf3408bb7a",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T07:10:55+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Beskæftigelsen faldt en smule i oktober",
-              "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
-              "tid": 1797837055.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Beskæftigelsen faldt en smule i oktober",
-      "kallor": [
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Beskæftigelsen faldt en smule i oktober",
-          "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
-          "tid": 1797837055.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
       ],
       "data": null
     },
@@ -4861,7 +4898,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 57,
+      "artiklar": 56,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -4879,13 +4916,13 @@
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 33,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -4951,7 +4988,7 @@
     {
       "id": "france24",
       "ok": true,
-      "artiklar": 21,
+      "artiklar": 20,
       "url": "https://www.france24.com/en/rss"
     },
     {
@@ -4963,7 +5000,7 @@
     {
       "id": "dw",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 18,
       "url": "https://rss.dw.com/rdf/rss-en-all"
     },
     {
@@ -5017,7 +5054,7 @@
     {
       "id": "npr",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 11,
       "url": "https://feeds.npr.org/1004/rss.xml"
     },
     {
@@ -5282,7 +5319,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -5454,7 +5491,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -5471,8 +5508,9 @@
     },
     {
       "id": "nation-ke",
-      "ok": false,
-      "fel": "HTTP Error 404: Not Found"
+      "ok": true,
+      "artiklar": 25,
+      "url": "https://nation.africa/kenya/rss.xml"
     },
     {
       "id": "thenational",
@@ -5578,7 +5616,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://meduza.io/rss/en/all"
     },
     {
