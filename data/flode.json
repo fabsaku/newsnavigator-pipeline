@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-21T23:06:23.687705+00:00",
+  "skapad": "2026-12-22T00:06:50.793465+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -15,17 +15,17 @@
         "halvledare",
         "usa"
       ],
-      "poang": 32.4,
+      "poang": 34.6,
       "vikt": {
-        "bredd": 0.583,
+        "bredd": 1.153,
         "regioner": {
-          "asien": 4,
-          "usa": 4,
-          "europa": 1,
-          "sverige": 1,
-          "mellanostern": 1
+          "europa": 4,
+          "usa": 9,
+          "asien": 6,
+          "mellanostern": 2,
+          "latinamerika": 1
         },
-        "timmar": 64,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -34,67 +34,83 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 11,
+      "antal_kallor": 22,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:53:33+00:00",
+      "senast": "2026-12-21T23:54:46+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFi86MWvceXFzvYf5f51, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFnjTWSiBPzw3rGTwz6z, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.573,
+      "sammanhang": 0.548,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
+          "latinamerika",
           "mellanostern",
-          "sverige",
           "usa"
         ],
         "per_region": {
-          "asien": [
+          "europa": [
             {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-              "tid": 1797892897.0,
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+              "tid": 1797897286.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "How a new US bill aims to limit chip access for China’s AI giants",
-              "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
-              "tid": 1797891300.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US: House approves restrictions on chip exports",
+              "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797896940.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "China threatens ‘resolute measures’ as US Congress moves to tighten AI chip controls amid Nvidia row",
-              "url": "https://www.hindustantimes.com/world-news/us-news/china-threatens-resolute-measures-as-us-congress-moves-to-tighten-ai-chip-controls-amid-nvidia-row-101797875213272.html",
-              "tid": 1797875926.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797893544.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "US Congress passes sweeping controls on chip exports to China",
-              "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-              "tid": null,
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
+              "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+              "tid": 1797894672.0,
               "statskontrollerad": false
             }
           ],
           "usa": [
             {
-              "kalla": "Wired AI",
+              "kalla": "The Verge",
               "land": "US",
-              "rubrik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-              "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-              "tid": 1797889958.0,
+              "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "tid": 1797894326.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+              "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+              "tid": 1797890388.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
+              "url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
+              "tid": 1797890203.0,
               "statskontrollerad": false
             },
             {
@@ -108,9 +124,25 @@
             {
               "kalla": "Tom's Hardware",
               "land": "US",
-              "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-              "tid": 1797868816.0,
+              "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+              "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+              "tid": 1797852000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "US Senate passes new chip export controls",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+              "tid": 1797800706.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "tid": 1797895631.0,
               "statskontrollerad": false
             },
             {
@@ -120,43 +152,115 @@
               "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
               "tid": 1797893613.0,
               "statskontrollerad": false
-            }
-          ],
-          "europa": [
+            },
             {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
-              "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-              "tid": 1797890544.0,
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+              "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+              "tid": 1797840015.0,
               "statskontrollerad": false
             }
           ],
-          "sverige": [
+          "asien": [
             {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Eniga politiker begränsar Kinas tillgång till avancerade AI-chip",
-              "url": "https://www.di.se/live/eniga-politiker-begransar-kinas-tillgang-till-avancerade-ai-chip/",
-              "tid": 1797890032.0,
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+              "tid": 1797892897.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+              "tid": 1797892320.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
+              "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
+              "tid": 1797891300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "China threatens ‘resolute measures’ as US Congress moves to tighten AI chip controls amid Nvidia row",
+              "url": "https://www.hindustantimes.com/world-news/us-news/china-threatens-resolute-measures-as-us-congress-moves-to-tighten-ai-chip-controls-amid-nvidia-row-101797875213272.html",
+              "tid": 1797875926.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+              "tid": 1797786331.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "US Congress passes sweeping controls on chip exports to China",
+              "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+              "tid": null,
               "statskontrollerad": false
             }
           ],
           "mellanostern": [
             {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+              "tid": 1797890159.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The National",
               "land": "AE",
               "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
+              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
               "tid": 1797882947.0,
               "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822540.0,
+              "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": false,
+        "grannar_svenska": true,
         "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+              "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+              "tid": 1797890388.0,
+              "lutning": "mitten"
+            }
+          ],
           "rod": [
+            {
+              "kalla": "New York Post",
+              "rubrik": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
+              "url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
+              "tid": 1797890203.0,
+              "lutning": "hoger"
+            },
             {
               "kalla": "Fox News",
               "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
@@ -166,6 +270,13 @@
             }
           ],
           "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "tid": 1797895631.0,
+              "lutning": "lutar_vanster"
+            },
             {
               "kalla": "The Washington Post",
               "rubrik": "Congress moves to curb Trump’s power on China chip exports",
@@ -177,8 +288,56 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+      "reserv_rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
       "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "tid": 1797897286.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "US: House approves restrictions on chip exports",
+          "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797896940.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Verge",
+          "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "tid": 1797894326.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797893544.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "South China Morning Post",
           "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
@@ -192,8 +351,20 @@
           "statskontrollerad": false
         },
         {
+          "namn": "CNA",
+          "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+          "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+          "tid": 1797892320.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Straits Times",
-          "rubrik": "How a new US bill aims to limit chip access for China’s AI giants",
+          "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
           "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
           "tid": 1797891300.0,
           "betalvagg": false,
@@ -204,15 +375,39 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Wired AI",
-          "rubrik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-          "tid": 1797889958.0,
+          "namn": "The Hill",
+          "rubrik": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+          "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+          "tid": 1797890388.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
           "region": "usa",
           "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
+          "url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
+          "tid": 1797890203.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+          "tid": 1797890159.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -241,13 +436,73 @@
         },
         {
           "namn": "Tom's Hardware",
-          "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-          "tid": 1797868816.0,
+          "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+          "tid": 1797852000.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
           "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797822540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "TechCrunch",
+          "rubrik": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "tid": 1797800706.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "tid": 1797786331.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+          "tid": 1797895631.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
+          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+          "tid": 1797894672.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -264,26 +519,14 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Financial Times",
-          "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
-          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-          "tid": 1797890544.0,
+          "namn": "The Information",
+          "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+          "tid": 1797840015.0,
           "betalvagg": true,
           "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Eniga politiker begränsar Kinas tillgång till avancerade AI-chip",
-          "url": "https://www.di.se/live/eniga-politiker-begransar-kinas-tillgang-till-avancerade-ai-chip/",
-          "tid": 1797890032.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -302,7 +545,7 @@
         {
           "namn": "The National",
           "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
           "tid": 1797882947.0,
           "betalvagg": false,
           "typ": "media",
@@ -314,12 +557,14 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 2,
+        "sv": 1,
         "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "troligen hopslagna händelser",
+        "spärrord: kids"
       ],
       "data": null
     },
@@ -329,7 +574,7 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 31.0,
+      "poang": 31.1,
       "vikt": {
         "bredd": 0.628,
         "regioner": {
@@ -339,7 +584,7 @@
           "usa": 1,
           "mellanostern": 1
         },
-        "timmar": 41,
+        "timmar": 42,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -353,7 +598,7 @@
       "senast": "2026-12-21T22:51:03+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFi86MXZcmAoqTTSBP2C, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFnjSujMzijqKgNN8hAX, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -579,174 +824,19 @@
       "data": null
     },
     {
-      "id": "b90e122d34",
-      "amnen": [
-        "halvledare",
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "halvledare",
-        "usa"
-      ],
+      "id": "7d08cc62b4",
+      "amnen": [],
+      "amnen_sektion": [],
       "poang": 30.2,
       "vikt": {
-        "bredd": 0.189,
+        "bredd": 0.499,
         "regioner": {
-          "usa": 1,
-          "asien": 2,
-          "europa": 1
+          "asien": 1,
+          "europa": 5,
+          "usa": 2,
+          "mellanostern": 1
         },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T12:00:25+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFi86Nku47t4EBYRQTvU, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.731,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-              "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-              "tid": 1797854425.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
-              "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
-              "tid": 1797847208.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy-101797841971046.html",
-              "tid": 1797842230.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump sparks backlash by referring to Taiwan as China",
-              "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797784832.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "kallor": [
-        {
-          "namn": "NPR",
-          "rubrik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-          "tid": 1797854425.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
-          "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
-          "tid": 1797847208.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy-101797841971046.html",
-          "tid": 1797842230.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Trump sparks backlash by referring to Taiwan as China",
-          "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797784832.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "0c7e05ade4",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 30.1,
-      "vikt": {
-        "bredd": 0.479,
-        "regioner": {
-          "usa": 3,
-          "latinamerika": 1,
-          "asien": 2,
-          "europa": 2,
-          "sverige": 1
-        },
-        "timmar": 96,
+        "timmar": 93,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -755,287 +845,14 @@
       "maste": false,
       "antal_kallor": 9,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:51:28+00:00",
+      "senast": "2026-12-21T20:11:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFi86MmQKA6zGWHGHYBA, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFnjSwxxzzw6dZgu8YKr, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.619,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Israel's new government is facing massive protests and violence",
-              "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-              "tid": 1797893488.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
-              "tid": 1797784320.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-              "tid": 1797782400.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "Crece la violencia en Israel por protestas convocadas por Netanyahu contra el nuevo gobierno de Eisenkot: desmanes dejan 40 policías heridos",
-              "url": "https://www.eltiempo.com/mundo/medio-oriente/crece-la-violencia-en-israel-por-protestas-convocadas-por-netanyahu-contra-el-nuevo-gobierno-de-eisenkot-desmanes-dejan-40-policias-heridos-3611035",
-              "tid": 1797890769.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Israeli President meets Eisenkot, Netanyahu to condemn protest violence",
-              "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
-              "tid": 1797859000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver",
-              "url": "https://www.hindustantimes.com/world-news/violent-israel-protests-continue-as-demonstrators-torch-trees-near-deputy-pm-yair-golan-home-assault-arab-driver-eisenkot-netanyahu-101797830955289.html",
-              "tid": 1797832214.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-              "tid": 1797781920.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Netanyahu-backed protests against Israel’s new government fuel fears of civil war (VIDEO)",
-              "url": "https://rt-english.com/news/650390-netanyahu-israel-protests-civil-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797862843.0,
-              "statskontrollerad": true
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Nathan Shachar: Netanyahu hann inte stöpa om Israels politiska system",
-              "url": "https://www.dn.se/varlden/nathan-shachar-netanyahu-hann-inte-stopa-om-israels-politiska-system/",
-              "tid": 1797865366.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Israel's new government is facing massive protests and violence",
-              "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-              "tid": 1797893488.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-              "tid": 1797782400.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
-              "tid": 1797784320.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israel's new government is facing massive protests and violence",
-      "kallor": [
-        {
-          "namn": "NPR",
-          "rubrik": "Israel's new government is facing massive protests and violence",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-          "tid": 1797893488.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El Tiempo",
-          "rubrik": "Crece la violencia en Israel por protestas convocadas por Netanyahu contra el nuevo gobierno de Eisenkot: desmanes dejan 40 policías heridos",
-          "url": "https://www.eltiempo.com/mundo/medio-oriente/crece-la-violencia-en-israel-por-protestas-convocadas-por-netanyahu-contra-el-nuevo-gobierno-de-eisenkot-desmanes-dejan-40-policias-heridos-3611035",
-          "tid": 1797890769.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Israeli President meets Eisenkot, Netanyahu to condemn protest violence",
-          "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
-          "tid": 1797859000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver",
-          "url": "https://www.hindustantimes.com/world-news/violent-israel-protests-continue-as-demonstrators-torch-trees-near-deputy-pm-yair-golan-home-assault-arab-driver-eisenkot-netanyahu-101797830955289.html",
-          "tid": 1797832214.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-          "tid": 1797781920.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Nathan Shachar: Netanyahu hann inte stöpa om Israels politiska system",
-          "url": "https://www.dn.se/varlden/nathan-shachar-netanyahu-hann-inte-stopa-om-israels-politiska-system/",
-          "tid": 1797865366.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-          "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
-          "tid": 1797784320.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
-          "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-          "tid": 1797782400.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Netanyahu-backed protests against Israel’s new government fuel fears of civil war (VIDEO)",
-          "url": "https://rt-english.com/news/650390-netanyahu-israel-protests-civil-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797862843.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "7d08cc62b4",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 29.6,
-      "vikt": {
-        "bredd": 0.451,
-        "regioner": {
-          "asien": 1,
-          "europa": 4,
-          "usa": 2,
-          "mellanostern": 1
-        },
-        "timmar": 92,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T20:11:52+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.6,
+      "sammanhang": 0.564,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1070,6 +887,14 @@
               "rubrik": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
               "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
               "tid": 1797860958.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+              "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+              "tid": 1797852574.0,
               "statskontrollerad": false
             },
             {
@@ -1118,8 +943,8 @@
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
@@ -1157,6 +982,18 @@
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+          "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+          "tid": 1797852574.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
@@ -1229,6 +1066,306 @@
       },
       "autopilot": [
         "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "0c7e05ade4",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 30.1,
+      "vikt": {
+        "bredd": 0.479,
+        "regioner": {
+          "usa": 4,
+          "latinamerika": 1,
+          "asien": 2,
+          "europa": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 10,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T22:51:28+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFnjTWSbkd2UFh1kqmrg, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.608,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Israel's new government is facing massive protests and violence",
+              "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+              "tid": 1797893488.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Israel's Prime Minister Condemns Anti-Government Protest That Turned Violent",
+              "url": "https://www.huffpost.com/entry/eisenkot-condemns-violent-protests_n_6b28fdc4e4b025de6290e87d",
+              "tid": 1797849011.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+              "tid": 1797784320.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+              "tid": 1797782400.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Crece la violencia en Israel por protestas convocadas por Netanyahu contra el nuevo gobierno de Eisenkot: desmanes dejan 40 policías heridos",
+              "url": "https://www.eltiempo.com/mundo/medio-oriente/crece-la-violencia-en-israel-por-protestas-convocadas-por-netanyahu-contra-el-nuevo-gobierno-de-eisenkot-desmanes-dejan-40-policias-heridos-3611035",
+              "tid": 1797890769.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Israeli President meets Eisenkot, Netanyahu to condemn protest violence",
+              "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
+              "tid": 1797859000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver",
+              "url": "https://www.hindustantimes.com/world-news/violent-israel-protests-continue-as-demonstrators-torch-trees-near-deputy-pm-yair-golan-home-assault-arab-driver-eisenkot-netanyahu-101797830955289.html",
+              "tid": 1797832214.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+              "tid": 1797783807.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "tid": 1797781920.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Netanyahu-backed protests against Israel’s new government fuel fears of civil war (VIDEO)",
+              "url": "https://rt-english.com/news/650390-netanyahu-israel-protests-civil-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797862843.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Israel's new government is facing massive protests and violence",
+              "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+              "tid": 1797893488.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Israel's Prime Minister Condemns Anti-Government Protest That Turned Violent",
+              "url": "https://www.huffpost.com/entry/eisenkot-condemns-violent-protests_n_6b28fdc4e4b025de6290e87d",
+              "tid": 1797849011.0,
+              "lutning": "vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+              "tid": 1797782400.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+              "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+              "tid": 1797784320.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "Israel's new government is facing massive protests and violence",
+      "kallor": [
+        {
+          "namn": "NPR",
+          "rubrik": "Israel's new government is facing massive protests and violence",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+          "tid": 1797893488.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El Tiempo",
+          "rubrik": "Crece la violencia en Israel por protestas convocadas por Netanyahu contra el nuevo gobierno de Eisenkot: desmanes dejan 40 policías heridos",
+          "url": "https://www.eltiempo.com/mundo/medio-oriente/crece-la-violencia-en-israel-por-protestas-convocadas-por-netanyahu-contra-el-nuevo-gobierno-de-eisenkot-desmanes-dejan-40-policias-heridos-3611035",
+          "tid": 1797890769.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CO",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Israeli President meets Eisenkot, Netanyahu to condemn protest violence",
+          "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
+          "tid": 1797859000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Israel's Prime Minister Condemns Anti-Government Protest That Turned Violent",
+          "url": "https://www.huffpost.com/entry/eisenkot-condemns-violent-protests_n_6b28fdc4e4b025de6290e87d",
+          "tid": 1797849011.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver",
+          "url": "https://www.hindustantimes.com/world-news/violent-israel-protests-continue-as-demonstrators-torch-trees-near-deputy-pm-yair-golan-home-assault-arab-driver-eisenkot-netanyahu-101797830955289.html",
+          "tid": 1797832214.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "tid": 1797783807.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "tid": 1797781920.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+          "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+          "tid": 1797784320.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Israel’s Eisenkot condemns violence at anti-government protests",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+          "tid": 1797782400.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Netanyahu-backed protests against Israel’s new government fuel fears of civil war (VIDEO)",
+          "url": "https://rt-english.com/news/650390-netanyahu-israel-protests-civil-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797862843.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
         "ingen källkontroll",
         "blind fläck"
       ],
@@ -1247,7 +1384,7 @@
           "usa": 1,
           "europa": 1
         },
-        "timmar": 64,
+        "timmar": 65,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1409,14 +1546,14 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 28.0,
+      "poang": 28.1,
       "vikt": {
         "bredd": 0.295,
         "regioner": {
           "mellanostern": 1,
           "europa": 3
         },
-        "timmar": 91,
+        "timmar": 92,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1557,7 +1694,7 @@
           "asien": 1,
           "mellanostern": 1
         },
-        "timmar": 91,
+        "timmar": 92,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1783,124 +1920,6 @@
       "data": null
     },
     {
-      "id": "ada1d9789f",
-      "amnen": [
-        "asien",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.176,
-        "regioner": {
-          "asien": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T06:04:14+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.586,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "South Korea weathers Trump’s troop pull-out threat – for now",
-              "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
-              "tid": 1797833054.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
-              "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
-              "tid": 1797823825.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Yonhap",
-              "land": "KR",
-              "rubrik": "U.S. troop drawdown never on agenda at recent talks with Washington: Seoul",
-              "url": "https://en.yna.co.kr/view/AEN20261221003200315",
-              "tid": 1797819587.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "South Korea weathers Trump’s troop pull-out threat – for now",
-      "kallor": [
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "South Korea weathers Trump’s troop pull-out threat – for now",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
-          "tid": 1797833054.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
-          "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
-          "tid": 1797823825.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Yonhap",
-          "rubrik": "U.S. troop drawdown never on agenda at recent talks with Washington: Seoul",
-          "url": "https://en.yna.co.kr/view/AEN20261221003200315",
-          "tid": 1797819587.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KR",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "dd73dcb98c",
       "amnen": [
         "europa"
@@ -1917,7 +1936,7 @@
           "asien": 1,
           "usa": 1
         },
-        "timmar": 54,
+        "timmar": 55,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2109,83 +2128,118 @@
       "data": null
     },
     {
-      "id": "413ed8b26f",
-      "amnen": [
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
+      "id": "ce1f6427b9",
+      "amnen": [],
+      "amnen_sektion": [],
       "poang": 27.0,
       "vikt": {
-        "bredd": 0.175,
+        "bredd": 0.707,
         "regioner": {
           "europa": 1,
-          "asien": 2
+          "mellanostern": 4,
+          "usa": 1,
+          "asien": 1
         },
-        "timmar": 96,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 7,
       "har_primarkalla": false,
-      "senast": "2026-12-21T00:21:00+00:00",
+      "senast": "2026-12-21T21:39:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.843,
+      "sammanhang": 0.68,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa"
+          "europa",
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "europa": [
             {
               "kalla": "Deutsche Welle",
               "land": "DE",
-              "rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
-              "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797812460.0,
+              "rubrik": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+              "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797889140.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Four people killed in drone attack on Iraq highway",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+              "tid": 1797887129.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+              "url": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
+              "tid": 1797886859.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike",
+              "url": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
+              "tid": 1797885037.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Iraq says drone attack on civilian car killed four",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+              "tid": 1797869469.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+              "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+              "tid": 1797884751.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Eight killed, seven wounded in Colombia shooting",
-              "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
-              "tid": 1797805545.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Eight killed, seven wounded in Colombia shooting",
-              "url": "https://www.hindustantimes.com/world-news/eight-killed-seven-wounded-in-colombia-shooting-101797802594527.html",
-              "tid": 1797802594.0,
+              "rubrik": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+              "url": "https://www.hindustantimes.com/world-news/us-news/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-101797884054687.html",
+              "tid": 1797884054.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
+      "reserv_rubrik": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
       "kallor": [
         {
           "namn": "Deutsche Welle",
-          "rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
-          "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797812460.0,
+          "rubrik": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+          "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797889140.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DE",
@@ -2194,166 +2248,46 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Hindu",
-          "rubrik": "Eight killed, seven wounded in Colombia shooting",
-          "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
-          "tid": 1797805545.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Four people killed in drone attack on Iraq highway",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+          "tid": 1797887129.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+          "url": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
+          "tid": 1797886859.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Eight killed, seven wounded in Colombia shooting",
-          "url": "https://www.hindustantimes.com/world-news/eight-killed-seven-wounded-in-colombia-shooting-101797802594527.html",
-          "tid": 1797802594.0,
+          "namn": "Al-Monitor",
+          "rubrik": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike",
+          "url": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
+          "tid": 1797885037.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "US",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "0d45e398b2",
-      "amnen": [
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.166,
-        "regioner": {
-          "usa": 3,
-          "asien": 1,
-          "europa": 1
         },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T03:34:14+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.628,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
-              "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-              "tid": 1797820257.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-              "tid": 1797787672.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Senators pass rule barring sexual relationships with staffers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-              "tid": 1797776448.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Three resignations that led the US Senate to ban relationships with their employees",
-              "url": "https://www.hindustantimes.com/world-news/us-news/three-resignations-that-led-the-us-senate-to-ban-relationships-with-their-employees-101797789775951.html",
-              "tid": 1797801854.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "US senators ban themselves from sex with staffers",
-              "url": "https://rt-english.com/news/650385-us-senate-bans-sex-lawmakers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797824054.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
-              "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-              "tid": 1797820257.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-              "tid": 1797787672.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Senators pass rule barring sexual relationships with staffers",
-              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-              "tid": 1797776448.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
-      "kallor": [
         {
           "namn": "Fox News",
-          "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
-          "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-          "tid": 1797820257.0,
+          "rubrik": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+          "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+          "tid": 1797884751.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2363,9 +2297,9 @@
         },
         {
           "namn": "Hindustan Times",
-          "rubrik": "Three resignations that led the US Senate to ban relationships with their employees",
-          "url": "https://www.hindustantimes.com/world-news/us-news/three-resignations-that-led-the-us-senate-to-ban-relationships-with-their-employees-101797789775951.html",
-          "tid": 1797801854.0,
+          "rubrik": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+          "url": "https://www.hindustantimes.com/world-news/us-news/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-101797884054687.html",
+          "tid": 1797884054.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2374,38 +2308,14 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Senators Ban Sexual Relationships With Their Employees",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-          "tid": 1797787672.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Senators pass rule barring sexual relationships with staffers",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
-          "tid": 1797776448.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "US senators ban themselves from sex with staffers",
-          "url": "https://rt-english.com/news/650385-us-senate-bans-sex-lawmakers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797824054.0,
+          "namn": "The National",
+          "rubrik": "Iraq says drone attack on civilian car killed four",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+          "tid": 1797869469.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
-          "region": "europa",
+          "land": "AE",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -2418,8 +2328,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "spärrord: sexual",
-        "blind fläck"
+        "spärrord: suspected"
       ],
       "data": null
     },
@@ -2565,29 +2474,29 @@
       "id": "39d88458e2",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.0,
+      "poang": 26.9,
       "vikt": {
-        "bredd": 0.719,
+        "bredd": 0.695,
         "regioner": {
           "mellanostern": 2,
-          "usa": 5,
+          "usa": 4,
           "europa": 3,
           "asien": 3
         },
-        "timmar": 26,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 13,
+      "antal_kallor": 12,
       "har_primarkalla": false,
       "senast": "2026-12-21T22:43:54+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.684,
+      "sammanhang": 0.676,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2630,14 +2539,6 @@
               "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
               "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
               "tid": 1797822528.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-              "tid": 1797774094.0,
               "statskontrollerad": false
             },
             {
@@ -2710,8 +2611,8 @@
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": {
           "rod": [
             {
@@ -2723,13 +2624,6 @@
             }
           ],
           "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-              "tid": 1797774094.0,
-              "lutning": "lutar_vanster"
-            },
             {
               "kalla": "The New York Times",
               "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
@@ -2847,18 +2741,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "NPR",
-          "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "tid": 1797774094.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The New York Times",
           "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
@@ -2914,7 +2796,8 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3015,109 +2898,13 @@
       "data": null
     },
     {
-      "id": "3f4279b380",
+      "id": "413ed8b26f",
       "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T08:02:04+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.987,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
-              "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
-              "tid": 1797840124.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-              "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
-              "tid": 1797832577.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
-      "kallor": [
-        {
-          "namn": "Dawn",
-          "rubrik": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
-          "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
-          "tid": 1797840124.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Bangladesh tightens security ahead of Hasina's possible return",
-          "url": "https://www.hindustantimes.com/world-news/us-news/bangladesh-tightens-security-ahead-of-hasina-s-possible-return-101797832577554.html",
-          "tid": 1797832577.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "8cafd1c632",
-      "amnen": [
-        "usa",
+        "latinamerika",
         "varlden"
       ],
       "amnen_sektion": [
-        "usa"
+        "latinamerika"
       ],
       "poang": 26.5,
       "vikt": {
@@ -3135,11 +2922,11 @@
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-21T19:12:03+00:00",
+      "senast": "2026-12-21T00:21:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.64,
+      "sammanhang": 0.764,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3149,21 +2936,21 @@
         "per_region": {
           "europa": [
             {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-              "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797880323.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
+              "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797812460.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "Hindustan Times",
+              "kalla": "The Hindu",
               "land": "IN",
-              "rubrik": "Nearly 400,000 customers left without power across western Washington as snow falls across region",
-              "url": "https://www.hindustantimes.com/world-news/us-news/nearly-400-000-customers-left-without-power-across-western-washington-as-snow-falls-across-region-101797834321358.html",
-              "tid": 1797834841.0,
+              "rubrik": "Eight killed, seven wounded in Colombia shooting",
+              "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
+              "tid": 1797805545.0,
               "statskontrollerad": false
             }
           ]
@@ -3173,25 +2960,25 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "reserv_rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
       "kallor": [
         {
-          "namn": "BBC World",
-          "rubrik": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797880323.0,
+          "namn": "Deutsche Welle",
+          "rubrik": "Gunmen kill several in shooting as Colombia sees surge in violence",
+          "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797812460.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
+          "land": "DE",
           "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Nearly 400,000 customers left without power across western Washington as snow falls across region",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nearly-400-000-customers-left-without-power-across-western-washington-as-snow-falls-across-region-101797834321358.html",
-          "tid": 1797834841.0,
+          "namn": "The Hindu",
+          "rubrik": "Eight killed, seven wounded in Colombia shooting",
+          "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
+          "tid": 1797805545.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -3209,6 +2996,477 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "ada1d9789f",
+      "amnen": [
+        "asien",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T03:30:25+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.653,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+              "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+              "tid": 1797823825.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "U.S. troop drawdown never on agenda at recent talks with Washington: Seoul",
+              "url": "https://en.yna.co.kr/view/AEN20261221003200315",
+              "tid": 1797819587.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+          "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+          "tid": 1797823825.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Yonhap",
+          "rubrik": "U.S. troop drawdown never on agenda at recent talks with Washington: Seoul",
+          "url": "https://en.yna.co.kr/view/AEN20261221003200315",
+          "tid": 1797819587.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "760013d993",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.826,
+        "regioner": {
+          "asien": 4,
+          "usa": 1,
+          "europa": 1,
+          "latinamerika": 1,
+          "norden": 1,
+          "sverige": 1
+        },
+        "timmar": 18,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T23:55:25+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.769,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "norden",
+          "sverige",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+              "url": "https://www.channelnewsasia.com/lifestyle/entertainment/lance-henriksen-aliens-actor-millennium-dead-6730401",
+              "tid": 1797897325.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+              "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494",
+              "tid": 1797886732.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+              "tid": 1797871645.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Lance Henriksen, ‘The Terminator’ and ‘Near Dark’ actor, dies at 86",
+              "url": "https://www.hindustantimes.com/world-news/us-news/lance-henriksen-the-terminator-and-near-dark-actor-dies-at-86-101797825979462.html",
+              "tid": 1797827055.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Veteran Actor Lance Henriksen Dead At 86",
+              "url": "https://dailycaller.com/2026/12/21/veteran-actor-from-aliens-terminator-millenium-lance-henriksen-dead-86-obituary",
+              "tid": 1797867019.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Aliens and Terminator actor Lance Henriksen dies at 86",
+              "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797858096.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’",
+              "url": "https://elpais.com/cultura/cine/2026-12-21/muere-a-los-86-anos-lance-henriksen-actor-de-alien-o-millenium.html",
+              "tid": 1797844537.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Skuespiller Lance Henriksen er død",
+              "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
+              "tid": 1797835782.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "”Alien”-skådespelare Lance Henriksen död",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/mM1yXq/alien-skadespelare-dod?utm_medium=rss",
+              "tid": 1797826274.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+      "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/lance-henriksen-aliens-actor-millennium-dead-6730401",
+          "tid": 1797897325.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+          "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494",
+          "tid": 1797886732.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+          "tid": 1797871645.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Veteran Actor Lance Henriksen Dead At 86",
+          "url": "https://dailycaller.com/2026/12/21/veteran-actor-from-aliens-terminator-millenium-lance-henriksen-dead-86-obituary",
+          "tid": 1797867019.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Aliens and Terminator actor Lance Henriksen dies at 86",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797858096.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Muere a los 86 años el actor Lance Henriksen, Bishop en la saga ‘Alien’",
+          "url": "https://elpais.com/cultura/cine/2026-12-21/muere-a-los-86-anos-lance-henriksen-actor-de-alien-o-millenium.html",
+          "tid": 1797844537.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "Skuespiller Lance Henriksen er død",
+          "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
+          "tid": 1797835782.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Lance Henriksen, ‘The Terminator’ and ‘Near Dark’ actor, dies at 86",
+          "url": "https://www.hindustantimes.com/world-news/us-news/lance-henriksen-the-terminator-and-near-dark-actor-dies-at-86-101797825979462.html",
+          "tid": 1797827055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "”Alien”-skådespelare Lance Henriksen död",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/mM1yXq/alien-skadespelare-dod?utm_medium=rss",
+          "tid": 1797826274.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "841b24b074",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.345,
+        "regioner": {
+          "mellanostern": 2,
+          "asien": 1
+        },
+        "timmar": 57,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T15:48:12+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.584,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+              "tid": 1797868092.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+              "tid": 1797769725.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "MSF condemns deadly drone attack on Sudan market, football pitch",
+              "url": "https://www.straitstimes.com/world/europe/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch",
+              "tid": 1797853907.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+          "tid": 1797868092.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "MSF condemns deadly drone attack on Sudan market, football pitch",
+          "url": "https://www.straitstimes.com/world/europe/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch",
+          "tid": 1797853907.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
+          "tid": 1797769725.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3268,7 +3526,7 @@
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
@@ -3413,126 +3671,6 @@
       "data": null
     },
     {
-      "id": "841b24b074",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.4,
-      "vikt": {
-        "bredd": 0.345,
-        "regioner": {
-          "mellanostern": 2,
-          "asien": 1
-        },
-        "timmar": 56,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T15:48:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.584,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-              "tid": 1797868092.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-              "tid": 1797769725.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "MSF condemns deadly drone attack on Sudan market, football pitch",
-              "url": "https://www.straitstimes.com/world/europe/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch",
-              "tid": 1797853907.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Sudan drone attack kills more than 40 civilians, says MSF",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-          "tid": 1797868092.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "MSF condemns deadly drone attack on Sudan market, football pitch",
-          "url": "https://www.straitstimes.com/world/europe/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch",
-          "tid": 1797853907.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Sudan army drones strike refugee camp and market in deadly Darfur attack",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-          "tid": 1797769725.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "6cc59befab",
       "amnen": [],
       "amnen_sektion": [],
@@ -3630,112 +3768,117 @@
       "data": null
     },
     {
-      "id": "086b69e356",
+      "id": "0d45e398b2",
       "amnen": [
-        "ai",
-        "halvledare",
-        "usa"
+        "usa",
+        "varlden"
       ],
       "amnen_sektion": [
-        "ai",
-        "halvledare",
         "usa"
       ],
-      "poang": 26.1,
+      "poang": 26.4,
       "vikt": {
-        "bredd": 0.06,
+        "bredd": 0.108,
         "regioner": {
-          "usa": 3
+          "usa": 3,
+          "europa": 1
         },
-        "timmar": 50,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:24:01+00:00",
+      "senast": "2026-12-21T03:34:14+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.626,
+      "sammanhang": 0.7,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "europa",
           "usa"
         ],
         "per_region": {
           "usa": [
             {
-              "kalla": "The Hill",
+              "kalla": "Fox News",
               "land": "US",
-              "rubrik": "Chip bills head to Trump's desk",
-              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-              "tid": 1797891841.0,
+              "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
+              "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
+              "tid": 1797820257.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Washington Examiner",
+              "kalla": "The New York Times",
               "land": "US",
-              "rubrik": "House sends crackdown on AI chip smuggling to Trump’s desk",
-              "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
-              "tid": 1797889772.0,
+              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+              "tid": 1797787672.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Axios",
+              "kalla": "The Washington Post",
               "land": "US",
-              "rubrik": "House sends China chip sales crackdown to Trump's desk",
-              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-              "tid": 1797888899.0,
+              "rubrik": "Senators pass rule barring sexual relationships with staffers",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
+              "tid": 1797776448.0,
               "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "US senators ban themselves from sex with staffers",
+              "url": "https://rt-english.com/news/650385-us-senate-bans-sex-lawmakers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797824054.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Chip bills head to Trump's desk",
-              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-              "tid": 1797891841.0,
-              "lutning": "mitten"
-            }
-          ],
           "rod": [
             {
-              "kalla": "Washington Examiner",
-              "rubrik": "House sends crackdown on AI chip smuggling to Trump’s desk",
-              "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
-              "tid": 1797889772.0,
-              "lutning": "lutar_hoger"
+              "kalla": "Fox News",
+              "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
+              "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
+              "tid": 1797820257.0,
+              "lutning": "hoger"
             }
           ],
           "bla": [
             {
-              "kalla": "Axios",
-              "rubrik": "House sends China chip sales crackdown to Trump's desk",
-              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-              "tid": 1797888899.0,
+              "kalla": "The New York Times",
+              "rubrik": "Senators Ban Sexual Relationships With Their Employees",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+              "tid": 1797787672.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Senators pass rule barring sexual relationships with staffers",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
+              "tid": 1797776448.0,
               "lutning": "lutar_vanster"
             }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Chip bills head to Trump's desk",
+      "reserv_rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
       "kallor": [
         {
-          "namn": "The Hill",
-          "rubrik": "Chip bills head to Trump's desk",
-          "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-          "tid": 1797891841.0,
+          "namn": "Fox News",
+          "rubrik": "Senate unanimously approves rule banning senator-staffer relationships",
+          "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
+          "tid": 1797820257.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -3744,11 +3887,11 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Washington Examiner",
-          "rubrik": "House sends crackdown on AI chip smuggling to Trump’s desk",
-          "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
-          "tid": 1797889772.0,
-          "betalvagg": false,
+          "namn": "The New York Times",
+          "rubrik": "Senators Ban Sexual Relationships With Their Employees",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+          "tid": 1797787672.0,
+          "betalvagg": true,
           "typ": "media",
           "land": "US",
           "region": "usa",
@@ -3756,15 +3899,128 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Axios",
-          "rubrik": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-          "tid": 1797888899.0,
-          "betalvagg": false,
+          "namn": "The Washington Post",
+          "rubrik": "Senators pass rule barring sexual relationships with staffers",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
+          "tid": 1797776448.0,
+          "betalvagg": true,
           "typ": "media",
           "land": "US",
           "region": "usa",
           "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "US senators ban themselves from sex with staffers",
+          "url": "https://rt-english.com/news/650385-us-senate-bans-sex-lawmakers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797824054.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "bara en region",
+        "spärrord: sexual",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "b61f8737ff",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.0,
+      "vikt": {
+        "bredd": 0.2,
+        "regioner": {
+          "afrika": 1,
+          "europa": 1
+        },
+        "timmar": 71,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T14:49:37+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.678,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "europa"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Israel and Morocco deepen ties with historic exchange of first ambassadors",
+              "url": "http://www.africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors/",
+              "tid": 1797864577.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
+              "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+              "tid": 1797857164.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Israel and Morocco deepen ties with historic exchange of first ambassadors",
+      "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "Israel and Morocco deepen ties with historic exchange of first ambassadors",
+          "url": "http://www.africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors/",
+          "tid": 1797864577.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
+          "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+          "tid": 1797857164.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         }
       ],
@@ -3776,7 +4032,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "bara en region"
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
@@ -3836,7 +4092,7 @@
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
@@ -3880,6 +4136,156 @@
       "data": null
     },
     {
+      "id": "ab0d5266e5",
+      "amnen": [
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 26.0,
+      "vikt": {
+        "bredd": 0.203,
+        "regioner": {
+          "asien": 1,
+          "usa": 1,
+          "sverige": 1,
+          "europa": 1
+        },
+        "timmar": 70,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T11:48:19+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.608,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "sverige",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Thomas Massie rejects Melania Trump's apology demand over Epstein files claim: 'It's political suicide'",
+              "url": "https://www.hindustantimes.com/world-news/us-news/thomas-massie-rejects-melania-trumps-apology-demand-over-epstein-files-claim-its-political-suicide-101797851861713.html",
+              "tid": 1797853699.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Melania Trump demands Rep. Massie apologize over Epstein allegations",
+              "url": "https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/",
+              "tid": 1797792300.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Melania Trump slår tillbaka: Inget pinsamt i Epsteinfilerna",
+              "url": "https://www.dn.se/varlden/melania-trump-slar-tillbaka-inget-pinsamt-i-epsteinfilerna/",
+              "tid": 1797781188.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Trump claims ‘many’ Republicans apologized to him for Epstein bill",
+              "url": "https://rt-english.com/news/650380-trump-gop-apologize-epstein-bill/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797804387.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Thomas Massie rejects Melania Trump's apology demand over Epstein files claim: 'It's political suicide'",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Thomas Massie rejects Melania Trump's apology demand over Epstein files claim: 'It's political suicide'",
+          "url": "https://www.hindustantimes.com/world-news/us-news/thomas-massie-rejects-melania-trumps-apology-demand-over-epstein-files-claim-its-political-suicide-101797851861713.html",
+          "tid": 1797853699.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Melania Trump demands Rep. Massie apologize over Epstein allegations",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/",
+          "tid": 1797792300.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Melania Trump slår tillbaka: Inget pinsamt i Epsteinfilerna",
+          "url": "https://www.dn.se/varlden/melania-trump-slar-tillbaka-inget-pinsamt-i-epsteinfilerna/",
+          "tid": 1797781188.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Trump claims ‘many’ Republicans apologized to him for Epstein bill",
+          "url": "https://rt-english.com/news/650380-trump-gop-apologize-epstein-bill/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797804387.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: suicide"
+      ],
+      "data": null
+    },
+    {
       "id": "ebfb8061f8",
       "amnen": [
         "sverige",
@@ -3888,14 +4294,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 25.1,
+      "poang": 25.2,
       "vikt": {
         "bredd": 0.469,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 30,
+        "timmar": 31,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4009,14 +4415,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.1,
+      "poang": 21.5,
       "vikt": {
         "bredd": 0.562,
         "regioner": {
           "sverige": 3,
           "norden": 1
         },
-        "timmar": 9,
+        "timmar": 10,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4149,14 +4555,14 @@
       "amnen_sektion": [
         "spel"
       ],
-      "poang": 20.9,
+      "poang": 21.2,
       "vikt": {
         "bredd": 0.097,
         "regioner": {
           "usa": 1,
           "sverige": 1
         },
-        "timmar": 13,
+        "timmar": 14,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4253,13 +4659,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.5,
+      "poang": 19.7,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 16,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4351,13 +4757,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.5,
+      "poang": 18.8,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 12,
+        "timmar": 13,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4445,14 +4851,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 17.4,
+      "poang": 18.1,
       "vikt": {
         "bredd": 0.118,
         "regioner": {
           "asien": 1,
           "europa": 1
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4548,13 +4954,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 17.1,
+      "poang": 17.5,
       "vikt": {
         "bredd": 0.208,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4645,13 +5051,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 16.7,
+      "poang": 17.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4738,14 +5144,14 @@
       "id": "59632aee07",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 16.1,
+      "poang": 16.5,
       "vikt": {
-        "bredd": 0.158,
+        "bredd": 0.099,
         "regioner": {
           "usa": 2,
-          "asien": 2
+          "asien": 1
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4755,13 +5161,13 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 3,
       "har_primarkalla": false,
       "senast": "2026-12-21T22:37:52+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.513,
+      "sammanhang": 0.571,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4788,14 +5194,6 @@
             }
           ],
           "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
-              "url": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
-              "tid": 1797889260.0,
-              "statskontrollerad": false
-            },
             {
               "kalla": "Hindustan Times",
               "land": "IN",
@@ -4842,18 +5240,6 @@
           "land": "US",
           "region": "usa",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
-          "url": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
-          "tid": 1797889260.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -5099,7 +5485,7 @@
             {
               "kalla": "Sveriges Radio Ekot",
               "land": "SE",
-              "rubrik": "Säkerhetsrådet har enats om ny generalsekreterare för FN",
+              "rubrik": "Säkerhetsrådet har enats om ny tillfällig chef för FN",
               "url": "https://www.sverigesradio.se/artikel/9369681",
               "tid": 1797890700.0,
               "statskontrollerad": false
@@ -5111,11 +5497,11 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Säkerhetsrådet har enats om ny generalsekreterare för FN",
+      "reserv_rubrik": "Säkerhetsrådet har enats om ny tillfällig chef för FN",
       "kallor": [
         {
           "namn": "Sveriges Radio Ekot",
-          "rubrik": "Säkerhetsrådet har enats om ny generalsekreterare för FN",
+          "rubrik": "Säkerhetsrådet har enats om ny tillfällig chef för FN",
           "url": "https://www.sverigesradio.se/artikel/9369681",
           "tid": 1797890700.0,
           "betalvagg": false,
@@ -5464,7 +5850,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 36,
+      "artiklar": 35,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -5476,7 +5862,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 68,
+      "artiklar": 67,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5500,7 +5886,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 51,
+      "artiklar": 49,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5548,7 +5934,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 34,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -5626,7 +6012,7 @@
     {
       "id": "fox",
       "ok": true,
-      "artiklar": 35,
+      "artiklar": 33,
       "url": "https://moxie.foxnews.com/google-publisher/world.xml"
     },
     {
@@ -5644,7 +6030,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 28,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -5680,7 +6066,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 39,
+      "artiklar": 38,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -5797,7 +6183,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 17,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -5808,7 +6194,7 @@
     {
       "id": "nature",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 9,
       "url": "https://www.nature.com/nature.rss"
     },
     {
@@ -5832,7 +6218,7 @@
     {
       "id": "anthropic",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://www.anthropic.com/news"
     },
     {
@@ -5896,7 +6282,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 11,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -5931,13 +6317,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 17,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -5960,7 +6346,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 19,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -6008,7 +6394,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 42,
+      "artiklar": 41,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6020,7 +6406,7 @@
     {
       "id": "simon-willison",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 4,
       "url": "https://simonwillison.net/atom/everything/"
     },
     {
@@ -6032,7 +6418,7 @@
     {
       "id": "batimes",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 7,
       "url": "https://www.batimes.com.ar/feed"
     },
     {
@@ -6044,13 +6430,13 @@
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 4,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 73,
+      "artiklar": 71,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6068,7 +6454,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 24,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6080,7 +6466,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -6092,7 +6478,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 70,
+      "artiklar": 69,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6128,7 +6514,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 60,
+      "artiklar": 62,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -6164,7 +6550,7 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 17,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
@@ -6241,7 +6627,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 25,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
