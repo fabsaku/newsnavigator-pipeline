@@ -1,8 +1,606 @@
 {
-  "skapad": "2026-12-22T08:56:24.827482+00:00",
+  "skapad": "2026-12-22T09:05:16.911060+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
+    {
+      "id": "92d1470ada",
+      "amnen": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "poang": 40.3,
+      "vikt": {
+        "bredd": 1.297,
+        "regioner": {
+          "asien": 7,
+          "usa": 8,
+          "europa": 6,
+          "mellanostern": 2,
+          "latinamerika": 1
+        },
+        "timmar": 77,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 24,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T08:53:00+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGVntVTvafDDWRgwTJYe, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.511,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "China threatens 'countermeasures' over new US chip restrictions",
+              "url": "https://www.channelnewsasia.com/world/china-threatens-countermeasures-us-chip-restrictions-6731631",
+              "tid": 1797929580.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+              "tid": 1797923753.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
+              "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
+              "tid": 1797911353.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+              "tid": 1797892897.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
+              "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
+              "tid": 1797891300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Asian tech stocks slump as US passes AI chip export control bill",
+              "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+              "tid": null,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "China urges US to stop politicizing trade after Senate AI chip bill",
+              "url": "https://news.cgtn.com/news/2026-12-21/China-urges-US-to-stop-politicizing-trade-after-Senate-AI-chip-bill-1T3Lay2QVpe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797855970.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
+              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+              "tid": 1797928786.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Verge",
+              "land": "US",
+              "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "tid": 1797894326.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+              "tid": 1797888901.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+              "tid": 1797887466.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+              "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+              "tid": 1797852000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "US Senate passes new chip export controls",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+              "tid": 1797800706.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
+              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
+              "tid": 1797893613.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+              "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+              "tid": 1797840015.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797922491.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US Congress approves restrictions on AI chip exports",
+              "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797921900.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US lawmakers unanimously pass bill tightening AI chip exports to China",
+              "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+              "tid": 1797898939.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "US Senate passes export-control bill amid Nvidia concerns",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+              "tid": 1797812382.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "What US chip export controls will mean for Nvidia and the world",
+              "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+              "tid": 1797927295.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
+              "tid": 1797899372.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Arab News",
+              "land": "SA",
+              "rubrik": "US Congress passes chip export restrictions aimed at China",
+              "url": "https://www.arabnews.com/world/us-congress-passes-chip-export-restrictions-aimed-at-china-3017334",
+              "tid": 1797891673.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
+              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
+              "tid": 1797882947.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822540.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
+              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+              "tid": 1797928786.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+              "tid": 1797888901.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+              "tid": 1797887466.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
+              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
+              "tid": 1797893613.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "China threatens 'countermeasures' over new US chip restrictions",
+      "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "China threatens 'countermeasures' over new US chip restrictions",
+          "url": "https://www.channelnewsasia.com/world/china-threatens-countermeasures-us-chip-restrictions-6731631",
+          "tid": 1797929580.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "tid": 1797928786.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
+          "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+          "tid": 1797923753.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797922491.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "US Congress approves restrictions on AI chip exports",
+          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797921900.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
+          "tid": 1797911353.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "US lawmakers unanimously pass bill tightening AI chip exports to China",
+          "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+          "tid": 1797898939.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Verge",
+          "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "tid": 1797894326.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+          "tid": 1797892897.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Arab News",
+          "rubrik": "US Congress passes chip export restrictions aimed at China",
+          "url": "https://www.arabnews.com/world/us-congress-passes-chip-export-restrictions-aimed-at-china-3017334",
+          "tid": 1797891673.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SA",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
+          "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
+          "tid": 1797891300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+          "tid": 1797888901.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+          "tid": 1797887466.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+          "tid": 1797852000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797822540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "tid": 1797812382.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "TechCrunch",
+          "rubrik": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "tid": 1797800706.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "What US chip export controls will mean for Nvidia and the world",
+          "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+          "tid": 1797927295.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+          "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
+          "tid": 1797899372.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Congress moves to curb Trump’s power on China chip exports",
+          "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
+          "tid": 1797893613.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+          "tid": 1797840015.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nikkei Asia",
+          "rubrik": "Asian tech stocks slump as US passes AI chip export control bill",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+          "tid": null,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
+          "tid": 1797882947.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "China urges US to stop politicizing trade after Senate AI chip bill",
+          "url": "https://news.cgtn.com/news/2026-12-21/China-urges-US-to-stop-politicizing-trade-after-Senate-AI-chip-bill-1T3Lay2QVpe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797855970.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "troligen hopslagna händelser",
+        "blind fläck"
+      ],
+      "data": null
+    },
     {
       "id": "011b178733",
       "amnen": [
@@ -11,18 +609,18 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 35.4,
+      "poang": 37.1,
       "vikt": {
-        "bredd": 1.521,
+        "bredd": 1.664,
         "regioner": {
           "europa": 3,
           "afrika": 2,
           "asien": 4,
-          "mellanostern": 3,
+          "mellanostern": 4,
           "usa": 2,
           "latinamerika": 3
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -31,16 +629,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 17,
+      "antal_kallor": 18,
       "har_primarkalla": false,
       "senast": "2026-12-22T08:37:15+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGV7fQKs7XFrygHctFmx, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGVntUintDEVCRho8HKU, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.514,
+      "sammanhang": 0.529,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -137,6 +735,14 @@
               "rubrik": "UN appoints caretaker chief as search for Guterres successor stalls",
               "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
               "tid": 1797916305.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Arab News",
+              "land": "SA",
+              "rubrik": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
+              "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332",
+              "tid": 1797887933.0,
               "statskontrollerad": false
             },
             {
@@ -341,6 +947,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Arab News",
+          "rubrik": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
+          "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332",
+          "tid": 1797887933.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SA",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "El País América",
           "rubrik": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
           "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
@@ -425,260 +1043,6 @@
       "data": null
     },
     {
-      "id": "07ec5ef742",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 31.7,
-      "vikt": {
-        "bredd": 0.741,
-        "regioner": {
-          "asien": 4,
-          "mellanostern": 3,
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 75,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T08:29:43+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGV7fQLAY4e7FkgSDEb4, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.744,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-              "tid": 1797928183.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-              "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-              "tid": 1797920024.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-              "tid": 1797919940.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran war, Gaza peace plan: Issues likely to shape new Israel PM Eisenkot's first meeting with Trump",
-              "url": "https://www.hindustantimes.com/world-news/iran-war-gaza-peace-plan-issues-that-will-shape-new-israel-pm-eisenkot-first-meeting-with-trump-101797846198580.html",
-              "tid": 1797849436.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
-              "tid": 1797921988.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-              "tid": 1797915641.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
-              "tid": 1797908400.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-              "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-              "tid": 1797905119.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-              "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-              "tid": 1797874041.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-      "kallor": [
-        {
-          "namn": "Dawn",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-          "tid": 1797928183.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
-          "tid": 1797921988.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-          "tid": 1797920024.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-          "tid": 1797919940.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-          "tid": 1797915641.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
-          "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
-          "tid": 1797905119.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-          "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-          "tid": 1797874041.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Iran war, Gaza peace plan: Issues likely to shape new Israel PM Eisenkot's first meeting with Trump",
-          "url": "https://www.hindustantimes.com/world-news/iran-war-gaza-peace-plan-issues-that-will-shape-new-israel-pm-eisenkot-first-meeting-with-trump-101797846198580.html",
-          "tid": 1797849436.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
-          "tid": 1797908400.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "2afffe356c",
       "amnen": [
         "usa"
@@ -706,7 +1070,7 @@
       "senast": "2026-12-22T04:04:18+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGV7fRZcEic5tAsLk2dV, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGVntViqQbDiTC1geCKL, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -885,6 +1249,114 @@
       "data": null
     },
     {
+      "id": "d45156a928",
+      "amnen": [
+        "geopolitik",
+        "halvledare",
+        "latinamerika"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "halvledare",
+        "latinamerika"
+      ],
+      "poang": 29.5,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete",
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T08:35:55+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGVntUy6QEF7ZJjTrHkF, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.54,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
+              "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
+              "tid": null,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "China opposes US sanctions on Chinese firm over Cuba trade",
+              "url": "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797842155.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
+      "kallor": [
+        {
+          "namn": "Nikkei Asia",
+          "rubrik": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
+          "tid": null,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "China opposes US sanctions on Chinese firm over Cuba trade",
+          "url": "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797842155.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "0de0881cd9",
       "amnen": [],
       "amnen_sektion": [],
@@ -894,7 +1366,7 @@
         "regioner": {
           "asien": 2
         },
-        "timmar": 94,
+        "timmar": 95,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -906,10 +1378,7 @@
       "antal_kallor": 2,
       "har_primarkalla": false,
       "senast": "2026-12-21T10:04:31+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGV7fRZjB42V6U2YjqR3, path: /v1/messages, type: authentication_error)"
-      },
+      "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.615,
@@ -984,1089 +1453,19 @@
       "data": null
     },
     {
-      "id": "4174d2a449",
+      "id": "0bcfe39600",
       "amnen": [
-        "ai",
-        "halvledare",
-        "usa"
+        "geopolitik"
       ],
       "amnen_sektion": [
-        "ai",
-        "halvledare",
-        "usa"
+        "geopolitik"
       ],
-      "poang": 29.4,
+      "poang": 29.2,
       "vikt": {
-        "bredd": 0.208,
+        "bredd": 0.386,
         "regioner": {
-          "europa": 2,
-          "asien": 1,
-          "usa": 2
-        },
-        "timmar": 76,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T06:45:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.492,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "US Congress approves restrictions on AI chip exports",
-              "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797921900.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-              "tid": 1797901157.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
-              "tid": 1797911353.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Verge",
-              "land": "US",
-              "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
-              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-              "tid": 1797894326.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-              "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-              "tid": 1797892198.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US Congress approves restrictions on AI chip exports",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "US Congress approves restrictions on AI chip exports",
-          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797921900.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
-          "tid": 1797911353.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-          "tid": 1797901157.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Verge",
-          "rubrik": "Nvidia scandal propels Congress to crack down on chip exports",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "tid": 1797894326.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-          "tid": 1797892198.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "3f5137ff40",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.9,
-      "vikt": {
-        "bredd": 0.359,
-        "regioner": {
-          "asien": 1,
-          "norden": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T08:45:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.719,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "norden"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Year's shortest day today as winter solstice arrives",
-              "url": "https://www.dawn.com/news/2053011/years-shortest-day-today-as-winter-solstice-arrives",
-              "tid": 1797929105.0,
-              "statskontrollerad": false
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "Winter solstice on Monday, but brighter days lie ahead",
-              "url": "https://yle.fi/a/74-20263391?origin=rss",
-              "tid": 1797832848.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Year's shortest day today as winter solstice arrives",
-      "kallor": [
-        {
-          "namn": "Dawn",
-          "rubrik": "Year's shortest day today as winter solstice arrives",
-          "url": "https://www.dawn.com/news/2053011/years-shortest-day-today-as-winter-solstice-arrives",
-          "tid": 1797929105.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Yle News",
-          "rubrik": "Winter solstice on Monday, but brighter days lie ahead",
-          "url": "https://yle.fi/a/74-20263391?origin=rss",
-          "tid": 1797832848.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FI",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "92d1470ada",
-      "amnen": [
-        "ai",
-        "halvledare",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "halvledare",
-        "usa"
-      ],
-      "poang": 28.8,
-      "vikt": {
-        "bredd": 1.037,
-        "regioner": {
-          "usa": 5,
-          "asien": 7,
-          "europa": 5,
-          "latinamerika": 1,
-          "mellanostern": 1
-        },
-        "timmar": 9,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 19,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T08:39:46+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.517,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
-              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-              "tid": 1797928786.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
-              "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
-              "tid": 1797852000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "US Senate passes new chip export controls",
-              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-              "tid": 1797800706.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
-              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-              "tid": 1797918149.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Information",
-              "land": "US",
-              "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
-              "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
-              "tid": 1797840015.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "China threatens 'countermeasures' over new US chip restrictions",
-              "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696",
-              "tid": 1797928737.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
-              "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-              "tid": 1797923753.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-              "tid": 1797892897.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
-              "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
-              "tid": 1797891300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "China threatens ‘resolute measures’ as US Congress moves to tighten AI chip controls amid Nvidia row",
-              "url": "https://www.hindustantimes.com/world-news/us-news/china-threatens-resolute-measures-as-us-congress-moves-to-tighten-ai-chip-controls-amid-nvidia-row-101797875213272.html",
-              "tid": 1797875926.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "US Congress passes sweeping controls on chip exports to China",
-              "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-              "tid": null,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "China urges US to stop politicizing trade after Senate AI chip bill",
-              "url": "https://news.cgtn.com/news/2026-12-21/China-urges-US-to-stop-politicizing-trade-after-Senate-AI-chip-bill-1T3Lay2QVpe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797855970.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797922491.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "US lawmakers unanimously pass bill tightening AI chip exports to China",
-              "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-              "tid": 1797898939.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "US Senate passes export-control bill amid Nvidia concerns",
-              "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-              "tid": 1797812382.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "What US chip export controls will mean for Nvidia and the world",
-              "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-              "tid": 1797927295.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
-              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
-              "tid": 1797899372.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
-              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1797822540.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
-              "tid": 1797882947.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
-              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-              "tid": 1797928786.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
-              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-              "tid": 1797918149.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "ASML shares fall 3% after House passes bill tightening AI export controls",
-          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-          "tid": 1797928786.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "China threatens 'countermeasures' over new US chip restrictions",
-          "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696",
-          "tid": 1797928737.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
-          "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-          "tid": 1797923753.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797922491.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "US lawmakers unanimously pass bill tightening AI chip exports to China",
-          "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-          "tid": 1797898939.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-          "tid": 1797892897.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "How a new US Bill aims to limit chip access for China’s AI giants",
-          "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
-          "tid": 1797891300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "China threatens ‘resolute measures’ as US Congress moves to tighten AI chip controls amid Nvidia row",
-          "url": "https://www.hindustantimes.com/world-news/us-news/china-threatens-resolute-measures-as-us-congress-moves-to-tighten-ai-chip-controls-amid-nvidia-row-101797875213272.html",
-          "tid": 1797875926.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
-          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
-          "tid": 1797852000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
-          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1797822540.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "tid": 1797812382.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "TechCrunch",
-          "rubrik": "US Senate passes new chip export controls",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "tid": 1797800706.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "What US chip export controls will mean for Nvidia and the world",
-          "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-          "tid": 1797927295.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-          "tid": 1797918149.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "US lawmakers pass chip export restrictions aimed at China",
-          "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
-          "tid": 1797899372.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Information",
-          "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
-          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
-          "tid": 1797840015.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "US Congress passes sweeping controls on chip exports to China",
-          "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
-          "tid": 1797882947.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "China urges US to stop politicizing trade after Senate AI chip bill",
-          "url": "https://news.cgtn.com/news/2026-12-21/China-urges-US-to-stop-politicizing-trade-after-Senate-AI-chip-bill-1T3Lay2QVpe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797855970.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "db2d0a54f4",
-      "amnen": [
-        "ai",
-        "halvledare"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "halvledare"
-      ],
-      "poang": 28.3,
-      "vikt": {
-        "bredd": 0.601,
-        "regioner": {
-          "europa": 1,
-          "asien": 3,
-          "usa": 5,
-          "latinamerika": 1,
-          "mellanostern": 1
-        },
-        "timmar": 23,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 11,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T22:46:57+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.7,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-              "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797893217.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
-              "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
-              "tid": 1797884823.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
-              "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
-              "tid": 1797881341.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "OpenAI halts experiment after AI agents pursue own goals",
-              "url": "https://news.cgtn.com/news/2026-12-21/OpenAI-halts-experiment-after-AI-agents-pursue-own-goals-1T3iDDyslZ6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797835898.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-              "tid": 1797876037.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-              "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-              "tid": 1797871331.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-              "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-              "tid": 1797855984.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-              "tid": 1797850800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-              "tid": 1797821368.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-              "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-              "tid": 1797850050.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
-              "tid": 1797828773.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-              "tid": 1797876037.0,
-              "lutning": "hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-              "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-              "tid": 1797855984.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-              "tid": 1797821368.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "kallor": [
-        {
-          "namn": "BBC World",
-          "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797893217.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
-          "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
-          "tid": 1797884823.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
-          "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
-          "tid": 1797881341.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-          "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-          "tid": 1797876037.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "TechCrunch",
-          "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "tid": 1797871331.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "tid": 1797855984.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-          "tid": 1797850800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-          "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-          "tid": 1797850050.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-          "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-          "tid": 1797821368.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "OpenAI halts experiment after AI agents pursue own goals",
-          "url": "https://news.cgtn.com/news/2026-12-21/OpenAI-halts-experiment-after-AI-agents-pursue-own-goals-1T3iDDyslZ6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797835898.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
-          "tid": 1797828773.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "acc2cdba0f",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.9,
-      "vikt": {
-        "bredd": 0.259,
-        "regioner": {
-          "europa": 1,
-          "asien": 1,
-          "mellanostern": 1
+          "mellanostern": 2,
+          "global": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -2077,47 +1476,44 @@
       "maste": false,
       "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-21T17:34:46+00:00",
+      "senast": "2026-12-22T07:21:41+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.785,
+      "sammanhang": 0.444,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
-          "europa",
+          "global",
           "mellanostern"
         ],
         "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Lebanon: Macron visits French peacekeepers",
-              "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-              "tid": 1797874486.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
-              "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
-              "tid": 1797864732.0,
-              "statskontrollerad": false
-            }
-          ],
           "mellanostern": [
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
-              "tid": 1797872248.0,
-              "statskontrollerad": true
+              "kalla": "Arab News",
+              "land": "SA",
+              "rubrik": "Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
+              "url": "https://www.arabnews.com/middle-east/yemen-urges-un-relief-chief-to-act-urgently-to-end-houthi-siege-of-taiz-3017363",
+              "tid": 1797924101.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+              "tid": 1797893356.0,
+              "statskontrollerad": false
+            }
+          ],
+          "global": [
+            {
+              "kalla": "International Crisis Group",
+              "land": "BE",
+              "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+              "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+              "tid": null,
+              "statskontrollerad": false
             }
           ]
         },
@@ -2126,13 +1522,252 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Lebanon: Macron visits French peacekeepers",
+      "reserv_rubrik": "Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
       "kallor": [
         {
+          "namn": "Arab News",
+          "rubrik": "Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
+          "url": "https://www.arabnews.com/middle-east/yemen-urges-un-relief-chief-to-act-urgently-to-end-houthi-siege-of-taiz-3017363",
+          "tid": 1797924101.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SA",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+          "tid": 1797893356.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "International Crisis Group",
+          "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+          "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+          "tid": null,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "07ec5ef742",
+      "amnen": [
+        "geopolitik",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "usa"
+      ],
+      "poang": 29.1,
+      "vikt": {
+        "bredd": 0.825,
+        "regioner": {
+          "mellanostern": 4,
+          "asien": 3,
+          "europa": 1,
+          "usa": 1
+        },
+        "timmar": 34,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T07:37:15+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.691,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Arab News",
+              "land": "SA",
+              "rubrik": "Trump to size up Israel’s new leader Eisenkot in first face-to-face talks",
+              "url": "https://www.arabnews.com/middle-east/trump-to-size-up-israels-new-leader-eisenkot-in-first-face-to-face-talks-3017364",
+              "tid": 1797925035.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+              "tid": 1797921988.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+              "tid": 1797915641.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
+              "tid": 1797908400.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+              "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+              "tid": 1797920024.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+              "tid": 1797919940.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran war, Gaza peace plan: Issues likely to shape new Israel PM Eisenkot's first meeting with Trump",
+              "url": "https://www.hindustantimes.com/world-news/iran-war-gaza-peace-plan-issues-that-will-shape-new-israel-pm-eisenkot-first-meeting-with-trump-101797846198580.html",
+              "tid": 1797849436.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+              "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+              "tid": 1797905119.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+              "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+              "tid": 1797874041.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump to size up Israel’s new leader Eisenkot in first face-to-face talks",
+      "kallor": [
+        {
+          "namn": "Arab News",
+          "rubrik": "Trump to size up Israel’s new leader Eisenkot in first face-to-face talks",
+          "url": "https://www.arabnews.com/middle-east/trump-to-size-up-israels-new-leader-eisenkot-in-first-face-to-face-talks-3017364",
+          "tid": 1797925035.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SA",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+          "tid": 1797921988.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+          "tid": 1797920024.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+          "tid": 1797919940.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+          "tid": 1797915641.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
           "namn": "France 24",
-          "rubrik": "Lebanon: Macron visits French peacekeepers",
-          "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-          "tid": 1797874486.0,
+          "rubrik": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+          "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+          "tid": 1797905119.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -2141,10 +1776,22 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Fox News",
+          "rubrik": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+          "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+          "tid": 1797874041.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Hindustan Times",
-          "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
-          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
-          "tid": 1797864732.0,
+          "rubrik": "Iran war, Gaza peace plan: Issues likely to shape new Israel PM Eisenkot's first meeting with Trump",
+          "url": "https://www.hindustantimes.com/world-news/iran-war-gaza-peace-plan-issues-that-will-shape-new-israel-pm-eisenkot-first-meeting-with-trump-101797846198580.html",
+          "tid": 1797849436.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2154,9 +1801,9 @@
         },
         {
           "namn": "The National",
-          "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
-          "tid": 1797872248.0,
+          "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
+          "tid": 1797908400.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -2167,13 +1814,12 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
         "blind fläck"
       ],
       "data": null
@@ -2184,7 +1830,7 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 27.9,
+      "poang": 28.4,
       "vikt": {
         "bredd": 0.992,
         "regioner": {
@@ -2194,7 +1840,7 @@
           "norden": 1,
           "usa": 1
         },
-        "timmar": 8,
+        "timmar": 9,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2451,156 +2097,114 @@
       "data": null
     },
     {
-      "id": "868b8a8634",
+      "id": "acc2cdba0f",
       "amnen": [
-        "ai",
-        "geopolitik",
-        "halvledare",
-        "teknik",
-        "usa"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "ai",
-        "geopolitik",
-        "halvledare",
-        "usa"
-      ],
-      "poang": 27.8,
+      "amnen_sektion": [],
+      "poang": 27.9,
       "vikt": {
-        "bredd": 0.08,
+        "bredd": 0.259,
         "regioner": {
-          "usa": 4
+          "europa": 1,
+          "asien": 1,
+          "mellanostern": 1
         },
-        "timmar": 71,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:53:33+00:00",
+      "senast": "2026-12-21T17:34:46+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.544,
+      "sammanhang": 0.785,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "usa"
+          "asien",
+          "europa",
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
+          "europa": [
             {
-              "kalla": "Wired AI",
-              "land": "US",
-              "rubrik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-              "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-              "tid": 1797889958.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Lebanon: Macron visits French peacekeepers",
+              "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+              "tid": 1797874486.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-              "tid": 1797888901.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-              "tid": 1797868816.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-              "tid": 1797893613.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-              "tid": 1797888901.0,
-              "lutning": "hoger"
             }
           ],
-          "bla": [
+          "asien": [
             {
-              "kalla": "The Washington Post",
-              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-              "tid": 1797893613.0,
-              "lutning": "lutar_vanster"
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+              "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
+              "tid": 1797864732.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
+              "tid": 1797872248.0,
+              "statskontrollerad": true
             }
           ]
         },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "reserv_rubrik": "Lebanon: Macron visits French peacekeepers",
       "kallor": [
         {
-          "namn": "Wired AI",
-          "rubrik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-          "tid": 1797889958.0,
+          "namn": "France 24",
+          "rubrik": "Lebanon: Macron visits French peacekeepers",
+          "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+          "tid": 1797874486.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
+          "tid": 1797864732.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Fox News",
-          "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-          "tid": 1797888901.0,
+          "namn": "The National",
+          "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
+          "tid": 1797872248.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-          "tid": 1797868816.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-          "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-          "tid": 1797893613.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -2611,7 +2215,313 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "bara en region"
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "db2d0a54f4",
+      "amnen": [
+        "ai",
+        "halvledare"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "halvledare"
+      ],
+      "poang": 27.9,
+      "vikt": {
+        "bredd": 0.543,
+        "regioner": {
+          "europa": 1,
+          "asien": 2,
+          "usa": 5,
+          "latinamerika": 1,
+          "mellanostern": 1
+        },
+        "timmar": 24,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 10,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T22:46:57+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.709,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+              "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797893217.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
+              "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
+              "tid": 1797881341.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "OpenAI halts experiment after AI agents pursue own goals",
+              "url": "https://news.cgtn.com/news/2026-12-21/OpenAI-halts-experiment-after-AI-agents-pursue-own-goals-1T3iDDyslZ6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797835898.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+              "tid": 1797876037.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+              "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+              "tid": 1797871331.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+              "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+              "tid": 1797855984.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+              "tid": 1797850800.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+              "tid": 1797821368.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+              "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+              "tid": 1797850050.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
+              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+              "tid": 1797828773.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+              "tid": 1797876037.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+              "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+              "tid": 1797855984.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+              "tid": 1797821368.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797893217.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
+          "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
+          "tid": 1797881341.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+          "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+          "tid": 1797876037.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "TechCrunch",
+          "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "tid": 1797871331.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "tid": 1797855984.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+          "tid": 1797850800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+          "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+          "tid": 1797850050.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+          "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+          "tid": 1797821368.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "OpenAI halts experiment after AI agents pursue own goals",
+          "url": "https://news.cgtn.com/news/2026-12-21/OpenAI-halts-experiment-after-AI-agents-pursue-own-goals-1T3iDDyslZ6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797835898.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+          "tid": 1797828773.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3395,14 +3305,14 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 26.6,
+      "poang": 26.7,
       "vikt": {
         "bredd": 0.184,
         "regioner": {
           "asien": 1,
           "latinamerika": 1
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3485,6 +3395,396 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "2a0346f501",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.7,
+      "vikt": {
+        "bredd": 0.622,
+        "regioner": {
+          "mellanostern": 3,
+          "europa": 2,
+          "usa": 1,
+          "asien": 1
+        },
+        "timmar": 31,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 7,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T21:15:51+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.634,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Arab News",
+              "land": "SA",
+              "rubrik": "UN hails ‘very consequential step’ as Lebanon judge moves against ex-leaders over Beirut port blast",
+              "url": "https://www.arabnews.com/middle-east/un-hails-very-consequential-step-as-lebanon-judge-moves-against-ex-leaders-over-beirut-port-blast-3017331",
+              "tid": 1797887751.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Lebanon detains ex-army chief, issues warrant for ex-PM over 2020 Beirut port blast",
+              "url": "https://www.tehrantimes.com/news/533401/Lebanon-detains-ex-army-chief-issues-warrant-for-ex-PM-over",
+              "tid": 1797865917.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Former top officials arrested in Lebanon over Beirut port explosion",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+              "tid": 1797844260.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Beirut port blast judge issues new arrest warrants for former senior officials",
+              "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+              "tid": 1797874699.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+              "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+              "tid": 1797865875.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Lebanon Arrests 9 Ex-Security Officials In 2020 Beirut Port Blast As Indictment Is Unsealed",
+              "url": "https://www.huffpost.com/entry/lebanon-arrests-beirut-port-blast-probe_n_6b295283e4b0ab8a92090dc2",
+              "tid": 1797870669.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+              "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+              "tid": 1797869358.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "UN hails ‘very consequential step’ as Lebanon judge moves against ex-leaders over Beirut port blast",
+      "kallor": [
+        {
+          "namn": "Arab News",
+          "rubrik": "UN hails ‘very consequential step’ as Lebanon judge moves against ex-leaders over Beirut port blast",
+          "url": "https://www.arabnews.com/middle-east/un-hails-very-consequential-step-as-lebanon-judge-moves-against-ex-leaders-over-beirut-port-blast-3017331",
+          "tid": 1797887751.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SA",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Beirut port blast judge issues new arrest warrants for former senior officials",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+          "tid": 1797874699.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Lebanon Arrests 9 Ex-Security Officials In 2020 Beirut Port Blast As Indictment Is Unsealed",
+          "url": "https://www.huffpost.com/entry/lebanon-arrests-beirut-port-blast-probe_n_6b295283e4b0ab8a92090dc2",
+          "tid": 1797870669.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+          "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+          "tid": 1797869358.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+          "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+          "tid": 1797865875.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Lebanon detains ex-army chief, issues warrant for ex-PM over 2020 Beirut port blast",
+          "url": "https://www.tehrantimes.com/news/533401/Lebanon-detains-ex-army-chief-issues-warrant-for-ex-PM-over",
+          "tid": 1797865917.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Former top officials arrested in Lebanon over Beirut port explosion",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+          "tid": 1797844260.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: arrest, arrested"
+      ],
+      "data": null
+    },
+    {
+      "id": "3d4e6195c7",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 26.7,
+      "vikt": {
+        "bredd": 0.519,
+        "regioner": {
+          "asien": 3,
+          "europa": 1,
+          "mellanostern": 2
+        },
+        "timmar": 39,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T01:04:24+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.537,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+              "tid": 1797893780.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+              "url": "https://www.hindustantimes.com/world-news/us-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-101797877970159.html",
+              "tid": 1797877969.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Israeli strikes kill at least seven in Gaza, health officials say",
+              "url": "https://news.cgtn.com/news/2026-12-22/Israeli-strikes-kill-at-least-seven-in-Gaza-health-officials-say-1T4C67xryg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797901464.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797893075.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Israel kills two, including child, in Gaza",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
+              "tid": 1797870444.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Israel bombs Gaza and freezes its babies while setting an ‘ultimatum’",
+              "url": "https://www.tehrantimes.com/news/533395/Israel-bombs-Gaza-and-freezes-its-babies-while-setting-an-ultimatum",
+              "tid": 1797869125.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+      "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+          "tid": 1797893780.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797893075.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+          "url": "https://www.hindustantimes.com/world-news/us-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-101797877970159.html",
+          "tid": 1797877969.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Israel kills two, including child, in Gaza",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
+          "tid": 1797870444.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Israeli strikes kill at least seven in Gaza, health officials say",
+          "url": "https://news.cgtn.com/news/2026-12-22/Israeli-strikes-kill-at-least-seven-in-Gaza-health-officials-say-1T4C67xryg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797901464.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Israel bombs Gaza and freezes its babies while setting an ‘ultimatum’",
+          "url": "https://www.tehrantimes.com/news/533395/Israel-bombs-Gaza-and-freezes-its-babies-while-setting-an-ultimatum",
+          "tid": 1797869125.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: child"
       ],
       "data": null
     },
@@ -3880,78 +4180,56 @@
       "data": null
     },
     {
-      "id": "8cafd1c632",
+      "id": "6b2aaf069e",
       "amnen": [
-        "usa"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 26.5,
+      "amnen_sektion": [],
+      "poang": 26.4,
       "vikt": {
-        "bredd": 0.475,
+        "bredd": 0.106,
         "regioner": {
-          "europa": 1,
-          "asien": 2,
-          "norden": 1
+          "asien": 1,
+          "europa": 1
         },
-        "timmar": 42,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-22T03:36:05+00:00",
+      "senast": "2026-12-22T08:30:47+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.638,
+      "sammanhang": 0.999,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
-          "norden"
+          "europa"
         ],
         "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-              "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797910565.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Heavy snow in US North-west snarls Christmas travel and knocks out power for 350,000",
-              "url": "https://www.straitstimes.com/world/united-states/heavy-snow-in-us-north-west-snarls-christmas-travel-and-knocks-out-power-for-350000",
-              "tid": 1797895800.0,
+              "rubrik": "Cyberattack targets France’s top electronics retailer",
+              "url": "https://www.straitstimes.com/world/europe/cyberattack-targets-frances-top-electronics-retailer",
+              "tid": 1797898200.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
-              "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797905912.0,
-              "statskontrollerad": true
             }
           ],
-          "norden": [
+          "europa": [
             {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Heavy snowfall disrupts air travel in Iceland",
-              "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
-              "tid": 1797872924.0,
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Cyberattack targets France's top electronics retailer",
+              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/cyberattack-targets-france-s-top-electronics-retailer_6810455_19.html",
+              "tid": 1797928247.0,
               "statskontrollerad": false
             }
           ]
@@ -3961,25 +4239,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "reserv_rubrik": "Cyberattack targets France’s top electronics retailer",
       "kallor": [
         {
-          "namn": "BBC World",
-          "rubrik": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797910565.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Straits Times",
-          "rubrik": "Heavy snow in US North-west snarls Christmas travel and knocks out power for 350,000",
-          "url": "https://www.straitstimes.com/world/united-states/heavy-snow-in-us-north-west-snarls-christmas-travel-and-knocks-out-power-for-350000",
-          "tid": 1797895800.0,
+          "rubrik": "Cyberattack targets France’s top electronics retailer",
+          "url": "https://www.straitstimes.com/world/europe/cyberattack-targets-frances-top-electronics-retailer",
+          "tid": 1797898200.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -3988,223 +4254,27 @@
           "statskontrollerad": false
         },
         {
-          "namn": "RÚV English",
-          "rubrik": "Heavy snowfall disrupts air travel in Iceland",
-          "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
-          "tid": 1797872924.0,
-          "betalvagg": false,
+          "namn": "Le Monde (English)",
+          "rubrik": "Cyberattack targets France's top electronics retailer",
+          "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/cyberattack-targets-france-s-top-electronics-retailer_6810455_19.html",
+          "tid": 1797928247.0,
+          "betalvagg": true,
           "typ": "media",
-          "land": "IS",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
-          "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797905912.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "3d4e6195c7",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.519,
-        "regioner": {
-          "asien": 3,
-          "europa": 1,
-          "mellanostern": 2
-        },
-        "timmar": 38,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T01:04:24+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.537,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
-              "tid": 1797893780.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-              "url": "https://www.hindustantimes.com/world-news/us-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-101797877970159.html",
-              "tid": 1797877969.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Israeli strikes kill at least seven in Gaza, health officials say",
-              "url": "https://news.cgtn.com/news/2026-12-22/Israeli-strikes-kill-at-least-seven-in-Gaza-health-officials-say-1T4C67xryg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797901464.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797893075.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Israel kills two, including child, in Gaza",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
-              "tid": 1797870444.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Israel bombs Gaza and freezes its babies while setting an ‘ultimatum’",
-              "url": "https://www.tehrantimes.com/news/533395/Israel-bombs-Gaza-and-freezes-its-babies-while-setting-an-ultimatum",
-              "tid": 1797869125.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-      "kallor": [
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "‘Board of Peace’ says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
-          "tid": 1797893780.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797893075.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
+          "land": "FR",
           "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-          "url": "https://www.hindustantimes.com/world-news/us-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-101797877970159.html",
-          "tid": 1797877969.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Israel kills two, including child, in Gaza",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
-          "tid": 1797870444.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Israeli strikes kill at least seven in Gaza, health officials say",
-          "url": "https://news.cgtn.com/news/2026-12-22/Israeli-strikes-kill-at-least-seven-in-Gaza-health-officials-say-1T4C67xryg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797901464.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Israel bombs Gaza and freezes its babies while setting an ‘ultimatum’",
-          "url": "https://www.tehrantimes.com/news/533395/Israel-bombs-Gaza-and-freezes-its-babies-while-setting-an-ultimatum",
-          "tid": 1797869125.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 2
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "spärrord: child"
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
@@ -4216,14 +4286,14 @@
       "amnen_sektion": [
         "spel"
       ],
-      "poang": 23.0,
+      "poang": 23.2,
       "vikt": {
         "bredd": 0.097,
         "regioner": {
           "usa": 1,
           "sverige": 1
         },
-        "timmar": 22,
+        "timmar": 23,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4320,14 +4390,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.9,
+      "poang": 23.1,
       "vikt": {
         "bredd": 0.485,
         "regioner": {
           "sverige": 2,
           "norden": 1
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4441,13 +4511,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.1,
+      "poang": 21.3,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 24,
+        "timmar": 25,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4536,7 +4606,7 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 20.3,
+      "poang": 20.8,
       "vikt": {
         "bredd": 0.281,
         "regioner": {
@@ -4544,7 +4614,7 @@
           "asien": 2,
           "usa": 1
         },
-        "timmar": 7,
+        "timmar": 8,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5083,17 +5153,16 @@
       "data": null
     },
     {
-      "id": "6a3b2b50a2",
+      "id": "7972b455d8",
       "amnen": [
-        "sverige",
-        "varlden"
+        "spel"
       ],
       "amnen_sektion": [
-        "sverige"
+        "spel"
       ],
-      "poang": 12.4,
+      "poang": 12.3,
       "vikt": {
-        "bredd": 0.092,
+        "bredd": 0.077,
         "regioner": {
           "sverige": 1
         },
@@ -5108,7 +5177,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-21T16:17:00+00:00",
+      "senast": "2026-12-22T09:03:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5121,11 +5190,11 @@
         "per_region": {
           "sverige": [
             {
-              "kalla": "Sveriges Radio Ekot",
+              "kalla": "FZ",
               "land": "SE",
-              "rubrik": "Serbiens tidigare premiärminister gripen misstänkt för korruption",
-              "url": "https://www.sverigesradio.se/artikel/9369544",
-              "tid": 1797869820.0,
+              "rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
+              "url": "https://www.fz.se/nyhet/303880-until-dawn-2-rullar-i-30-fps-aven-pa-playstation-5-pro",
+              "tid": 1797930180.0,
               "statskontrollerad": false
             }
           ]
@@ -5135,18 +5204,18 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Serbiens tidigare premiärminister gripen misstänkt för korruption",
+      "reserv_rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
       "kallor": [
         {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Serbiens tidigare premiärminister gripen misstänkt för korruption",
-          "url": "https://www.sverigesradio.se/artikel/9369544",
-          "tid": 1797869820.0,
+          "namn": "FZ",
+          "rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
+          "url": "https://www.fz.se/nyhet/303880-until-dawn-2-rullar-i-30-fps-aven-pa-playstation-5-pro",
+          "tid": 1797930180.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
           "region": "sverige",
-          "agare": "public-service",
+          "agare": "privat",
           "statskontrollerad": false
         }
       ],
@@ -5159,9 +5228,7 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor",
-        "spärrord: gripen, misstänkt"
+        "bara en region"
       ],
       "data": null
     },
@@ -5405,6 +5472,87 @@
       "data": null
     },
     {
+      "id": "f294c1c399",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T08:49:39+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Ufør fembarnsfar kan miste huset",
+              "url": "https://www.nrk.no/artikkel/ufor-fembarnsfar-kan-miste-huset-1536176",
+              "tid": 1797929379.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ufør fembarnsfar kan miste huset",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "Ufør fembarnsfar kan miste huset",
+          "url": "https://www.nrk.no/artikkel/ufor-fembarnsfar-kan-miste-huset-1536176",
+          "tid": 1797929379.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
       "id": "251be6f00c",
       "amnen": [
         "norden",
@@ -5486,85 +5634,7 @@
       "data": null
     },
     {
-      "id": "23ef12d3ba",
-      "amnen": [
-        "spel"
-      ],
-      "amnen_sektion": [
-        "spel"
-      ],
-      "poang": 9.3,
-      "vikt": {
-        "bredd": 0.077,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T06:52:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "FZ",
-              "land": "SE",
-              "rubrik": "Divinity: Original Sin 2 har fått crossplay på PS4/PS5 och Switch 1/2",
-              "url": "https://www.fz.se/nyhet/303879-divinity-original-sin-2-har-fatt-crossplay-pa-ps4-ps5-och-switch-1-2",
-              "tid": 1797922320.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Divinity: Original Sin 2 har fått crossplay på PS4/PS5 och Switch 1/2",
-      "kallor": [
-        {
-          "namn": "FZ",
-          "rubrik": "Divinity: Original Sin 2 har fått crossplay på PS4/PS5 och Switch 1/2",
-          "url": "https://www.fz.se/nyhet/303879-divinity-original-sin-2-har-fatt-crossplay-pa-ps4-ps5-och-switch-1-2",
-          "tid": 1797922320.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "430191c0e8",
+      "id": "dbca979793",
       "amnen": [
         "noje"
       ],
@@ -5586,7 +5656,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-22T06:00:12+00:00",
+      "senast": "2026-12-22T09:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5601,9 +5671,9 @@
             {
               "kalla": "Aftonbladet Nöjesbladet",
               "land": "SE",
-              "rubrik": "Så startar bidragen i Melodifestivalen 2027",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/oM6xR7/sa-startar-bidragen-i-melodifestivalen-2027?utm_medium=rss",
-              "tid": 1797919212.0,
+              "rubrik": "Sevärda filmer att streama gratis i jul",
+              "url": "https://www.tv.nu/tipsar/sevarda-filmer-att-streama-gratis-i-jul?utm_source=aftonbladet&utm_campaign=ab&utm_medium=rss",
+              "tid": 1797930000.0,
               "statskontrollerad": false
             }
           ]
@@ -5613,13 +5683,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Så startar bidragen i Melodifestivalen 2027",
+      "reserv_rubrik": "Sevärda filmer att streama gratis i jul",
       "kallor": [
         {
           "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Så startar bidragen i Melodifestivalen 2027",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/oM6xR7/sa-startar-bidragen-i-melodifestivalen-2027?utm_medium=rss",
-          "tid": 1797919212.0,
+          "rubrik": "Sevärda filmer att streama gratis i jul",
+          "url": "https://www.tv.nu/tipsar/sevarda-filmer-att-streama-gratis-i-jul?utm_source=aftonbladet&utm_campaign=ab&utm_medium=rss",
+          "tid": 1797930000.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5658,7 +5728,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 63,
+      "artiklar": 64,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5682,7 +5752,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 42,
+      "artiklar": 43,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5730,7 +5800,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 35,
+      "artiklar": 25,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -5796,7 +5866,7 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 24,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -5878,8 +5948,9 @@
     },
     {
       "id": "arabnews",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 50,
+      "url": "https://www.arabnews.com/rss.xml"
     },
     {
       "id": "mg",
@@ -5896,7 +5967,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -5972,13 +6043,13 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 6,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 20,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -6076,14 +6147,14 @@
     },
     {
       "id": "hacker-news",
-      "ok": true,
-      "artiklar": 12,
-      "url": "https://hnrss.org/frontpage?points=250"
+      "ok": false,
+      "fel": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "import-ai",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 0,
+      "url": "https://importai.substack.com/feed"
     },
     {
       "id": "superhuman",
@@ -6118,7 +6189,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 3,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6135,8 +6206,9 @@
     },
     {
       "id": "wash-times",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 20,
+      "url": "https://www.washingtontimes.com/rss/headlines/news/"
     },
     {
       "id": "reason",
@@ -6314,15 +6386,13 @@
     },
     {
       "id": "dawn",
-      "ok": true,
-      "artiklar": 27,
-      "url": "https://www.dawn.com/feeds/home"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "bangkokpost",
-      "ok": true,
-      "artiklar": 10,
-      "url": "https://www.bangkokpost.com/rss/data/topstories.xml"
+      "ok": false,
+      "fel": "HTTP Error 451: "
     },
     {
       "id": "rappler",
