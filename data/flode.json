@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-22T11:06:21.358070+00:00",
+  "skapad": "2026-12-22T12:13:48.941671+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,18 +11,18 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 36.7,
+      "poang": 36.1,
       "vikt": {
-        "bredd": 1.566,
+        "bredd": 1.489,
         "regioner": {
           "mellanostern": 3,
-          "europa": 4,
-          "latinamerika": 2,
+          "europa": 5,
           "afrika": 3,
           "usa": 1,
-          "asien": 4
+          "asien": 4,
+          "latinamerika": 1
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -36,11 +36,11 @@
       "senast": "2026-12-22T10:18:30+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGf2NzNpbBQKxN85a8Mk, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGjd84eQumT8AehnjU1U, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.478,
+      "sammanhang": 0.51,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -96,6 +96,14 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+              "tid": 1797890206.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Le Monde (English)",
               "land": "FR",
               "rubrik": "Security Council picks Catherine Pollard of Guyana as interim UN secretary-general",
@@ -110,24 +118,6 @@
               "url": "https://rt-english.com/news/650428-un-back-pollard-intermin-secretary-general/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
               "tid": 1797902651.0,
               "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "UN Warns Sudan War May Spread to Neighbours",
-              "url": "https://www.riotimesonline.com/un-warns-sudan-war-may-spread-to-neighbours/",
-              "tid": 1797931607.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
-              "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1797822180.0,
-              "statskontrollerad": false
             }
           ],
           "afrika": [
@@ -199,6 +189,16 @@
               "tid": 1797901550.0,
               "statskontrollerad": true
             }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
+              "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822180.0,
+              "statskontrollerad": false
+            }
           ]
         },
         "blind_flack": null,
@@ -230,18 +230,6 @@
           "land": "FR",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Rio Times",
-          "rubrik": "UN Warns Sudan War May Spread to Neighbours",
-          "url": "https://www.riotimesonline.com/un-warns-sudan-war-may-spread-to-neighbours/",
-          "tid": 1797931607.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -341,6 +329,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Guardian",
+          "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "tid": 1797890206.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Middle East Eye",
           "rubrik": "Iran will refer UAE to UN Security Council over role in US war",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
@@ -425,17 +425,22 @@
       "data": null
     },
     {
-      "id": "98319be6aa",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 34.1,
+      "id": "07ec5ef742",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 35.6,
       "vikt": {
-        "bredd": 0.885,
+        "bredd": 1.032,
         "regioner": {
-          "mellanostern": 4,
-          "asien": 3,
-          "europa": 1,
-          "usa": 4
+          "europa": 2,
+          "usa": 4,
+          "asien": 5,
+          "latinamerika": 1,
+          "mellanostern": 3
         },
         "timmar": 96,
         "konsekvens": null,
@@ -444,16 +449,1065 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 12,
+      "antal_kallor": 15,
       "har_primarkalla": false,
-      "senast": "2026-12-22T10:54:11+00:00",
+      "senast": "2026-12-22T11:41:12+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGf2NzdetELa7sE5SCkN, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGjd84Q8Nfh26WL1iKVN, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.554,
+      "sammanhang": 0.715,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+              "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+              "tid": 1797939672.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Gadi Eisenkot to meet with Trump in Florida",
+              "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+              "tid": 1797931668.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+              "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+              "tid": 1797937222.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
+              "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+              "tid": 1797937200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+              "tid": 1797933760.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+              "tid": 1797933600.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Rappler",
+              "land": "PH",
+              "rubrik": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
+              "tid": 1797933136.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+              "tid": 1797928183.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+              "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+              "tid": 1797920024.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+              "tid": 1797919940.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "‘We will discuss aspects of national security’: Eisenkot before flying to US to meet ‘biggest friend’ Trump",
+              "url": "https://www.hindustantimes.com/world-news/us-news/we-will-discuss-aspects-of-national-security-eisenkot-before-flying-to-us-to-meet-biggest-friend-trump-101797899393065.html",
+              "tid": 1797900752.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Trump y el primer ministro israelí Eisenkot hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+              "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+              "tid": 1797931800.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+              "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+              "tid": 1797921988.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+              "tid": 1797915641.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
+              "tid": 1797908400.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+              "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+              "tid": 1797937222.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
+              "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+              "tid": 1797937200.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+              "tid": 1797933760.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+              "tid": 1797933600.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+      "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+          "tid": 1797939672.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+          "tid": 1797937222.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
+          "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+          "tid": 1797937200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Rappler",
+          "rubrik": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
+          "tid": 1797933136.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PH",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Trump y el primer ministro israelí Eisenkot hablarán de Gaza y la guerra de Irán en su reunión en Florida",
+          "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+          "tid": 1797931800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Gadi Eisenkot to meet with Trump in Florida",
+          "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+          "tid": 1797931668.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+          "tid": 1797928183.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+          "tid": 1797921988.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+          "tid": 1797920024.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+          "tid": 1797919940.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+          "tid": 1797915641.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "‘We will discuss aspects of national security’: Eisenkot before flying to US to meet ‘biggest friend’ Trump",
+          "url": "https://www.hindustantimes.com/world-news/us-news/we-will-discuss-aspects-of-national-security-eisenkot-before-flying-to-us-to-meet-biggest-friend-trump-101797899393065.html",
+          "tid": 1797900752.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "tid": 1797933760.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+          "tid": 1797933600.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
+          "tid": 1797908400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "92d1470ada",
+      "amnen": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "halvledare",
+        "usa"
+      ],
+      "poang": 34.0,
+      "vikt": {
+        "bredd": 0.956,
+        "regioner": {
+          "europa": 6,
+          "asien": 5,
+          "usa": 4,
+          "latinamerika": 1,
+          "mellanostern": 1
+        },
+        "timmar": 39,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 17,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T11:53:07+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGjd85P5FX43KzPWDjtS, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.487,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+              "tid": 1797940387.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797939750.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US House approves chip export controls",
+              "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+              "tid": 1797938840.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US Congress approves restrictions on AI chip exports",
+              "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797921900.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Chip stocks fall on US export curbs",
+              "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+              "tid": 1797936190.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
+              "tid": 1797899372.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "China summons top chipmakers after new US chip restrictions amid Nvidia scandal",
+              "url": "https://www.hindustantimes.com/world-news/china-summons-top-chipmakers-after-new-us-chip-restrictions-amid-nvidia-scandal-101797930721776.html",
+              "tid": 1797939727.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "Taiex ends down as U.S. House passes chip export control bill",
+              "url": "https://focustaiwan.tw/business/202612220015",
+              "tid": 1797929556.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+              "tid": 1797923753.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
+              "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+              "tid": 1797889873.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Asian tech stocks slump as US passes AI chip export control bill",
+              "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+              "tid": null,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Chip stocks fall after House passes bill tightening AI export controls",
+              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+              "tid": 1797937778.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+              "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+              "tid": 1797852000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "tid": 1797918149.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+              "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+              "tid": 1797840015.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822540.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
+              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
+              "tid": 1797882947.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Chip stocks fall after House passes bill tightening AI export controls",
+              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+              "tid": 1797937778.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "tid": 1797918149.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+      "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "tid": 1797940387.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797939750.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "China summons top chipmakers after new US chip restrictions amid Nvidia scandal",
+          "url": "https://www.hindustantimes.com/world-news/china-summons-top-chipmakers-after-new-us-chip-restrictions-amid-nvidia-scandal-101797930721776.html",
+          "tid": 1797939727.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "US House approves chip export controls",
+          "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+          "tid": 1797938840.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "Chip stocks fall after House passes bill tightening AI export controls",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "tid": 1797937778.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "Taiex ends down as U.S. House passes chip export control bill",
+          "url": "https://focustaiwan.tw/business/202612220015",
+          "tid": 1797929556.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. lawmakers pass chip export restrictions aimed at China",
+          "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+          "tid": 1797923753.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "US Congress approves restrictions on AI chip exports",
+          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797921900.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+          "tid": 1797889873.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "U.S. Senate passes overnight chip export control package targeting China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+          "tid": 1797852000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797822540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "Chip stocks fall on US export curbs",
+          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+          "tid": 1797936190.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+          "tid": 1797918149.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+          "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
+          "tid": 1797899372.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Senate Passes Legislation to Tighten Chip Export Controls",
+          "url": "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+          "tid": 1797840015.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nikkei Asia",
+          "rubrik": "Asian tech stocks slump as US passes AI chip export control bill",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+          "tid": null,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Huang tells Nvidia he's 'all in' as US Congress passes stricter chip export laws impacting China",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-staff-message/",
+          "tid": 1797882947.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "214148da19",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 30.6,
+      "vikt": {
+        "bredd": 0.527,
+        "regioner": {
+          "usa": 2,
+          "asien": 1,
+          "mellanostern": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T04:04:18+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGjd868qeWimENHHXJDM, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.57,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+              "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+              "tid": 1797912258.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+              "tid": 1797896287.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
+              "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
+              "tid": 1797873754.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Trump says Democrats gave Iran 'Hope Certificate'",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
+              "tid": 1797872028.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
+              "tid": 1797881159.0,
+              "statskontrollerad": true
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Iran’s show of strength reshaped regional politics, isolated Trump, lawmaker says",
+              "url": "https://www.tehrantimes.com/news/533405/Iran-s-show-of-strength-reshaped-regional-politics-isolated",
+              "tid": 1797867986.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+              "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+              "tid": 1797912258.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+              "tid": 1797896287.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "kallor": [
+        {
+          "namn": "CNBC",
+          "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+          "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+          "tid": 1797912258.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
+          "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
+          "tid": 1797873754.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Trump says Democrats gave Iran 'Hope Certificate'",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
+          "tid": 1797872028.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+          "tid": 1797896287.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
+          "tid": 1797881159.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Iran’s show of strength reshaped regional politics, isolated Trump, lawmaker says",
+          "url": "https://www.tehrantimes.com/news/533405/Iran-s-show-of-strength-reshaped-regional-politics-isolated",
+          "tid": 1797867986.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "98319be6aa",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 30.3,
+      "vikt": {
+        "bredd": 0.885,
+        "regioner": {
+          "mellanostern": 4,
+          "asien": 3,
+          "europa": 1,
+          "usa": 4
+        },
+        "timmar": 39,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 12,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T11:12:40+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.569,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -491,9 +1545,9 @@
             {
               "kalla": "The National",
               "land": "AE",
-              "rubrik": "US implicated in Iraq drone strike, UN picks interim leader and Lebanon arrests nine over port explosion",
-              "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/22/us-implicated-in-iraq-drone-strike-un-picks-interim-leader-and-lebanon-arrests-nine-over-port-explosion/",
-              "tid": 1797918132.0,
+              "rubrik": "Iranians killed in Iraqi strike were IRGC members, officials say",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
+              "tid": 1797937960.0,
               "statskontrollerad": true
             }
           ],
@@ -742,9 +1796,9 @@
         },
         {
           "namn": "The National",
-          "rubrik": "US implicated in Iraq drone strike, UN picks interim leader and Lebanon arrests nine over port explosion",
-          "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/22/us-implicated-in-iraq-drone-strike-un-picks-interim-leader-and-lebanon-arrests-nine-over-port-explosion/",
-          "tid": 1797918132.0,
+          "rubrik": "Iranians killed in Iraqi strike were IRGC members, officials say",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
+          "tid": 1797937960.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -766,99 +1820,96 @@
       "data": null
     },
     {
-      "id": "07ec5ef742",
+      "id": "9fab232fd6",
       "amnen": [
-        "usa"
+        "rymd"
       ],
       "amnen_sektion": [
-        "usa"
+        "rymd"
       ],
-      "poang": 32.5,
+      "poang": 29.1,
       "vikt": {
-        "bredd": 1.04,
+        "bredd": 0.65,
         "regioner": {
-          "asien": 5,
-          "latinamerika": 1,
-          "europa": 3,
-          "mellanostern": 3,
-          "usa": 2
+          "usa": 2,
+          "asien": 4,
+          "europa": 2,
+          "latinamerika": 2
         },
-        "timmar": 45,
+        "timmar": 25,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": []
+        "spar": [
+          "teknik"
+        ]
       },
       "maste": false,
-      "antal_kallor": 14,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T10:02:40+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGf2P1sESFQX4Xog7seo, path: /v1/messages, type: authentication_error)"
-      },
+      "antal_kallor": 10,
+      "har_primarkalla": true,
+      "senast": "2026-12-22T11:07:00+00:00",
+      "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.703,
+      "sammanhang": 0.685,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
           "latinamerika",
-          "mellanostern",
           "usa"
         ],
         "per_region": {
+          "usa": [
+            {
+              "kalla": "NASA",
+              "land": "US",
+              "rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
+              "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+              "tid": 1797882984.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Ars Technica",
+              "land": "US",
+              "rubrik": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+              "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+              "tid": 1797911379.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
-              "tid": 1797933136.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-              "tid": 1797928183.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-              "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-              "tid": 1797920024.0,
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+              "url": "https://www.channelnewsasia.com/world/spacex-aims-cap-starship-flight-unprecedented-rocket-recovery-6731921",
+              "tid": 1797937620.0,
               "statskontrollerad": false
             },
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-              "tid": 1797919940.0,
+              "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+              "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery",
+              "tid": 1797934151.0,
               "statskontrollerad": false
             },
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "‘We will discuss aspects of national security’: Eisenkot before flying to US to meet ‘biggest friend’ Trump",
-              "url": "https://www.hindustantimes.com/world-news/us-news/we-will-discuss-aspects-of-national-security-eisenkot-before-flying-to-us-to-meet-biggest-friend-trump-101797899393065.html",
-              "tid": 1797900752.0,
+              "rubrik": "SpaceX catches Super Heavy booster, launches Starship into orbit in historic ‘double catch’ mission",
+              "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-catches-super-heavy-booster-mechazilla-video-starship-orbit-historic-double-catch-mission-watch-101797903006437.html",
+              "tid": 1797903661.0,
               "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
+            },
             {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Trump y el primer ministro israelí Eisenkot hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-              "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-              "tid": 1797931800.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+              "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+              "tid": 1797889001.0,
               "statskontrollerad": false
             }
           ],
@@ -866,69 +1917,35 @@
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "Gadi Eisenkot to meet with Trump in Florida",
-              "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-              "tid": 1797931668.0,
+              "rubrik": "SpaceX launches world's largest rocket, successfully catches booster",
+              "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+              "tid": 1797905768.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Guardian",
+              "kalla": "BBC World",
               "land": "GB",
-              "rubrik": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-              "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-              "tid": 1797930001.0,
+              "rubrik": "SpaceX successfully catches booster after Starship rocket launch",
+              "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797891211.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Eisenkot to promise ‘not to BS’ Trump like Netanyahu – Axios",
-              "url": "https://rt-english.com/news/650386-eisenkot-promises-not-bs-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797844612.0,
-              "statskontrollerad": true
             }
           ],
-          "mellanostern": [
+          "latinamerika": [
             {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-              "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
-              "tid": 1797921988.0,
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "¿Qué es Starship, el megacohete de SpaceX que pasó sobre Bogotá y superó una nueva fase de prueba? Detalles de la misión de la compañía de Elon Musk",
+              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/que-es-starship-el-megacohete-de-spacex-que-paso-sobre-bogota-y-supero-una-nueva-fase-de-prueba-detalles-de-la-mision-de-la-compania-de-elon-musk-3611082",
+              "tid": 1797896945.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-              "tid": 1797915641.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
-              "tid": 1797908400.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-              "tid": 1797933760.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-              "tid": 1797933600.0,
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
+              "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+              "tid": 1797893183.0,
               "statskontrollerad": false
             }
           ]
@@ -938,37 +1955,61 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "reserv_rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
       "kallor": [
         {
-          "namn": "Rappler",
-          "rubrik": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
-          "tid": 1797933136.0,
+          "namn": "NASA",
+          "rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "tid": 1797882984.0,
+          "betalvagg": false,
+          "typ": "primar",
+          "land": "US",
+          "region": "usa",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+          "url": "https://www.channelnewsasia.com/world/spacex-aims-cap-starship-flight-unprecedented-rocket-recovery-6731921",
+          "tid": 1797937620.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "PH",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+          "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery",
+          "tid": 1797934151.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "El País América",
-          "rubrik": "Trump y el primer ministro israelí Eisenkot hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-          "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-          "tid": 1797931800.0,
+          "namn": "Ars Technica",
+          "rubrik": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "tid": 1797911379.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
           "namn": "France 24",
-          "rubrik": "Gadi Eisenkot to meet with Trump in Florida",
-          "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-          "tid": 1797931668.0,
+          "rubrik": "SpaceX launches world's largest rocket, successfully catches booster",
+          "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+          "tid": 1797905768.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -977,82 +2018,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-          "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-          "tid": 1797930001.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-          "tid": 1797928183.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
-          "tid": 1797921988.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-          "tid": 1797920024.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "url": "https://www.straitstimes.com/world/middle-east/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-          "tid": 1797919940.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-          "tid": 1797915641.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
-          "rubrik": "‘We will discuss aspects of national security’: Eisenkot before flying to US to meet ‘biggest friend’ Trump",
-          "url": "https://www.hindustantimes.com/world-news/us-news/we-will-discuss-aspects-of-national-security-eisenkot-before-flying-to-us-to-meet-biggest-friend-trump-101797899393065.html",
-          "tid": 1797900752.0,
+          "rubrik": "SpaceX catches Super Heavy booster, launches Starship into orbit in historic ‘double catch’ mission",
+          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-catches-super-heavy-booster-mechazilla-video-starship-orbit-historic-double-catch-mission-watch-101797903006437.html",
+          "tid": 1797903661.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -1061,502 +2030,52 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-          "tid": 1797933760.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-          "tid": 1797933600.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Trump to meet Israel's Eisenkot as Iran war and Gaza rebuild hang in balance",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-as-iran-war-and-gaza-reconstruction-hang-in-balance/",
-          "tid": 1797908400.0,
+          "namn": "El Tiempo",
+          "rubrik": "¿Qué es Starship, el megacohete de SpaceX que pasó sobre Bogotá y superó una nueva fase de prueba? Detalles de la misión de la compañía de Elon Musk",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/que-es-starship-el-megacohete-de-spacex-que-paso-sobre-bogota-y-supero-una-nueva-fase-de-prueba-detalles-de-la-mision-de-la-compania-de-elon-musk-3611082",
+          "tid": 1797896945.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Eisenkot to promise ‘not to BS’ Trump like Netanyahu – Axios",
-          "url": "https://rt-english.com/news/650386-eisenkot-promises-not-bs-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797844612.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "2afffe356c",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 30.6,
-      "vikt": {
-        "bredd": 0.527,
-        "regioner": {
-          "usa": 2,
-          "asien": 1,
-          "mellanostern": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T04:04:18+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiGf2P2MjmV2WmicXA735, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.57,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-              "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-              "tid": 1797912258.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-              "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-              "tid": 1797896287.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
-              "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
-              "tid": 1797873754.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Trump says Democrats gave Iran 'Hope Certificate'",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
-              "tid": 1797872028.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
-              "url": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
-              "tid": 1797881159.0,
-              "statskontrollerad": true
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Iran’s show of strength reshaped regional politics, isolated Trump, lawmaker says",
-              "url": "https://www.tehrantimes.com/news/533405/Iran-s-show-of-strength-reshaped-regional-politics-isolated",
-              "tid": 1797867986.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-              "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-              "tid": 1797912258.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-              "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-              "tid": 1797896287.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-          "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-          "tid": 1797912258.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
-          "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
-          "tid": 1797873754.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Trump says Democrats gave Iran 'Hope Certificate'",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
-          "tid": 1797872028.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-          "tid": 1797896287.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
-          "url": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
-          "tid": 1797881159.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Iran’s show of strength reshaped regional politics, isolated Trump, lawmaker says",
-          "url": "https://www.tehrantimes.com/news/533405/Iran-s-show-of-strength-reshaped-regional-politics-isolated",
-          "tid": 1797867986.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "d45156a928",
-      "amnen": [
-        "latinamerika"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 29.9,
-      "vikt": {
-        "bredd": 0.459,
-        "regioner": {
-          "asien": 5,
-          "usa": 2,
-          "latinamerika": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T09:53:32+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.579,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-              "url": "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
-              "tid": 1797933212.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-              "url": "https://www.hindustantimes.com/world-news/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations-101797930281263.html",
-              "tid": 1797931370.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US imposes visa restrictions on alleged Chinese Communist Party agents",
-              "url": "https://www.straitstimes.com/world/united-states/us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents",
-              "tid": 1797883961.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
-              "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-              "tid": null,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "China opposes US sanctions on Chinese firm over Cuba trade",
-              "url": "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797842155.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
-              "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
-              "tid": 1797926704.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
-              "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
-              "tid": 1797898562.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "Jamaica Gleaner",
-              "land": "JM",
-              "rubrik": "US revokes MoBay developer’s visa over alleged Chinese Communist Party ties",
-              "url": "http://jamaica-gleaner.com/index%2ephp/article/news/20261222/us-revokes-mobay-developers-visa-over-alleged-chinese-communist-party-ties",
-              "tid": 1797919811.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
-              "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
-              "tid": 1797926704.0,
-              "lutning": "hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
-              "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
-              "tid": 1797898562.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-          "url": "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
-          "tid": 1797933212.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-          "url": "https://www.hindustantimes.com/world-news/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations-101797930281263.html",
-          "tid": 1797931370.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
-          "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
-          "tid": 1797926704.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Jamaica Gleaner",
-          "rubrik": "US revokes MoBay developer’s visa over alleged Chinese Communist Party ties",
-          "url": "http://jamaica-gleaner.com/index%2ephp/article/news/20261222/us-revokes-mobay-developers-visa-over-alleged-chinese-communist-party-ties",
-          "tid": 1797919811.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JM",
+          "land": "CO",
           "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Hill",
-          "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
-          "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
-          "tid": 1797898562.0,
+          "namn": "El País América",
+          "rubrik": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
+          "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+          "tid": 1797893183.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "ES",
+          "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "US imposes visa restrictions on alleged Chinese Communist Party agents",
-          "url": "https://www.straitstimes.com/world/united-states/us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents",
-          "tid": 1797883961.0,
+          "namn": "BBC World",
+          "rubrik": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797891211.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Nikkei Asia",
-          "rubrik": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
-          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-          "tid": null,
-          "betalvagg": true,
+          "namn": "The Hindu",
+          "rubrik": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+          "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+          "tid": 1797889001.0,
+          "betalvagg": false,
           "typ": "media",
-          "land": "JP",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "China opposes US sanctions on Chinese firm over Cuba trade",
-          "url": "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797842155.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -1669,171 +2188,6 @@
       "data": null
     },
     {
-      "id": "1b81df9415",
-      "amnen": [
-        "latinamerika"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 28.9,
-      "vikt": {
-        "bredd": 0.356,
-        "regioner": {
-          "asien": 2,
-          "mellanostern": 1,
-          "europa": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T10:46:11+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.339,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
-              "url": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
-              "tid": 1797936371.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Death toll from Ecuador's flooding, mudslides rises to 19",
-              "url": "https://news.cgtn.com/news/2026-12-21/Death-toll-from-Ecuador-s-flooding-mudslides-rises-to-19-1T3jfZpUzgA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797835415.0,
-              "statskontrollerad": true
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Death toll rises to 19 as search for Ecuador flood victims continues",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-              "tid": 1797915902.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russia expects invitation to Serbia blast probe if other countries involved",
-              "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
-              "tid": 1797911334.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
-              "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
-              "tid": 1797872310.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
-          "url": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
-          "tid": 1797936371.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Death toll rises to 19 as search for Ecuador flood victims continues",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-          "tid": 1797915902.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russia expects invitation to Serbia blast probe if other countries involved",
-          "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
-          "tid": 1797911334.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
-          "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
-          "tid": 1797872310.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Death toll from Ecuador's flooding, mudslides rises to 19",
-          "url": "https://news.cgtn.com/news/2026-12-21/Death-toll-from-Ecuador-s-flooding-mudslides-rises-to-19-1T3jfZpUzgA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797835415.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "db2d0a54f4",
       "amnen": [
         "ai",
@@ -1843,7 +2197,7 @@
         "ai",
         "halvledare"
       ],
-      "poang": 28.8,
+      "poang": 28.9,
       "vikt": {
         "bredd": 0.601,
         "regioner": {
@@ -1853,7 +2207,7 @@
           "latinamerika": 1,
           "mellanostern": 1
         },
-        "timmar": 26,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2159,6 +2513,171 @@
       "data": null
     },
     {
+      "id": "1b81df9415",
+      "amnen": [
+        "latinamerika"
+      ],
+      "amnen_sektion": [
+        "latinamerika"
+      ],
+      "poang": 28.9,
+      "vikt": {
+        "bredd": 0.356,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 1,
+          "europa": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T10:46:11+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.339,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+              "url": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
+              "tid": 1797936371.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Death toll from Ecuador's flooding, mudslides rises to 19",
+              "url": "https://news.cgtn.com/news/2026-12-21/Death-toll-from-Ecuador-s-flooding-mudslides-rises-to-19-1T3jfZpUzgA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797835415.0,
+              "statskontrollerad": true
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Death toll rises to 19 as search for Ecuador flood victims continues",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+              "tid": 1797915902.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russia expects invitation to Serbia blast probe if other countries involved",
+              "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
+              "tid": 1797911334.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
+              "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+              "tid": 1797872310.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+          "url": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
+          "tid": 1797936371.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Death toll rises to 19 as search for Ecuador flood victims continues",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+          "tid": 1797915902.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russia expects invitation to Serbia blast probe if other countries involved",
+          "url": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/",
+          "tid": 1797911334.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
+          "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+          "tid": 1797872310.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Death toll from Ecuador's flooding, mudslides rises to 19",
+          "url": "https://news.cgtn.com/news/2026-12-21/Death-toll-from-Ecuador-s-flooding-mudslides-rises-to-19-1T3jfZpUzgA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797835415.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "0bcfe39600",
       "amnen": [],
       "amnen_sektion": [],
@@ -2278,164 +2797,145 @@
       "data": null
     },
     {
-      "id": "9fab232fd6",
+      "id": "d45156a928",
       "amnen": [
-        "rymd"
+        "latinamerika"
       ],
       "amnen_sektion": [
-        "rymd"
+        "latinamerika"
       ],
-      "poang": 28.3,
+      "poang": 28.1,
       "vikt": {
-        "bredd": 0.591,
+        "bredd": 0.283,
         "regioner": {
+          "asien": 2,
           "usa": 2,
-          "asien": 3,
-          "europa": 2,
-          "latinamerika": 2
+          "latinamerika": 1
         },
-        "timmar": 24,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": true,
-      "senast": "2026-12-22T10:09:11+00:00",
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T09:53:32+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.675,
+      "sammanhang": 0.665,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
           "latinamerika",
           "usa"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "NASA",
-              "land": "US",
-              "rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
-              "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-              "tid": 1797882984.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Ars Technica",
-              "land": "US",
-              "rubrik": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-              "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-              "tid": 1797911379.0,
-              "statskontrollerad": false
-            }
-          ],
           "asien": [
             {
-              "kalla": "The Straits Times",
+              "kalla": "CNA",
               "land": "SG",
-              "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-              "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery",
-              "tid": 1797934151.0,
+              "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+              "url": "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
+              "tid": 1797933212.0,
               "statskontrollerad": false
             },
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "SpaceX catches Super Heavy booster, launches Starship into orbit in historic ‘double catch’ mission",
-              "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-catches-super-heavy-booster-mechazilla-video-starship-orbit-historic-double-catch-mission-watch-101797903006437.html",
-              "tid": 1797903661.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-              "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
-              "tid": 1797889001.0,
+              "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+              "url": "https://www.hindustantimes.com/world-news/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations-101797930281263.html",
+              "tid": 1797931370.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "usa": [
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "SpaceX launches world's largest rocket, successfully catches booster",
-              "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-              "tid": 1797905768.0,
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+              "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+              "tid": 1797926704.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "SpaceX successfully catches booster after Starship rocket launch",
-              "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797891211.0,
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
+              "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+              "tid": 1797898562.0,
               "statskontrollerad": false
             }
           ],
           "latinamerika": [
             {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "¿Qué es Starship, el megacohete de SpaceX que pasó sobre Bogotá y superó una nueva fase de prueba? Detalles de la misión de la compañía de Elon Musk",
-              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/que-es-starship-el-megacohete-de-spacex-que-paso-sobre-bogota-y-supero-una-nueva-fase-de-prueba-detalles-de-la-mision-de-la-compania-de-elon-musk-3611082",
-              "tid": 1797896945.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
-              "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
-              "tid": 1797893183.0,
+              "kalla": "Jamaica Gleaner",
+              "land": "JM",
+              "rubrik": "US revokes MoBay developer’s visa over alleged Chinese Communist Party ties",
+              "url": "http://jamaica-gleaner.com/article/news/20261222/us-revokes-mobay-developers-visa-over-alleged-chinese-communist-party-ties",
+              "tid": 1797919811.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+              "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+              "tid": 1797926704.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
+              "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+              "tid": 1797898562.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "reserv_rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
       "kallor": [
         {
-          "namn": "NASA",
-          "rubrik": "SpaceX Super Heavy Booster Heads to Launch Pad",
-          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-          "tid": 1797882984.0,
-          "betalvagg": false,
-          "typ": "primar",
-          "land": "US",
-          "region": "usa",
-          "agare": "organisation",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-          "url": "https://www.straitstimes.com/world/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery",
-          "tid": 1797934151.0,
+          "namn": "CNA",
+          "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+          "url": "https://www.channelnewsasia.com/east-asia/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-revocations-6731796",
+          "tid": 1797933212.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
           "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+          "url": "https://www.hindustantimes.com/world-news/china-warns-us-to-stop-disrupting-its-ties-with-latin-america-after-visa-revocations-101797930281263.html",
+          "tid": 1797931370.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Ars Technica",
-          "rubrik": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-          "tid": 1797911379.0,
+          "namn": "Fox News",
+          "rubrik": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+          "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+          "tid": 1797926704.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2444,74 +2944,26 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "SpaceX launches world's largest rocket, successfully catches booster",
-          "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
-          "tid": 1797905768.0,
+          "namn": "Jamaica Gleaner",
+          "rubrik": "US revokes MoBay developer’s visa over alleged Chinese Communist Party ties",
+          "url": "http://jamaica-gleaner.com/article/news/20261222/us-revokes-mobay-developers-visa-over-alleged-chinese-communist-party-ties",
+          "tid": 1797919811.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "SpaceX catches Super Heavy booster, launches Starship into orbit in historic ‘double catch’ mission",
-          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-catches-super-heavy-booster-mechazilla-video-starship-orbit-historic-double-catch-mission-watch-101797903006437.html",
-          "tid": 1797903661.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El Tiempo",
-          "rubrik": "¿Qué es Starship, el megacohete de SpaceX que pasó sobre Bogotá y superó una nueva fase de prueba? Detalles de la misión de la compañía de Elon Musk",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/que-es-starship-el-megacohete-de-spacex-que-paso-sobre-bogota-y-supero-una-nueva-fase-de-prueba-detalles-de-la-mision-de-la-compania-de-elon-musk-3611082",
-          "tid": 1797896945.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
+          "land": "JM",
           "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "El País América",
-          "rubrik": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
-          "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
-          "tid": 1797893183.0,
+          "namn": "The Hill",
+          "rubrik": "US revokes the visas of 9 individuals over alleged Chinese influence",
+          "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+          "tid": 1797898562.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "SpaceX successfully catches booster after Starship rocket launch",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797891211.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-          "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
-          "tid": 1797889001.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         }
@@ -2525,170 +2977,6 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "0c19132fc6",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 28.3,
-      "vikt": {
-        "bredd": 0.619,
-        "regioner": {
-          "mellanostern": 1,
-          "asien": 3,
-          "norden": 1
-        },
-        "timmar": 45,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T09:26:52+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.549,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "norden"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-              "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-              "tid": 1797931612.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Heavy snow in US North-west snarls Christmas travel and knocks out power for 350,000",
-              "url": "https://www.straitstimes.com/world/united-states/heavy-snow-in-us-north-west-snarls-christmas-travel-and-knocks-out-power-for-350000",
-              "tid": 1797895800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled",
-              "url": "https://www.hindustantimes.com/world-news/us-news/watch-fire-erupts-on-seattle-airport-tarmac-as-travel-chaos-deepens-amid-winter-storm-over-500-flights-cancelled-101797861908009.html",
-              "tid": 1797862785.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
-              "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797905912.0,
-              "statskontrollerad": true
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Heavy snowfall disrupts air travel in Iceland",
-              "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
-              "tid": 1797872924.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-          "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-          "tid": 1797931612.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Heavy snow in US North-west snarls Christmas travel and knocks out power for 350,000",
-          "url": "https://www.straitstimes.com/world/united-states/heavy-snow-in-us-north-west-snarls-christmas-travel-and-knocks-out-power-for-350000",
-          "tid": 1797895800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RÚV English",
-          "rubrik": "Heavy snowfall disrupts air travel in Iceland",
-          "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
-          "tid": 1797872924.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IS",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled",
-          "url": "https://www.hindustantimes.com/world-news/us-news/watch-fire-erupts-on-seattle-airport-tarmac-as-travel-chaos-deepens-amid-winter-storm-over-500-flights-cancelled-101797861908009.html",
-          "tid": 1797862785.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
-          "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797905912.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2817,144 +3105,146 @@
       "data": null
     },
     {
-      "id": "868b8a8634",
+      "id": "0c19132fc6",
       "amnen": [
-        "ai",
-        "halvledare",
         "usa"
       ],
       "amnen_sektion": [
-        "ai",
-        "halvledare",
         "usa"
       ],
-      "poang": 27.7,
+      "poang": 27.8,
       "vikt": {
-        "bredd": 0.06,
+        "bredd": 0.561,
         "regioner": {
-          "usa": 3
+          "mellanostern": 1,
+          "norden": 1,
+          "asien": 2
         },
-        "timmar": 73,
+        "timmar": 46,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:53:33+00:00",
+      "senast": "2026-12-22T09:26:52+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.561,
+      "sammanhang": 0.524,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "usa"
+          "asien",
+          "mellanostern",
+          "norden"
         ],
         "per_region": {
-          "usa": [
+          "mellanostern": [
             {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-              "tid": 1797888901.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+              "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+              "tid": 1797931612.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "RÚV English",
+              "land": "IS",
+              "rubrik": "Heavy snowfall disrupts air travel in Iceland",
+              "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
+              "tid": 1797872924.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled",
+              "url": "https://www.hindustantimes.com/world-news/us-news/watch-fire-erupts-on-seattle-airport-tarmac-as-travel-chaos-deepens-amid-winter-storm-over-500-flights-cancelled-101797861908009.html",
+              "tid": 1797862785.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-              "tid": 1797868816.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-              "tid": 1797893613.0,
-              "statskontrollerad": false
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
+              "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797905912.0,
+              "statskontrollerad": true
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-              "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-              "tid": 1797888901.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-              "tid": 1797893613.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+      "reserv_rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
       "kallor": [
         {
-          "namn": "Fox News",
-          "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-          "tid": 1797888901.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+          "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+          "tid": 1797931612.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RÚV English",
+          "rubrik": "Heavy snowfall disrupts air travel in Iceland",
+          "url": "https://www.ruv.is/english/2026-12-21-heavy-snowfall-disrupts-air-travel-in-iceland-496645/",
+          "tid": 1797872924.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IS",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "WATCH: Fire erupts on Seattle airport tarmac as travel chaos deepens amid winter storm; over 500 flights cancelled",
+          "url": "https://www.hindustantimes.com/world-news/us-news/watch-fire-erupts-on-seattle-airport-tarmac-as-travel-chaos-deepens-amid-winter-storm-over-500-flights-cancelled-101797861908009.html",
+          "tid": 1797862785.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Tom's Hardware",
-          "rubrik": "China warns of retaliation if Trump signs new export controls into law",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-          "tid": 1797868816.0,
+          "namn": "CGTN",
+          "rubrik": "Snowstorm disrupts Christmas travel, cuts power in Washington",
+          "url": "https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797905912.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Congress moves to curb Trump’s power on China chip exports",
-          "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/",
-          "tid": 1797893613.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 2,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -3214,14 +3504,14 @@
       "id": "0de0881cd9",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.2,
+      "poang": 27.3,
       "vikt": {
         "bredd": 0.261,
         "regioner": {
           "mellanostern": 1,
           "asien": 2
         },
-        "timmar": 40,
+        "timmar": 41,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3451,103 +3741,196 @@
       "data": null
     },
     {
-      "id": "579b1e267f",
+      "id": "38aaaf81d7",
       "amnen": [
         "usa"
       ],
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 26.8,
+      "poang": 26.7,
       "vikt": {
-        "bredd": 0.184,
+        "bredd": 0.139,
         "regioner": {
-          "asien": 1,
-          "latinamerika": 1
+          "usa": 4,
+          "asien": 1
         },
-        "timmar": 88,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-22T07:52:30+00:00",
+      "senast": "2026-12-22T11:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.704,
+      "sammanhang": 0.619,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "latinamerika"
+          "usa"
         ],
         "per_region": {
-          "asien": [
+          "usa": [
             {
-              "kalla": "Yonhap",
-              "land": "KR",
-              "rubrik": "Trump likely to continue to seek summit with N. Korea's Kim in 2027: think tank",
-              "url": "https://en.yna.co.kr/view/AEN20261222007700315",
-              "tid": 1797925950.0,
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
+              "url": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
+              "tid": 1797937200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+              "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+              "tid": 1797900795.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+              "tid": 1797902803.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "John McEntee’s boisterous reception at this weekend’s Turning Point conference is stirring concerns about his support from Nick Fuentes",
+              "url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7?mod=rss_socialpoliticsfeed",
+              "tid": 1797849000.0,
               "statskontrollerad": false
             }
           ],
-          "latinamerika": [
+          "asien": [
             {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "Presidente de Estados Unidos, Donald Trump anuncia encuentro con el líder de Corea del Norte, Kim Jong-un, el próximo año",
-              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-estados-unidos-donald-trump-anuncia-encuentro-con-el-lider-de-corea-del-norte-kim-jong-un-el-proximo-ano-3611055",
-              "tid": 1797892459.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump dials former aide Johnny McEntee after TPUSA's AmericaFest address sparks 2028 talk: Report",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-dials-former-aide-johnny-mcentee-after-tpusas-americafest-address-sparks-2028-talk-101797909563098.html",
+              "tid": 1797910406.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
+              "url": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
+              "tid": 1797937200.0,
+              "lutning": "mitten"
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "John McEntee’s boisterous reception at this weekend’s Turning Point conference is stirring concerns about his support from Nick Fuentes",
+              "url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7?mod=rss_socialpoliticsfeed",
+              "tid": 1797849000.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+              "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+              "tid": 1797900795.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+              "tid": 1797902803.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump likely to continue to seek summit with N. Korea's Kim in 2027: think tank",
+      "reserv_rubrik": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
       "kallor": [
         {
-          "namn": "Yonhap",
-          "rubrik": "Trump likely to continue to seek summit with N. Korea's Kim in 2027: think tank",
-          "url": "https://en.yna.co.kr/view/AEN20261222007700315",
-          "tid": 1797925950.0,
+          "namn": "The Hill",
+          "rubrik": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
+          "url": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
+          "tid": 1797937200.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "KR",
-          "region": "asien",
-          "agare": "statlig",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "El Tiempo",
-          "rubrik": "Presidente de Estados Unidos, Donald Trump anuncia encuentro con el líder de Corea del Norte, Kim Jong-un, el próximo año",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-estados-unidos-donald-trump-anuncia-encuentro-con-el-lider-de-corea-del-norte-kim-jong-un-el-proximo-ano-3611055",
-          "tid": 1797892459.0,
+          "namn": "Hindustan Times",
+          "rubrik": "Trump dials former aide Johnny McEntee after TPUSA's AmericaFest address sparks 2028 talk: Report",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-dials-former-aide-johnny-mcentee-after-tpusas-americafest-address-sparks-2028-talk-101797909563098.html",
+          "tid": 1797910406.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+          "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+          "tid": 1797900795.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+          "tid": 1797902803.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Wall Street Journal",
+          "rubrik": "John McEntee’s boisterous reception at this weekend’s Turning Point conference is stirring concerns about his support from Nick Fuentes",
+          "url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7?mod=rss_socialpoliticsfeed",
+          "tid": 1797849000.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
+        "blind fläck"
       ],
       "data": null
     },
@@ -3563,7 +3946,7 @@
           "asien": 1,
           "mellanostern": 1
         },
-        "timmar": 69,
+        "timmar": 70,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3875,102 +4258,6 @@
       "data": null
     },
     {
-      "id": "afea7fb110",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T02:25:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.761,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Sony scuttles takeover of lens-maker Tamron in volatile market",
-              "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/",
-              "tid": 1797906300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Sony abandons offer for lens maker Tamron in strategy rethink",
-              "url": "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sony scuttles takeover of lens-maker Tamron in volatile market",
-      "kallor": [
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Sony scuttles takeover of lens-maker Tamron in volatile market",
-          "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/",
-          "tid": 1797906300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Sony abandons offer for lens maker Tamron in strategy rethink",
-          "url": "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "009b749718",
       "amnen": [],
       "amnen_sektion": [],
@@ -4161,6 +4448,102 @@
       "data": null
     },
     {
+      "id": "8df5da7a33",
+      "amnen": [
+        "asien"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.118,
+        "regioner": {
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T06:38:37+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.543,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "Seoul shares end over 2 pct lower on tech losses",
+              "url": "https://en.yna.co.kr/view/AEN20261222006000320",
+              "tid": 1797921517.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "Taiwan shares open lower",
+              "url": "https://focustaiwan.tw/business/202612220001",
+              "tid": 1797902399.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Seoul shares end over 2 pct lower on tech losses",
+      "kallor": [
+        {
+          "namn": "Yonhap",
+          "rubrik": "Seoul shares end over 2 pct lower on tech losses",
+          "url": "https://en.yna.co.kr/view/AEN20261222006000320",
+          "tid": 1797921517.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "Taiwan shares open lower",
+          "url": "https://focustaiwan.tw/business/202612220001",
+          "tid": 1797902399.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
       "id": "5c2c3fd96e",
       "amnen": [
         "spel"
@@ -4168,14 +4551,14 @@
       "amnen_sektion": [
         "spel"
       ],
-      "poang": 23.6,
+      "poang": 23.7,
       "vikt": {
         "bredd": 0.097,
         "regioner": {
           "usa": 1,
           "sverige": 1
         },
-        "timmar": 25,
+        "timmar": 26,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4271,13 +4654,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 23.4,
+      "poang": 23.5,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 43,
+        "timmar": 44,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4371,14 +4754,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.6,
+      "poang": 22.8,
       "vikt": {
         "bredd": 0.392,
         "regioner": {
           "norden": 1,
           "sverige": 1
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4467,153 +4850,6 @@
       "data": null
     },
     {
-      "id": "59632aee07",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 21.7,
-      "vikt": {
-        "bredd": 0.281,
-        "regioner": {
-          "mellanostern": 1,
-          "asien": 2,
-          "usa": 1
-        },
-        "timmar": 10,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "religion",
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T03:40:06+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.676,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "New York mass shooter convicted of hate crimes, may face death penalty",
-              "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-              "tid": 1797910806.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "New York supermarket gunman convicted of hate crimes, could face execution",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
-              "tid": 1797896739.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Racist US mass shooter convicted of hate crimes, could face death penalty",
-              "url": "https://www.hindustantimes.com/world-news/us-news/racist-us-mass-shooter-convicted-of-hate-crimes-could-face-death-penalty-101797888774651.html",
-              "tid": 1797888774.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Buffalo shooter convicted of federal hate crimes; prosecutors seek death penalty",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/",
-              "tid": 1797892672.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "New York mass shooter convicted of hate crimes, may face death penalty",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "New York mass shooter convicted of hate crimes, may face death penalty",
-          "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-          "tid": 1797910806.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "New York supermarket gunman convicted of hate crimes, could face execution",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
-          "tid": 1797896739.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Racist US mass shooter convicted of hate crimes, could face death penalty",
-          "url": "https://www.hindustantimes.com/world-news/us-news/racist-us-mass-shooter-convicted-of-hate-crimes-could-face-death-penalty-101797888774651.html",
-          "tid": 1797888774.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Buffalo shooter convicted of federal hate crimes; prosecutors seek death penalty",
-          "url": "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/",
-          "tid": 1797892672.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: convicted",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "eea47609e6",
       "amnen": [
         "sverige",
@@ -4622,13 +4858,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.6,
+      "poang": 21.8,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4712,19 +4948,146 @@
       "data": null
     },
     {
+      "id": "59632aee07",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 21.5,
+      "vikt": {
+        "bredd": 0.222,
+        "regioner": {
+          "asien": 1,
+          "mellanostern": 1,
+          "usa": 1
+        },
+        "timmar": 11,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "religion",
+          "rattigheter"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T11:16:04+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.672,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Buffalo mass shooting accused found guilty of racial hate crimes, faces possible death penalty",
+              "url": "https://www.hindustantimes.com/world-news/us-news/buffalo-mass-shooting-accused-found-guilty-of-racial-hate-crimes-faces-possible-death-penalty-101797935594740.html",
+              "tid": 1797938164.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "New York mass shooter convicted of hate crimes, may face death penalty",
+              "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+              "tid": 1797910806.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Buffalo shooter convicted of federal hate crimes; prosecutors seek death penalty",
+              "url": "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/",
+              "tid": 1797892672.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Buffalo mass shooting accused found guilty of racial hate crimes, faces possible death penalty",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Buffalo mass shooting accused found guilty of racial hate crimes, faces possible death penalty",
+          "url": "https://www.hindustantimes.com/world-news/us-news/buffalo-mass-shooting-accused-found-guilty-of-racial-hate-crimes-faces-possible-death-penalty-101797935594740.html",
+          "tid": 1797938164.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "New York mass shooter convicted of hate crimes, may face death penalty",
+          "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+          "tid": 1797910806.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Buffalo shooter convicted of federal hate crimes; prosecutors seek death penalty",
+          "url": "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/",
+          "tid": 1797892672.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: convicted",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "ce18ef0789",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 15.2,
+      "poang": 16.4,
       "vikt": {
         "bredd": 0.19,
         "regioner": {
           "europa": 1,
           "mellanostern": 1
         },
-        "timmar": 2,
+        "timmar": 3,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4822,13 +5185,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 14.9,
+      "poang": 15.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4908,6 +5271,204 @@
         "inget utkast",
         "ingen källkontroll",
         "spärrord: häktas"
+      ],
+      "data": null
+    },
+    {
+      "id": "430191c0e8",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 13.0,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T08:08:18+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Så startar bidragen i Melodifestivalen 2027",
+              "url": "https://www.expressen.se/noje/melodifestivalen/sa-startar-bidragen-i-melodifestivalen-2027/",
+              "tid": 1797926898.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Så startar bidragen i Melodifestivalen 2027",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/oM6xR7/sa-startar-bidragen-i-melodifestivalen-2027?utm_medium=rss",
+              "tid": 1797919212.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Så startar bidragen i Melodifestivalen 2027",
+      "kallor": [
+        {
+          "namn": "Expressen Nöje",
+          "rubrik": "Så startar bidragen i Melodifestivalen 2027",
+          "url": "https://www.expressen.se/noje/melodifestivalen/sa-startar-bidragen-i-melodifestivalen-2027/",
+          "tid": 1797926898.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Så startar bidragen i Melodifestivalen 2027",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/oM6xR7/sa-startar-bidragen-i-melodifestivalen-2027?utm_medium=rss",
+          "tid": 1797919212.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "2eaef7b5bd",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 13.0,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T07:30:49+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+              "url": "https://www.expressen.se/noje/tv-och-streaming/sa-blir-julafton-i-tv-med-carina-bergfeldt/",
+              "tid": 1797838249.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/3B6z6L/sa-blir-julafton-i-tv-med-carina-bergfeldt?utm_medium=rss",
+              "tid": 1797832814.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+      "kallor": [
+        {
+          "namn": "Expressen Nöje",
+          "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+          "url": "https://www.expressen.se/noje/tv-och-streaming/sa-blir-julafton-i-tv-med-carina-bergfeldt/",
+          "tid": 1797838249.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Så blir julafton i tv med Carina Bergfeldt",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/3B6z6L/sa-blir-julafton-i-tv-med-carina-bergfeldt?utm_medium=rss",
+          "tid": 1797832814.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
       ],
       "data": null
     },
@@ -5235,250 +5796,7 @@
       "data": null
     },
     {
-      "id": "42e24879be",
-      "amnen": [
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 12.4,
-      "vikt": {
-        "bredd": 0.092,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T19:31:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Tidigare arméchef gripen för hamnexplosionen i Beirut",
-              "url": "https://www.sverigesradio.se/artikel/9369637",
-              "tid": 1797881460.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Tidigare arméchef gripen för hamnexplosionen i Beirut",
-      "kallor": [
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Tidigare arméchef gripen för hamnexplosionen i Beirut",
-          "url": "https://www.sverigesradio.se/artikel/9369637",
-          "tid": 1797881460.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor",
-        "spärrord: gripen"
-      ],
-      "data": null
-    },
-    {
-      "id": "7972b455d8",
-      "amnen": [
-        "spel"
-      ],
-      "amnen_sektion": [
-        "spel"
-      ],
-      "poang": 12.3,
-      "vikt": {
-        "bredd": 0.077,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T09:03:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "FZ",
-              "land": "SE",
-              "rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
-              "url": "https://www.fz.se/nyhet/303880-until-dawn-2-rullar-i-30-fps-aven-pa-playstation-5-pro",
-              "tid": 1797930180.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
-      "kallor": [
-        {
-          "namn": "FZ",
-          "rubrik": "Until Dawn 2 rullar i 30 fps även på Playstation 5 Pro",
-          "url": "https://www.fz.se/nyhet/303880-until-dawn-2-rullar-i-30-fps-aven-pa-playstation-5-pro",
-          "tid": 1797930180.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "645d91cd61",
-      "amnen": [
-        "spel"
-      ],
-      "amnen_sektion": [
-        "spel"
-      ],
-      "poang": 12.3,
-      "vikt": {
-        "bredd": 0.077,
-        "regioner": {
-          "sverige": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T15:03:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "FZ",
-              "land": "SE",
-              "rubrik": "Xbox meddelar att en Halo-film och en Warcraft-serie är på väg",
-              "url": "https://www.fz.se/nyhet/303877-xbox-meddelar-att-en-halo-film-och-en-warcraft-serie-ar-pa-vag",
-              "tid": 1797865380.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Xbox meddelar att en Halo-film och en Warcraft-serie är på väg",
-      "kallor": [
-        {
-          "namn": "FZ",
-          "rubrik": "Xbox meddelar att en Halo-film och en Warcraft-serie är på väg",
-          "url": "https://www.fz.se/nyhet/303877-xbox-meddelar-att-en-halo-film-och-en-warcraft-serie-ar-pa-vag",
-          "tid": 1797865380.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "94b7033674",
+      "id": "706a98dcb2",
       "amnen": [
         "norden",
         "sverige",
@@ -5502,7 +5820,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-22T10:57:35+00:00",
+      "senast": "2026-12-22T11:58:35+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5515,11 +5833,11 @@
         "per_region": {
           "norden": [
             {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "170 people died in road accidents in Finland last year",
-              "url": "https://yle.fi/a/74-20263675?origin=rss",
-              "tid": 1797937055.0,
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Ella (17) måtte stryke i matte for å få tilrettelagt hjelp – Dysleksi Norge krever endring",
+              "url": "https://www.nrk.no/artikkel/ella-17-matte-stryke-i-matte-for-a-fa-tilrettelagt-hjelp-dysleksi-norge-krever-endring-1536156",
+              "tid": 1797940715.0,
               "statskontrollerad": false
             }
           ]
@@ -5529,16 +5847,16 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "170 people died in road accidents in Finland last year",
+      "reserv_rubrik": "Ella (17) måtte stryke i matte for å få tilrettelagt hjelp – Dysleksi Norge krever endring",
       "kallor": [
         {
-          "namn": "Yle News",
-          "rubrik": "170 people died in road accidents in Finland last year",
-          "url": "https://yle.fi/a/74-20263675?origin=rss",
-          "tid": 1797937055.0,
+          "namn": "NRK",
+          "rubrik": "Ella (17) måtte stryke i matte for å få tilrettelagt hjelp – Dysleksi Norge krever endring",
+          "url": "https://www.nrk.no/artikkel/ella-17-matte-stryke-i-matte-for-a-fa-tilrettelagt-hjelp-dysleksi-norge-krever-endring-1536156",
+          "tid": 1797940715.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FI",
+          "land": "NO",
           "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
@@ -5559,7 +5877,87 @@
       "data": null
     },
     {
-      "id": "134e2582dd",
+      "id": "f5e85c4408",
+      "amnen": [
+        "norden",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T11:53:37+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "RÚV English",
+              "land": "IS",
+              "rubrik": "Hvalfjörður Tunnel closed after multi-car collision",
+              "url": "https://www.ruv.is/english/2026-12-22-hvalfjordur-tunnel-closed-after-multi-car-collision-496700/",
+              "tid": 1797940417.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Hvalfjörður Tunnel closed after multi-car collision",
+      "kallor": [
+        {
+          "namn": "RÚV English",
+          "rubrik": "Hvalfjörður Tunnel closed after multi-car collision",
+          "url": "https://www.ruv.is/english/2026-12-22-hvalfjordur-tunnel-closed-after-multi-car-collision-496700/",
+          "tid": 1797940417.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IS",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
+      "id": "c7802b6866",
       "amnen": [
         "norden",
         "sverige",
@@ -5583,7 +5981,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-22T10:56:04+00:00",
+      "senast": "2026-12-22T11:36:27+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5596,11 +5994,11 @@
         "per_region": {
           "norden": [
             {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-              "url": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-              "tid": 1797936964.0,
+              "kalla": "Yle News",
+              "land": "FI",
+              "rubrik": "Kela disruption leaves 2,500 without benefit payments before Christmas",
+              "url": "https://yle.fi/a/74-20263695?origin=rss",
+              "tid": 1797939387.0,
               "statskontrollerad": false
             }
           ]
@@ -5610,16 +6008,16 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
+      "reserv_rubrik": "Kela disruption leaves 2,500 without benefit payments before Christmas",
       "kallor": [
         {
-          "namn": "DR Nyheder",
-          "rubrik": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-          "url": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-          "tid": 1797936964.0,
+          "namn": "Yle News",
+          "rubrik": "Kela disruption leaves 2,500 without benefit payments before Christmas",
+          "url": "https://yle.fi/a/74-20263695?origin=rss",
+          "tid": 1797939387.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "DK",
+          "land": "FI",
           "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
@@ -5656,7 +6054,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 68,
+      "artiklar": 70,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5668,19 +6066,19 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 13,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 43,
+      "artiklar": 44,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5716,7 +6114,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 11,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -5734,7 +6132,7 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 30,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
@@ -5746,7 +6144,7 @@
     {
       "id": "france24",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 24,
       "url": "https://www.france24.com/en/rss"
     },
     {
@@ -5764,7 +6162,7 @@
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -5776,7 +6174,7 @@
     {
       "id": "ecb",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
@@ -5788,19 +6186,19 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 51,
+      "artiklar": 50,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 26,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 31,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -5860,7 +6258,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 36,
+      "artiklar": 37,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -5894,7 +6292,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 18,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -5918,7 +6316,7 @@
     {
       "id": "openai",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 3,
       "url": "https://openai.com/news/rss.xml"
     },
     {
@@ -5971,7 +6369,7 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 9,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
@@ -5989,7 +6387,7 @@
     {
       "id": "nature",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 4,
       "url": "https://www.nature.com/nature.rss"
     },
     {
@@ -6077,7 +6475,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 14,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -6106,7 +6504,7 @@
     {
       "id": "politico",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 5,
       "url": "https://rss.politico.com/politics-news.xml"
     },
     {
@@ -6124,7 +6522,7 @@
     {
       "id": "vox",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 10,
       "url": "https://www.vox.com/rss/index.xml"
     },
     {
@@ -6165,7 +6563,7 @@
     {
       "id": "sifted",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 12,
       "url": "https://sifted.eu/feed"
     },
     {
@@ -6189,7 +6587,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 26,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6249,7 +6647,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 21,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6272,7 +6670,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 85,
+      "artiklar": 87,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6350,7 +6748,7 @@
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -6374,7 +6772,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 25,
       "url": "https://meduza.io/rss/en/all"
     },
     {
