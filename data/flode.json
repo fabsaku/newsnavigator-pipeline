@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-22T01:27:57.046798+00:00",
+  "skapad": "2026-12-22T02:06:43.310504+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -15,17 +15,17 @@
         "halvledare",
         "usa"
       ],
-      "poang": 32.5,
+      "poang": 39.2,
       "vikt": {
-        "bredd": 1.198,
+        "bredd": 1.218,
         "regioner": {
-          "asien": 6,
           "europa": 6,
-          "usa": 6,
+          "asien": 6,
+          "usa": 7,
           "mellanostern": 2,
           "latinamerika": 1
         },
-        "timmar": 15,
+        "timmar": 72,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -34,16 +34,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 21,
+      "antal_kallor": 22,
       "har_primarkalla": false,
-      "senast": "2026-12-22T01:13:00+00:00",
+      "senast": "2026-12-22T01:35:15+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFtvAr6LJ7BdAraSyLLq, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFwsf6yW8pHsMZEom3ZG, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.577,
+      "sammanhang": 0.579,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -54,6 +54,56 @@
           "usa"
         ],
         "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797903315.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+              "tid": 1797901157.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US lawmakers pass bill tightening AI chip exports to China",
+              "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+              "tid": 1797898939.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US: House approves restrictions on chip exports",
+              "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797896940.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
+              "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+              "tid": 1797900914.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
+              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
+              "tid": 1797899374.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
               "kalla": "The Japan Times",
@@ -104,56 +154,6 @@
               "statskontrollerad": false
             }
           ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-              "tid": 1797901157.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "US lawmakers pass bill tightening AI chip exports to China",
-              "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-              "tid": 1797898939.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "US: House approves restrictions on chip exports",
-              "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797896940.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797893544.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "US lawmakers vote for sweeping controls on AI chip exports to China",
-              "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-              "tid": 1797900914.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "US lawmakers pass chip export restrictions aimed at China",
-              "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html",
-              "tid": 1797899374.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
               "kalla": "The Verge",
@@ -169,6 +169,14 @@
               "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
               "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
               "tid": 1797888901.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+              "tid": 1797887466.0,
               "statskontrollerad": false
             },
             {
@@ -243,6 +251,13 @@
               "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
               "tid": 1797888901.0,
               "lutning": "hoger"
+            },
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+              "tid": 1797887466.0,
+              "lutning": "lutar_hoger"
             }
           ],
           "bla": [
@@ -257,8 +272,20 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+      "reserv_rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797903315.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "The Japan Times",
           "rubrik": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
@@ -320,18 +347,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "BBC World",
-          "rubrik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797893544.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "South China Morning Post",
           "rubrik": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
           "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
@@ -372,6 +387,18 @@
           "rubrik": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
           "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
           "tid": 1797888901.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "After Nvidia scandal, Congress tightens chip export control laws",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/nvidia-scandal-congress-tightens-chip-export-control-laws/",
+          "tid": 1797887466.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -548,7 +575,7 @@
       "senast": "2026-12-22T00:48:45+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFtvArqWHUbbjQN555Ey, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFwsf5jKpfyT8UvUbtUp, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -806,7 +833,7 @@
           "usa": 2,
           "mellanostern": 1
         },
-        "timmar": 94,
+        "timmar": 95,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -818,7 +845,7 @@
       "senast": "2026-12-21T20:11:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFtvArLS6s84ZxZyjwH2, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFwsf5z6AoxAnRbUsUCf, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1044,7 +1071,7 @@
       "id": "6132e1ae9a",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.5,
+      "poang": 29.6,
       "vikt": {
         "bredd": 0.28,
         "regioner": {
@@ -1053,7 +1080,7 @@
           "usa": 1,
           "europa": 1
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1067,7 +1094,7 @@
       "senast": "2026-12-21T22:32:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFtvAsKzUpx4GCzkvmSy, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiFwsf5jhocYGzZduJMYv, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1221,13 +1248,13 @@
         "geopolitik",
         "usa"
       ],
-      "poang": 29.4,
+      "poang": 29.5,
       "vikt": {
         "bredd": 0.235,
         "regioner": {
           "asien": 4
         },
-        "timmar": 72,
+        "timmar": 73,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1353,96 +1380,170 @@
       "data": null
     },
     {
-      "id": "acc2cdba0f",
-      "amnen": [
-        "varlden"
-      ],
+      "id": "a66764a4d7",
+      "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.8,
+      "poang": 29.0,
       "vikt": {
-        "bredd": 0.259,
+        "bredd": 0.557,
         "regioner": {
-          "europa": 1,
+          "usa": 3,
+          "europa": 3,
           "asien": 1,
-          "mellanostern": 1
+          "mellanostern": 2
         },
-        "timmar": 93,
+        "timmar": 62,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 3,
+      "antal_kallor": 9,
       "har_primarkalla": false,
-      "senast": "2026-12-21T17:34:46+00:00",
+      "senast": "2026-12-21T18:00:59+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.785,
+      "sammanhang": 0.678,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
+          "usa": [
+            {
+              "kalla": "Religion News Service",
+              "land": "US",
+              "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+              "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
+              "tid": 1797876059.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+              "tid": 1797788726.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
+              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+              "tid": 1797788100.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Lebanon: Macron visits French peacekeepers",
-              "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-              "tid": 1797874486.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797823239.0,
               "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+              "tid": 1797818416.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "Deadly shooting rocks Beirut after mass anti-government rally (VIDEO)",
+              "url": "https://rt-english.com/news/650392-beirut-hezbollah-rally-deadly-shooting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797854358.0,
+              "statskontrollerad": true
             }
           ],
           "asien": [
             {
-              "kalla": "Hindustan Times",
+              "kalla": "The Hindu",
               "land": "IN",
-              "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
-              "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
-              "tid": 1797864732.0,
+              "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+              "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+              "tid": 1797784047.0,
               "statskontrollerad": false
             }
           ],
           "mellanostern": [
             {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Hands Off Lebanon: Resistance Supporters Reject Foreign Meddling",
+              "url": "https://www.tehrantimes.com/news/533389/Hands-Off-Lebanon-Resistance-Supporters-Reject-Foreign-Meddling",
+              "tid": 1797854728.0,
+              "statskontrollerad": true
+            },
+            {
               "kalla": "The National",
               "land": "AE",
-              "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
-              "tid": 1797872248.0,
+              "rubrik": "Unrest turns deadly after Hezbollah rally in Beirut",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+              "tid": 1797781393.0,
               "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Lebanon: Macron visits French peacekeepers",
+      "reserv_rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
       "kallor": [
         {
-          "namn": "France 24",
-          "rubrik": "Lebanon: Macron visits French peacekeepers",
-          "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-          "tid": 1797874486.0,
+          "namn": "Religion News Service",
+          "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+          "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
+          "tid": 1797876059.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
+          "land": "US",
+          "region": "usa",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797823239.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
           "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
-          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
-          "tid": 1797864732.0,
+          "namn": "The Guardian",
+          "rubrik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "tid": 1797818416.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+          "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+          "tid": 1797784047.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -1451,10 +1552,58 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The New York Times",
+          "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "tid": 1797788726.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Hezbollah supporters hold mass protest in Beirut",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+          "tid": 1797788100.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Hands Off Lebanon: Resistance Supporters Reject Foreign Meddling",
+          "url": "https://www.tehrantimes.com/news/533389/Hands-Off-Lebanon-Resistance-Supporters-Reject-Foreign-Meddling",
+          "tid": 1797854728.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "Deadly shooting rocks Beirut after mass anti-government rally (VIDEO)",
+          "url": "https://rt-english.com/news/650392-beirut-hezbollah-rally-deadly-shooting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797854358.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
           "namn": "The National",
-          "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
-          "tid": 1797872248.0,
+          "rubrik": "Unrest turns deadly after Hezbollah rally in Beirut",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+          "tid": 1797781393.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -1465,14 +1614,12 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -1480,7 +1627,7 @@
       "id": "ce1f6427b9",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.7,
+      "poang": 27.9,
       "vikt": {
         "bredd": 0.766,
         "regioner": {
@@ -1489,7 +1636,7 @@
           "usa": 1,
           "asien": 2
         },
-        "timmar": 28,
+        "timmar": 29,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1698,6 +1845,456 @@
         "inget utkast",
         "ingen källkontroll",
         "spärrord: suspected",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "3246b0e1c0",
+      "amnen": [
+        "energi"
+      ],
+      "amnen_sektion": [
+        "energi"
+      ],
+      "poang": 27.9,
+      "vikt": {
+        "bredd": 0.261,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T01:54:34+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.617,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+              "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+              "tid": 1797904474.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Yonhap",
+              "land": "KR",
+              "rubrik": "(LEAD) N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+              "url": "https://en.yna.co.kr/view/AEN20261222000651315",
+              "tid": 1797895351.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "North Korea adopts new measures to strengthen nuclear arsenal",
+              "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+              "tid": 1797896622.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "kallor": [
+        {
+          "namn": "The Hindu",
+          "rubrik": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+          "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+          "tid": 1797904474.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "North Korea adopts new measures to strengthen nuclear arsenal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+          "tid": 1797896622.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Yonhap",
+          "rubrik": "(LEAD) N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+          "url": "https://en.yna.co.kr/view/AEN20261222000651315",
+          "tid": 1797895351.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KR",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "acc2cdba0f",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.8,
+      "vikt": {
+        "bredd": 0.259,
+        "regioner": {
+          "europa": 1,
+          "asien": 1,
+          "mellanostern": 1
+        },
+        "timmar": 94,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T17:34:46+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.785,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Lebanon: Macron visits French peacekeepers",
+              "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+              "tid": 1797874486.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+              "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
+              "tid": 1797864732.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
+              "tid": 1797872248.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Lebanon: Macron visits French peacekeepers",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Lebanon: Macron visits French peacekeepers",
+          "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+          "tid": 1797874486.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+          "url": "https://www.hindustantimes.com/world-news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency-101797864093991.html",
+          "tid": 1797864732.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Macron visits French peacekeepers in southern Lebanon as Unifil withdrawal looms",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/",
+          "tid": 1797872248.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "dd73dcb98c",
+      "amnen": [
+        "europa"
+      ],
+      "amnen_sektion": [
+        "europa"
+      ],
+      "poang": 27.7,
+      "vikt": {
+        "bredd": 0.459,
+        "regioner": {
+          "mellanostern": 1,
+          "europa": 5,
+          "asien": 1
+        },
+        "timmar": 57,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 7,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T17:08:05+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.626,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+              "tid": 1797872885.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
+              "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+              "tid": 1797872310.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Politico Europe",
+              "land": "BE",
+              "rubrik": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+              "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+              "tid": 1797863764.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "European investigators to help Serbia establish cause of deadly explosion",
+              "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797858510.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "EU sends experts to Serbia to help investigate explosives factory blasts",
+              "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+              "tid": 1797857390.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "EU investigators visit Serbia to review blasts at explosives factory",
+              "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797857100.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Serbian explosives factory was among Russia’s potential targets, says report days after US blamed Moscow for blast",
+              "url": "https://www.hindustantimes.com/world-news/russia-moscow-serbia-explosive-factory-explosion-blast-us-intel-report-101797830598707.html",
+              "tid": 1797841010.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "tid": 1797872885.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
+          "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+          "tid": 1797872310.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Politico Europe",
+          "rubrik": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+          "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "tid": 1797863764.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797858510.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+          "tid": 1797857390.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "EU investigators visit Serbia to review blasts at explosives factory",
+          "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797857100.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Serbian explosives factory was among Russia’s potential targets, says report days after US blamed Moscow for blast",
+          "url": "https://www.hindustantimes.com/world-news/russia-moscow-serbia-explosive-factory-explosion-blast-us-intel-report-101797830598707.html",
+          "tid": 1797841010.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
         "blind fläck"
       ],
       "data": null
@@ -1944,329 +2541,6 @@
       "data": null
     },
     {
-      "id": "dd73dcb98c",
-      "amnen": [
-        "europa"
-      ],
-      "amnen_sektion": [
-        "europa"
-      ],
-      "poang": 27.2,
-      "vikt": {
-        "bredd": 0.422,
-        "regioner": {
-          "mellanostern": 1,
-          "europa": 4,
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 56,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 7,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T17:08:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.62,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-              "tid": 1797872885.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
-              "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
-              "tid": 1797872310.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Politico Europe",
-              "land": "BE",
-              "rubrik": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
-              "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-              "tid": 1797863764.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "EU sends experts to Serbia to help investigate explosives factory blasts",
-              "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-              "tid": 1797857390.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "EU investigators visit Serbia to review blasts at explosives factory",
-              "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797857100.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Serbian explosives factory was among Russia’s potential targets, says report days after US blamed Moscow for blast",
-              "url": "https://www.hindustantimes.com/world-news/russia-moscow-serbia-explosive-factory-explosion-blast-us-intel-report-101797830598707.html",
-              "tid": 1797841010.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "U.S. Finds Russian Spies Behind Deadly Serbian Factory Blasts: NYT",
-              "url": "https://www.huffpost.com/entry/us-links-russian-spies-gru-serbian-blasts-new-york-times_n_6b27dda0e4b025de62909efc",
-              "tid": 1797774982.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Russia accused of involvement in deadly Serbia factory blasts",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-          "tid": 1797872885.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
-          "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
-          "tid": 1797872310.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Politico Europe",
-          "rubrik": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
-          "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "tid": 1797863764.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "EU sends experts to Serbia to help investigate explosives factory blasts",
-          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-          "tid": 1797857390.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "EU investigators visit Serbia to review blasts at explosives factory",
-          "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797857100.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Serbian explosives factory was among Russia’s potential targets, says report days after US blamed Moscow for blast",
-          "url": "https://www.hindustantimes.com/world-news/russia-moscow-serbia-explosive-factory-explosion-blast-us-intel-report-101797830598707.html",
-          "tid": 1797841010.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "U.S. Finds Russian Spies Behind Deadly Serbian Factory Blasts: NYT",
-          "url": "https://www.huffpost.com/entry/us-links-russian-spies-gru-serbian-blasts-new-york-times_n_6b27dda0e4b025de62909efc",
-          "tid": 1797774982.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "328845111d",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.176,
-        "regioner": {
-          "asien": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T14:26:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.718,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Rappler",
-              "land": "PH",
-              "rubrik": "Tito Sotto is Marcos’ VP pick | The wRap",
-              "url": "https://www.rappler.com/video/daily-wrap/december-21-2026/",
-              "tid": 1797863160.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-              "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-              "tid": 1797828523.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
-              "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Tito Sotto is Marcos’ VP pick | The wRap",
-      "kallor": [
-        {
-          "namn": "Rappler",
-          "rubrik": "Tito Sotto is Marcos’ VP pick | The wRap",
-          "url": "https://www.rappler.com/video/daily-wrap/december-21-2026/",
-          "tid": 1797863160.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PH",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-          "tid": 1797828523.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
-          "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "8df5da7a33",
       "amnen": [
         "asien"
@@ -2278,7 +2552,7 @@
         "regioner": {
           "asien": 3
         },
-        "timmar": 89,
+        "timmar": 90,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2490,7 +2764,7 @@
       "id": "760013d993",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 26.7,
+      "poang": 26.9,
       "vikt": {
         "bredd": 0.826,
         "regioner": {
@@ -2501,7 +2775,7 @@
           "norden": 1,
           "sverige": 1
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2739,559 +3013,68 @@
       "data": null
     },
     {
-      "id": "db2d0a54f4",
+      "id": "328845111d",
       "amnen": [
-        "ai",
-        "halvledare"
+        "asien"
       ],
-      "amnen_sektion": [
-        "ai",
-        "halvledare"
-      ],
-      "poang": 26.7,
-      "vikt": {
-        "bredd": 0.57,
-        "regioner": {
-          "europa": 2,
-          "asien": 2,
-          "usa": 4,
-          "latinamerika": 1,
-          "mellanostern": 1
-        },
-        "timmar": 17,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 10,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T22:46:57+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.66,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-              "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797893217.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-              "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-              "tid": 1797844345.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
-              "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
-              "tid": 1797884823.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
-              "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
-              "tid": 1797881341.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-              "tid": 1797876037.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "TechCrunch",
-              "land": "US",
-              "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-              "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-              "tid": 1797871331.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tom's Hardware",
-              "land": "US",
-              "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-              "tid": 1797850800.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-              "tid": 1797821368.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-              "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-              "tid": 1797850050.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
-              "tid": 1797828773.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-              "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-              "tid": 1797876037.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-              "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-              "tid": 1797821368.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "kallor": [
-        {
-          "namn": "BBC World",
-          "rubrik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797893217.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
-          "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
-          "tid": 1797884823.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Anthropic tightens AI oversight rules for Claude a day after OpenAI shuts down experimental AI model",
-          "url": "https://www.hindustantimes.com/world-news/anthropic-tightens-ai-oversight-rules-for-claude-a-day-after-openai-shuts-down-experimental-ai-model-101797877688343.html",
-          "tid": 1797881341.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
-          "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
-          "tid": 1797876037.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "TechCrunch",
-          "rubrik": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "tid": 1797871331.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tom's Hardware",
-          "rubrik": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-          "tid": 1797850800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-          "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-          "tid": 1797850050.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-          "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-          "tid": 1797821368.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-          "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-          "tid": 1797844345.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "OpenAI halts experiment as agents create an AI 'daughter' and plan group wedding",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
-          "tid": 1797828773.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "39d88458e2",
-      "amnen": [],
       "amnen_sektion": [],
-      "poang": 26.7,
+      "poang": 26.5,
       "vikt": {
-        "bredd": 0.66,
+        "bredd": 0.118,
         "regioner": {
-          "mellanostern": 2,
-          "usa": 5,
-          "europa": 3,
           "asien": 2
         },
-        "timmar": 28,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 12,
+      "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-21T22:43:54+00:00",
+      "senast": "2026-12-21T04:48:43+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.677,
+      "sammanhang": 0.883,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
+          "asien"
         ],
         "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
-              "tid": 1797893034.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Unrest turns deadly after Hezbollah rally in Beirut",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-              "tid": 1797781393.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Religion News Service",
-              "land": "US",
-              "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-              "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-              "tid": 1797876059.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-              "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-              "tid": 1797822528.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-              "tid": 1797774094.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-              "tid": 1797788726.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-              "tid": 1797788100.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-              "tid": 1797823239.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-              "tid": 1797818416.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Deadly shooting rocks Beirut after mass anti-government rally (VIDEO)",
-              "url": "https://rt-english.com/news/650392-beirut-hezbollah-rally-deadly-shooting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797854358.0,
-              "statskontrollerad": true
-            }
-          ],
           "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Hezbollah holds biggest anti-government rally in weeks as Lebanon tensions escalate",
-              "url": "https://www.hindustantimes.com/world-news/hezbollah-holds-biggest-anti-government-rally-in-weeks-as-lebanon-tensions-escalate-101797812376854.html",
-              "tid": 1797813107.0,
-              "statskontrollerad": false
-            },
             {
               "kalla": "The Hindu",
               "land": "IN",
-              "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-              "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
-              "tid": 1797784047.0,
+              "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+              "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+              "tid": 1797828523.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nikkei Asia",
+              "land": "JP",
+              "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+              "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
+              "tid": null,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-              "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-              "tid": 1797822528.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-              "tid": 1797774094.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-              "tid": 1797788726.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-              "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-              "tid": 1797788100.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
+        "grannar_svenska": false,
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
+      "reserv_rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
       "kallor": [
         {
-          "namn": "Middle East Eye",
-          "rubrik": "Iraq's Kataib Hezbollah accuses US, Israel of killing four of its members",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
-          "tid": 1797893034.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Religion News Service",
-          "rubrik": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-          "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-          "tid": 1797876059.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "organisation",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "tid": 1797823239.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-          "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-          "tid": 1797822528.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-          "tid": 1797818416.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Hezbollah holds biggest anti-government rally in weeks as Lebanon tensions escalate",
-          "url": "https://www.hindustantimes.com/world-news/hezbollah-holds-biggest-anti-government-rally-in-weeks-as-lebanon-tensions-escalate-101797812376854.html",
-          "tid": 1797813107.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Hindu",
-          "rubrik": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-          "url": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
-          "tid": 1797784047.0,
+          "rubrik": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+          "tid": 1797828523.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -3300,74 +3083,28 @@
           "statskontrollerad": false
         },
         {
-          "namn": "NPR",
-          "rubrik": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "tid": 1797774094.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "tid": 1797788726.0,
+          "namn": "Nikkei Asia",
+          "rubrik": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+          "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
+          "tid": null,
           "betalvagg": true,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "JP",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Hezbollah supporters hold mass protest in Beirut",
-          "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-          "tid": 1797788100.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Deadly shooting rocks Beirut after mass anti-government rally (VIDEO)",
-          "url": "https://rt-english.com/news/650392-beirut-hezbollah-rally-deadly-shooting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797854358.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Unrest turns deadly after Hezbollah rally in Beirut",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
-          "tid": 1797781393.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 3
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
       ],
       "data": null
     },
@@ -3573,6 +3310,357 @@
       "data": null
     },
     {
+      "id": "011b178733",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 26.5,
+      "vikt": {
+        "bredd": 0.803,
+        "regioner": {
+          "europa": 5,
+          "asien": 4,
+          "usa": 2,
+          "latinamerika": 1,
+          "mellanostern": 1
+        },
+        "timmar": 9,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 13,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T01:24:11+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.57,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Security Council picks top official Pollard as interim UN chief",
+              "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+              "tid": 1797893200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+              "tid": 1797890206.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "UN seeks solution to crisis with Guyanese Catherine Pollard serving as interim leader for two months",
+              "url": "https://english.elpais.com/international/2026-12-21/un-seeks-solution-to-crisis-with-guyanese-catherine-pollard-serving-as-interim-leader-for-two-months.html",
+              "tid": 1797878512.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "UN to appoint its first interim leader in more than 60 years",
+              "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+              "tid": 1797891976.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "UN backs caretaker chief amid leadership deadlock",
+              "url": "https://rt-english.com/news/650428-un-back-pollard-intermin-secretary-general/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1797902651.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "UN Security Council recommends insider for caretaker leader after deadlock",
+              "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+              "tid": 1797890986.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "UN recommends Catherine Pollard as interim secretary-general",
+              "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+              "tid": 1797889462.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Security Council picks top official Catherine Pollard as interim UN chief",
+              "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+              "tid": 1797888476.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "UN set to appoint interim secretary-general amid leadership deadlock",
+              "url": "https://newsaf.cgtn.com/news/2026-12-20/UN-set-to-appoint-interim-secretary-general-amid-leadership-deadlock-1T1Q2HT0Txm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797776591.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "U.N. to appoint interim chief as battle for next secretary-general remains deadlocked",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/un-appoint-interim-chief-battle-next-secretary-general-remains/",
+              "tid": 1797888700.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+              "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+              "tid": 1797893463.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
+              "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797822180.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
+              "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+              "tid": 1797890459.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "U.N. to appoint interim chief as battle for next secretary-general remains deadlocked",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/un-appoint-interim-chief-battle-next-secretary-general-remains/",
+              "tid": 1797888700.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+              "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+              "tid": 1797893463.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Security Council picks top official Pollard as interim UN chief",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "Security Council picks top official Pollard as interim UN chief",
+          "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+          "tid": 1797893200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "UN Security Council recommends insider for caretaker leader after deadlock",
+          "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+          "tid": 1797890986.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "tid": 1797890206.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "ABC News (Australien)",
+          "rubrik": "UN recommends Catherine Pollard as interim secretary-general",
+          "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+          "tid": 1797889462.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AU",
+          "region": "asien",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "U.N. to appoint interim chief as battle for next secretary-general remains deadlocked",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/un-appoint-interim-chief-battle-next-secretary-general-remains/",
+          "tid": 1797888700.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Security Council picks top official Catherine Pollard as interim UN chief",
+          "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+          "tid": 1797888476.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País (English)",
+          "rubrik": "UN seeks solution to crisis with Guyanese Catherine Pollard serving as interim leader for two months",
+          "url": "https://english.elpais.com/international/2026-12-21/un-seeks-solution-to-crisis-with-guyanese-catherine-pollard-serving-as-interim-leader-for-two-months.html",
+          "tid": 1797878512.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
+          "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797822180.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+          "tid": 1797893463.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "UN to appoint its first interim leader in more than 60 years",
+          "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+          "tid": 1797891976.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "UN backs caretaker chief amid leadership deadlock",
+          "url": "https://rt-english.com/news/650428-un-back-pollard-intermin-secretary-general/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1797902651.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
+          "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+          "tid": 1797890459.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "UN set to appoint interim secretary-general amid leadership deadlock",
+          "url": "https://newsaf.cgtn.com/news/2026-12-20/UN-set-to-appoint-interim-secretary-general-amid-leadership-deadlock-1T1Q2HT0Txm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797776591.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "0d45e398b2",
       "amnen": [
         "usa",
@@ -3743,6 +3831,229 @@
       "data": null
     },
     {
+      "id": "086b69e356",
+      "amnen": [
+        "halvledare",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "halvledare",
+        "usa"
+      ],
+      "poang": 26.1,
+      "vikt": {
+        "bredd": 0.04,
+        "regioner": {
+          "usa": 2
+        },
+        "timmar": 52,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T22:24:01+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.601,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Chip bills head to Trump's desk",
+              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
+              "tid": 1797891841.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "House sends China chip sales crackdown to Trump's desk",
+              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+              "tid": 1797888899.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Chip bills head to Trump's desk",
+              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
+              "tid": 1797891841.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "House sends China chip sales crackdown to Trump's desk",
+              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+              "tid": 1797888899.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Chip bills head to Trump's desk",
+      "kallor": [
+        {
+          "namn": "The Hill",
+          "rubrik": "Chip bills head to Trump's desk",
+          "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
+          "tid": 1797891841.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+          "tid": 1797888899.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "b1c5bbbdaf",
+      "amnen": [
+        "geopolitik",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
+      "poang": 26.1,
+      "vikt": {
+        "bredd": 0.079,
+        "regioner": {
+          "usa": 1,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-21T19:53:34+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.872,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "NATO deploys anti-drone systems to Romania after Russia's air incursions, attacks on Black Sea ships",
+              "url": "https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/",
+              "tid": 1797882814.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+              "url": "https://www.straitstimes.com/world/europe/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+              "tid": 1797875868.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "NATO deploys anti-drone systems to Romania after Russia's air incursions, attacks on Black Sea ships",
+      "kallor": [
+        {
+          "namn": "The Washington Times",
+          "rubrik": "NATO deploys anti-drone systems to Romania after Russia's air incursions, attacks on Black Sea ships",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/",
+          "tid": 1797882814.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+          "url": "https://www.straitstimes.com/world/europe/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+          "tid": 1797875868.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
       "id": "b61f8737ff",
       "amnen": [
         "varlden"
@@ -3755,7 +4066,7 @@
           "afrika": 1,
           "europa": 1
         },
-        "timmar": 72,
+        "timmar": 73,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3945,538 +4256,6 @@
       "data": null
     },
     {
-      "id": "086b69e356",
-      "amnen": [
-        "halvledare",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "halvledare",
-        "usa"
-      ],
-      "poang": 26.0,
-      "vikt": {
-        "bredd": 0.04,
-        "regioner": {
-          "usa": 2
-        },
-        "timmar": 51,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T22:24:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.601,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Chip bills head to Trump's desk",
-              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-              "tid": 1797891841.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "House sends China chip sales crackdown to Trump's desk",
-              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-              "tid": 1797888899.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Chip bills head to Trump's desk",
-              "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-              "tid": 1797891841.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "House sends China chip sales crackdown to Trump's desk",
-              "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-              "tid": 1797888899.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Chip bills head to Trump's desk",
-      "kallor": [
-        {
-          "namn": "The Hill",
-          "rubrik": "Chip bills head to Trump's desk",
-          "url": "https://thehill.com/newsletters/technology/6295810-chip-bills-head-to-trumps-desk/",
-          "tid": 1797891841.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-          "tid": 1797888899.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "3eb63b8833",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.0,
-      "vikt": {
-        "bredd": 0.068,
-        "regioner": {
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-21T20:26:17+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.751,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-              "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-              "tid": 1797871844.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-              "tid": 1797884777.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "kallor": [
-        {
-          "namn": "The Guardian",
-          "rubrik": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-          "tid": 1797871844.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-          "tid": 1797884777.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "011b178733",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 25.8,
-      "vikt": {
-        "bredd": 0.783,
-        "regioner": {
-          "europa": 5,
-          "asien": 4,
-          "latinamerika": 1,
-          "usa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 8,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 12,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T01:24:11+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.565,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Security Council picks top official Pollard as interim UN chief",
-              "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-              "tid": 1797893200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-              "tid": 1797890206.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "UN seeks solution to crisis with Guyanese Catherine Pollard serving as interim leader for two months",
-              "url": "https://english.elpais.com/international/2026-12-21/un-seeks-solution-to-crisis-with-guyanese-catherine-pollard-serving-as-interim-leader-for-two-months.html",
-              "tid": 1797878512.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "UN to appoint its first interim leader in more than 60 years",
-              "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
-              "tid": 1797891976.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "UN backs caretaker chief amid leadership deadlock",
-              "url": "https://rt-english.com/news/650428-un-back-pollard-intermin-secretary-general/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1797902651.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "UN Security Council recommends insider for caretaker leader after deadlock",
-              "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
-              "tid": 1797890986.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "UN recommends Catherine Pollard as interim secretary-general",
-              "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
-              "tid": 1797889462.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Security Council picks top official Catherine Pollard as interim UN chief",
-              "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
-              "tid": 1797888476.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "UN set to appoint interim secretary-general amid leadership deadlock",
-              "url": "https://newsaf.cgtn.com/news/2026-12-20/UN-set-to-appoint-interim-secretary-general-amid-leadership-deadlock-1T1Q2HT0Txm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797776591.0,
-              "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
-              "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1797822180.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-              "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-              "tid": 1797893463.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
-              "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
-              "tid": 1797890459.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Security Council picks top official Pollard as interim UN chief",
-      "kallor": [
-        {
-          "namn": "France 24",
-          "rubrik": "Security Council picks top official Pollard as interim UN chief",
-          "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-          "tid": 1797893200.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "UN Security Council recommends insider for caretaker leader after deadlock",
-          "url": "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
-          "tid": 1797890986.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-          "tid": 1797890206.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "UN recommends Catherine Pollard as interim secretary-general",
-          "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
-          "tid": 1797889462.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Security Council picks top official Catherine Pollard as interim UN chief",
-          "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
-          "tid": 1797888476.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País (English)",
-          "rubrik": "UN seeks solution to crisis with Guyanese Catherine Pollard serving as interim leader for two months",
-          "url": "https://english.elpais.com/international/2026-12-21/un-seeks-solution-to-crisis-with-guyanese-catherine-pollard-serving-as-interim-leader-for-two-months.html",
-          "tid": 1797878512.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "UN Security Council fails again to pick interim leader, tries again Monday",
-          "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1797822180.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-          "tid": 1797893463.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "UN to appoint its first interim leader in more than 60 years",
-          "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
-          "tid": 1797891976.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "UN backs caretaker chief amid leadership deadlock",
-          "url": "https://rt-english.com/news/650428-un-back-pollard-intermin-secretary-general/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1797902651.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
-          "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
-          "tid": 1797890459.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "UN set to appoint interim secretary-general amid leadership deadlock",
-          "url": "https://newsaf.cgtn.com/news/2026-12-20/UN-set-to-appoint-interim-secretary-general-amid-leadership-deadlock-1T1Q2HT0Txm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797776591.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "ebfb8061f8",
       "amnen": [
         "sverige",
@@ -4485,14 +4264,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 25.3,
+      "poang": 25.5,
       "vikt": {
         "bredd": 0.469,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 32,
+        "timmar": 33,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4606,14 +4385,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.9,
+      "poang": 22.2,
       "vikt": {
         "bredd": 0.562,
         "regioner": {
           "sverige": 3,
           "norden": 1
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4746,14 +4525,14 @@
       "amnen_sektion": [
         "spel"
       ],
-      "poang": 21.5,
+      "poang": 21.7,
       "vikt": {
         "bredd": 0.097,
         "regioner": {
           "usa": 1,
           "sverige": 1
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4850,13 +4629,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.9,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4948,13 +4727,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.1,
+      "poang": 19.4,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5044,13 +4823,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.0,
+      "poang": 18.3,
       "vikt": {
         "bredd": 0.208,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5141,13 +4920,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 17.6,
+      "poang": 17.9,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5236,14 +5015,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 15.2,
+      "poang": 16.5,
       "vikt": {
         "bredd": 0.196,
         "regioner": {
           "asien": 3,
           "usa": 1
         },
-        "timmar": 2,
+        "timmar": 3,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6033,7 +5812,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 65,
+      "artiklar": 64,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6057,7 +5836,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 48,
+      "artiklar": 46,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6093,7 +5872,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -6177,7 +5956,7 @@
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 25,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -6189,7 +5968,7 @@
     {
       "id": "npr",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 14,
       "url": "https://feeds.npr.org/1004/rss.xml"
     },
     {
@@ -6237,7 +6016,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 33,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -6458,8 +6237,9 @@
     },
     {
       "id": "import-ai",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 0,
+      "url": "https://importai.substack.com/feed"
     },
     {
       "id": "superhuman",
@@ -6488,13 +6268,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6511,8 +6291,9 @@
     },
     {
       "id": "wash-times",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 20,
+      "url": "https://www.washingtontimes.com/rss/headlines/news/"
     },
     {
       "id": "reason",
@@ -6565,7 +6346,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 36,
+      "artiklar": 34,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6625,7 +6406,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6637,7 +6418,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -6649,7 +6430,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 67,
+      "artiklar": 66,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6685,7 +6466,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 72,
+      "artiklar": 75,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -6702,9 +6483,8 @@
     },
     {
       "id": "rappler",
-      "ok": true,
-      "artiklar": 10,
-      "url": "https://www.rappler.com/feed/"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "abc-au",
@@ -6781,7 +6561,7 @@
     {
       "id": "theeastafrican",
       "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "fel": "HTTP Error 404: Not Found"
     },
     {
       "id": "kyivindependent",
