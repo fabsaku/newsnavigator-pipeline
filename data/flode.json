@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-23T03:07:49.527157+00:00",
+  "skapad": "2026-12-23T04:07:26.848900+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,34 +11,35 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 37.1,
+      "poang": 40.4,
       "vikt": {
-        "bredd": 1.786,
+        "bredd": 2.098,
         "regioner": {
           "usa": 8,
-          "asien": 9,
+          "asien": 10,
           "mellanostern": 3,
           "latinamerika": 2,
-          "europa": 6,
+          "europa": 5,
+          "norden": 1,
           "sverige": 1
         },
-        "timmar": 23,
+        "timmar": 24,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 29,
+      "antal_kallor": 30,
       "har_primarkalla": false,
-      "senast": "2026-12-23T03:05:41+00:00",
+      "senast": "2026-12-23T03:11:07+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHvLpTZnBaUrFo4mqVtL, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHztWtFbfiZKxAaD6sgB, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.624,
+      "sammanhang": 0.608,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -46,6 +47,7 @@
           "europa",
           "latinamerika",
           "mellanostern",
+          "norden",
           "sverige",
           "usa"
         ],
@@ -56,7 +58,7 @@
               "land": "US",
               "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
               "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-              "tid": 1797995141.0,
+              "tid": 1797995467.0,
               "statskontrollerad": false
             },
             {
@@ -163,6 +165,14 @@
               "rubrik": "Trump says he and Israel’s Eisenkot have ‘no immediate plan’ for new military action against Iran",
               "url": "https://www.straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
               "tid": 1797987600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Trump and Israel’s new leader begin talks, opening new chapter in ties",
+              "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
+              "tid": 1797987480.0,
               "statskontrollerad": false
             },
             {
@@ -274,13 +284,15 @@
               "url": "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
               "tid": 1797987060.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "norden": [
             {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
-              "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-              "tid": 1797986715.0,
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+              "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
+              "tid": 1797984055.0,
               "statskontrollerad": false
             }
           ],
@@ -303,7 +315,7 @@
               "kalla": "CNBC",
               "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
               "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-              "tid": 1797995141.0,
+              "tid": 1797995467.0,
               "lutning": "mitten"
             },
             {
@@ -369,7 +381,7 @@
           "namn": "CNBC",
           "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
           "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-          "tid": 1797995141.0,
+          "tid": 1797995467.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -522,6 +534,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Japan Times",
+          "rubrik": "Trump and Israel’s new leader begin talks, opening new chapter in ties",
+          "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
+          "tid": 1797987480.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Axios",
           "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
           "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
@@ -554,6 +578,18 @@
           "typ": "media",
           "land": "FR",
           "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NRK",
+          "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+          "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
+          "tid": 1797984055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
         },
@@ -690,18 +726,6 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Financial Times",
-          "rubrik": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
-          "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-          "tid": 1797986715.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "CGTN",
           "rubrik": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
           "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
@@ -727,27 +751,29 @@
       "data": null
     },
     {
-      "id": "4174d2a449",
+      "id": "b5ea250bdd",
       "amnen": [
         "ai",
+        "geopolitik",
         "halvledare",
         "usa"
       ],
       "amnen_sektion": [
         "ai",
+        "geopolitik",
         "halvledare",
         "usa"
       ],
-      "poang": 33.1,
+      "poang": 34.0,
       "vikt": {
-        "bredd": 0.593,
+        "bredd": 0.573,
         "regioner": {
           "asien": 6,
-          "usa": 2,
           "europa": 1,
+          "usa": 1,
           "mellanostern": 1
         },
-        "timmar": 74,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -756,16 +782,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 9,
       "har_primarkalla": false,
-      "senast": "2026-12-22T23:12:52+00:00",
+      "senast": "2026-12-23T01:35:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHvLpS5thzsYg4z6en2x, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHztWtzQVQRev9vYShwX, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.411,
+      "sammanhang": 0.386,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -777,6 +803,22 @@
         "per_region": {
           "asien": [
             {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+              "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
+              "tid": 1797989700.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+              "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+              "tid": 1797983100.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "South China Morning Post",
               "land": "HK",
               "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
@@ -785,27 +827,11 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump leaves veto open for chip export curb Bill",
-              "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill",
-              "tid": 1797980353.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Focus Taiwan",
-              "land": "TW",
-              "rubrik": "Taiex ends down as U.S. House passes chip export control bill",
-              "url": "https://focustaiwan.tw/business/202612220015",
-              "tid": 1797929556.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
-              "tid": 1797911353.0,
+              "rubrik": "China summons top chipmakers after new US chip restrictions amid Nvidia scandal",
+              "url": "https://www.hindustantimes.com/world-news/china-summons-top-chipmakers-after-new-us-chip-restrictions-amid-nvidia-scandal-101797930721776.html",
+              "tid": 1797939727.0,
               "statskontrollerad": false
             },
             {
@@ -825,31 +851,23 @@
               "statskontrollerad": true
             }
           ],
-          "usa": [
+          "europa": [
             {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Trump leaves open whether he’ll sign AI chip export control bill",
-              "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-              "tid": 1797979083.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "How the Nvidia scandal rattled the US in the AI race with China",
+              "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+              "tid": 1797967505.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "usa": [
             {
               "kalla": "Tom's Hardware",
               "land": "US",
               "rubrik": "Congress unanimously passes three-bill China AI chip crackdown",
               "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
               "tid": 1797938700.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-              "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-              "tid": 1797952778.0,
               "statskontrollerad": false
             }
           ],
@@ -869,8 +887,32 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "US Congress passes bill to ban prediction market bets on war and death",
+      "reserv_rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
       "kallor": [
+        {
+          "namn": "CNA",
+          "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+          "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
+          "tid": 1797989700.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+          "tid": 1797983100.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "South China Morning Post",
           "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
@@ -884,39 +926,27 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "Trump leaves veto open for chip export curb Bill",
-          "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill",
-          "tid": 1797980353.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Trump leaves open whether he’ll sign AI chip export control bill",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-          "tid": 1797979083.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "France 24",
-          "rubrik": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-          "tid": 1797952778.0,
+          "rubrik": "How the Nvidia scandal rattled the US in the AI race with China",
+          "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+          "tid": 1797967505.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
           "region": "europa",
           "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "China summons top chipmakers after new US chip restrictions amid Nvidia scandal",
+          "url": "https://www.hindustantimes.com/world-news/china-summons-top-chipmakers-after-new-us-chip-restrictions-amid-nvidia-scandal-101797930721776.html",
+          "tid": 1797939727.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -928,30 +958,6 @@
           "typ": "media",
           "land": "US",
           "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Focus Taiwan",
-          "rubrik": "Taiex ends down as U.S. House passes chip export control bill",
-          "url": "https://focustaiwan.tw/business/202612220015",
-          "tid": 1797929556.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "TW",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US House approves bill to crack down on chip smuggling amid Nvidia investigation",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-house-approves-bill-to-crack-down-on-chip-smuggling-amid-nvidia-investigation-101797910664953.html",
-          "tid": 1797911353.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -1005,172 +1011,6 @@
       "data": null
     },
     {
-      "id": "7d9d15a3f0",
-      "amnen": [
-        "rymd"
-      ],
-      "amnen_sektion": [
-        "rymd"
-      ],
-      "poang": 32.9,
-      "vikt": {
-        "bredd": 0.462,
-        "regioner": {
-          "mellanostern": 2,
-          "asien": 3
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T22:36:31+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHvLpRqCZV5YDUDvZ47Z, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.645,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-              "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-              "tid": 1797978991.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
-              "tid": 1797969876.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.S. approves possible defence package sale to Saudi Arabia",
-              "url": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
-              "tid": 1797954151.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "US approves possible sale of ballistic missile warning and satellite communications system to Riyadh",
-              "url": "https://www.dawn.com/news/2052996/us-approves-possible-sale-of-ballistic-missile-warning-and-satellite-communications-system-to-riyadh",
-              "tid": 1797919396.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
-              "url": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
-              "tid": 1797914927.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-          "tid": 1797978991.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
-          "tid": 1797969876.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.S. approves possible defence package sale to Saudi Arabia",
-          "url": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
-          "tid": 1797954151.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "US approves possible sale of ballistic missile warning and satellite communications system to Riyadh",
-          "url": "https://www.dawn.com/news/2052996/us-approves-possible-sale-of-ballistic-missile-warning-and-satellite-communications-system-to-riyadh",
-          "tid": 1797919396.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
-          "url": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
-          "tid": 1797914927.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "6cc59befab",
       "amnen": [
         "geopolitik"
@@ -1187,7 +1027,7 @@
           "sverige": 1,
           "mellanostern": 1
         },
-        "timmar": 61,
+        "timmar": 62,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1201,7 +1041,7 @@
       "senast": "2026-12-23T02:01:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHvLpR5pwTN3Xx9GV3Fr, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHztWtVXxKJ3kDDCTWYK, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1424,25 +1264,19 @@
       "data": null
     },
     {
-      "id": "b5ea250bdd",
+      "id": "7d9d15a3f0",
       "amnen": [
-        "europa",
-        "geopolitik",
-        "halvledare",
-        "varlden"
+        "rymd"
       ],
       "amnen_sektion": [
-        "europa",
-        "geopolitik",
-        "halvledare"
+        "rymd"
       ],
-      "poang": 31.8,
+      "poang": 32.3,
       "vikt": {
-        "bredd": 0.349,
+        "bredd": 0.403,
         "regioner": {
-          "asien": 3,
-          "europa": 1,
-          "latinamerika": 1
+          "mellanostern": 2,
+          "asien": 2
         },
         "timmar": 96,
         "konsekvens": null,
@@ -1453,64 +1287,56 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-23T01:35:00+00:00",
-      "utkast": null,
+      "senast": "2026-12-22T22:36:31+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiHztWvEmiLZNGwijejBp, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.527,
+      "sammanhang": 0.625,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
-          "latinamerika"
+          "mellanostern"
         ],
         "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+              "tid": 1797978991.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+              "tid": 1797969876.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-              "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
-              "tid": 1797989700.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. approves possible defence package sale to Saudi Arabia",
+              "url": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+              "tid": 1797954151.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-              "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
-              "tid": 1797983100.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Is Europe just collateral damage in the US-China tech war?",
-              "url": "https://www.scmp.com/opinion/world-opinion/article/3378857/europe-just-collateral-damage-us-china-tech-war",
-              "tid": 1797928208.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-              "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-              "tid": 1797939961.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-              "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-              "tid": 1797939961.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
+              "url": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+              "tid": 1797914927.0,
               "statskontrollerad": false
             }
           ]
@@ -1520,64 +1346,52 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+      "reserv_rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
       "kallor": [
         {
-          "namn": "CNA",
-          "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-          "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
-          "tid": 1797989700.0,
+          "namn": "Al Jazeera",
+          "rubrik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+          "tid": 1797978991.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
-          "region": "asien",
+          "land": "QA",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
-          "tid": 1797983100.0,
+          "namn": "Middle East Eye",
+          "rubrik": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+          "tid": 1797969876.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "U.S. approves possible defence package sale to Saudi Arabia",
+          "url": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+          "tid": 1797954151.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "El País (English)",
-          "rubrik": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-          "tid": 1797939961.0,
+          "namn": "Hindustan Times",
+          "rubrik": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
+          "url": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+          "tid": 1797914927.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-          "tid": 1797939961.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Is Europe just collateral damage in the US-China tech war?",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3378857/europe-just-collateral-damage-us-china-tech-war",
-          "tid": 1797928208.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
@@ -1765,352 +1579,161 @@
       "data": null
     },
     {
-      "id": "915a76ec0f",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 31.6,
+      "id": "98319be6aa",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 31.3,
       "vikt": {
-        "bredd": 0.63,
+        "bredd": 0.664,
         "regioner": {
-          "asien": 5,
-          "usa": 9,
+          "asien": 3,
+          "usa": 2,
+          "mellanostern": 2,
           "europa": 3
         },
-        "timmar": 96,
+        "timmar": 82,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 17,
+      "antal_kallor": 10,
       "har_primarkalla": false,
-      "senast": "2026-12-23T02:25:00+00:00",
+      "senast": "2026-12-23T03:09:50+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.553,
+      "sammanhang": 0.654,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
+          "mellanostern",
           "usa"
         ],
         "per_region": {
           "asien": [
             {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump plans to use Red Cross site for White House offices",
-              "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/",
-              "tid": 1797992700.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump says Red Cross building to become part of White House complex",
-              "url": "https://www.straitstimes.com/world/united-states/trump-says-red-cross-building-to-become-part-of-white-house-complex",
-              "tid": 1797967684.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Dawn",
               "land": "PK",
-              "rubrik": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
-              "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
-              "tid": 1797967594.0,
+              "rubrik": "Iran blames US, vows ‘revenge’ over killings in Iraq",
+              "url": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+              "tid": 1797995390.0,
               "statskontrollerad": false
             },
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Trump signs $25 million deal to buy Red Cross headquarters for White House expansion project",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-25-million-deal-to-buy-red-cross-headquarters-for-white-house-expansion-project-101797960706816.html",
-              "tid": 1797963420.0,
+              "rubrik": "Iran warns of retaliation after US-linked drone strike kills 3 Quds Force commanders in Iraq",
+              "url": "https://www.hindustantimes.com/world-news/iran-warns-of-retaliation-after-us-linked-drone-strike-kills-3-quds-force-commanders-in-iraq-101797986247602.html",
+              "tid": 1797992221.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump says Red Cross building to become part of White House complex",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
-              "tid": 1797961346.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+              "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+              "tid": 1797958720.0,
               "statskontrollerad": false
             }
           ],
           "usa": [
             {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
-              "tid": 1797989962.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-              "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-              "tid": 1797984051.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Vox",
-              "land": "US",
-              "rubrik": "Trump’s Red Cross heist, briefly explained",
-              "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
-              "tid": 1797984000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-              "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-              "tid": 1797979787.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Fox News",
               "land": "US",
-              "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-              "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-              "tid": 1797962836.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Red Cross blindsided by Trump's plan to buy its headquarters",
-              "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
-              "tid": 1797962526.0,
+              "rubrik": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+              "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+              "tid": 1797978471.0,
               "statskontrollerad": false
             },
             {
               "kalla": "The New York Times",
               "land": "US",
-              "rubrik": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-              "tid": 1797989982.0,
+              "rubrik": "Drone Strike in Iraq Kills Several Iranians",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+              "tid": 1797910378.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered",
+              "tid": 1797956648.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Trump raises backing off Red Cross plan as Democrats call for probes",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-              "tid": 1797987584.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-              "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-              "tid": 1797976140.0,
-              "statskontrollerad": false
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Suspected US strike in Iraq kills three Iranians and Kataib Hezbollah commander",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+              "tid": 1797869469.0,
+              "statskontrollerad": true
             }
           ],
           "europa": [
             {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+              "tid": 1797946045.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "BBC World",
               "land": "GB",
-              "rubrik": "Trump confirms deal to sell historic property near White House to his library foundation",
-              "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797988115.0,
+              "rubrik": "Iran blames US for deadly drone strike in Iraq",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797943633.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Trump says Red Cross building to become part of White House complex",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-says-red-cross-building-to-become-part-of-white-house-complex_6810762_4.html",
-              "tid": 1797970023.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-              "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-              "tid": 1797963474.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Iran vows revenge over 'assassinations' in Iraq",
+              "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797936480.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": {
           "rod": [
             {
-              "kalla": "Washington Examiner",
-              "rubrik": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
-              "tid": 1797989962.0,
-              "lutning": "lutar_hoger"
-            },
-            {
               "kalla": "Fox News",
-              "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-              "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-              "tid": 1797962836.0,
+              "rubrik": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+              "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+              "tid": 1797978471.0,
               "lutning": "hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-              "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-              "tid": 1797984051.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-              "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-              "tid": 1797976140.0,
-              "lutning": "mitten"
             }
           ],
           "bla": [
             {
-              "kalla": "Vox",
-              "rubrik": "Trump’s Red Cross heist, briefly explained",
-              "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
-              "tid": 1797984000.0,
-              "lutning": "vanster"
-            },
-            {
-              "kalla": "NPR",
-              "rubrik": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-              "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-              "tid": 1797979787.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "Axios",
-              "rubrik": "Red Cross blindsided by Trump's plan to buy its headquarters",
-              "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
-              "tid": 1797962526.0,
-              "lutning": "lutar_vanster"
-            },
-            {
               "kalla": "The New York Times",
-              "rubrik": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-              "tid": 1797989982.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Trump raises backing off Red Cross plan as Democrats call for probes",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-              "tid": 1797987584.0,
+              "rubrik": "Drone Strike in Iraq Kills Several Iranians",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+              "tid": 1797910378.0,
               "lutning": "lutar_vanster"
             }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump plans to use Red Cross site for White House offices",
+      "reserv_rubrik": "Iran blames US, vows ‘revenge’ over killings in Iraq",
       "kallor": [
         {
-          "namn": "The Japan Times",
-          "rubrik": "Trump plans to use Red Cross site for White House offices",
-          "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/",
-          "tid": 1797992700.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Washington Examiner",
-          "rubrik": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
-          "tid": 1797989962.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797988115.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-          "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-          "tid": 1797984051.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Vox",
-          "rubrik": "Trump’s Red Cross heist, briefly explained",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
-          "tid": 1797984000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-          "tid": 1797979787.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump says Red Cross building to become part of White House complex",
-          "url": "https://www.straitstimes.com/world/united-states/trump-says-red-cross-building-to-become-part-of-white-house-complex",
-          "tid": 1797967684.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Dawn",
-          "rubrik": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
-          "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
-          "tid": 1797967594.0,
+          "rubrik": "Iran blames US, vows ‘revenge’ over killings in Iraq",
+          "url": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+          "tid": 1797995390.0,
           "betalvagg": false,
           "typ": "media",
           "land": "PK",
@@ -2120,9 +1743,9 @@
         },
         {
           "namn": "Hindustan Times",
-          "rubrik": "Trump signs $25 million deal to buy Red Cross headquarters for White House expansion project",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-25-million-deal-to-buy-red-cross-headquarters-for-white-house-expansion-project-101797960706816.html",
-          "tid": 1797963420.0,
+          "rubrik": "Iran warns of retaliation after US-linked drone strike kills 3 Quds Force commanders in Iraq",
+          "url": "https://www.hindustantimes.com/world-news/iran-warns-of-retaliation-after-us-linked-drone-strike-kills-3-quds-force-commanders-in-iraq-101797986247602.html",
+          "tid": 1797992221.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2132,9 +1755,9 @@
         },
         {
           "namn": "Fox News",
-          "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-          "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-          "tid": 1797962836.0,
+          "rubrik": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+          "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+          "tid": 1797978471.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2143,88 +1766,88 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Axios",
-          "rubrik": "Red Cross blindsided by Trump's plan to buy its headquarters",
-          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
-          "tid": 1797962526.0,
+          "namn": "The Hindu",
+          "rubrik": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+          "tid": 1797958720.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump says Red Cross building to become part of White House complex",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
-          "tid": 1797961346.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
+          "land": "IN",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-          "tid": 1797989982.0,
-          "betalvagg": true,
+          "namn": "Middle East Eye",
+          "rubrik": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered",
+          "tid": 1797956648.0,
+          "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "GB",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Post",
-          "rubrik": "Trump raises backing off Red Cross plan as Democrats call for probes",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-          "tid": 1797987584.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-          "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-          "tid": 1797976140.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Trump says Red Cross building to become part of White House complex",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-says-red-cross-building-to-become-part-of-white-house-complex_6810762_4.html",
-          "tid": 1797970023.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-          "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-          "tid": 1797963474.0,
-          "betalvagg": true,
+          "namn": "The Guardian",
+          "rubrik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "tid": 1797946045.0,
+          "betalvagg": false,
           "typ": "media",
           "land": "GB",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797943633.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Iran vows revenge over 'assassinations' in Iraq",
+          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797936480.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Drone Strike in Iraq Kills Several Iranians",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+          "tid": 1797910378.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Suspected US strike in Iraq kills three Iranians and Kataib Hezbollah commander",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+          "tid": 1797869469.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -2235,7 +1858,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "spärrord: suspected"
       ],
       "data": null
     },
@@ -2247,7 +1870,7 @@
       "amnen_sektion": [
         "rymd"
       ],
-      "poang": 30.6,
+      "poang": 30.7,
       "vikt": {
         "bredd": 0.657,
         "regioner": {
@@ -2256,7 +1879,7 @@
           "usa": 3,
           "asien": 4
         },
-        "timmar": 35,
+        "timmar": 36,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2534,6 +2157,243 @@
           "typ": "media",
           "land": "CN",
           "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "011b178733",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 30.4,
+      "vikt": {
+        "bredd": 0.653,
+        "regioner": {
+          "europa": 2,
+          "afrika": 1,
+          "asien": 2,
+          "latinamerika": 1,
+          "usa": 1,
+          "mellanostern": 1
+        },
+        "timmar": 34,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 8,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T17:19:38+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.636,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "latinamerika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "UN Security Council taps first interim secretary-general in 65 years",
+              "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797956160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+              "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+              "tid": 1797928635.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Security Council picks top official Pollard as interim UN chief",
+              "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+              "tid": 1797953377.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Who is Catherine Pollard, the UN’s interim chief?",
+              "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+              "tid": 1797922533.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Catherine Pollard nominated as Caretaker UN Chief",
+              "url": "https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797959978.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "MercoPress",
+              "land": "UY",
+              "rubrik": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+              "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+              "tid": 1797906240.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
+              "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
+              "tid": 1797893586.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
+              "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+              "tid": 1797890459.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "UN Security Council taps first interim secretary-general in 65 years",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "UN Security Council taps first interim secretary-general in 65 years",
+          "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797956160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Security Council picks top official Pollard as interim UN chief",
+          "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+          "tid": 1797953377.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País (English)",
+          "rubrik": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+          "tid": 1797928635.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Who is Catherine Pollard, the UN’s interim chief?",
+          "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+          "tid": 1797922533.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "MercoPress",
+          "rubrik": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
+          "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "tid": 1797906240.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UY",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
+          "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
+          "tid": 1797893586.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Catherine Pollard nominated as Caretaker UN Chief",
+          "url": "https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797959978.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
+          "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+          "tid": 1797890459.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -2838,368 +2698,6 @@
       "data": null
     },
     {
-      "id": "011b178733",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 30.3,
-      "vikt": {
-        "bredd": 0.653,
-        "regioner": {
-          "europa": 2,
-          "afrika": 1,
-          "asien": 2,
-          "latinamerika": 1,
-          "usa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 33,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T17:19:38+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.636,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "UN Security Council taps first interim secretary-general in 65 years",
-              "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797956160.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-              "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-              "tid": 1797928635.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Security Council picks top official Pollard as interim UN chief",
-              "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
-              "tid": 1797953377.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Who is Catherine Pollard, the UN’s interim chief?",
-              "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
-              "tid": 1797922533.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Catherine Pollard nominated as Caretaker UN Chief",
-              "url": "https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797959978.0,
-              "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "MercoPress",
-              "land": "UY",
-              "rubrik": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-              "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-              "tid": 1797906240.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
-              "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
-              "tid": 1797893586.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
-              "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
-              "tid": 1797890459.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "UN Security Council taps first interim secretary-general in 65 years",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "UN Security Council taps first interim secretary-general in 65 years",
-          "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797956160.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Security Council picks top official Pollard as interim UN chief",
-          "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
-          "tid": 1797953377.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País (English)",
-          "rubrik": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-          "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-          "tid": 1797928635.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Who is Catherine Pollard, the UN’s interim chief?",
-          "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
-          "tid": 1797922533.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "MercoPress",
-          "rubrik": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-          "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "tid": 1797906240.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UY",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
-          "url": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
-          "tid": 1797893586.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Catherine Pollard nominated as Caretaker UN Chief",
-          "url": "https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797959978.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "UN Security Council picks Catherine Pollard as interim chief after leadership deadlock",
-          "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
-          "tid": 1797890459.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "2ab4ebbf72",
-      "amnen": [
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 30.1,
-      "vikt": {
-        "bredd": 0.484,
-        "regioner": {
-          "asien": 1,
-          "norden": 1,
-          "latinamerika": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T00:58:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.629,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "norden"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump, Israel’s new leader begin talks, opening new chapter in ties",
-              "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
-              "tid": 1797987480.0,
-              "statskontrollerad": false
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
-              "url": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
-              "tid": 1797984055.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-              "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-              "tid": 1797965648.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump, Israel’s new leader begin talks, opening new chapter in ties",
-      "kallor": [
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump, Israel’s new leader begin talks, opening new chapter in ties",
-          "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
-          "tid": 1797987480.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NRK",
-          "rubrik": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
-          "url": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
-          "tid": 1797984055.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida",
-          "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-          "tid": 1797965648.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "de6093bef5",
       "amnen": [
         "latinamerika"
@@ -3207,7 +2705,7 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 30.1,
+      "poang": 30.3,
       "vikt": {
         "bredd": 1.162,
         "regioner": {
@@ -3218,7 +2716,7 @@
           "afrika": 1,
           "europa": 5
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3231,7 +2729,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.708,
+      "sammanhang": 0.704,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3299,7 +2797,7 @@
             {
               "kalla": "South China Morning Post",
               "land": "HK",
-              "rubrik": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+              "rubrik": "Maradona medical team convicted over football legend’s death",
               "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
               "tid": 1797957017.0,
               "statskontrollerad": false
@@ -3512,7 +3010,7 @@
         },
         {
           "namn": "South China Morning Post",
-          "rubrik": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+          "rubrik": "Maradona medical team convicted over football legend’s death",
           "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
           "tid": 1797957017.0,
           "betalvagg": false,
@@ -3719,228 +3217,7 @@
       "data": null
     },
     {
-      "id": "dd73dcb98c",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 29.5,
-      "vikt": {
-        "bredd": 0.418,
-        "regioner": {
-          "asien": 3,
-          "usa": 1,
-          "europa": 4
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T23:06:54+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.685,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
-              "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
-              "tid": 1797980814.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-              "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-              "tid": 1797958161.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
-              "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-              "tid": 1797955425.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
-              "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
-              "tid": 1797971876.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "What we know about Ukraine's new ballistic missile",
-              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797969843.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Ukraine claims first successful use of its own ballistic missile",
-              "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797969480.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
-              "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
-              "tid": 1797935262.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
-              "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-              "tid": 1797930273.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
-      "kallor": [
-        {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
-          "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
-          "tid": 1797980814.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AU",
-          "region": "asien",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
-          "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
-          "tid": 1797971876.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "What we know about Ukraine's new ballistic missile",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797969843.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Ukraine claims first successful use of its own ballistic missile",
-          "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797969480.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-          "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-          "tid": 1797958161.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
-          "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-          "tid": 1797955425.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Meduza",
-          "rubrik": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
-          "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
-          "tid": 1797935262.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "LV",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
-          "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-          "tid": 1797930273.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "063a0fafa4",
+      "id": "868b8a8634",
       "amnen": [
         "halvledare",
         "usa"
@@ -4313,20 +3590,15 @@
       "data": null
     },
     {
-      "id": "34fcde4e41",
-      "amnen": [
-        "latinamerika"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 28.5,
+      "id": "dd73dcb98c",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.6,
       "vikt": {
-        "bredd": 0.324,
+        "bredd": 0.327,
         "regioner": {
-          "global": 1,
-          "asien": 3,
-          "europa": 1
+          "europa": 4,
+          "asien": 2
         },
         "timmar": 96,
         "konsekvens": null,
@@ -4335,64 +3607,69 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 6,
       "har_primarkalla": false,
-      "senast": "2026-12-22T22:56:18+00:00",
+      "senast": "2026-12-22T20:04:03+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.883,
+      "sammanhang": 0.738,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
-          "global"
+          "europa"
         ],
         "per_region": {
-          "global": [
+          "europa": [
             {
-              "kalla": "Mongabay",
-              "land": "US",
-              "rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-              "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-              "tid": 1797980178.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "What we know about Ukraine's new ballistic missile",
+              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797969843.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Ukraine claims first successful use of its own ballistic missile",
+              "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797969480.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
+              "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
+              "tid": 1797935262.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+              "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+              "tid": 1797930273.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+              "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+              "tid": 1797958161.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "South China Morning Post",
               "land": "HK",
-              "rubrik": "At least 23 killed in new El Nino-fuelled landslide in Peru",
-              "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
-              "tid": 1797969161.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Latest landslide in southern Peru kills at least 23 people",
-              "url": "https://www.hindustantimes.com/world-news/latest-landslide-in-southern-peru-kills-at-least-23-people-101797964513690.html",
-              "tid": 1797964513.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Landslide in southern Peru kills at least 23 people",
-              "url": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people",
-              "tid": 1797960594.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "At least 23 dead in new Peru mudslide",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/22/at-least-23-dead-in-new-peru-mudslide_6810765_4.html",
-              "tid": 1797976255.0,
+              "rubrik": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
+              "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+              "tid": 1797955425.0,
               "statskontrollerad": false
             }
           ]
@@ -4402,37 +3679,37 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "reserv_rubrik": "What we know about Ukraine's new ballistic missile",
       "kallor": [
         {
-          "namn": "Mongabay",
-          "rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-          "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-          "tid": 1797980178.0,
+          "namn": "BBC World",
+          "rubrik": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797969843.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "global",
-          "agare": "organisation",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "South China Morning Post",
-          "rubrik": "At least 23 killed in new El Nino-fuelled landslide in Peru",
-          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
-          "tid": 1797969161.0,
+          "namn": "Deutsche Welle",
+          "rubrik": "Ukraine claims first successful use of its own ballistic missile",
+          "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797969480.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Latest landslide in southern Peru kills at least 23 people",
-          "url": "https://www.hindustantimes.com/world-news/latest-landslide-in-southern-peru-kills-at-least-23-people-101797964513690.html",
-          "tid": 1797964513.0,
+          "namn": "The Hindu",
+          "rubrik": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+          "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+          "tid": 1797958161.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -4441,25 +3718,37 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "Landslide in southern Peru kills at least 23 people",
-          "url": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people",
-          "tid": 1797960594.0,
+          "namn": "South China Morning Post",
+          "rubrik": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
+          "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+          "tid": 1797955425.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
+          "land": "HK",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Le Monde (English)",
-          "rubrik": "At least 23 dead in new Peru mudslide",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/22/at-least-23-dead-in-new-peru-mudslide_6810765_4.html",
-          "tid": 1797976255.0,
-          "betalvagg": true,
+          "namn": "Meduza",
+          "rubrik": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
+          "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
+          "tid": 1797935262.0,
+          "betalvagg": false,
           "typ": "media",
-          "land": "FR",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+          "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+          "tid": 1797930273.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
@@ -4483,14 +3772,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.5,
+      "poang": 28.6,
       "vikt": {
         "bredd": 0.343,
         "regioner": {
           "mellanostern": 2,
           "europa": 1
         },
-        "timmar": 45,
+        "timmar": 46,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4600,19 +3889,349 @@
       "data": null
     },
     {
+      "id": "3f4279b380",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.328,
+        "regioner": {
+          "afrika": 1,
+          "asien": 2,
+          "europa": 1,
+          "usa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T03:59:01+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.709,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+              "url": "https://nation.africa/kenya/news/africa/us-homeland-security-gives-somali-refugees-two-months-to-leave-11258496",
+              "tid": 1797998341.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
+              "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
+              "tid": 1797990435.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+              "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+              "tid": 1797984023.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
+              "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+              "tid": 1797987317.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+              "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+              "tid": 1797972522.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US Homeland Security gives Somali refugees two months to leave",
+      "kallor": [
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+          "url": "https://nation.africa/kenya/news/africa/us-homeland-security-gives-somali-refugees-two-months-to-leave-11258496",
+          "tid": 1797998341.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
+          "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
+          "tid": 1797990435.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "tid": 1797987317.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+          "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+          "tid": 1797984023.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+          "tid": 1797972522.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "34fcde4e41",
+      "amnen": [
+        "latinamerika"
+      ],
+      "amnen_sektion": [
+        "latinamerika"
+      ],
+      "poang": 28.5,
+      "vikt": {
+        "bredd": 0.324,
+        "regioner": {
+          "global": 1,
+          "asien": 3,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T22:56:18+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.852,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "global"
+        ],
+        "per_region": {
+          "global": [
+            {
+              "kalla": "Mongabay",
+              "land": "US",
+              "rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+              "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+              "tid": 1797980178.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+              "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+              "tid": 1797969161.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Latest landslide in southern Peru kills at least 23 people",
+              "url": "https://www.hindustantimes.com/world-news/latest-landslide-in-southern-peru-kills-at-least-23-people-101797964513690.html",
+              "tid": 1797964513.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Landslide in southern Peru kills at least 23 people",
+              "url": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people",
+              "tid": 1797960594.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "At least 31 dead in new Peru mudslide",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/22/at-least-23-dead-in-new-peru-mudslide_6810765_4.html",
+              "tid": 1797976253.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "kallor": [
+        {
+          "namn": "Mongabay",
+          "rubrik": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+          "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+          "tid": 1797980178.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+          "tid": 1797969161.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Latest landslide in southern Peru kills at least 23 people",
+          "url": "https://www.hindustantimes.com/world-news/latest-landslide-in-southern-peru-kills-at-least-23-people-101797964513690.html",
+          "tid": 1797964513.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Landslide in southern Peru kills at least 23 people",
+          "url": "https://www.straitstimes.com/world/landslide-in-southern-peru-kills-at-least-23-people",
+          "tid": 1797960594.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "At least 31 dead in new Peru mudslide",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/22/at-least-23-dead-in-new-peru-mudslide_6810765_4.html",
+          "tid": 1797976253.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "5e84f32ef9",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.2,
+      "poang": 28.3,
       "vikt": {
         "bredd": 0.343,
         "regioner": {
           "europa": 1,
           "afrika": 2
         },
-        "timmar": 85,
+        "timmar": 86,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5055,6 +4674,194 @@
       "data": null
     },
     {
+      "id": "d927e27a73",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.8,
+      "vikt": {
+        "bredd": 0.807,
+        "regioner": {
+          "mellanostern": 2,
+          "afrika": 1,
+          "asien": 1,
+          "norden": 1,
+          "usa": 1
+        },
+        "timmar": 26,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T18:52:13+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.647,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "mellanostern",
+          "norden",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Yemen condemns Iranian attacks on US air bases in Kuwait",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+              "tid": 1797965533.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Kuwait says air defences responding to hostile missile and drone threats",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/",
+              "tid": 1797900525.0,
+              "statskontrollerad": true
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Iran's Guards claim missile strike on US military base in Kuwait",
+              "url": "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+              "tid": 1797944187.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
+              "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+              "tid": 1797909924.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+              "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+              "tid": 1797900234.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+              "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+              "tid": 1797898688.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Yemen condemns Iranian attacks on US air bases in Kuwait",
+      "kallor": [
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Yemen condemns Iranian attacks on US air bases in Kuwait",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+          "tid": 1797965533.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Iran's Guards claim missile strike on US military base in Kuwait",
+          "url": "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+          "tid": 1797944187.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
+          "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+          "tid": 1797909924.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "DR Nyheder",
+          "rubrik": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+          "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+          "tid": 1797900234.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+          "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+          "tid": 1797898688.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Kuwait says air defences responding to hostile missile and drone threats",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/",
+          "tid": 1797900525.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "9eef92505b",
       "amnen": [],
       "amnen_sektion": [],
@@ -5159,14 +4966,14 @@
       "amnen_sektion": [
         "usa"
       ],
-      "poang": 27.4,
+      "poang": 27.5,
       "vikt": {
         "bredd": 0.182,
         "regioner": {
           "usa": 3,
           "asien": 2
         },
-        "timmar": 51,
+        "timmar": 52,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5355,7 +5162,7 @@
         "regioner": {
           "sverige": 2
         },
-        "timmar": 59,
+        "timmar": 60,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5441,19 +5248,21 @@
       "data": null
     },
     {
-      "id": "ce18ef0789",
+      "id": "95308ccf3a",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 23.1,
+      "poang": 23.5,
       "vikt": {
-        "bredd": 0.19,
+        "bredd": 0.545,
         "regioner": {
           "europa": 1,
-          "mellanostern": 1
+          "mellanostern": 1,
+          "afrika": 2,
+          "asien": 1
         },
-        "timmar": 18,
+        "timmar": 8,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5462,69 +5271,135 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-22T09:00:02+00:00",
+      "senast": "2026-12-23T01:54:07+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.721,
+      "sammanhang": 0.695,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
+          "asien",
           "europa",
           "mellanostern"
         ],
         "per_region": {
           "europa": [
             {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-              "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-              "tid": 1797930002.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+              "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+              "tid": 1797990847.0,
               "statskontrollerad": false
             }
           ],
           "mellanostern": [
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Dangerous traffic pollution halved in UK in a decade",
-              "url": "https://www.thenationalnews.com/climate/environment/2026/12/22/dangerous-traffic-pollution-halved-in-uk-in-a-decade/",
-              "tid": 1797930000.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+              "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+              "tid": 1797986008.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Senegal president welcomes $2 billion IMF bailout loan",
+              "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+              "tid": 1797957474.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+              "url": "https://allafrica.com/stories/202612220221.html",
+              "tid": 1797934859.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "IMF approves new $2 billion financing deal for Senegal",
+              "url": "https://newsaf.cgtn.com/news/2026-12-22/IMF-approves-new-2-billion-financing-deal-for-Senegal-1T57sR074hG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797936320.0,
               "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "reserv_rubrik": "Senegal secures $2 billion IMF loan as debt restructuring looms",
       "kallor": [
         {
-          "namn": "The Guardian",
-          "rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-          "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-          "tid": 1797930002.0,
+          "namn": "France 24",
+          "rubrik": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+          "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+          "tid": 1797990847.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
+          "land": "FR",
           "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+          "tid": 1797986008.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Senegal president welcomes $2 billion IMF bailout loan",
+          "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+          "tid": 1797957474.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The National",
-          "rubrik": "Dangerous traffic pollution halved in UK in a decade",
-          "url": "https://www.thenationalnews.com/climate/environment/2026/12/22/dangerous-traffic-pollution-halved-in-uk-in-a-decade/",
-          "tid": 1797930000.0,
+          "namn": "AllAfrica",
+          "rubrik": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+          "url": "https://allafrica.com/stories/202612220221.html",
+          "tid": 1797934859.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "IMF approves new $2 billion financing deal for Senegal",
+          "url": "https://newsaf.cgtn.com/news/2026-12-22/IMF-approves-new-2-billion-financing-deal-for-Senegal-1T57sR074hG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797936320.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -5532,13 +5407,12 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 1
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "blind fläck"
       ],
       "data": null
     },
@@ -5548,14 +5422,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 22.9,
+      "poang": 23.1,
       "vikt": {
         "bredd": 0.103,
         "regioner": {
           "usa": 2,
           "asien": 1
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5674,13 +5548,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.8,
+      "poang": 21.9,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 27,
+        "timmar": 28,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5770,13 +5644,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.8,
+      "poang": 20.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5869,13 +5743,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.5,
+      "poang": 19.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5969,13 +5843,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.5,
+      "poang": 19.7,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 16,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6066,13 +5940,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.0,
+      "poang": 19.3,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6166,13 +6040,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.5,
+      "poang": 18.9,
       "vikt": {
         "bredd": 0.262,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6786,7 +6660,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 72,
+      "artiklar": 69,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6810,7 +6684,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 51,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6834,7 +6708,7 @@
     {
       "id": "regeringen",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&preFilteredCategories=1324"
     },
     {
@@ -6846,7 +6720,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 8,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -6924,13 +6798,13 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 27,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 39,
+      "artiklar": 41,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -7012,7 +6886,7 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 7,
       "url": "https://mg.co.za/rss/"
     },
     {
@@ -7072,7 +6946,7 @@
     {
       "id": "ars",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 18,
       "url": "https://feeds.arstechnica.com/arstechnica/index"
     },
     {
@@ -7107,7 +6981,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 17,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -7137,7 +7011,7 @@
     {
       "id": "breaking-defense",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://breakingdefense.com/feed/"
     },
     {
@@ -7149,13 +7023,13 @@
     {
       "id": "google-ai",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://blog.google/technology/ai/rss/"
     },
     {
       "id": "microsoft-ai",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 0,
       "url": "https://news.microsoft.com/source/feed/"
     },
     {
@@ -7189,13 +7063,13 @@
     {
       "id": "cyberscoop",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://cyberscoop.com/feed/"
     },
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 17,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -7207,7 +7081,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -7271,7 +7145,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 31,
+      "artiklar": 29,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -7307,7 +7181,7 @@
     {
       "id": "404media",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.404media.co/rss/"
     },
     {
@@ -7319,7 +7193,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 25,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -7343,7 +7217,7 @@
     {
       "id": "batimes",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 12,
       "url": "https://www.batimes.com.ar/feed"
     },
     {
@@ -7361,7 +7235,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 71,
+      "artiklar": 73,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -7379,7 +7253,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 27,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -7391,7 +7265,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 24,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -7444,7 +7318,7 @@
     {
       "id": "dawn",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 28,
       "url": "https://www.dawn.com/feeds/home"
     },
     {
@@ -7486,7 +7360,7 @@
     {
       "id": "who",
       "ok": false,
-      "fel": "HTTP Error 500: Internal Server Error"
+      "fel": "sidan är html, inte ett flöde"
     },
     {
       "id": "gdacs",
@@ -7503,7 +7377,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://meduza.io/rss/en/all"
     },
     {
@@ -7550,7 +7424,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 25,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
@@ -7568,7 +7442,7 @@
     {
       "id": "cpj",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://cpj.org/feed/"
     },
     {
