@@ -1,26 +1,26 @@
 {
- "skapad": "2026-12-23T01:07:34.371280+00:00",
+ "skapad": "2026-12-23T02:07:31.304422+00:00",
  "rader": [
   {
    "kod": "ai",
    "id": "ai",
-   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiHmAjRNbAc8RUdEEYPHq, path: /v1/messages, type: authentication_error)",
+   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiHqjvAAwRwLzvx5uzrEG, path: /v1/messages, type: authentication_error)",
    "handling": "Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console",
    "url": null,
    "allvarlig": true
   },
   {
-   "kod": "tyst",
-   "id": "tyst:cnn",
-   "rad": "CNN tyst sedan 22 augusti",
-   "handling": "Kontrollera flödet, pausa",
-   "url": null,
+   "kod": "hopslagen",
+   "id": "hopslagen:3500f57e3a",
+   "rad": "Troligen hopslagna händelser: Oil prices fall slightly after Trump says no Iran attack plan",
+   "handling": "Dela upp eller avvisa",
+   "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
    "allvarlig": false
   },
   {
    "kod": "tyst",
-   "id": "tyst:who",
-   "rad": "WHO tyst sedan 10 oktober",
+   "id": "tyst:cnn",
+   "rad": "CNN tyst sedan 22 augusti",
    "handling": "Kontrollera flödet, pausa",
    "url": null,
    "allvarlig": false
@@ -51,15 +51,23 @@
   },
   {
    "kod": "tyst",
+   "id": "tyst:carbonbrief",
+   "rad": "Carbon Brief tyst sedan fredag",
+   "handling": "Kontrollera flödet, pausa",
+   "url": null,
+   "allvarlig": false
+  },
+  {
+   "kod": "tyst",
    "id": "tyst:fler",
-   "rad": "och 2 källor till är tysta",
+   "rad": "och 1 källa till är tyst",
    "handling": "Kontrollera källstatus",
    "url": null,
    "allvarlig": false
   }
  ],
  "rapport": {
-  "amne": "Newsnavigator: 7 saker behöver dig",
-  "text": "7 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiHmAjRNbAc8RUdEEYPHq, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n3. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n4. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n5. Der Spiegel International tyst sedan torsdag\n   Gör: Kontrollera flödet, pausa\n6. Platformer tyst sedan fredag\n   Gör: Kontrollera flödet, pausa\n7. och 2 källor till är tysta\n   Gör: Kontrollera källstatus\n\nKällor: 128 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
+  "amne": "Newsnavigator: 8 saker behöver dig",
+  "text": "8 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiHqjvAAwRwLzvx5uzrEG, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: Oil prices fall slightly after Trump says no Iran attack plan\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n4. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n5. Der Spiegel International tyst sedan torsdag\n   Gör: Kontrollera flödet, pausa\n6. Platformer tyst sedan fredag\n   Gör: Kontrollera flödet, pausa\n7. Carbon Brief tyst sedan fredag\n   Gör: Kontrollera flödet, pausa\n8. och 1 källa till är tyst\n   Gör: Kontrollera källstatus\n\nKällor: 128 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
  }
 }
