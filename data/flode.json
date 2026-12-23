@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-23T07:07:45.855423+00:00",
+  "skapad": "2026-12-23T08:06:32.615453+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,15 +11,16 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 33.1,
+      "poang": 33.4,
       "vikt": {
-        "bredd": 0.48,
+        "bredd": 0.678,
         "regioner": {
-          "europa": 4,
-          "mellanostern": 1,
-          "asien": 2
+          "europa": 5,
+          "asien": 3,
+          "sverige": 1,
+          "mellanostern": 1
         },
-        "timmar": 96,
+        "timmar": 65,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -28,25 +29,42 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 7,
+      "antal_kallor": 10,
       "har_primarkalla": false,
-      "senast": "2026-12-23T06:21:00+00:00",
+      "senast": "2026-12-23T07:49:01+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJEe36eN7ccYxVJzawWq, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJK816b7q5rR1RmyUXhJ, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.67,
+      "sammanhang": 0.595,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "mellanostern"
+          "mellanostern",
+          "sverige"
         ],
         "per_region": {
           "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+              "tid": 1798012141.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798010486.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "Deutsche Welle",
               "land": "DE",
@@ -56,11 +74,11 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797998092.0,
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "7 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+              "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+              "tid": 1797991151.0,
               "statskontrollerad": false
             },
             {
@@ -70,13 +88,41 @@
               "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
               "tid": 1797987178.0,
               "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Russia launches massive attack on Ukraine a day ahead of Trump-brokered holiday truce",
+              "url": "https://www.hindustantimes.com/world-news/russia-launches-massive-attack-on-ukraine-a-day-ahead-of-trumpbrokered-101798010400329.html",
+              "tid": 1798010880.0,
+              "statskontrollerad": false
             },
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russian attack on Kyiv kills 2, injures 18, triggers blackouts ahead of Christmas truce",
-              "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-              "tid": 1797974400.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+              "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+              "tid": 1797981492.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Six killed in Ukraine’s Zaporizhzhia after nearly three-hour Russian barrage",
+              "url": "https://www.straitstimes.com/world/europe/six-killed-in-ukraines-zaporizhzhia-after-nearly-three-hour-russian-barrage",
+              "tid": 1797975366.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Sju döda i ryska attacker inför planerade vapenvilan",
+              "url": "https://www.sverigesradio.se/artikel/9370535",
+              "tid": 1797989460.0,
               "statskontrollerad": false
             }
           ],
@@ -89,33 +135,51 @@
               "tid": 1797985105.0,
               "statskontrollerad": false
             }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-              "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
-              "tid": 1797981492.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
-              "url": "https://www.straitstimes.com/world/europe/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two",
-              "tid": 1797961872.0,
-              "statskontrollerad": false
-            }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+      "reserv_rubrik": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
       "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "tid": 1798012141.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Russia launches massive attack on Ukraine a day ahead of Trump-brokered holiday truce",
+          "url": "https://www.hindustantimes.com/world-news/russia-launches-massive-attack-on-ukraine-a-day-ahead-of-trumpbrokered-101798010400329.html",
+          "tid": 1798010880.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798010486.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
         {
           "namn": "Deutsche Welle",
           "rubrik": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
@@ -129,14 +193,26 @@
           "statskontrollerad": false
         },
         {
-          "namn": "BBC World",
-          "rubrik": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797998092.0,
+          "namn": "The Kyiv Independent",
+          "rubrik": "7 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+          "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+          "tid": 1797991151.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
+          "land": "UA",
           "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Sju döda i ryska attacker inför planerade vapenvilan",
+          "url": "https://www.sverigesradio.se/artikel/9370535",
+          "tid": 1797989460.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
           "agare": "public-service",
           "statskontrollerad": false
         },
@@ -177,22 +253,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russian attack on Kyiv kills 2, injures 18, triggers blackouts ahead of Christmas truce",
-          "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-          "tid": 1797974400.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Straits Times",
-          "rubrik": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
-          "url": "https://www.straitstimes.com/world/europe/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two",
-          "tid": 1797961872.0,
+          "rubrik": "Six killed in Ukraine’s Zaporizhzhia after nearly three-hour Russian barrage",
+          "url": "https://www.straitstimes.com/world/europe/six-killed-in-ukraines-zaporizhzhia-after-nearly-three-hour-russian-barrage",
+          "tid": 1797975366.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -203,7 +267,7 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
+        "sv": 2,
         "en": 2
       },
       "autopilot": [
@@ -216,36 +280,36 @@
       "id": "be0c41049c",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 33.1,
+      "poang": 32.4,
       "vikt": {
-        "bredd": 2.06,
+        "bredd": 1.917,
         "regioner": {
-          "afrika": 2,
+          "afrika": 1,
+          "europa": 5,
+          "asien": 7,
           "sverige": 4,
           "mellanostern": 2,
           "latinamerika": 1,
-          "asien": 7,
-          "europa": 5,
           "usa": 3,
           "norden": 1
         },
-        "timmar": 4,
+        "timmar": 5,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 25,
+      "antal_kallor": 24,
       "har_primarkalla": false,
       "senast": "2026-12-23T09:05:51+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJEe37eEDJrDUixdH4zG, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJK816LwK9jDziKtKLBM, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.731,
+      "sammanhang": 0.719,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -267,85 +331,57 @@
               "url": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
               "tid": 1798016751.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "Clint Eastwood, famed actor and Oscar-winning director, dies at 96",
-              "url": "https://nation.africa/kenya/news/world/clint-eastwood-famed-actor-and-oscar-winning-director-dies-at-96-11258498",
-              "tid": 1797999763.0,
-              "statskontrollerad": false
             }
           ],
-          "sverige": [
+          "europa": [
             {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
-              "url": "https://www.svt.se/kultur/hollywood-sorjer-clint-eastwood-han-formade-amerikansk-film",
-              "tid": 1798007749.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Hollywood monument Clint Eastwood has died",
+              "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798012620.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "CHATT: Hur minns du Clint Eastwood?",
-              "url": "https://www.expressen.se/noje/chatt-hur-minns-du-clint-eastwood/",
-              "tid": 1798004434.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Clint Eastwood, a compassionate conservative who ditched Trump",
+              "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+              "tid": 1797993694.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "CHATT: Hur minns du Clint Eastwood?",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/53nQxO/chatt-hur-minns-du-clint-eastwood?utm_medium=rss",
-              "tid": 1798003782.0,
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+              "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+              "tid": 1797991629.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "“Det fanns ingen annan Clint Eastwood”",
-              "url": "https://www.dn.se/kultur/det-fanns-ingen-annan-clint-eastwood/",
-              "tid": 1798000931.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-              "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-              "tid": 1798003928.0,
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Clint Eastwood, actor and director, 1930-2026",
+              "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
+              "tid": 1797993235.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Clint Eastwood: The Hollywood star who redefined the American western",
-              "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/23/clint-eastwood-obituary-the-hollywood-star-who-redefined-the-american-western/",
-              "tid": 1797996946.0,
-              "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "El amor (y las deudas) de Clint Eastwood con México",
-              "url": "https://elpais.com/mexico/2026-12-23/el-amor-y-las-deudas-de-clint-eastwood-con-mexico.html",
-              "tid": 1798002387.0,
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Hollywood icon Clint Eastwood dies at 96",
+              "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
+              "tid": 1797992010.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Arnold Schwarzenegger, Hilary Swank, Steven Spielberg and more pay tribute to Clint Eastwood after his death",
-              "url": "https://www.channelnewsasia.com/lifestyle/entertainment/clint-eastwood-death-tributes-steven-spielberg-arnold-schwarzenegger-6733391",
-              "tid": 1798001940.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump remembers Clint Eastwood by sharing his well-known empty chair Obama speech from 2012",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-remembers-clint-eastwood-by-sharing-his-well-known-empty-chair-obama-speech-from-2012-101798010783953.html",
+              "tid": 1798011373.0,
               "statskontrollerad": false
             },
             {
@@ -397,45 +433,65 @@
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "sverige": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-              "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797998460.0,
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
+              "url": "https://www.svt.se/kultur/hollywood-sorjer-clint-eastwood-han-formade-amerikansk-film",
+              "tid": 1798007749.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Clint Eastwood, a compassionate conservative who ditched Trump",
-              "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-              "tid": 1797993694.0,
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "CHATT: Hur minns du Clint Eastwood?",
+              "url": "https://www.expressen.se/noje/chatt-hur-minns-du-clint-eastwood/",
+              "tid": 1798004434.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-              "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-              "tid": 1797991629.0,
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "CHATT: Hur minns du Clint Eastwood?",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/53nQxO/chatt-hur-minns-du-clint-eastwood?utm_medium=rss",
+              "tid": 1798003782.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Clint Eastwood, actor and director, 1930-2026",
-              "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
-              "tid": 1797993235.0,
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "”Det fanns ingen annan Clint Eastwood”",
+              "url": "https://www.dn.se/kultur/det-fanns-ingen-annan-clint-eastwood/",
+              "tid": 1798000931.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+              "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+              "tid": 1798003928.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Hollywood icon Clint Eastwood dies at 96",
-              "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html",
-              "tid": 1797992010.0,
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Clint Eastwood: The Hollywood star who redefined the American western",
+              "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/23/clint-eastwood-obituary-the-hollywood-star-who-redefined-the-american-western/",
+              "tid": 1797996946.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "El amor (y las deudas) de Clint Eastwood con México",
+              "url": "https://elpais.com/mexico/2026-12-23/el-amor-y-las-deudas-de-clint-eastwood-con-mexico.html",
+              "tid": 1798002387.0,
               "statskontrollerad": false
             }
           ],
@@ -530,6 +586,30 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Deutsche Welle",
+          "rubrik": "Hollywood monument Clint Eastwood has died",
+          "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798012620.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump remembers Clint Eastwood by sharing his well-known empty chair Obama speech from 2012",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-remembers-clint-eastwood-by-sharing-his-well-known-empty-chair-obama-speech-from-2012-101798010783953.html",
+          "tid": 1798011373.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "SVT Nyheter",
           "rubrik": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
           "url": "https://www.svt.se/kultur/hollywood-sorjer-clint-eastwood-han-formade-amerikansk-film",
@@ -587,42 +667,6 @@
           "land": "ES",
           "region": "latinamerika",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Arnold Schwarzenegger, Hilary Swank, Steven Spielberg and more pay tribute to Clint Eastwood after his death",
-          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/clint-eastwood-death-tributes-steven-spielberg-arnold-schwarzenegger-6733391",
-          "tid": 1798001940.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nation (Kenya)",
-          "rubrik": "Clint Eastwood, famed actor and Oscar-winning director, dies at 96",
-          "url": "https://nation.africa/kenya/news/world/clint-eastwood-famed-actor-and-oscar-winning-director-dies-at-96-11258498",
-          "tid": 1797999763.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797998460.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -759,7 +803,7 @@
         },
         {
           "namn": "Dagens Nyheter",
-          "rubrik": "“Det fanns ingen annan Clint Eastwood”",
+          "rubrik": "”Det fanns ingen annan Clint Eastwood”",
           "url": "https://www.dn.se/kultur/det-fanns-ingen-annan-clint-eastwood/",
           "tid": 1798000931.0,
           "betalvagg": true,
@@ -843,268 +887,12 @@
       "data": null
     },
     {
-      "id": "8415fadedf",
-      "amnen": [
-        "halvledare"
-      ],
-      "amnen_sektion": [
-        "halvledare"
-      ],
-      "poang": 32.3,
-      "vikt": {
-        "bredd": 0.399,
-        "regioner": {
-          "asien": 3,
-          "usa": 4,
-          "mellanostern": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T05:13:50+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJEe3796R5zKKzoATBpV, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.667,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
-              "url": "https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html",
-              "tid": 1797992296.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "China’s scrappy AI industry rewires for a world without Nvidia chips",
-              "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/china-ai-industry-without-nvidia/",
-              "tid": 1797990420.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US chips powered Iranian drones that attacked American forces",
-              "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
-              "tid": 1797979800.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-              "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-              "tid": 1797987410.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
-              "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
-              "tid": 1797985723.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-              "tid": 1797973205.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Information",
-              "land": "US",
-              "rubrik": "How Smugglers Found New Ways to Get Nvidia Chips into China",
-              "url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
-              "tid": 1797948041.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Nvidia chips 'found in Iranian drones' used to attack US troops",
-              "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/",
-              "tid": 1798002830.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-              "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-              "tid": 1797987410.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "New York Post",
-              "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
-              "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
-              "tid": 1797985723.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-              "tid": 1797973205.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
-          "url": "https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html",
-          "tid": 1797992296.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "China’s scrappy AI industry rewires for a world without Nvidia chips",
-          "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/china-ai-industry-without-nvidia/",
-          "tid": 1797990420.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-          "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-          "tid": 1797987410.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "New York Post",
-          "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
-          "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
-          "tid": 1797985723.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US chips powered Iranian drones that attacked American forces",
-          "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
-          "tid": 1797979800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-          "tid": 1797973205.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Information",
-          "rubrik": "How Smugglers Found New Ways to Get Nvidia Chips into China",
-          "url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
-          "tid": 1797948041.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Nvidia chips 'found in Iranian drones' used to attack US troops",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/",
-          "tid": 1798002830.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "011b178733",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 31.8,
+      "poang": 32.0,
       "vikt": {
         "bredd": 0.76,
         "regioner": {
@@ -1115,7 +903,7 @@
           "usa": 1,
           "mellanostern": 1
         },
-        "timmar": 37,
+        "timmar": 38,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1129,7 +917,7 @@
       "senast": "2026-12-23T04:47:26+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJEe37eX3LBU4rH1fknU, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJK817aggGrqwk1LHJDZ, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1379,6 +1167,223 @@
       "data": null
     },
     {
+      "id": "8415fadedf",
+      "amnen": [
+        "halvledare",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "halvledare"
+      ],
+      "poang": 31.5,
+      "vikt": {
+        "bredd": 0.321,
+        "regioner": {
+          "asien": 2,
+          "usa": 3,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T05:13:50+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiJK818aJngNXwhj3Jm4q, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.871,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
+              "url": "https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html",
+              "tid": 1797992296.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US chips powered Iranian drones that attacked American forces",
+              "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+              "tid": 1797979800.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+              "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+              "tid": 1797987410.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+              "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
+              "tid": 1797985723.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+              "tid": 1797973205.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Nvidia chips 'found in Iranian drones' used to attack US troops",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/",
+              "tid": 1798002830.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+              "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+              "tid": 1797987410.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "New York Post",
+              "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+              "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
+              "tid": 1797985723.0,
+              "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+              "tid": 1797973205.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report",
+          "url": "https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html",
+          "tid": 1797992296.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+          "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+          "tid": 1797987410.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+          "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
+          "tid": 1797985723.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US chips powered Iranian drones that attacked American forces",
+          "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+          "tid": 1797979800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "tid": 1797973205.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Nvidia chips 'found in Iranian drones' used to attack US troops",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/",
+          "tid": 1798002830.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "9fab232fd6",
       "amnen": [
         "rymd"
@@ -1386,7 +1391,7 @@
       "amnen_sektion": [
         "rymd"
       ],
-      "poang": 31.0,
+      "poang": 31.1,
       "vikt": {
         "bredd": 0.657,
         "regioner": {
@@ -1395,7 +1400,7 @@
           "usa": 3,
           "asien": 4
         },
-        "timmar": 39,
+        "timmar": 40,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1851,201 +1856,403 @@
       "data": null
     },
     {
-      "id": "3f4279b380",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 29.7,
+      "id": "07ec5ef742",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 29.5,
       "vikt": {
-        "bredd": 0.491,
+        "bredd": 1.802,
         "regioner": {
-          "mellanostern": 1,
-          "usa": 2,
-          "afrika": 1,
-          "asien": 2,
-          "europa": 1
+          "mellanostern": 3,
+          "europa": 5,
+          "usa": 10,
+          "asien": 6,
+          "latinamerika": 2,
+          "norden": 1
         },
-        "timmar": 85,
+        "timmar": 3,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 7,
+      "antal_kallor": 27,
       "har_primarkalla": false,
-      "senast": "2026-12-23T04:54:18+00:00",
+      "senast": "2026-12-23T06:46:29+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.685,
+      "sammanhang": 0.593,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika",
           "asien",
           "europa",
+          "latinamerika",
           "mellanostern",
+          "norden",
           "usa"
         ],
         "per_region": {
           "mellanostern": [
             {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
+              "url": "https://www.al-monitor.com/originals/2026/12/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump",
+              "tid": 1798008389.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
-              "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-              "tid": 1798001658.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-              "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-              "tid": 1797999167.0,
+              "rubrik": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+              "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+              "tid": 1797990585.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-              "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-              "tid": 1797972522.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "US Homeland Security gives Somali refugees two months to leave",
-              "url": "https://nation.africa/kenya/news/africa/us-homeland-security-gives-somali-refugees-two-months-to-leave-11258496",
-              "tid": 1797998341.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
-              "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
-              "tid": 1797990435.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US Homeland Security gives Somali refugees two months to leave",
-              "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
-              "tid": 1797984023.0,
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Israel's Eisenkot meets Trump for first talks",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
+              "tid": 1797979257.0,
               "statskontrollerad": false
             }
           ],
           "europa": [
             {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+              "tid": 1798006528.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The Guardian",
               "land": "GB",
-              "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
-              "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-              "tid": 1797987317.0,
+              "rubrik": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+              "tid": 1797987566.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+              "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+              "tid": 1797986380.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Trump meets new Israeli PM Eisenkot for first time",
+              "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797978120.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Trump says 'no immediate plan' on Iran as Eisenkot hails him Israel's 'best friend'",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
+              "tid": 1797987060.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+              "tid": 1798006274.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
+              "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
+              "tid": 1798005317.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
+              "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+              "tid": 1797995467.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Daily Caller",
+              "land": "US",
+              "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+              "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+              "tid": 1797993427.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+              "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+              "tid": 1797989562.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+              "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+              "tid": 1797988967.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+              "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+              "tid": 1797987148.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+              "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+              "tid": 1797978801.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+              "tid": 1798006604.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+              "tid": 1797986753.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
+              "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
+              "tid": 1798005428.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
+              "url": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+              "tid": 1798004023.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+              "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
+              "tid": 1797992340.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+              "tid": 1797988980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Eisenkot calls Trump Israel’s ‘best friend’ after chalking out strategy on Iran, Syria at Mar-a-Lago",
+              "url": "https://www.hindustantimes.com/world-news/eisenkot-calls-trump-israel-s-best-friend-after-chalking-out-strategy-on-iran-syria-at-maralago-101797987756303.html",
+              "tid": 1797988285.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+              "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1797982413.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataque sobre Irán",
+              "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+              "tid": 1797987750.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "El Tiempo",
+              "land": "CO",
+              "rubrik": "Donald Trump y el nuevo primer ministro de Israel, Gadi Eisenkot, muestran su sintonía en primer encuentro en Estados Unidos; ¿de qué hablaron?",
+              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-el-nuevo-primer-ministro-de-israel-gadi-eisenkot-muestran-su-sintonia-en-primer-encuentro-en-estados-unidos-de-que-hablaron-3611357",
+              "tid": 1797986426.0,
+              "statskontrollerad": false
+            }
+          ],
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+              "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
+              "tid": 1797984055.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": {
-          "mitten": [
+          "bla": [
             {
-              "kalla": "The Hill",
-              "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-              "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-              "tid": 1797999167.0,
-              "lutning": "mitten"
+              "kalla": "NPR",
+              "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+              "tid": 1798006274.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "Axios",
+              "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+              "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+              "tid": 1797987148.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+              "tid": 1798006604.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+              "tid": 1797986753.0,
+              "lutning": "lutar_vanster"
             }
           ],
           "rod": [
             {
-              "kalla": "Fox News",
-              "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-              "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-              "tid": 1797972522.0,
+              "kalla": "New York Post",
+              "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
+              "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
+              "tid": 1798005317.0,
               "lutning": "hoger"
+            },
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+              "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+              "tid": 1797993427.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+              "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+              "tid": 1797989562.0,
+              "lutning": "lutar_hoger"
+            },
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+              "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+              "tid": 1797978801.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
+              "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+              "tid": 1797995467.0,
+              "lutning": "mitten"
+            },
+            {
+              "kalla": "The Hill",
+              "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+              "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+              "tid": 1797988967.0,
+              "lutning": "mitten"
             }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
+      "reserv_rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
       "kallor": [
         {
-          "namn": "Al Jazeera",
-          "rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
-          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-          "tid": 1798001658.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-          "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-          "tid": 1797999167.0,
+          "namn": "Al-Monitor",
+          "rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
+          "url": "https://www.al-monitor.com/originals/2026/12/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump",
+          "tid": 1798008389.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
-          "region": "usa",
+          "region": "mellanostern",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Nation (Kenya)",
-          "rubrik": "US Homeland Security gives Somali refugees two months to leave",
-          "url": "https://nation.africa/kenya/news/africa/us-homeland-security-gives-somali-refugees-two-months-to-leave-11258496",
-          "tid": 1797998341.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
-          "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
-          "tid": 1797990435.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-          "tid": 1797987317.0,
+          "namn": "BBC World",
+          "rubrik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "tid": 1798006528.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
           "region": "europa",
-          "agare": "privat",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "tid": 1798006274.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "US Homeland Security gives Somali refugees two months to leave",
-          "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
-          "tid": 1797984023.0,
+          "rubrik": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
+          "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
+          "tid": 1798005428.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -2054,27 +2261,291 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Fox News",
-          "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-          "tid": 1797972522.0,
+          "namn": "New York Post",
+          "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
+          "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
+          "tid": 1798005317.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
           "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
+          "url": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+          "tid": 1798004023.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNBC",
+          "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "tid": 1797995467.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Daily Caller",
+          "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+          "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+          "tid": 1797993427.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+          "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
+          "tid": 1797992340.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "tid": 1797990585.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Washington Examiner",
+          "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
+          "tid": 1797989562.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+          "tid": 1797988980.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+          "tid": 1797988967.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Eisenkot calls Trump Israel’s ‘best friend’ after chalking out strategy on Iran, Syria at Mar-a-Lago",
+          "url": "https://www.hindustantimes.com/world-news/eisenkot-calls-trump-israel-s-best-friend-after-chalking-out-strategy-on-iran-syria-at-maralago-101797987756303.html",
+          "tid": 1797988285.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataque sobre Irán",
+          "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+          "tid": 1797987750.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "tid": 1797987566.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "tid": 1797987148.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El Tiempo",
+          "rubrik": "Donald Trump y el nuevo primer ministro de Israel, Gadi Eisenkot, muestran su sintonía en primer encuentro en Estados Unidos; ¿de qué hablaron?",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-el-nuevo-primer-ministro-de-israel-gadi-eisenkot-muestran-su-sintonia-en-primer-encuentro-en-estados-unidos-de-que-hablaron-3611357",
+          "tid": 1797986426.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CO",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+          "tid": 1797986380.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NRK",
+          "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+          "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
+          "tid": 1797984055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Israel's Eisenkot meets Trump for first talks",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
+          "tid": 1797979257.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+          "tid": 1797978801.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Trump meets new Israeli PM Eisenkot for first time",
+          "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797978120.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "tid": 1798006604.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Trump says 'no immediate plan' on Iran as Eisenkot hails him Israel's 'best friend'",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
+          "tid": 1797987060.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+          "tid": 1797986753.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+          "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1797982413.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
+        "sv": 2,
         "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "troligen hopslagna händelser"
       ],
       "data": null
     },
@@ -2719,1080 +3190,7 @@
       "data": null
     },
     {
-      "id": "07ec5ef742",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 28.9,
-      "vikt": {
-        "bredd": 1.861,
-        "regioner": {
-          "mellanostern": 3,
-          "europa": 5,
-          "usa": 10,
-          "asien": 7,
-          "latinamerika": 2,
-          "norden": 1
-        },
-        "timmar": 2,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 28,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T06:46:29+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.588,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "norden",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
-              "url": "https://www.al-monitor.com/originals/2026/12/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump",
-              "tid": 1798008389.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-              "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-              "tid": 1797990585.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Israel's Eisenkot meets Trump for first talks",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
-              "tid": 1797979257.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-              "tid": 1798006528.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-              "tid": 1797987566.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-              "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-              "tid": 1797986380.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Trump meets new Israeli PM Eisenkot for first time",
-              "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797978120.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Trump says 'no immediate plan' on Iran as Eisenkot hails him Israel's 'best friend'",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
-              "tid": 1797987060.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-              "tid": 1798006274.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
-              "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
-              "tid": 1798005317.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
-              "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-              "tid": 1797995467.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
-              "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
-              "tid": 1797993427.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
-              "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
-              "tid": 1797989562.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-              "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-              "tid": 1797988967.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-              "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-              "tid": 1797987148.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-              "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-              "tid": 1797978801.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-              "tid": 1798006604.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-              "tid": 1797986753.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
-              "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
-              "tid": 1798005428.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-              "url": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
-              "tid": 1798004023.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
-              "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
-              "tid": 1797992340.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
-              "tid": 1797988980.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Eisenkot calls Trump Israel’s ‘best friend’ after chalking out strategy on Iran, Syria at Mar-a-Lago",
-              "url": "https://www.hindustantimes.com/world-news/eisenkot-calls-trump-israel-s-best-friend-after-chalking-out-strategy-on-iran-syria-at-maralago-101797987756303.html",
-              "tid": 1797988285.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump and Israel’s new leader begin talks, opening new chapter in ties",
-              "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
-              "tid": 1797987480.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
-              "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1797982413.0,
-              "statskontrollerad": true
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataque sobre Irán",
-              "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
-              "tid": 1797987750.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "El Tiempo",
-              "land": "CO",
-              "rubrik": "Donald Trump y el nuevo primer ministro de Israel, Gadi Eisenkot, muestran su sintonía en primer encuentro en Estados Unidos; ¿de qué hablaron?",
-              "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-el-nuevo-primer-ministro-de-israel-gadi-eisenkot-muestran-su-sintonia-en-primer-encuentro-en-estados-unidos-de-que-hablaron-3611357",
-              "tid": 1797986426.0,
-              "statskontrollerad": false
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
-              "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
-              "tid": 1797984055.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-              "tid": 1798006274.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "Axios",
-              "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-              "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-              "tid": 1797987148.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-              "tid": 1798006604.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-              "tid": 1797986753.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "New York Post",
-              "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
-              "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
-              "tid": 1798005317.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
-              "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
-              "tid": 1797993427.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
-              "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
-              "tid": 1797989562.0,
-              "lutning": "lutar_hoger"
-            },
-            {
-              "kalla": "Fox News",
-              "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-              "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-              "tid": 1797978801.0,
-              "lutning": "hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
-              "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-              "tid": 1797995467.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Hill",
-              "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-              "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-              "tid": 1797988967.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
-      "kallor": [
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
-          "url": "https://www.al-monitor.com/originals/2026/12/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump",
-          "tid": 1798008389.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "tid": 1798006528.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-          "tid": 1798006274.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
-          "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
-          "tid": 1798005428.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "New York Post",
-          "rubrik": "Trump says no ‘immediate situation’ requires military action in Cuba",
-          "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
-          "tid": 1798005317.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-          "url": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
-          "tid": 1798004023.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Trump says 'no immediate plan' for new military action against Iran",
-          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-          "tid": 1797995467.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
-          "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
-          "tid": 1797993427.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
-          "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
-          "tid": 1797992340.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "tid": 1797990585.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Washington Examiner",
-          "rubrik": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
-          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
-          "tid": 1797989562.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
-          "tid": 1797988980.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-          "tid": 1797988967.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Eisenkot calls Trump Israel’s ‘best friend’ after chalking out strategy on Iran, Syria at Mar-a-Lago",
-          "url": "https://www.hindustantimes.com/world-news/eisenkot-calls-trump-israel-s-best-friend-after-chalking-out-strategy-on-iran-syria-at-maralago-101797987756303.html",
-          "tid": 1797988285.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataque sobre Irán",
-          "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
-          "tid": 1797987750.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-          "tid": 1797987566.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump and Israel’s new leader begin talks, opening new chapter in ties",
-          "url": "https://www.japantimes.co.jp/news/2026/12/23/world/trump-eisenkot-israel-leader-talks/",
-          "tid": 1797987480.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-          "tid": 1797987148.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El Tiempo",
-          "rubrik": "Donald Trump y el nuevo primer ministro de Israel, Gadi Eisenkot, muestran su sintonía en primer encuentro en Estados Unidos; ¿de qué hablaron?",
-          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-el-nuevo-primer-ministro-de-israel-gadi-eisenkot-muestran-su-sintonia-en-primer-encuentro-en-estados-unidos-de-que-hablaron-3611357",
-          "tid": 1797986426.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CO",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-          "tid": 1797986380.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NRK",
-          "rubrik": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
-          "url": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
-          "tid": 1797984055.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Israel's Eisenkot meets Trump for first talks",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
-          "tid": 1797979257.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-          "tid": 1797978801.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Trump meets new Israeli PM Eisenkot for first time",
-          "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797978120.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-          "tid": 1798006604.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Trump says 'no immediate plan' on Iran as Eisenkot hails him Israel's 'best friend'",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
-          "tid": 1797987060.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-          "tid": 1797986753.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
-          "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1797982413.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "troligen hopslagna händelser"
-      ],
-      "data": null
-    },
-    {
-      "id": "868b8a8634",
-      "amnen": [
-        "energi",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "energi",
-        "usa"
-      ],
-      "poang": 28.6,
-      "vikt": {
-        "bredd": 0.434,
-        "regioner": {
-          "asien": 5,
-          "usa": 7
-        },
-        "timmar": 76,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 12,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T05:31:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.492,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Trump names energy official Jarrod Agen as White House communications director",
-              "url": "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536",
-              "tid": 1798003860.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump names Jarrod Agen as new communications director",
-              "url": "https://www.straitstimes.com/world/united-states/trump-names-jarrod-agen-as-new-communications-director",
-              "tid": 1797993720.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump plans to use Red Cross site for White House offices",
-              "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/",
-              "tid": 1797992700.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump names Jarrod Agen as new White House communications director, replacing Steven Cheung",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-names-jarrod-agen-as-new-white-house-communications-director-replacing-steven-cheung-101797974357432.html",
-              "tid": 1797976223.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump says American Red Cross building to become part of White House",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
-              "tid": 1797961346.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Trump taps Jarrod Agen as next White House communications director",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
-              "tid": 1797996900.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Daily Caller",
-              "land": "US",
-              "rubrik": "Trump Shakes Up White House Communications With Unconventional Pick",
-              "url": "https://dailycaller.com/2026/12/22/trump-jarrod-agen-white-house-communications-director-steven-cheung",
-              "tid": 1797967948.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Exclusive: Trump names Jarrod Agen as White House communications director",
-              "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-              "tid": 1797964363.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-              "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-              "tid": 1797962836.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-              "tid": 1797981188.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-              "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-              "tid": 1797976140.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "White House picks energy adviser as communications director",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/jarrod-agen-named-white-house-communications-director/",
-              "tid": 1797969023.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Trump taps Jarrod Agen as next White House communications director",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
-              "tid": 1797996900.0,
-              "lutning": "lutar_hoger"
-            },
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Trump Shakes Up White House Communications With Unconventional Pick",
-              "url": "https://dailycaller.com/2026/12/22/trump-jarrod-agen-white-house-communications-director-steven-cheung",
-              "tid": 1797967948.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "Fox News",
-              "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-              "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-              "tid": 1797962836.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Exclusive: Trump names Jarrod Agen as White House communications director",
-              "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-              "tid": 1797964363.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-              "tid": 1797981188.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The Washington Post",
-              "rubrik": "White House picks energy adviser as communications director",
-              "url": "https://www.washingtonpost.com/politics/2026/12/22/jarrod-agen-named-white-house-communications-director/",
-              "tid": 1797969023.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-              "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-              "tid": 1797976140.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump names energy official Jarrod Agen as White House communications director",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "Trump names energy official Jarrod Agen as White House communications director",
-          "url": "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536",
-          "tid": 1798003860.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Washington Examiner",
-          "rubrik": "Trump taps Jarrod Agen as next White House communications director",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
-          "tid": 1797996900.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump names Jarrod Agen as new communications director",
-          "url": "https://www.straitstimes.com/world/united-states/trump-names-jarrod-agen-as-new-communications-director",
-          "tid": 1797993720.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump plans to use Red Cross site for White House offices",
-          "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/trump-red-cross-white-house/",
-          "tid": 1797992700.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump names Jarrod Agen as new White House communications director, replacing Steven Cheung",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-names-jarrod-agen-as-new-white-house-communications-director-replacing-steven-cheung-101797974357432.html",
-          "tid": 1797976223.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Daily Caller",
-          "rubrik": "Trump Shakes Up White House Communications With Unconventional Pick",
-          "url": "https://dailycaller.com/2026/12/22/trump-jarrod-agen-white-house-communications-director-steven-cheung",
-          "tid": 1797967948.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Exclusive: Trump names Jarrod Agen as White House communications director",
-          "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-          "tid": 1797964363.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-          "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-          "tid": 1797962836.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump says American Red Cross building to become part of White House",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
-          "tid": 1797961346.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-          "tid": 1797981188.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it",
-          "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556?mod=rss_socialpoliticsfeed",
-          "tid": 1797976140.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "White House picks energy adviser as communications director",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/jarrod-agen-named-white-house-communications-director/",
-          "tid": 1797969023.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "b0efd9cd3a",
+      "id": "dd73dcb98c",
       "amnen": [],
       "amnen_sektion": [],
       "poang": 28.6,
@@ -3876,8 +3274,8 @@
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
@@ -3963,8 +3361,7 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -3983,7 +3380,7 @@
           "afrika": 2,
           "europa": 1
         },
-        "timmar": 90,
+        "timmar": 91,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4090,10 +3487,154 @@
       "data": null
     },
     {
+      "id": "0af3e59f8f",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 28.5,
+      "vikt": {
+        "bredd": 0.373,
+        "regioner": {
+          "afrika": 1,
+          "latinamerika": 1,
+          "europa": 2
+        },
+        "timmar": 85,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T07:32:43+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.611,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "europa",
+          "latinamerika"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Spain's Supreme Court upholds sexual assault conviction against ex-football boss Rubiales",
+              "url": "http://www.africanews.com/2026/12/23/spains-supreme-court-upholds-sexual-assault-conviction-against-ex-football-boss-rubiales/",
+              "tid": 1798011163.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+              "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+              "tid": 1797972764.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+              "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797957668.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+              "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+              "tid": 1797954455.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Spain's Supreme Court upholds sexual assault conviction against ex-football boss Rubiales",
+      "kallor": [
+        {
+          "namn": "Africanews",
+          "rubrik": "Spain's Supreme Court upholds sexual assault conviction against ex-football boss Rubiales",
+          "url": "http://www.africanews.com/2026/12/23/spains-supreme-court-upholds-sexual-assault-conviction-against-ex-football-boss-rubiales/",
+          "tid": 1798011163.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+          "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+          "tid": 1797972764.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797957668.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+          "tid": 1797954455.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: sexual",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "d927e27a73",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 28.3,
+      "poang": 28.4,
       "vikt": {
         "bredd": 0.807,
         "regioner": {
@@ -4103,7 +3644,7 @@
           "norden": 1,
           "usa": 1
         },
-        "timmar": 29,
+        "timmar": 30,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4278,6 +3819,437 @@
       "data": null
     },
     {
+      "id": "3f4279b380",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.3,
+      "vikt": {
+        "bredd": 0.348,
+        "regioner": {
+          "mellanostern": 1,
+          "usa": 2,
+          "asien": 2,
+          "europa": 1
+        },
+        "timmar": 86,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T04:54:18+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.676,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
+              "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+              "tid": 1798001658.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+              "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+              "tid": 1797999167.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+              "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+              "tid": 1797972522.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
+              "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
+              "tid": 1797990435.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+              "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+              "tid": 1797984023.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
+              "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+              "tid": 1797987317.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+              "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+              "tid": 1797999167.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+              "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+              "tid": 1797972522.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "tid": 1798001658.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+          "tid": 1797999167.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US Department of Homeland Security gives Somali refugees until February 15 to self-deport",
+          "url": "https://www.hindustantimes.com/world-news/us-department-of-homeland-security-gives-somali-refugees-until-february-15-to-self-deport-donald-trump-markwayne-mullin-marco-rubio-101797990075400.html",
+          "tid": 1797990435.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "tid": 1797987317.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US Homeland Security gives Somali refugees two months to leave",
+          "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+          "tid": 1797984023.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+          "tid": 1797972522.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "a66764a4d7",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 28.1,
+      "vikt": {
+        "bredd": 0.558,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 2,
+          "usa": 2,
+          "europa": 2
+        },
+        "timmar": 50,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 8,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T07:32:45+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.539,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Hezbollah supporters block routes in Beirut, steps up anti-government protests in Lebanon",
+              "url": "https://www.hindustantimes.com/world-news/hezbollah-block-routes-in-beirut-step-up-anti-government-protests-against-lebanese-government-lebanon-101798010429150.html",
+              "tid": 1798011165.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Hezbollah steps up anti-government protests in Lebanon",
+              "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
+              "tid": 1798008533.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+              "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+              "tid": 1798006032.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Hezbollah seeks to paralyse Beirut before Christmas as festive tree set ablaze",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
+              "tid": 1798007113.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Religion News Service",
+              "land": "US",
+              "rubrik": "Israel’s prime minister condemns anti-government protest that turned violent",
+              "url": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
+              "tid": 1797973574.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "What to Know About the Anti-Government Protests in Israel",
+              "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+              "tid": 1797972096.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+              "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
+              "tid": 1797959460.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "India bans foreigners from joining anti-government protests",
+              "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797925568.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Hezbollah supporters block routes in Beirut, steps up anti-government protests in Lebanon",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Hezbollah supporters block routes in Beirut, steps up anti-government protests in Lebanon",
+          "url": "https://www.hindustantimes.com/world-news/hezbollah-block-routes-in-beirut-step-up-anti-government-protests-against-lebanese-government-lebanon-101798010429150.html",
+          "tid": 1798011165.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Hezbollah steps up anti-government protests in Lebanon",
+          "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
+          "tid": 1798008533.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+          "tid": 1798006032.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Religion News Service",
+          "rubrik": "Israel’s prime minister condemns anti-government protest that turned violent",
+          "url": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
+          "tid": 1797973574.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
+          "tid": 1797959460.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797925568.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "What to Know About the Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+          "tid": 1797972096.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Hezbollah seeks to paralyse Beirut before Christmas as festive tree set ablaze",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
+          "tid": 1798007113.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "53525ef72c",
       "amnen": [],
       "amnen_sektion": [],
@@ -4446,7 +4418,7 @@
       "amnen_sektion": [
         "latinamerika"
       ],
-      "poang": 27.4,
+      "poang": 27.6,
       "vikt": {
         "bredd": 0.819,
         "regioner": {
@@ -4456,7 +4428,7 @@
           "latinamerika": 2,
           "mellanostern": 1
         },
-        "timmar": 23,
+        "timmar": 24,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4771,34 +4743,38 @@
       "data": null
     },
     {
-      "id": "a66764a4d7",
+      "id": "4174d2a449",
       "amnen": [
-        "varlden"
+        "geopolitik",
+        "usa"
       ],
-      "amnen_sektion": [],
-      "poang": 27.4,
+      "amnen_sektion": [
+        "geopolitik",
+        "usa"
+      ],
+      "poang": 27.3,
       "vikt": {
-        "bredd": 0.499,
+        "bredd": 0.299,
         "regioner": {
           "asien": 1,
-          "mellanostern": 2,
+          "europa": 1,
           "usa": 2,
-          "europa": 2
+          "mellanostern": 1
         },
-        "timmar": 49,
+        "timmar": 76,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 7,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-23T06:48:53+00:00",
+      "senast": "2026-12-22T23:12:52+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.499,
+      "sammanhang": 0.797,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4810,66 +4786,50 @@
         "per_region": {
           "asien": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Hezbollah steps up anti-government protests in Lebanon",
-              "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
-              "tid": 1798008533.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-              "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-              "tid": 1798006032.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Hezbollah seeks to paralyse Beirut ahead of Christmas as festive tree set ablaze",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
-              "tid": 1798007113.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Religion News Service",
-              "land": "US",
-              "rubrik": "Israel’s prime minister condemns anti-government protest that turned violent",
-              "url": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
-              "tid": 1797973574.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "What to Know About the Anti-Government Protests in Israel",
-              "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-              "tid": 1797972096.0,
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
+              "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+              "tid": 1797981172.0,
               "statskontrollerad": false
             }
           ],
           "europa": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-              "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
-              "tid": 1797959460.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US passes bill to ban prediction market bets on death and war",
+              "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+              "tid": 1797908157.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Defense News",
+              "land": "US",
+              "rubrik": "US House adopts ban on prediction markets for war and terrorism",
+              "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+              "tid": 1797886415.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "India bans foreigners from joining anti-government protests",
-              "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797925568.0,
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
+              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
+              "tid": 1797885199.0,
               "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "US Congress bans prediction platforms from allowing bets on war and terrorism",
+              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/prediction-market-ban-death-war-trump/",
+              "tid": 1797890777.0,
+              "statskontrollerad": true
             }
           ]
         },
@@ -4878,61 +4838,25 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Hezbollah steps up anti-government protests in Lebanon",
+      "reserv_rubrik": "US Congress passes bill to ban prediction market bets on war and death",
       "kallor": [
         {
-          "namn": "The Straits Times",
-          "rubrik": "Hezbollah steps up anti-government protests in Lebanon",
-          "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
-          "tid": 1798008533.0,
+          "namn": "South China Morning Post",
+          "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
+          "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+          "tid": 1797981172.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
+          "land": "HK",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Al Jazeera",
-          "rubrik": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-          "tid": 1798006032.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Religion News Service",
-          "rubrik": "Israel’s prime minister condemns anti-government protest that turned violent",
-          "url": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
-          "tid": 1797973574.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "organisation",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
-          "tid": 1797959460.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "BBC World",
-          "rubrik": "India bans foreigners from joining anti-government protests",
-          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797925568.0,
+          "rubrik": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "tid": 1797908157.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -4941,10 +4865,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "What to Know About the Anti-Government Protests in Israel",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "tid": 1797972096.0,
+          "namn": "Defense News",
+          "rubrik": "US House adopts ban on prediction markets for war and terrorism",
+          "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+          "tid": 1797886415.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
+          "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
+          "tid": 1797885199.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -4954,9 +4890,9 @@
         },
         {
           "namn": "The National",
-          "rubrik": "Hezbollah seeks to paralyse Beirut ahead of Christmas as festive tree set ablaze",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
-          "tid": 1798007113.0,
+          "rubrik": "US Congress bans prediction platforms from allowing bets on war and terrorism",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/prediction-market-ban-death-war-trump/",
+          "tid": 1797890777.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -5172,188 +5108,17 @@
       "data": null
     },
     {
-      "id": "4174d2a449",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 27.2,
-      "vikt": {
-        "bredd": 0.299,
-        "regioner": {
-          "asien": 1,
-          "europa": 1,
-          "usa": 2,
-          "mellanostern": 1
-        },
-        "timmar": 75,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T23:12:52+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.797,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
-              "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
-              "tid": 1797981172.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "US passes bill to ban prediction market bets on death and war",
-              "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-              "tid": 1797908157.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Defense News",
-              "land": "US",
-              "rubrik": "US House adopts ban on prediction markets for war and terrorism",
-              "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
-              "tid": 1797886415.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
-              "tid": 1797885199.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "US Congress bans prediction platforms from allowing bets on war and terrorism",
-              "url": "https://www.thenationalnews.com/future/technology/2026/12/21/prediction-market-ban-death-war-trump/",
-              "tid": 1797890777.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US Congress passes bill to ban prediction market bets on war and death",
-      "kallor": [
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "US Congress passes bill to ban prediction market bets on war and death",
-          "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
-          "tid": 1797981172.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "US passes bill to ban prediction market bets on death and war",
-          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-          "tid": 1797908157.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Defense News",
-          "rubrik": "US House adopts ban on prediction markets for war and terrorism",
-          "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
-          "tid": 1797886415.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Post",
-          "rubrik": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
-          "url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
-          "tid": 1797885199.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "US Congress bans prediction platforms from allowing bets on war and terrorism",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/21/prediction-market-ban-death-war-trump/",
-          "tid": 1797890777.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "6f617f2574",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.1,
+      "poang": 27.2,
       "vikt": {
         "bredd": 0.138,
         "regioner": {
           "asien": 2,
           "usa": 1
         },
-        "timmar": 53,
+        "timmar": 54,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5585,6 +5350,125 @@
       "data": null
     },
     {
+      "id": "c1a8b6df20",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.175,
+        "regioner": {
+          "asien": 2,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-22T21:34:48+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.765,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Serbia factory blast toll rises as Russia denies role",
+              "url": "https://www.hindustantimes.com/world-news/us-news/serbia-factory-blast-toll-rises-as-russia-denies-role-101797975288611.html",
+              "tid": 1797975288.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Death toll from Serbia's explosives factory blasts climbs to 20",
+              "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
+              "tid": 1797959914.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797944255.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Serbia factory blast toll rises as Russia denies role",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Serbia factory blast toll rises as Russia denies role",
+          "url": "https://www.hindustantimes.com/world-news/us-news/serbia-factory-blast-toll-rises-as-russia-denies-role-101797975288611.html",
+          "tid": 1797975288.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Death toll from Serbia's explosives factory blasts climbs to 20",
+          "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
+          "tid": 1797959914.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797944255.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "a65e636f9b",
       "amnen": [
         "noje"
@@ -5592,13 +5476,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 25.0,
+      "poang": 25.1,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 63,
+        "timmar": 64,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5684,121 +5568,19 @@
       "data": null
     },
     {
-      "id": "ce18ef0789",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 24.0,
-      "vikt": {
-        "bredd": 0.19,
-        "regioner": {
-          "europa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 22,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-22T09:00:02+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.721,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-              "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-              "tid": 1797930002.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Dangerous traffic pollution halved in UK in a decade",
-              "url": "https://www.thenationalnews.com/climate/environment/2026/12/22/dangerous-traffic-pollution-halved-in-uk-in-a-decade/",
-              "tid": 1797930000.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-      "kallor": [
-        {
-          "namn": "The Guardian",
-          "rubrik": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-          "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-          "tid": 1797930002.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Dangerous traffic pollution halved in UK in a decade",
-          "url": "https://www.thenationalnews.com/climate/environment/2026/12/22/dangerous-traffic-pollution-halved-in-uk-in-a-decade/",
-          "tid": 1797930000.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "59632aee07",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 23.6,
+      "poang": 23.8,
       "vikt": {
         "bredd": 0.103,
         "regioner": {
           "usa": 2,
           "asien": 1
         },
-        "timmar": 25,
+        "timmar": 26,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5917,13 +5699,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.4,
+      "poang": 22.5,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6013,13 +5795,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.6,
+      "poang": 20.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 22,
+        "timmar": 23,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6112,13 +5894,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.4,
+      "poang": 20.6,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6212,13 +5994,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.4,
+      "poang": 20.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6309,13 +6091,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 20.0,
+      "poang": 20.2,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6409,13 +6191,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 19.8,
+      "poang": 20.1,
       "vikt": {
         "bredd": 0.262,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6762,6 +6544,88 @@
       "data": null
     },
     {
+      "id": "aaadd2c7f2",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 12.3,
+      "vikt": {
+        "bredd": 0.077,
+        "regioner": {
+          "sverige": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T08:02:18+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Så minskar du risken att andas in föroreningarna från levande ljus",
+              "url": "https://www.dn.se/sverige/sa-minskar-du-risken-att-andas-in-fororeningarna-fran-levande-ljus/",
+              "tid": 1798012938.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Så minskar du risken att andas in föroreningarna från levande ljus",
+      "kallor": [
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Så minskar du risken att andas in föroreningarna från levande ljus",
+          "url": "https://www.dn.se/sverige/sa-minskar-du-risken-att-andas-in-fororeningarna-fran-levande-ljus/",
+          "tid": 1798012938.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
       "id": "2dbf577f10",
       "amnen": [
         "geopolitik",
@@ -6930,7 +6794,7 @@
       "data": null
     },
     {
-      "id": "e88dbdc4ee",
+      "id": "0b94190488",
       "amnen": [
         "norden",
         "sverige",
@@ -6954,7 +6818,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-23T06:26:12+00:00",
+      "senast": "2026-12-23T07:55:31+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6967,11 +6831,11 @@
         "per_region": {
           "norden": [
             {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "No weather surprises likely as drivers hit the road ahead of Christmas",
-              "url": "https://yle.fi/a/74-20263810?origin=rss",
-              "tid": 1798007172.0,
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Nye siktelser i Betew-drapet",
+              "url": "https://www.nrk.no/artikkel/nye-siktelser-i-betew-drapet-1536824",
+              "tid": 1798012531.0,
               "statskontrollerad": false
             }
           ]
@@ -6981,97 +6845,16 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "No weather surprises likely as drivers hit the road ahead of Christmas",
+      "reserv_rubrik": "Nye siktelser i Betew-drapet",
       "kallor": [
         {
-          "namn": "Yle News",
-          "rubrik": "No weather surprises likely as drivers hit the road ahead of Christmas",
-          "url": "https://yle.fi/a/74-20263810?origin=rss",
-          "tid": 1798007172.0,
+          "namn": "NRK",
+          "rubrik": "Nye siktelser i Betew-drapet",
+          "url": "https://www.nrk.no/artikkel/nye-siktelser-i-betew-drapet-1536824",
+          "tid": 1798012531.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FI",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "c49933e513",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T06:00:46+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "Yle News",
-              "land": "FI",
-              "rubrik": "Watch: Santa's sleigh departs from Finnish Lapland",
-              "url": "https://yle.fi/a/74-20263690?origin=rss",
-              "tid": 1798005646.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Watch: Santa's sleigh departs from Finnish Lapland",
-      "kallor": [
-        {
-          "namn": "Yle News",
-          "rubrik": "Watch: Santa's sleigh departs from Finnish Lapland",
-          "url": "https://yle.fi/a/74-20263690?origin=rss",
-          "tid": 1798005646.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FI",
+          "land": "NO",
           "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
@@ -7108,7 +6891,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 70,
+      "artiklar": 71,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -7126,13 +6909,13 @@
     {
       "id": "yle",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
     },
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 46,
+      "artiklar": 44,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -7150,7 +6933,7 @@
     {
       "id": "fi",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://www.fi.se/sv/publicerat/nyheter/"
     },
     {
@@ -7168,7 +6951,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -7210,7 +6993,7 @@
     {
       "id": "dw",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 25,
       "url": "https://rss.dw.com/rdf/rss-en-all"
     },
     {
@@ -7246,13 +7029,13 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 20,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 38,
+      "artiklar": 37,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -7312,7 +7095,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 41,
+      "artiklar": 40,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -7346,7 +7129,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 12,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -7382,7 +7165,7 @@
     {
       "id": "mit-tr",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://www.technologyreview.com/feed/"
     },
     {
@@ -7394,13 +7177,13 @@
     {
       "id": "ars",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 15,
       "url": "https://feeds.arstechnica.com/arstechnica/index"
     },
     {
       "id": "techcrunch",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 15,
       "url": "https://techcrunch.com/feed/"
     },
     {
@@ -7429,7 +7212,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 22,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -7459,7 +7242,7 @@
     {
       "id": "breaking-defense",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 5,
       "url": "https://breakingdefense.com/feed/"
     },
     {
@@ -7511,13 +7294,13 @@
     {
       "id": "cyberscoop",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://cyberscoop.com/feed/"
     },
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 16,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -7529,7 +7312,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -7564,13 +7347,13 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 15,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -7641,7 +7424,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 21,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -7701,7 +7484,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 23,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -7713,19 +7496,18 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 17,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
       "id": "nation-ke",
-      "ok": true,
-      "artiklar": 24,
-      "url": "https://nation.africa/kenya/rss.xml"
+      "ok": false,
+      "fel": "HTTP Error 404: Not Found"
     },
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 77,
+      "artiklar": 76,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -7742,8 +7524,9 @@
     },
     {
       "id": "tehrantimes",
-      "ok": false,
-      "fel": "The read operation timed out"
+      "ok": true,
+      "artiklar": 4,
+      "url": "https://www.tehrantimes.com/rss"
     },
     {
       "id": "straitstimes",
@@ -7760,7 +7543,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 93,
+      "artiklar": 95,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -7795,7 +7578,7 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
@@ -7871,13 +7654,13 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 33,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
       "id": "hrw",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://www.hrw.org/rss/news"
     },
     {
@@ -7907,7 +7690,7 @@
     {
       "id": "mongabay",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 17,
       "url": "https://news.mongabay.com/feed/"
     },
     {
