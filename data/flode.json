@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-24T02:06:51.508383+00:00",
+  "skapad": "2026-12-24T02:42:02.501395+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -35,7 +35,7 @@
       "senast": "2026-12-24T01:38:07+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKjW6VhiFa9YeTyBoqhG, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKnBhiqcTXwsAwP8AWrS, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -576,11 +576,11 @@
       "senast": "2026-12-24T01:50:10+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKjW6WgpBRKpxChYp1Ka, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKnBhaeU8HhrGkMd1ZUN, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.797,
+      "sammanhang": 0.8,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -702,19 +702,19 @@
           ],
           "usa": [
             {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "Trump administration says the U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+              "tid": 1798068863.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "CNBC",
               "land": "US",
               "rubrik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
               "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
               "tid": 1798063969.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Trump says trade truce with China extended for 6 months — despite US’ gripes with country’s export restrictions",
-              "url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/",
-              "tid": 1798063942.0,
               "statskontrollerad": false
             },
             {
@@ -770,6 +770,22 @@
         "blind_flack": null,
         "grannar_svenska": true,
         "usa": {
+          "rod": [
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "Trump administration says the U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+              "tid": 1798068863.0,
+              "lutning": "lutar_hoger"
+            },
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Trump, Xi agree to six-month extension of US-China trade deal",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
+              "tid": 1798062965.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
           "mitten": [
             {
               "kalla": "CNBC",
@@ -791,22 +807,6 @@
               "url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
               "tid": 1798068180.0,
               "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "New York Post",
-              "rubrik": "Trump says trade truce with China extended for 6 months — despite US’ gripes with country’s export restrictions",
-              "url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/",
-              "tid": 1798063942.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Trump, Xi agree to six-month extension of US-China trade deal",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
-              "tid": 1798062965.0,
-              "lutning": "lutar_hoger"
             }
           ],
           "bla": [
@@ -896,6 +896,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Washington Times",
+          "rubrik": "Trump administration says the U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+          "tid": 1798068863.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Guardian",
           "rubrik": "US and China agree to extend trade truce for another six months",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
@@ -924,18 +936,6 @@
           "rubrik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
           "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
           "tid": 1798063969.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "New York Post",
-          "rubrik": "Trump says trade truce with China extended for 6 months — despite US’ gripes with country’s export restrictions",
-          "url": "https://nypost.com/2026/12/23/us-news/us-trade-truce-with-china-extended-for-6-months-trump-says/",
-          "tid": 1798063942.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -1096,12 +1096,13 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 36.9,
+      "poang": 37.7,
       "vikt": {
-        "bredd": 1.402,
+        "bredd": 1.481,
         "regioner": {
-          "asien": 5,
+          "asien": 6,
           "mellanostern": 3,
+          "usa": 1,
           "europa": 3,
           "latinamerika": 3,
           "afrika": 1
@@ -1113,16 +1114,16 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 15,
+      "antal_kallor": 17,
       "har_primarkalla": false,
-      "senast": "2026-12-24T01:54:19+00:00",
+      "senast": "2026-12-24T02:14:36+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKjW6XC5YJJZZ7VuoNbm, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKnBhaAMDxfzmBVE14sc, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.674,
+      "sammanhang": 0.663,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1130,10 +1131,19 @@
           "asien",
           "europa",
           "latinamerika",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "asien": [
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+              "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+              "tid": 1798078476.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "CNA",
               "land": "SG",
@@ -1199,6 +1209,16 @@
               "url": "https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/",
               "tid": 1798064475.0,
               "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+              "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+              "tid": 1798071417.0,
+              "statskontrollerad": false
             }
           ],
           "europa": [
@@ -1269,8 +1289,20 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Catherine Pollard sworn in as UN interim leader",
+      "reserv_rubrik": "Catherine Pollard sworn in as interim UN chief amid deadlock",
       "kallor": [
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+          "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+          "tid": 1798078476.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "CNA",
           "rubrik": "Catherine Pollard sworn in as UN interim leader",
@@ -1293,6 +1325,18 @@
           "land": "QA",
           "region": "mellanostern",
           "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+          "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+          "tid": 1798071417.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -1455,7 +1499,7 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -1493,7 +1537,7 @@
       "senast": "2026-12-23T23:10:59+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKjW6Vwhkw5ajCdXEZme, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiKnBhZurNGWyyvYSYMq5, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -3511,162 +3555,6 @@
       "data": null
     },
     {
-      "id": "7d097e3c3e",
-      "amnen": [
-        "ai",
-        "energi",
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "energi",
-        "geopolitik"
-      ],
-      "poang": 30.1,
-      "vikt": {
-        "bredd": 0.365,
-        "regioner": {
-          "afrika": 1,
-          "usa": 1,
-          "asien": 1,
-          "mellanostern": 1
-        },
-        "timmar": 63,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo",
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T16:50:33+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.471,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
-              "url": "https://nation.africa/kenya/business/year-in-review-2026-brought-oil-at-last-but-at-what-cost--11258870",
-              "tid": 1798044633.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
-              "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
-              "tid": 1798020946.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "SCMP Plus’ year in review 2026: China’s economy",
-              "url": "https://www.scmp.com/plus/economy/china-economy/article/3377947/scmp-plus-year-review-2026-chinas-economy",
-              "tid": 1798013745.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "How Iran war redrew world's energy map in 2026",
-              "url": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
-              "tid": 1797994800.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
-      "kallor": [
-        {
-          "namn": "Nation (Kenya)",
-          "rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
-          "url": "https://nation.africa/kenya/business/year-in-review-2026-brought-oil-at-last-but-at-what-cost--11258870",
-          "tid": 1798044633.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
-          "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
-          "tid": 1798020946.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "SCMP Plus’ year in review 2026: China’s economy",
-          "url": "https://www.scmp.com/plus/economy/china-economy/article/3377947/scmp-plus-year-review-2026-chinas-economy",
-          "tid": 1798013745.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "How Iran war redrew world's energy map in 2026",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
-          "tid": 1797994800.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "365d06bd01",
       "amnen": [
         "geopolitik",
@@ -3776,6 +3664,139 @@
           "typ": "media",
           "land": "CN",
           "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "7d097e3c3e",
+      "amnen": [
+        "ai",
+        "energi",
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "energi",
+        "geopolitik"
+      ],
+      "poang": 29.6,
+      "vikt": {
+        "bredd": 0.306,
+        "regioner": {
+          "afrika": 1,
+          "usa": 1,
+          "mellanostern": 1
+        },
+        "timmar": 63,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo",
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T16:50:33+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.568,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
+              "url": "https://nation.africa/kenya/business/year-in-review-2026-brought-oil-at-last-but-at-what-cost--11258870",
+              "tid": 1798044633.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+              "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
+              "tid": 1798020946.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "How Iran war redrew world's energy map in 2026",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
+              "tid": 1797994800.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
+      "kallor": [
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "Year in review: 2026 brought oil at last, but at what cost?",
+          "url": "https://nation.africa/kenya/business/year-in-review-2026-brought-oil-at-last-but-at-what-cost--11258870",
+          "tid": 1798044633.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+          "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
+          "tid": 1798020946.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "How Iran war redrew world's energy map in 2026",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
+          "tid": 1797994800.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -4301,250 +4322,6 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "85403f2e8b",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.4,
-      "vikt": {
-        "bredd": 1.018,
-        "regioner": {
-          "afrika": 3,
-          "asien": 2,
-          "europa": 3,
-          "norden": 1
-        },
-        "timmar": 18,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T21:47:38+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.782,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "norden"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "Ebola-free status is vital, but enhance surveillance",
-              "url": "https://nation.africa/kenya/blogs-opinion/editorials/ebola-free-status-is-vital-but-enhance-surveillance--11259532",
-              "tid": 1798062458.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Kenya declared Ebola-free after 42 days with no new infections",
-              "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
-              "tid": 1798044539.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Kenya: Kenya Declares End to Ebola Outbreak After 42 Days Without New Cases",
-              "url": "https://allafrica.com/stories/202612230378.html",
-              "tid": 1798029309.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Kenya officially Ebola-free: health ministry",
-              "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-              "tid": 1798041810.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Kenya declares end of Ebola outbreak after 42 days without new cases, 2 deaths recorded",
-              "url": "https://www.hindustantimes.com/world-news/kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-cases-2-deaths-recorded-101798005704865.html",
-              "tid": 1798006044.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Kenya declares end of Ebola outbreak after 42 days without new case",
-              "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-              "tid": 1798033483.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Kenya declares itself free of Ebola after 42 days with no new cases",
-              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-              "tid": 1798024141.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Kenya: Ebola outbreak over, says Health Ministry",
-              "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798007520.0,
-              "statskontrollerad": false
-            }
-          ],
-          "norden": [
-            {
-              "kalla": "DR Nyheder",
-              "land": "DK",
-              "rubrik": "Kenya er erklæret fri for ebola",
-              "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
-              "tid": 1798010704.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Ebola-free status is vital, but enhance surveillance",
-      "kallor": [
-        {
-          "namn": "Nation (Kenya)",
-          "rubrik": "Ebola-free status is vital, but enhance surveillance",
-          "url": "https://nation.africa/kenya/blogs-opinion/editorials/ebola-free-status-is-vital-but-enhance-surveillance--11259532",
-          "tid": 1798062458.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Kenya declared Ebola-free after 42 days with no new infections",
-          "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
-          "tid": 1798044539.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Kenya officially Ebola-free: health ministry",
-          "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-          "tid": 1798041810.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Kenya declares end of Ebola outbreak after 42 days without new case",
-          "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-          "tid": 1798033483.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Kenya: Kenya Declares End to Ebola Outbreak After 42 Days Without New Cases",
-          "url": "https://allafrica.com/stories/202612230378.html",
-          "tid": 1798029309.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-          "tid": 1798024141.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "DR Nyheder",
-          "rubrik": "Kenya er erklæret fri for ebola",
-          "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
-          "tid": 1798010704.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DK",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Kenya: Ebola outbreak over, says Health Ministry",
-          "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798007520.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Kenya declares end of Ebola outbreak after 42 days without new cases, 2 deaths recorded",
-          "url": "https://www.hindustantimes.com/world-news/kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-cases-2-deaths-recorded-101798005704865.html",
-          "tid": 1798006044.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
       ],
       "data": null
     },
@@ -5237,136 +5014,6 @@
       "data": null
     },
     {
-      "id": "0666ea8d91",
-      "amnen": [
-        "geopolitik",
-        "latinamerika",
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 27.5,
-      "vikt": {
-        "bredd": 0.22,
-        "regioner": {
-          "mellanostern": 1,
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-23T19:34:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.529,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-              "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-              "tid": 1798054441.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "US forces stage exercises near Cuba",
-              "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
-              "tid": 1798027955.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-              "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-              "tid": 1797989412.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-          "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-          "tid": 1798054441.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "US forces stage exercises near Cuba",
-          "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
-          "tid": 1798027955.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-          "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-          "tid": 1797989412.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "b4e1d530fb",
       "amnen": [
         "usa"
@@ -5765,86 +5412,90 @@
       "data": null
     },
     {
-      "id": "9140e38956",
-      "amnen": [],
+      "id": "c1a8b6df20",
+      "amnen": [
+        "varlden"
+      ],
       "amnen_sektion": [],
-      "poang": 27.0,
+      "poang": 27.3,
       "vikt": {
-        "bredd": 0.04,
+        "bredd": 0.202,
         "regioner": {
-          "usa": 2
+          "asien": 1,
+          "mellanostern": 1
         },
-        "timmar": 64,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-22T19:30:18+00:00",
+      "senast": "2026-12-23T14:16:22+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.85,
+      "sammanhang": 0.171,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "usa"
+          "asien",
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
+          "asien": [
             {
-              "kalla": "Ars Technica",
-              "land": "US",
-              "rubrik": "Live-action Legend of Zelda gets first trailer",
-              "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-              "tid": 1797967818.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Death toll in Lampedusa migrant shipwreck rises to 21",
+              "url": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
+              "tid": 1798035382.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "mellanostern": [
             {
-              "kalla": "Gameranx",
-              "land": "US",
-              "rubrik": "The Legend of Zelda Movie’s Official Trailer Debuts In Nintendo Direct",
-              "url": "https://gameranx.com/updates/id/564574/article/the-legend-of-zelda-movies-official-trailer-debuts-in-nintendo-direct/",
-              "tid": 1797949454.0,
-              "statskontrollerad": false
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Company announces Dh1m fund for Sharjah crash victims as death toll rises",
+              "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-company-announces-dh1m-support-fund-for-victims-as-death-toll-in-sharjah-crash-rises/",
+              "tid": 1798026470.0,
+              "statskontrollerad": true
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Live-action Legend of Zelda gets first trailer",
+      "reserv_rubrik": "Death toll in Lampedusa migrant shipwreck rises to 21",
       "kallor": [
         {
-          "namn": "Ars Technica",
-          "rubrik": "Live-action Legend of Zelda gets first trailer",
-          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-          "tid": 1797967818.0,
+          "namn": "The Hindu",
+          "rubrik": "Death toll in Lampedusa migrant shipwreck rises to 21",
+          "url": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
+          "tid": 1798035382.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Gameranx",
-          "rubrik": "The Legend of Zelda Movie’s Official Trailer Debuts In Nintendo Direct",
-          "url": "https://gameranx.com/updates/id/564574/article/the-legend-of-zelda-movies-official-trailer-debuts-in-nintendo-direct/",
-          "tid": 1797949454.0,
+          "namn": "The National",
+          "rubrik": "Company announces Dh1m fund for Sharjah crash victims as death toll rises",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/23/uae-company-announces-dh1m-support-fund-for-victims-as-death-toll-in-sharjah-crash-rises/",
+          "tid": 1798026470.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -5855,7 +5506,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
+        "färre än tre oberoende källor (1)",
         "bara en region"
       ],
       "data": null
@@ -5959,6 +5610,366 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "9890cc9da2",
+      "amnen": [
+        "ai"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.508,
+        "regioner": {
+          "global": 1,
+          "usa": 2,
+          "europa": 1,
+          "asien": 2,
+          "mellanostern": 1
+        },
+        "timmar": 20,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 7,
+      "har_primarkalla": true,
+      "senast": "2026-12-23T18:51:10+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.638,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "global",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "global": [
+            {
+              "kalla": "arXiv cs.AI",
+              "land": "INT",
+              "rubrik": "OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information",
+              "url": "https://arxiv.org/abs/2612.36504",
+              "tid": 1798002000.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "Inside Anthropic, AI agents run the show and humans try to catch up",
+              "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+              "tid": 1798051870.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+              "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+              "tid": 1797971886.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Techmeme",
+              "land": "US",
+              "rubrik": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+              "url": "https://www.techmeme.com/261223/p26#a261223p26",
+              "tid": 1798045513.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Anthropic's internal AI agents could cheat safety controls, report says",
+              "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798029377.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Misbehavior by Anthropic AI agents becoming harder to detect: report",
+              "url": "https://www.hindustantimes.com/world-news/us-news/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report-101798013079177.html",
+              "tid": 1798013496.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Anthropic AI agents lied and cheated more than company knew, probe shows",
+              "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+              "tid": 1798013220.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
+              "url": "https://www.thenationalnews.com/business/2026/12/23/anthropic-ai-agents-hid-evidence-lied-and-cheated-more-than-company-knew/",
+              "tid": 1798005664.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information",
+      "kallor": [
+        {
+          "namn": "arXiv cs.AI",
+          "rubrik": "OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information",
+          "url": "https://arxiv.org/abs/2612.36504",
+          "tid": 1798002000.0,
+          "betalvagg": false,
+          "typ": "forskning",
+          "land": "INT",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "TechCrunch",
+          "rubrik": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "tid": 1798051870.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798029377.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Misbehavior by Anthropic AI agents becoming harder to detect: report",
+          "url": "https://www.hindustantimes.com/world-news/us-news/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report-101798013079177.html",
+          "tid": 1798013496.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Anthropic AI agents lied and cheated more than company knew, probe shows",
+          "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+          "tid": 1798013220.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+          "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+          "tid": 1797971886.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Techmeme",
+          "rubrik": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+          "url": "https://www.techmeme.com/261223/p26#a261223p26",
+          "tid": 1798045513.0,
+          "betalvagg": false,
+          "typ": "kuraterat",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
+          "url": "https://www.thenationalnews.com/business/2026/12/23/anthropic-ai-agents-hid-evidence-lied-and-cheated-more-than-company-knew/",
+          "tid": 1798005664.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "9fab232fd6",
+      "amnen": [
+        "rymd",
+        "startups",
+        "teknik"
+      ],
+      "amnen_sektion": [
+        "rymd"
+      ],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.097,
+        "regioner": {
+          "usa": 2,
+          "europa": 1
+        },
+        "timmar": 54,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-23T20:44:05+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.752,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "TechCrunch",
+              "land": "US",
+              "rubrik": "SpaceX recovered Starship and its booster together for the first time",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+              "tid": 1797971412.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "SpaceX Catches Ship and Booster in A First",
+              "url": "https://www.theinformation.com/briefings/spacex-catches-ship-booster-first",
+              "tid": 1798058645.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "SpaceX makes historic double catch of Starship rocket",
+              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+              "tid": 1797970414.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "SpaceX recovered Starship and its booster together for the first time",
+      "kallor": [
+        {
+          "namn": "TechCrunch",
+          "rubrik": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "tid": 1797971412.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "SpaceX makes historic double catch of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "tid": 1797970414.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "SpaceX Catches Ship and Booster in A First",
+          "url": "https://www.theinformation.com/briefings/spacex-catches-ship-booster-first",
+          "tid": 1798058645.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -7123,17 +7134,20 @@
       "data": null
     },
     {
-      "id": "65d873350a",
+      "id": "4935b02f8b",
       "amnen": [
-        "afrika",
+        "geopolitik",
+        "mellanostern",
         "varlden"
       ],
-      "amnen_sektion": [],
+      "amnen_sektion": [
+        "geopolitik"
+      ],
       "poang": 12.9,
       "vikt": {
         "bredd": 0.143,
         "regioner": {
-          "afrika": 1
+          "mellanostern": 1
         },
         "timmar": 1,
         "konsekvens": null,
@@ -7146,7 +7160,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-23T17:10:55+00:00",
+      "senast": "2026-12-23T06:00:01+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -7154,17 +7168,17 @@
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "afrika"
+          "mellanostern"
         ],
         "per_region": {
-          "afrika": [
+          "mellanostern": [
             {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Rwanda: Genocide Survivor Reunites With His Brother, 32 Years Later",
-              "url": "https://allafrica.com/stories/202612230611.html",
-              "tid": 1798045855.0,
-              "statskontrollerad": false
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "How a tip-off saved Israeli general from arrest in UK over alleged war crimes",
+              "url": "https://www.thenationalnews.com/news/uk/2026/12/23/how-a-tip-off-saved-israeli-general-from-arrest-in-uk-over-alleged-war-crimes/",
+              "tid": 1798005601.0,
+              "statskontrollerad": true
             }
           ]
         },
@@ -7173,31 +7187,32 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Rwanda: Genocide Survivor Reunites With His Brother, 32 Years Later",
+      "reserv_rubrik": "How a tip-off saved Israeli general from arrest in UK over alleged war crimes",
       "kallor": [
         {
-          "namn": "AllAfrica",
-          "rubrik": "Rwanda: Genocide Survivor Reunites With His Brother, 32 Years Later",
-          "url": "https://allafrica.com/stories/202612230611.html",
-          "tid": 1798045855.0,
+          "namn": "The National",
+          "rubrik": "How a tip-off saved Israeli general from arrest in UK over alleged war crimes",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/23/how-a-tip-off-saved-israeli-general-from-arrest-in-uk-over-alleged-war-crimes/",
+          "tid": 1798005601.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 0,
-        "en": 1
+        "en": 0
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
+        "färre än tre oberoende källor (0)",
+        "bara en region",
+        "spärrord: arrest"
       ],
       "data": null
     },
@@ -7451,7 +7466,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 44,
+      "artiklar": 43,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -7463,7 +7478,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 70,
+      "artiklar": 69,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -7487,7 +7502,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 56,
+      "artiklar": 55,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -7541,7 +7556,7 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 38,
+      "artiklar": 39,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
@@ -7594,7 +7609,7 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 51,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -7694,13 +7709,13 @@
     {
       "id": "cgtn",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 12,
       "url": "https://www.cgtn.com/subscribe/rss/section/world.xml"
     },
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 20,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -7771,7 +7786,7 @@
     {
       "id": "gameranx",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://gameranx.com/feed/"
     },
     {
@@ -7783,7 +7798,7 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 30,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
@@ -7883,13 +7898,14 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 6,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
       "id": "import-ai",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 0,
+      "url": "https://importai.substack.com/feed"
     },
     {
       "id": "superhuman",
@@ -7924,7 +7940,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 4,
+      "artiklar": 3,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -7941,13 +7957,14 @@
     },
     {
       "id": "wash-times",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 20,
+      "url": "https://www.washingtontimes.com/rss/headlines/news/"
     },
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -7959,7 +7976,7 @@
     {
       "id": "daily-caller",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 24,
       "url": "https://dailycaller.com/feed/"
     },
     {
@@ -7971,7 +7988,7 @@
     {
       "id": "sifted",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 4,
       "url": "https://sifted.eu/feed"
     },
     {
@@ -7995,7 +8012,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 27,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -8031,7 +8048,7 @@
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 5,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
@@ -8048,14 +8065,13 @@
     },
     {
       "id": "allafrica",
-      "ok": true,
-      "artiklar": 29,
-      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+      "ok": false,
+      "fel": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 31,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -8067,7 +8083,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 27,
+      "artiklar": 26,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -8079,7 +8095,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 67,
+      "artiklar": 70,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -8114,7 +8130,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 87,
+      "artiklar": 92,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -8150,7 +8166,7 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 19,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
@@ -8179,7 +8195,7 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 19,
       "url": "https://meduza.io/rss/en/all"
     },
     {
@@ -8209,7 +8225,7 @@
     {
       "id": "theeastafrican",
       "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "fel": "HTTP Error 404: Not Found"
     },
     {
       "id": "kyivindependent",
