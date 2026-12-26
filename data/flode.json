@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-26T08:06:40.270771+00:00",
+  "skapad": "2026-12-26T09:06:57.009308+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,17 +11,17 @@
       "amnen_sektion": [
         "ai"
       ],
-      "poang": 38.4,
+      "poang": 38.0,
       "vikt": {
-        "bredd": 1.262,
+        "bredd": 1.214,
         "regioner": {
           "asien": 6,
           "mellanostern": 3,
           "usa": 8,
-          "europa": 3,
+          "europa": 2,
           "afrika": 1
         },
-        "timmar": 53,
+        "timmar": 54,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -30,16 +30,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 21,
+      "antal_kallor": 20,
       "har_primarkalla": false,
       "senast": "2026-12-26T07:43:34+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiPzZKpyPsX3tDEaDEyZo, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQ59vHKmUiSPUm9c2Hbd, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.563,
+      "sammanhang": 0.573,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -128,6 +128,14 @@
           ],
           "usa": [
             {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+              "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+              "tid": 1798225029.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Washington Examiner",
               "land": "US",
               "rubrik": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
@@ -149,14 +157,6 @@
               "rubrik": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
               "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
               "tid": 1798218340.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "Pope Leo XIV calls birth of Jesus 'wake-up call' to overcome war, AI",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/pope-leo-xiv-calls-birth-jesus-wake-call-overcome-war-ai/",
-              "tid": 1798212249.0,
               "statskontrollerad": false
             },
             {
@@ -202,14 +202,6 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-              "tid": 1798210673.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Deutsche Welle",
               "land": "DE",
               "rubrik": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
@@ -232,39 +224,14 @@
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
         "usa": {
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
-              "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
-              "tid": 1798224606.0,
-              "lutning": "lutar_hoger"
-            },
-            {
-              "kalla": "The Daily Caller",
-              "rubrik": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
-              "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
-              "tid": 1798218340.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "The Washington Times",
-              "rubrik": "Pope Leo XIV calls birth of Jesus 'wake-up call' to overcome war, AI",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/pope-leo-xiv-calls-birth-jesus-wake-call-overcome-war-ai/",
-              "tid": 1798212249.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "This Christmas, remember children in Ukraine and in detention centers",
-              "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-              "tid": 1798221600.0,
-              "lutning": "mitten"
-            }
-          ],
           "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+              "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+              "tid": 1798225029.0,
+              "lutning": "vanster"
+            },
             {
               "kalla": "NPR",
               "rubrik": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
@@ -285,6 +252,31 @@
               "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
               "tid": 1798213806.0,
               "lutning": "lutar_vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+              "tid": 1798224606.0,
+              "lutning": "lutar_hoger"
+            },
+            {
+              "kalla": "The Daily Caller",
+              "rubrik": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+              "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+              "tid": 1798218340.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "This Christmas, remember children in Ukraine and in detention centers",
+              "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
+              "tid": 1798221600.0,
+              "lutning": "mitten"
             }
           ]
         },
@@ -341,6 +333,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "HuffPost",
+          "rubrik": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+          "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+          "tid": 1798225029.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Washington Examiner",
           "rubrik": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
           "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
@@ -386,30 +390,6 @@
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "Pope Leo XIV calls birth of Jesus 'wake-up call' to overcome war, AI",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/pope-leo-xiv-calls-birth-jesus-wake-call-overcome-war-ai/",
-          "tid": 1798212249.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "tid": 1798210673.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -553,7 +533,6 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "troligen hopslagna händelser",
         "spärrord: children",
         "blind fläck"
       ],
@@ -561,22 +540,18 @@
     },
     {
       "id": "425f31570f",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
+      "amnen": [],
+      "amnen_sektion": [],
       "poang": 34.9,
       "vikt": {
-        "bredd": 1.119,
+        "bredd": 1.117,
         "regioner": {
-          "asien": 7,
-          "europa": 6,
+          "asien": 6,
+          "europa": 7,
           "usa": 5,
           "norden": 1
         },
-        "timmar": 66,
+        "timmar": 67,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -585,14 +560,14 @@
       "maste": false,
       "antal_kallor": 19,
       "har_primarkalla": false,
-      "senast": "2026-12-26T04:35:16+00:00",
+      "senast": "2026-12-26T09:02:06+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiPzZKsCwqZXimyCMpvA3, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQ59vWTZd7yCTznv8rVv, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.727,
+      "sammanhang": 0.679,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -630,17 +605,9 @@
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Finland reports new suspected Russian plane violation after protest over downed missile",
-              "url": "https://www.hindustantimes.com/world-news/us-news/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile-101798235623280.html",
-              "tid": 1798235622.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-              "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
-              "tid": 1798234560.0,
+              "rubrik": "Finland detects fresh airspace violation by Russian military aircraft",
+              "url": "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
+              "tid": 1798238545.0,
               "statskontrollerad": false
             },
             {
@@ -667,6 +634,14 @@
               "rubrik": "Nato to bolster defences after suspected Russian missile shot down over Finland",
               "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
               "tid": 1798239297.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+              "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+              "tid": 1798209756.0,
               "statskontrollerad": false
             },
             {
@@ -720,14 +695,6 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
-              "tid": 1798217829.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "HuffPost",
               "land": "US",
               "rubrik": "Finnish President Says Downed Object Was Likely A Russian Cruise Missile",
@@ -736,19 +703,27 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+              "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+              "tid": 1798275726.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+              "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "tid": 1798239480.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The New York Times",
               "land": "US",
               "rubrik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
               "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
               "tid": 1798220836.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-              "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-              "tid": 1798212048.0,
               "statskontrollerad": false
             }
           ],
@@ -773,13 +748,6 @@
               "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
               "tid": 1798231372.0,
               "lutning": "lutar_hoger"
-            },
-            {
-              "kalla": "The Washington Times",
-              "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
-              "tid": 1798217829.0,
-              "lutning": "lutar_hoger"
             }
           ],
           "bla": [
@@ -791,18 +759,27 @@
               "lutning": "vanster"
             },
             {
+              "kalla": "The Washington Post",
+              "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+              "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+              "tid": 1798275726.0,
+              "lutning": "lutar_vanster"
+            },
+            {
               "kalla": "The New York Times",
               "rubrik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
               "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
               "tid": 1798220836.0,
               "lutning": "lutar_vanster"
-            },
+            }
+          ],
+          "mitten": [
             {
-              "kalla": "The Washington Post",
-              "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-              "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-              "tid": 1798212048.0,
-              "lutning": "lutar_vanster"
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+              "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+              "tid": 1798239480.0,
+              "lutning": "mitten"
             }
           ]
         },
@@ -860,26 +837,14 @@
         },
         {
           "namn": "Hindustan Times",
-          "rubrik": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "url": "https://www.hindustantimes.com/world-news/us-news/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile-101798235623280.html",
-          "tid": 1798235622.0,
+          "rubrik": "Finland detects fresh airspace violation by Russian military aircraft",
+          "url": "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
+          "tid": 1798238545.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
           "region": "asien",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
-          "tid": 1798234560.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -895,15 +860,15 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Times",
-          "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
-          "tid": 1798217829.0,
+          "namn": "France 24",
+          "rubrik": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+          "tid": 1798209756.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -991,6 +956,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Washington Post",
+          "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+          "tid": 1798275726.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Financial Times",
           "rubrik": "Finland says downed object was probably a Russian cruise missile",
           "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
@@ -1003,10 +980,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "tid": 1798220836.0,
+          "namn": "The Wall Street Journal",
+          "rubrik": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+          "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+          "tid": 1798239480.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -1015,10 +992,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Post",
-          "rubrik": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-          "tid": 1798212048.0,
+          "namn": "The New York Times",
+          "rubrik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "tid": 1798220836.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -1061,15 +1038,15 @@
       ],
       "poang": 32.0,
       "vikt": {
-        "bredd": 1.073,
+        "bredd": 1.053,
         "regioner": {
           "europa": 6,
-          "usa": 5,
+          "usa": 4,
           "mellanostern": 1,
           "asien": 7,
           "sverige": 1
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1078,16 +1055,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 20,
+      "antal_kallor": 19,
       "har_primarkalla": false,
       "senast": "2026-12-26T07:40:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiPzZKrE5RgJFZ4tnWEyj, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQ59vHpv2ZNB5tGB5PSQ, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.683,
+      "sammanhang": 0.684,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -1118,7 +1095,7 @@
             {
               "kalla": "France 24",
               "land": "FR",
-              "rubrik": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+              "rubrik": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
               "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
               "tid": 1798265134.0,
               "statskontrollerad": false
@@ -1126,7 +1103,7 @@
             {
               "kalla": "The Guardian",
               "land": "GB",
-              "rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+              "rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
               "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
               "tid": 1798261834.0,
               "statskontrollerad": false
@@ -1134,7 +1111,7 @@
             {
               "kalla": "The Kyiv Independent",
               "land": "UA",
-              "rubrik": "1 killed, 13 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
+              "rubrik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
               "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
               "tid": 1798237308.0,
               "statskontrollerad": false
@@ -1163,14 +1140,6 @@
               "rubrik": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
               "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
               "tid": 1798259333.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
-              "tid": 1798218347.0,
               "statskontrollerad": false
             },
             {
@@ -1244,7 +1213,7 @@
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+              "rubrik": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
               "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
               "tid": 1798242355.0,
               "statskontrollerad": false
@@ -1286,13 +1255,6 @@
               "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
               "tid": 1798259333.0,
               "lutning": "hoger"
-            },
-            {
-              "kalla": "The Washington Times",
-              "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
-              "tid": 1798218347.0,
-              "lutning": "lutar_hoger"
             },
             {
               "kalla": "Fox News",
@@ -1354,7 +1316,7 @@
         },
         {
           "namn": "France 24",
-          "rubrik": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+          "rubrik": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
           "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
           "tid": 1798265134.0,
           "betalvagg": false,
@@ -1366,7 +1328,7 @@
         },
         {
           "namn": "The Guardian",
-          "rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+          "rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
           "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
           "tid": 1798261834.0,
           "betalvagg": false,
@@ -1462,7 +1424,7 @@
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+          "rubrik": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
           "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
           "tid": 1798242355.0,
           "betalvagg": false,
@@ -1486,7 +1448,7 @@
         },
         {
           "namn": "The Kyiv Independent",
-          "rubrik": "1 killed, 13 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
+          "rubrik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
           "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
           "tid": 1798237308.0,
           "betalvagg": false,
@@ -1506,18 +1468,6 @@
           "land": "SE",
           "region": "sverige",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
-          "tid": 1798218347.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -1599,7 +1549,7 @@
       "senast": "2026-12-26T07:04:44+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiPzZKqj4cc6pAqFSsHPA, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQ59vJZgBBQZoLm36WXj, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1828,16 +1778,15 @@
         "latinamerika",
         "usa"
       ],
-      "poang": 31.5,
+      "poang": 31.2,
       "vikt": {
-        "bredd": 0.633,
+        "bredd": 0.596,
         "regioner": {
           "asien": 6,
           "mellanostern": 1,
-          "usa": 4,
-          "europa": 1
+          "usa": 5
         },
-        "timmar": 94,
+        "timmar": 95,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1850,12 +1799,11 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.733,
+      "sammanhang": 0.788,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
           "mellanostern",
           "usa"
         ],
@@ -1938,6 +1886,14 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "U.S. Warship Spotted Off Coast Of Cuba",
+              "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+              "tid": 1798248829.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Fox News",
               "land": "US",
               "rubrik": "Cuba braces for possible US military strike with air-raid drills, school exercises",
@@ -1951,16 +1907,6 @@
               "rubrik": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
               "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
               "tid": 1798160400.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Why are tensions high between the US and Cuba right now?",
-              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-              "tid": 1798210553.0,
               "statskontrollerad": false
             }
           ]
@@ -1998,6 +1944,15 @@
               "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
               "tid": 1798247376.0,
               "lutning": "hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "U.S. Warship Spotted Off Coast Of Cuba",
+              "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+              "tid": 1798248829.0,
+              "lutning": "vanster"
             }
           ]
         },
@@ -2102,6 +2057,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "HuffPost",
+          "rubrik": "U.S. Warship Spotted Off Coast Of Cuba",
+          "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+          "tid": 1798248829.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Straits Times",
           "rubrik": "US warship spotted off Cuba as fears of military strike mount",
           "url": "https://www.straitstimes.com/world/united-states/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
@@ -2123,18 +2090,6 @@
           "land": "US",
           "region": "usa",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Why are tensions high between the US and Cuba right now?",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "tid": 1798210553.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
           "statskontrollerad": false
         },
         {
@@ -2163,111 +2118,6 @@
       "data": null
     },
     {
-      "id": "1279c22ec3",
-      "amnen": [
-        "geopolitik",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 29.9,
-      "vikt": {
-        "bredd": 0.163,
-        "regioner": {
-          "usa": 1,
-          "mellanostern": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-25T19:15:48+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.445,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-              "tid": 1798226148.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Former commander criticises US 'hubris' over Iran war",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/",
-              "tid": 1798178401.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-      "kallor": [
-        {
-          "namn": "Fox News",
-          "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-          "tid": 1798226148.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Former commander criticises US 'hubris' over Iran war",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/",
-          "tid": 1798178401.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "df1d834218",
       "amnen": [],
       "amnen_sektion": [],
@@ -2278,7 +2128,7 @@
           "asien": 3,
           "europa": 1
         },
-        "timmar": 78,
+        "timmar": 79,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2410,12 +2260,8 @@
     },
     {
       "id": "ac4f2a96fb",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
+      "amnen": [],
+      "amnen_sektion": [],
       "poang": 29.3,
       "vikt": {
         "bredd": 0.403,
@@ -2432,11 +2278,11 @@
       "maste": false,
       "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-25T22:31:46+00:00",
+      "senast": "2026-12-26T09:02:24+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.754,
+      "sammanhang": 0.703,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2448,9 +2294,9 @@
             {
               "kalla": "Middle East Eye",
               "land": "GB",
-              "rubrik": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
-              "tid": 1798237906.0,
+              "rubrik": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
+              "url": "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say",
+              "tid": 1798275744.0,
               "statskontrollerad": false
             },
             {
@@ -2486,13 +2332,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
+      "reserv_rubrik": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
       "kallor": [
         {
           "namn": "Middle East Eye",
-          "rubrik": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
-          "tid": 1798237906.0,
+          "rubrik": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
+          "url": "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say",
+          "tid": 1798275744.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -2540,7 +2386,7 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
@@ -2730,7 +2576,7 @@
       "id": "63674f970e",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 28.3,
+      "poang": 28.4,
       "vikt": {
         "bredd": 0.696,
         "regioner": {
@@ -2739,7 +2585,7 @@
           "latinamerika": 1,
           "mellanostern": 1
         },
-        "timmar": 38,
+        "timmar": 39,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2960,13 +2806,13 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 28.1,
+      "poang": 28.2,
       "vikt": {
         "bredd": 0.118,
         "regioner": {
           "asien": 2
         },
-        "timmar": 70,
+        "timmar": 71,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3053,104 +2899,127 @@
       "data": null
     },
     {
-      "id": "498eeec9b6",
+      "id": "38fe79a182",
       "amnen": [
+        "latinamerika",
         "varlden"
       ],
-      "amnen_sektion": [],
-      "poang": 27.9,
+      "amnen_sektion": [
+        "latinamerika"
+      ],
+      "poang": 28.1,
       "vikt": {
-        "bredd": 0.256,
+        "bredd": 0.529,
         "regioner": {
-          "europa": 2,
-          "sverige": 1,
-          "asien": 1
+          "europa": 4,
+          "mellanostern": 1,
+          "asien": 3
         },
-        "timmar": 96,
+        "timmar": 53,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 8,
       "har_primarkalla": false,
-      "senast": "2026-12-26T07:15:27+00:00",
+      "senast": "2026-12-26T08:25:23+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.901,
+      "sammanhang": 0.8,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "sverige"
+          "mellanostern"
         ],
         "per_region": {
           "europa": [
             {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-              "tid": 1798269327.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "El Nino-linked landslides kill at least 17 in Ecuador",
+              "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+              "tid": 1798273523.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "France 24",
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+              "tid": 1798270053.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Ecuador floods and landslides kill at least 17",
+              "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798254540.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
               "land": "FR",
-              "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
-              "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-              "tid": 1798269313.0,
+              "rubrik": "Floods and landslides kill at least 17 in Ecuador",
+              "url": "https://www.lemonde.fr/en/environment/article/2026/12/26/floods-and-landslides-have-killed-at-least-17-in-ecuador_6813094_114.html",
+              "tid": 1798259995.0,
               "statskontrollerad": false
             }
           ],
-          "sverige": [
+          "mellanostern": [
             {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
-              "url": "https://www.sverigesradio.se/artikel/9371610",
-              "tid": 1798267920.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "17 people killed in landslides and floods in Ecuador",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+              "tid": 1798265634.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+              "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+              "tid": 1798258507.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-              "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-              "tid": 1798266412.0,
+              "rubrik": "Ecuador landslides triggered by heavy rains kill 17",
+              "url": "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
+              "tid": 1798250020.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains",
+              "url": "https://www.hindustantimes.com/world-news/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-101798224443456.html",
+              "tid": 1798224442.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "reserv_rubrik": "El Nino-linked landslides kill at least 17 in Ecuador",
       "kallor": [
         {
-          "namn": "The Guardian",
-          "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "tid": 1798269327.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "France 24",
-          "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-          "tid": 1798269313.0,
+          "rubrik": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "tid": 1798273523.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -3159,38 +3028,289 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
-          "url": "https://www.sverigesradio.se/artikel/9371610",
-          "tid": 1798267920.0,
+          "namn": "The Guardian",
+          "rubrik": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "tid": 1798270053.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SE",
-          "region": "sverige",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "17 people killed in landslides and floods in Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+          "tid": 1798265634.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "tid": 1798258507.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Ecuador floods and landslides kill at least 17",
+          "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798254540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-          "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-          "tid": 1798266412.0,
+          "rubrik": "Ecuador landslides triggered by heavy rains kill 17",
+          "url": "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
+          "tid": 1798250020.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains",
+          "url": "https://www.hindustantimes.com/world-news/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-101798224443456.html",
+          "tid": 1798224442.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Floods and landslides kill at least 17 in Ecuador",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/12/26/floods-and-landslides-have-killed-at-least-17-in-ecuador_6813094_114.html",
+          "tid": 1798259995.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 2,
+        "sv": 1,
         "en": 2
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "7740c68baa",
+      "amnen": [
+        "geopolitik",
+        "latinamerika"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "latinamerika"
+      ],
+      "poang": 28.1,
+      "vikt": {
+        "bredd": 0.281,
+        "regioner": {
+          "latinamerika": 1,
+          "usa": 2,
+          "asien": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T05:58:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.51,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "latinamerika",
+          "usa"
+        ],
+        "per_region": {
+          "latinamerika": [
+            {
+              "kalla": "The Rio Times",
+              "land": "BR",
+              "rubrik": "US Lowers Trinidad and Tobago Travel Warning",
+              "url": "https://www.riotimesonline.com/trinidad-tobago-us-travel-advisory-level-2-2026/",
+              "tid": 1798264708.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+              "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+              "tid": 1798247998.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+              "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+              "tid": 1798240550.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trinidad and Tobago withdraws diplomatic staff from Cuba amid growing concerns over US intervention",
+              "url": "https://www.hindustantimes.com/world-news/trinidad-and-tobago-withdraws-diplomatic-staff-from-cuba-amid-growing-concerns-over-us-intervention-101798238880103.html",
+              "tid": 1798239794.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Why are tensions high between the US and Cuba right now?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "tid": 1798210553.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+              "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+              "tid": 1798247998.0,
+              "lutning": "vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+              "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+              "tid": 1798240550.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US Lowers Trinidad and Tobago Travel Warning",
+      "kallor": [
+        {
+          "namn": "The Rio Times",
+          "rubrik": "US Lowers Trinidad and Tobago Travel Warning",
+          "url": "https://www.riotimesonline.com/trinidad-tobago-us-travel-advisory-level-2-2026/",
+          "tid": 1798264708.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+          "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+          "tid": 1798247998.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+          "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+          "tid": 1798240550.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trinidad and Tobago withdraws diplomatic staff from Cuba amid growing concerns over US intervention",
+          "url": "https://www.hindustantimes.com/world-news/trinidad-and-tobago-withdraws-diplomatic-staff-from-cuba-amid-growing-concerns-over-us-intervention-101798238880103.html",
+          "tid": 1798239794.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "tid": 1798210553.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3204,14 +3324,14 @@
         "geopolitik",
         "latinamerika"
       ],
-      "poang": 27.8,
+      "poang": 27.9,
       "vikt": {
         "bredd": 0.19,
         "regioner": {
           "mellanostern": 1,
           "europa": 1
         },
-        "timmar": 55,
+        "timmar": 56,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3301,227 +3421,6 @@
       "data": null
     },
     {
-      "id": "b157b18816",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.7,
-      "vikt": {
-        "bredd": 0.684,
-        "regioner": {
-          "mellanostern": 3,
-          "asien": 4,
-          "usa": 1
-        },
-        "timmar": 34,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T00:26:20+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.701,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
-              "tid": 1798240871.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-              "url": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
-              "tid": 1798231587.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
-              "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
-              "tid": 1798221615.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-              "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-              "tid": 1798234216.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
-              "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
-              "tid": 1798232961.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-              "url": "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
-              "tid": 1798219223.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
-              "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798244780.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "An Iran-backed militia in Iraq claims it targeted a U.S. base in Kuwait, and other Mideast news",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
-              "tid": 1798231280.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
-          "tid": 1798240871.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-          "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-          "tid": 1798234216.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
-          "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
-          "tid": 1798232961.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-          "url": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
-          "tid": 1798231587.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "An Iran-backed militia in Iraq claims it targeted a U.S. base in Kuwait, and other Mideast news",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
-          "tid": 1798231280.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-          "url": "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
-          "tid": 1798219223.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
-          "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798244780.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
-          "tid": 1798221615.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "1d2dbac234",
       "amnen": [
         "ai",
@@ -3534,14 +3433,14 @@
         "halvledare",
         "usa"
       ],
-      "poang": 27.5,
+      "poang": 27.6,
       "vikt": {
         "bredd": 0.164,
         "regioner": {
           "europa": 2,
           "asien": 1
         },
-        "timmar": 54,
+        "timmar": 55,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3652,30 +3551,30 @@
       "data": null
     },
     {
-      "id": "0fcafb9099",
+      "id": "9c4a91fec6",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.4,
+      "poang": 27.6,
       "vikt": {
-        "bredd": 0.378,
+        "bredd": 0.664,
         "regioner": {
-          "mellanostern": 1,
+          "mellanostern": 3,
           "asien": 4
         },
-        "timmar": 65,
+        "timmar": 35,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 7,
       "har_primarkalla": false,
-      "senast": "2026-12-26T00:41:06+00:00",
+      "senast": "2026-12-26T00:26:20+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.606,
+      "sammanhang": 0.703,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3687,12 +3586,200 @@
             {
               "kalla": "Middle East Eye",
               "land": "GB",
-              "rubrik": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
-              "tid": 1798231414.0,
+              "rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
+              "tid": 1798240871.0,
               "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+              "url": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
+              "tid": 1798231587.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+              "tid": 1798221615.0,
+              "statskontrollerad": true
             }
           ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+              "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+              "tid": 1798234216.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
+              "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
+              "tid": 1798232961.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+              "url": "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
+              "tid": 1798219223.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
+              "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798244780.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+      "kallor": [
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
+          "tid": 1798240871.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+          "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+          "tid": 1798234216.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
+          "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
+          "tid": 1798232961.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+          "url": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
+          "tid": 1798231587.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+          "url": "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
+          "tid": 1798219223.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
+          "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798244780.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+          "tid": 1798221615.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "c846e6bf27",
+      "amnen": [
+        "asien",
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 27.1,
+      "vikt": {
+        "bredd": 0.176,
+        "regioner": {
+          "asien": 3
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-25T20:18:59+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.989,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien"
+        ],
+        "per_region": {
           "asien": [
             {
               "kalla": "Hindustan Times",
@@ -3717,36 +3804,16 @@
               "url": "https://www.straitstimes.com/world/middle-east/vessel-struck-at-yemens-ras-isa-port-military-sources-say",
               "tid": 1798201979.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-              "url": "https://news.cgtn.com/news/2026-12-26/1-killed-in-Saudi-airstrikes-on-Yemen-s-Ras-Issa-port-Houthi-media-1TbewqSe424/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798245666.0,
-              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
+        "blind_flack": null,
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
+      "reserv_rubrik": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
       "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
-          "tid": 1798231414.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
         {
           "namn": "Hindustan Times",
           "rubrik": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
@@ -3782,401 +3849,17 @@
           "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-          "url": "https://news.cgtn.com/news/2026-12-26/1-killed-in-Saudi-airstrikes-on-Yemen-s-Ras-Issa-port-Houthi-media-1TbewqSe424/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798245666.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 2
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "7740c68baa",
-      "amnen": [
-        "geopolitik",
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "latinamerika"
-      ],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.204,
-        "regioner": {
-          "latinamerika": 1,
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T05:58:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.622,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "usa"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "US Lowers Trinidad and Tobago Travel Warning",
-              "url": "https://www.riotimesonline.com/trinidad-tobago-us-travel-advisory-level-2-2026/",
-              "tid": 1798264708.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trinidad and Tobago withdraws diplomatic staff from Cuba amid growing concerns over US intervention",
-              "url": "https://www.hindustantimes.com/world-news/trinidad-and-tobago-withdraws-diplomatic-staff-from-cuba-amid-growing-concerns-over-us-intervention-101798238880103.html",
-              "tid": 1798239794.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Washington Times",
-              "land": "US",
-              "rubrik": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
-              "tid": 1798228159.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "US Lowers Trinidad and Tobago Travel Warning",
-      "kallor": [
-        {
-          "namn": "The Rio Times",
-          "rubrik": "US Lowers Trinidad and Tobago Travel Warning",
-          "url": "https://www.riotimesonline.com/trinidad-tobago-us-travel-advisory-level-2-2026/",
-          "tid": 1798264708.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trinidad and Tobago withdraws diplomatic staff from Cuba amid growing concerns over US intervention",
-          "url": "https://www.hindustantimes.com/world-news/trinidad-and-tobago-withdraws-diplomatic-staff-from-cuba-amid-growing-concerns-over-us-intervention-101798238880103.html",
-          "tid": 1798239794.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Washington Times",
-          "rubrik": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
-          "tid": 1798228159.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "c1a8b6df20",
-      "amnen": [
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.175,
-        "regioner": {
-          "asien": 2,
-          "europa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-25T20:17:26+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.944,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
-              "url": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
-              "tid": 1798229846.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains",
-              "url": "https://www.hindustantimes.com/world-news/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-101798224443456.html",
-              "tid": 1798224442.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-              "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-              "tid": 1798224339.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
-      "kallor": [
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
-          "url": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
-          "tid": 1798229846.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains",
-          "url": "https://www.hindustantimes.com/world-news/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-101798224443456.html",
-          "tid": 1798224442.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-          "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-          "tid": 1798224339.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "81717ae30d",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.7,
-      "vikt": {
-        "bredd": 0.136,
-        "regioner": {
-          "asien": 1,
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-25T22:58:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.654,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Finland detects fresh airspace violation by Russian military aircraft",
-              "url": "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
-              "tid": 1798238545.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-              "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-              "tid": 1798209756.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-              "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-              "tid": 1798239480.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Finland detects fresh airspace violation by Russian military aircraft",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Finland detects fresh airspace violation by Russian military aircraft",
-          "url": "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
-          "tid": 1798238545.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-          "tid": 1798209756.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-          "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-          "tid": 1798239480.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
+        "bara en region"
       ],
       "data": null
     },
@@ -4186,14 +3869,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 26.6,
+      "poang": 26.7,
       "vikt": {
         "bredd": 0.306,
         "regioner": {
           "mellanostern": 2,
           "usa": 1
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4505,6 +4188,205 @@
       "data": null
     },
     {
+      "id": "133d5706e2",
+      "amnen": [
+        "marknader",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "marknader"
+      ],
+      "poang": 26.0,
+      "vikt": {
+        "bredd": 0.068,
+        "regioner": {
+          "usa": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T02:00:09+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.499,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+              "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
+              "tid": 1798238215.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "The wild year in the world’s hottest stock market",
+              "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+              "tid": 1798250409.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+      "kallor": [
+        {
+          "namn": "New York Post",
+          "rubrik": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+          "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
+          "tid": 1798238215.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "The wild year in the world’s hottest stock market",
+          "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+          "tid": 1798250409.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "d87b1981c5",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.0,
+      "vikt": {
+        "bredd": 0.068,
+        "regioner": {
+          "usa": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-25T23:22:46+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.782,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+              "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+              "tid": 1798240966.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+              "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+              "tid": 1798207734.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+      "kallor": [
+        {
+          "namn": "Fox News",
+          "rubrik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+          "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+          "tid": 1798240966.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Meduza",
+          "rubrik": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+          "tid": 1798207734.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "LV",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
       "id": "2afca84e66",
       "amnen": [
         "noje"
@@ -4518,7 +4400,7 @@
         "regioner": {
           "sverige": 2
         },
-        "timmar": 75,
+        "timmar": 76,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4604,89 +4486,101 @@
       "data": null
     },
     {
-      "id": "39668839ae",
+      "id": "ded9aa31c9",
       "amnen": [
-        "ai",
-        "varlden"
+        "usa"
       ],
       "amnen_sektion": [
-        "ai"
+        "usa"
       ],
-      "poang": 25.6,
+      "poang": 25.7,
       "vikt": {
-        "bredd": 0.079,
+        "bredd": 0.04,
         "regioner": {
-          "asien": 1,
-          "usa": 1
+          "usa": 2
         },
-        "timmar": 42,
+        "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "teknik"
-        ]
+        "spar": []
       },
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-25T05:20:11+00:00",
+      "senast": "2026-12-25T18:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.597,
+      "sammanhang": 0.629,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
           "usa"
         ],
         "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-              "url": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
-              "tid": 1798176011.0,
-              "statskontrollerad": false
-            }
-          ],
           "usa": [
             {
-              "kalla": "The Washington Times",
+              "kalla": "The Hill",
               "land": "US",
-              "rubrik": "'Models are now smarter than people': OpenAI's Altman urges stronger federal oversight",
-              "url": "https://www.washingtontimes.com/news/2026/dec/24/sam-altman-openai-ceo-says-ai-hit-turning-point-urges-stronger/",
-              "tid": 1798162206.0,
+              "rubrik": "The 3 Trump projects at the center of a legal fight with DC",
+              "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "tid": 1798221600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+              "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+              "tid": 1798196416.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "The 3 Trump projects at the center of a legal fight with DC",
+              "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+              "tid": 1798221600.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+              "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+              "tid": 1798196416.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+      "reserv_rubrik": "The 3 Trump projects at the center of a legal fight with DC",
       "kallor": [
         {
-          "namn": "The Hindu",
-          "rubrik": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-          "url": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
-          "tid": 1798176011.0,
+          "namn": "The Hill",
+          "rubrik": "The 3 Trump projects at the center of a legal fight with DC",
+          "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+          "tid": 1798221600.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The Washington Times",
-          "rubrik": "'Models are now smarter than people': OpenAI's Altman urges stronger federal oversight",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/sam-altman-openai-ceo-says-ai-hit-turning-point-urges-stronger/",
-          "tid": 1798162206.0,
+          "namn": "Fox News",
+          "rubrik": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+          "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+          "tid": 1798196416.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -4703,7 +4597,148 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
+        "färre än tre oberoende källor (2)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "3798e23ff4",
+      "amnen": [
+        "robotik",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "robotik",
+        "sverige"
+      ],
+      "poang": 25.6,
+      "vikt": {
+        "bredd": 0.338,
+        "regioner": {
+          "sverige": 4
+        },
+        "timmar": 23,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-25T20:41:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.666,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Ryskt militärflyg misstänks ha kränkt Finlands luftrum",
+              "url": "https://www.sverigesradio.se/artikel/9371573",
+              "tid": 1798231260.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Finland: Rysk kränkning av luftrummet över Finska viken",
+              "url": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
+              "tid": 1798230878.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Michael Winiarski: Nedskjutna roboten var rysk, men Stubb är försiktig",
+              "url": "https://www.dn.se/varlden/michael-winiarski-nedskjutna-roboten-var-rysk-men-stubb-ar-forsiktig/",
+              "tid": 1798214149.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Stubb: Rysk robot kränkte Finlands luftrum",
+              "url": "https://www.di.se/nyheter/stubb-rysk-robot-krankte-finlands-luftrum/",
+              "tid": 1798209458.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ryskt militärflyg misstänks ha kränkt Finlands luftrum",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Ryskt militärflyg misstänks ha kränkt Finlands luftrum",
+          "url": "https://www.sverigesradio.se/artikel/9371573",
+          "tid": 1798231260.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Finland: Rysk kränkning av luftrummet över Finska viken",
+          "url": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken",
+          "tid": 1798230878.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Michael Winiarski: Nedskjutna roboten var rysk, men Stubb är försiktig",
+          "url": "https://www.dn.se/varlden/michael-winiarski-nedskjutna-roboten-var-rysk-men-stubb-ar-forsiktig/",
+          "tid": 1798214149.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Stubb: Rysk robot kränkte Finlands luftrum",
+          "url": "https://www.di.se/nyheter/stubb-rysk-robot-krankte-finlands-luftrum/",
+          "tid": 1798209458.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -4711,7 +4746,7 @@
       "id": "7717cc4318",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 23.0,
+      "poang": 23.4,
       "vikt": {
         "bredd": 0.375,
         "regioner": {
@@ -4719,7 +4754,7 @@
           "mellanostern": 1,
           "asien": 2
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4871,204 +4906,6 @@
       "data": null
     },
     {
-      "id": "814c5f5c9a",
-      "amnen": [
-        "noje"
-      ],
-      "amnen_sektion": [
-        "noje"
-      ],
-      "poang": 21.5,
-      "vikt": {
-        "bredd": 0.154,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 27,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-25T07:03:09+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.988,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "Amanda Romare är gravid – dubbla känslorna",
-              "url": "https://www.expressen.se/noje/amanda-romare-ar-gravid-dubbla-kanslorna/",
-              "tid": 1798182189.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Amanda Romare är gravid – berättar om dubbla känslorna",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/dJma71/amanda-romare-ar-gravid-ska-bli-mamma-for-forsta-gangen?utm_medium=rss",
-              "tid": 1798178409.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Amanda Romare är gravid – dubbla känslorna",
-      "kallor": [
-        {
-          "namn": "Expressen Nöje",
-          "rubrik": "Amanda Romare är gravid – dubbla känslorna",
-          "url": "https://www.expressen.se/noje/amanda-romare-ar-gravid-dubbla-kanslorna/",
-          "tid": 1798182189.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Amanda Romare är gravid – berättar om dubbla känslorna",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/dJma71/amanda-romare-ar-gravid-ska-bli-mamma-for-forsta-gangen?utm_medium=rss",
-          "tid": 1798178409.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "ad6821b500",
-      "amnen": [
-        "noje"
-      ],
-      "amnen_sektion": [
-        "noje"
-      ],
-      "poang": 21.3,
-      "vikt": {
-        "bredd": 0.154,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 26,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-25T06:58:01+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.803,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Aftonbladet Nöjesbladet",
-              "land": "SE",
-              "rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/oM6aMR/bruce-willis-kan-inte-langre-saga-ikoniska-die-hard-repliken?utm_medium=rss",
-              "tid": 1798181881.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Expressen Nöje",
-              "land": "SE",
-              "rubrik": "Fruns sorg: Bruce Willis kan inte längre säga ordet",
-              "url": "https://www.expressen.se/noje/fruns-sorg-bruce-willis-kan-inte-langre-saga-ordet/",
-              "tid": 1798151020.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
-      "kallor": [
-        {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/oM6aMR/bruce-willis-kan-inte-langre-saga-ikoniska-die-hard-repliken?utm_medium=rss",
-          "tid": 1798181881.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Expressen Nöje",
-          "rubrik": "Fruns sorg: Bruce Willis kan inte längre säga ordet",
-          "url": "https://www.expressen.se/noje/fruns-sorg-bruce-willis-kan-inte-langre-saga-ordet/",
-          "tid": 1798151020.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "0b588d5b83",
       "amnen": [
         "geopolitik",
@@ -5078,13 +4915,13 @@
         "geopolitik",
         "sverige"
       ],
-      "poang": 21.3,
+      "poang": 21.7,
       "vikt": {
         "bredd": 0.246,
         "regioner": {
           "sverige": 3
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5191,6 +5028,204 @@
       "data": null
     },
     {
+      "id": "814c5f5c9a",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 21.6,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 28,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-25T07:03:09+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.988,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Amanda Romare är gravid – dubbla känslorna",
+              "url": "https://www.expressen.se/noje/amanda-romare-ar-gravid-dubbla-kanslorna/",
+              "tid": 1798182189.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Amanda Romare är gravid – berättar om dubbla känslorna",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/dJma71/amanda-romare-ar-gravid-ska-bli-mamma-for-forsta-gangen?utm_medium=rss",
+              "tid": 1798178409.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Amanda Romare är gravid – dubbla känslorna",
+      "kallor": [
+        {
+          "namn": "Expressen Nöje",
+          "rubrik": "Amanda Romare är gravid – dubbla känslorna",
+          "url": "https://www.expressen.se/noje/amanda-romare-ar-gravid-dubbla-kanslorna/",
+          "tid": 1798182189.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Amanda Romare är gravid – berättar om dubbla känslorna",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/dJma71/amanda-romare-ar-gravid-ska-bli-mamma-for-forsta-gangen?utm_medium=rss",
+          "tid": 1798178409.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "ad6821b500",
+      "amnen": [
+        "noje"
+      ],
+      "amnen_sektion": [
+        "noje"
+      ],
+      "poang": 21.5,
+      "vikt": {
+        "bredd": 0.154,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 27,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-25T06:58:01+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.803,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Aftonbladet Nöjesbladet",
+              "land": "SE",
+              "rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
+              "url": "https://www.aftonbladet.se/nojesbladet/a/oM6aMR/bruce-willis-kan-inte-langre-saga-ikoniska-die-hard-repliken?utm_medium=rss",
+              "tid": 1798181881.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Expressen Nöje",
+              "land": "SE",
+              "rubrik": "Fruns sorg: Bruce Willis kan inte längre säga ordet",
+              "url": "https://www.expressen.se/noje/fruns-sorg-bruce-willis-kan-inte-langre-saga-ordet/",
+              "tid": 1798151020.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
+      "kallor": [
+        {
+          "namn": "Aftonbladet Nöjesbladet",
+          "rubrik": "Bruce Willis kan inte längre säga ikoniska repliken",
+          "url": "https://www.aftonbladet.se/nojesbladet/a/oM6aMR/bruce-willis-kan-inte-langre-saga-ikoniska-die-hard-repliken?utm_medium=rss",
+          "tid": 1798181881.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Expressen Nöje",
+          "rubrik": "Fruns sorg: Bruce Willis kan inte längre säga ordet",
+          "url": "https://www.expressen.se/noje/fruns-sorg-bruce-willis-kan-inte-langre-saga-ordet/",
+          "tid": 1798151020.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "520bed2653",
       "amnen": [
         "sverige",
@@ -5199,13 +5234,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.1,
+      "poang": 21.5,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 11,
+        "timmar": 12,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5299,13 +5334,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.7,
+      "poang": 20.9,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 21,
+        "timmar": 22,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5395,13 +5430,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.2,
+      "poang": 20.4,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 20,
+        "timmar": 21,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5491,13 +5526,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 18.8,
+      "poang": 19.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5583,6 +5618,109 @@
       "data": null
     },
     {
+      "id": "264427091c",
+      "amnen": [
+        "geopolitik",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "sverige"
+      ],
+      "poang": 16.2,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T08:36:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.673,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Kyjiv utan vatten och el efter nya ryska attacker",
+              "url": "https://www.sverigesradio.se/artikel/9371637",
+              "tid": 1798274160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Ryssland anfaller Kiev – direkt efter vapenvilan",
+              "url": "https://www.di.se/nyheter/ryssland-anfaller-kiev-direkt-efter-vapenvilan/",
+              "tid": 1798272108.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Kyjiv utan vatten och el efter nya ryska attacker",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Kyjiv utan vatten och el efter nya ryska attacker",
+          "url": "https://www.sverigesradio.se/artikel/9371637",
+          "tid": 1798274160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Ryssland anfaller Kiev – direkt efter vapenvilan",
+          "url": "https://www.di.se/nyheter/ryssland-anfaller-kiev-direkt-efter-vapenvilan/",
+          "tid": 1798272108.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "6323367ac0",
       "amnen": [
         "sverige",
@@ -5591,13 +5729,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 13.2,
+      "poang": 14.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6151,87 +6289,6 @@
         "färre än två svenska källor"
       ],
       "data": null
-    },
-    {
-      "id": "e8bf231ae8",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T03:36:33+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "Flere døde i brann på sykehjem i Brasil",
-              "url": "https://www.nrk.no/artikkel/flere-dode-i-brann-pa-sykehjem-i-brasil-1536955",
-              "tid": 1798256193.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Flere døde i brann på sykehjem i Brasil",
-      "kallor": [
-        {
-          "namn": "NRK",
-          "rubrik": "Flere døde i brann på sykehjem i Brasil",
-          "url": "https://www.nrk.no/artikkel/flere-dode-i-brann-pa-sykehjem-i-brasil-1536955",
-          "tid": 1798256193.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
     }
   ],
   "kallrapport": [
@@ -6250,13 +6307,13 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 51,
       "url": "https://www.dn.se/rss/"
     },
     {
       "id": "di",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 20,
       "url": "https://www.di.se/rss"
     },
     {
@@ -6273,7 +6330,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 27,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6327,7 +6384,7 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 27,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
@@ -6386,7 +6443,7 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -6474,7 +6531,7 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://mg.co.za/rss/"
     },
     {
@@ -6486,7 +6543,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 18,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6672,9 +6729,8 @@
     },
     {
       "id": "import-ai",
-      "ok": true,
-      "artiklar": 0,
-      "url": "https://importai.substack.com/feed"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "superhuman",
@@ -6709,7 +6765,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 6,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -6726,14 +6782,13 @@
     },
     {
       "id": "wash-times",
-      "ok": true,
-      "artiklar": 20,
-      "url": "https://www.washingtontimes.com/rss/headlines/news/"
+      "ok": false,
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 10,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -6781,7 +6836,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 13,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -6823,7 +6878,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 59,
+      "artiklar": 58,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6834,13 +6889,14 @@
     },
     {
       "id": "allafrica",
-      "ok": false,
-      "fel": "<urlopen error [Errno 111] Connection refused>"
+      "ok": true,
+      "artiklar": 2,
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
     },
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 5,
+      "artiklar": 4,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6852,7 +6908,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -6864,7 +6920,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 57,
+      "artiklar": 60,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6876,19 +6932,18 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://www.al-monitor.com/rss"
     },
     {
       "id": "tehrantimes",
-      "ok": true,
-      "artiklar": 30,
-      "url": "https://www.tehrantimes.com/rss"
+      "ok": false,
+      "fel": "The read operation timed out"
     },
     {
       "id": "straitstimes",
       "ok": true,
-      "artiklar": 47,
+      "artiklar": 45,
       "url": "https://www.straitstimes.com/news/world/rss.xml"
     },
     {
@@ -6906,7 +6961,7 @@
     {
       "id": "dawn",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 25,
       "url": "https://www.dawn.com/feeds/home"
     },
     {
@@ -6996,12 +7051,12 @@
     {
       "id": "theeastafrican",
       "ok": false,
-      "fel": "HTTP Error 404: Not Found"
+      "fel": "HTTP Error 403: Forbidden"
     },
     {
       "id": "kyivindependent",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://kyivindependent.com/news-archive/rss/"
     },
     {
