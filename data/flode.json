@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-26T16:06:12.436651+00:00",
+  "skapad": "2026-12-26T16:27:09.804642+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -7,13 +7,13 @@
       "id": "425f31570f",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 35.3,
+      "poang": 35.5,
       "vikt": {
-        "bredd": 1.107,
+        "bredd": 1.127,
         "regioner": {
           "europa": 7,
           "asien": 6,
-          "usa": 4,
+          "usa": 5,
           "norden": 1
         },
         "timmar": 74,
@@ -23,16 +23,16 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 18,
+      "antal_kallor": 19,
       "har_primarkalla": false,
       "senast": "2026-12-26T15:01:42+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQd8FPC3dfAvTFcjEdoV, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQeiw1jTCJRrD1QUPtKS, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.66,
+      "sammanhang": 0.659,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -152,6 +152,14 @@
           ],
           "usa": [
             {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
+              "tid": 1798217829.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "HuffPost",
               "land": "US",
               "rubrik": "Finnish President Says Downed Object Was Likely A Russian Cruise Missile",
@@ -198,6 +206,15 @@
         "blind_flack": null,
         "grannar_svenska": true,
         "usa": {
+          "rod": [
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
+              "tid": 1798217829.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
           "bla": [
             {
               "kalla": "HuffPost",
@@ -231,7 +248,7 @@
             }
           ]
         },
-        "usa_blind": "mest_bla"
+        "usa_blind": null
       },
       "reserv_rubrik": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
       "kallor": [
@@ -328,6 +345,18 @@
           "typ": "media",
           "land": "IN",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "Finnish president blames Russia for possible cruise missile incursion",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
+          "tid": 1798217829.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -460,220 +489,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "spärrord: suspected",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "9eef92505b",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 34.3,
-      "vikt": {
-        "bredd": 0.898,
-        "regioner": {
-          "latinamerika": 1,
-          "asien": 1,
-          "mellanostern": 4,
-          "afrika": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 7,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T14:17:12+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQd8FNxE1DeqvdmqbS5D, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.557,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "latinamerika",
-          "mellanostern"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Sudan Calls Border Raid a Declaration of War",
-              "url": "https://www.riotimesonline.com/sudan-calls-ethiopia-border-raid-declaration-of-war/",
-              "tid": 1798294632.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
-              "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
-              "tid": 1798288413.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-              "tid": 1798271715.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Drone strikes kill three in Sudan as army says RSF attacked from Ethiopia",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia",
-              "tid": 1798265306.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Three dead as Sudan army says RSF attacked from Ethiopia",
-              "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
-              "tid": 1798223422.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
-              "tid": 1798274580.0,
-              "statskontrollerad": true
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Three dead as Sudan army says RSF attacked from Ethiopia",
-              "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-              "tid": 1798230281.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sudan Calls Border Raid a Declaration of War",
-      "kallor": [
-        {
-          "namn": "The Rio Times",
-          "rubrik": "Sudan Calls Border Raid a Declaration of War",
-          "url": "https://www.riotimesonline.com/sudan-calls-ethiopia-border-raid-declaration-of-war/",
-          "tid": 1798294632.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
-          "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
-          "tid": 1798288413.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "tid": 1798271715.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Drone strikes kill three in Sudan as army says RSF attacked from Ethiopia",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia",
-          "tid": 1798265306.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-          "tid": 1798230281.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
-          "tid": 1798223422.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
-          "tid": 1798274580.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "spärrord: suspected"
       ],
       "data": null
     },
@@ -685,12 +501,12 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 34.3,
+      "poang": 33.8,
       "vikt": {
-        "bredd": 0.991,
+        "bredd": 0.943,
         "regioner": {
+          "europa": 7,
           "usa": 6,
-          "europa": 8,
           "asien": 6,
           "sverige": 1
         },
@@ -703,16 +519,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 21,
+      "antal_kallor": 20,
       "har_primarkalla": false,
-      "senast": "2026-12-26T15:38:41+00:00",
+      "senast": "2026-12-26T15:30:00+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQd8FPSfsZnxZnWKcrDh, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQeiw1jvfdG1Q7p8ibA2, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.714,
+      "sammanhang": 0.69,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -722,56 +538,6 @@
           "usa"
         ],
         "per_region": {
-          "usa": [
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
-              "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
-              "tid": 1798299521.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
-              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
-              "tid": 1798293514.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
-              "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-              "tid": 1798290403.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Russia hits Kyiv with missiles after Christmas truce ends",
-              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-              "tid": 1798276197.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Washington Post",
-              "land": "US",
-              "rubrik": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-              "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-              "tid": 1798299000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-              "tid": 1798290662.0,
-              "statskontrollerad": false
-            }
-          ],
           "europa": [
             {
               "kalla": "The Guardian",
@@ -828,13 +594,55 @@
               "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
               "tid": 1798291413.0,
               "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+              "tid": 1798293514.0,
+              "statskontrollerad": false
             },
             {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Russian missiles target Kyiv as Christmas truce ends",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/26/russian-missiles-target-kyiv-an-hour-after-christmas-truce-ends_6812995_4.html",
-              "tid": 1798247259.0,
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+              "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+              "tid": 1798290403.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Russia hits Kyiv with missiles after Christmas truce ends",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+              "tid": 1798276197.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+              "tid": 1798218347.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+              "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+              "tid": 1798299000.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+              "tid": 1798290662.0,
               "statskontrollerad": false
             }
           ],
@@ -902,14 +710,32 @@
         "blind_flack": null,
         "grannar_svenska": false,
         "usa": {
-          "bla": [
+          "mitten": [
             {
-              "kalla": "HuffPost",
-              "rubrik": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
-              "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
-              "tid": 1798299521.0,
-              "lutning": "vanster"
+              "kalla": "The Hill",
+              "rubrik": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+              "tid": 1798293514.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+              "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+              "tid": 1798290403.0,
+              "lutning": "hoger"
             },
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+              "tid": 1798218347.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
             {
               "kalla": "NPR",
               "rubrik": "Russia hits Kyiv with missiles after Christmas truce ends",
@@ -931,42 +757,12 @@
               "tid": 1798290662.0,
               "lutning": "lutar_vanster"
             }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
-              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
-              "tid": 1798293514.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
-              "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-              "tid": 1798290403.0,
-              "lutning": "hoger"
-            }
           ]
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
+      "reserv_rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
       "kallor": [
-        {
-          "namn": "HuffPost",
-          "rubrik": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
-          "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
-          "tid": 1798299521.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
         {
           "namn": "The Guardian",
           "rubrik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
@@ -1160,6 +956,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Washington Times",
+          "rubrik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+          "tid": 1798218347.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Washington Post",
           "rubrik": "Ukraine’s Christmas ceasefire ends with missiles and drones",
           "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
@@ -1194,18 +1002,6 @@
           "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "Russian missiles target Kyiv as Christmas truce ends",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/russian-missiles-target-kyiv-an-hour-after-christmas-truce-ends_6812995_4.html",
-          "tid": 1798247259.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
         }
       ],
       "granskad": false,
@@ -1215,8 +1011,7 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "troligen hopslagna händelser"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -1251,7 +1046,7 @@
       "senast": "2026-12-26T14:53:10+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQd8FPCjBMWxvNRpebYL, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQeiw1jd1doRxu2RWeY7, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -1634,7 +1429,10 @@
       "antal_kallor": 4,
       "har_primarkalla": false,
       "senast": "2026-12-26T15:42:01+00:00",
-      "utkast": null,
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiQeiw2VQTkRcNGDfemj4, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.842,
@@ -1751,64 +1549,104 @@
       "data": null
     },
     {
-      "id": "59d56f00e5",
-      "amnen": [
-        "varlden"
-      ],
+      "id": "498eeec9b6",
+      "amnen": [],
       "amnen_sektion": [],
       "poang": 30.5,
       "vikt": {
-        "bredd": 1.061,
+        "bredd": 1.249,
         "regioner": {
-          "latinamerika": 1,
-          "afrika": 1,
+          "usa": 2,
+          "europa": 5,
           "norden": 1,
-          "asien": 3,
-          "mellanostern": 1,
-          "europa": 3
+          "asien": 2,
+          "mellanostern": 2,
+          "afrika": 1,
+          "sverige": 1
         },
-        "timmar": 27,
+        "timmar": 17,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 14,
       "har_primarkalla": false,
-      "senast": "2026-12-26T14:39:12+00:00",
+      "senast": "2026-12-26T15:26:54+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.88,
+      "sammanhang": 0.889,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "afrika",
           "asien",
           "europa",
-          "latinamerika",
           "mellanostern",
-          "norden"
+          "norden",
+          "sverige",
+          "usa"
         ],
         "per_region": {
-          "latinamerika": [
+          "usa": [
             {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Congo Ebola Toll Nears 7,000 Deaths",
-              "url": "https://www.riotimesonline.com/congo-ebola-deaths-pass-7000-december-2026/",
-              "tid": 1798295952.0,
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+              "tid": 1798298814.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+              "tid": 1798284723.0,
               "statskontrollerad": false
             }
           ],
-          "afrika": [
+          "europa": [
             {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-              "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
-              "tid": 1798295000.0,
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798298398.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army says",
+              "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798278300.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+              "tid": 1798269327.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
+              "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+              "tid": 1798269313.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Boko Haram attack on military patrol in Chad kills 56 soldiers",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/26/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers_6813325_4.html",
+              "tid": 1798286375.0,
               "statskontrollerad": false
             }
           ],
@@ -1816,35 +1654,27 @@
             {
               "kalla": "DR Nyheder",
               "land": "DK",
-              "rubrik": "Over 7.000 er døde af ebola i DR Congo",
-              "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-              "tid": 1798287137.0,
+              "rubrik": "Boko Haram har dræbt 56 soldater i Tchad",
+              "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+              "tid": 1798289010.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "ABC News (Australien)",
-              "land": "AU",
-              "rubrik": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
-              "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
-              "tid": 1798286959.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+              "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+              "tid": 1798282954.0,
               "statskontrollerad": false
             },
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
-              "url": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
-              "tid": 1798277861.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-              "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
-              "tid": 1798217373.0,
+              "rubrik": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+              "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+              "tid": 1798266412.0,
               "statskontrollerad": false
             }
           ],
@@ -1852,75 +1682,96 @@
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "Ebola death toll surpasses 7,000 in DR Congo",
-              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-              "tid": 1798284949.0,
+              "rubrik": "Chad says 56 soldiers killed in Boko Haram attack",
+              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+              "tid": 1798276108.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Boko Haram kills 56 soldiers in Chad: army",
+              "url": "https://www.tehrantimes.com/news/533495/Boko-Haram-kills-56-soldiers-in-Chad-army",
+              "tid": 1798294313.0,
+              "statskontrollerad": true
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+              "url": "https://nation.africa/kenya/news/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-11261338",
+              "tid": 1798274347.0,
               "statskontrollerad": false
             }
           ],
-          "europa": [
+          "sverige": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "DR Congo: Ebola outbreak death toll tops 7,000",
-              "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798282080.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-              "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-              "tid": 1798279969.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/26/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths_6813358_4.html",
-              "tid": 1798292412.0,
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
+              "url": "https://www.sverigesradio.se/artikel/9371610",
+              "tid": 1798267920.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+              "tid": 1798298814.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+              "tid": 1798284723.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Congo Ebola Toll Nears 7,000 Deaths",
+      "reserv_rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
       "kallor": [
         {
-          "namn": "The Rio Times",
-          "rubrik": "Congo Ebola Toll Nears 7,000 Deaths",
-          "url": "https://www.riotimesonline.com/congo-ebola-deaths-pass-7000-december-2026/",
-          "tid": 1798295952.0,
+          "namn": "Washington Examiner",
+          "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+          "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+          "tid": 1798298814.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Africanews",
-          "rubrik": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-          "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
-          "tid": 1798295000.0,
+          "namn": "BBC World",
+          "rubrik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798298398.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "DR Nyheder",
-          "rubrik": "Over 7.000 er døde af ebola i DR Congo",
-          "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-          "tid": 1798287137.0,
+          "rubrik": "Boko Haram har dræbt 56 soldater i Tchad",
+          "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+          "tid": 1798289010.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DK",
@@ -1929,70 +1780,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "ABC News (Australien)",
-          "rubrik": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
-          "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
-          "tid": 1798286959.0,
+          "namn": "NPR",
+          "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "tid": 1798284723.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AU",
-          "region": "asien",
+          "land": "US",
+          "region": "usa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Ebola death toll surpasses 7,000 in DR Congo",
-          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-          "tid": 1798284949.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798282080.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-          "tid": 1798279969.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
-          "url": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
-          "tid": 1798277861.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
           "namn": "The Hindu",
-          "rubrik": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-          "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
-          "tid": 1798217373.0,
+          "rubrik": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+          "tid": 1798282954.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2001,22 +1804,118 @@
           "statskontrollerad": false
         },
         {
+          "namn": "Deutsche Welle",
+          "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army says",
+          "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798278300.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "tid": 1798276108.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+          "url": "https://nation.africa/kenya/news/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-11261338",
+          "tid": 1798274347.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "tid": 1798269327.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+          "tid": 1798269313.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
+          "url": "https://www.sverigesradio.se/artikel/9371610",
+          "tid": 1798267920.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+          "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+          "tid": 1798266412.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Le Monde (English)",
-          "rubrik": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths_6813358_4.html",
-          "tid": 1798292412.0,
+          "rubrik": "Boko Haram attack on military patrol in Chad kills 56 soldiers",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers_6813325_4.html",
+          "tid": 1798286375.0,
           "betalvagg": true,
           "typ": "media",
           "land": "FR",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Boko Haram kills 56 soldiers in Chad: army",
+          "url": "https://www.tehrantimes.com/news/533495/Boko-Haram-kills-56-soldiers-in-Chad-army",
+          "tid": 1798294313.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 2,
-        "en": 2
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
@@ -2485,102 +2384,52 @@
       "data": null
     },
     {
-      "id": "498eeec9b6",
-      "amnen": [],
+      "id": "59d56f00e5",
+      "amnen": [
+        "varlden"
+      ],
       "amnen_sektion": [],
-      "poang": 29.1,
+      "poang": 29.3,
       "vikt": {
-        "bredd": 1.106,
+        "bredd": 0.936,
         "regioner": {
-          "usa": 2,
-          "europa": 5,
+          "afrika": 1,
           "norden": 1,
-          "asien": 2,
-          "mellanostern": 2,
-          "sverige": 1
+          "asien": 3,
+          "mellanostern": 1,
+          "europa": 3
         },
-        "timmar": 17,
+        "timmar": 27,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 13,
+      "antal_kallor": 9,
       "har_primarkalla": false,
-      "senast": "2026-12-26T15:26:54+00:00",
+      "senast": "2026-12-26T14:23:20+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.883,
+      "sammanhang": 0.878,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
           "europa",
           "mellanostern",
-          "norden",
-          "sverige",
-          "usa"
+          "norden"
         ],
         "per_region": {
-          "usa": [
+          "afrika": [
             {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
-              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
-              "tid": 1798298814.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
-              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-              "tid": 1798284723.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-              "tid": 1798298398.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army says",
-              "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798278300.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-              "tid": 1798269327.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
-              "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-              "tid": 1798269313.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "Boko Haram attack on military patrol in Chad kills 56 soldiers",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/26/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers_6813325_4.html",
-              "tid": 1798286375.0,
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+              "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
+              "tid": 1798295000.0,
               "statskontrollerad": false
             }
           ],
@@ -2588,27 +2437,35 @@
             {
               "kalla": "DR Nyheder",
               "land": "DK",
-              "rubrik": "Boko Haram har dræbt 56 soldater i Tchad",
-              "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-              "tid": 1798289010.0,
+              "rubrik": "Over 7.000 er døde af ebola i DR Congo",
+              "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+              "tid": 1798287137.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-              "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-              "tid": 1798282954.0,
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+              "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+              "tid": 1798286959.0,
               "statskontrollerad": false
             },
             {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
-              "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-              "tid": 1798266412.0,
+              "rubrik": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
+              "url": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
+              "tid": 1798277861.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+              "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
+              "tid": 1798217373.0,
               "statskontrollerad": false
             }
           ],
@@ -2616,86 +2473,63 @@
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "Chad says 56 soldiers killed in Boko Haram attack",
-              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-              "tid": 1798276108.0,
+              "rubrik": "Ebola death toll surpasses 7,000 in DR Congo",
+              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+              "tid": 1798284949.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "DR Congo: Ebola outbreak death toll tops 7,000",
+              "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798282080.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Boko Haram kills 56 soldiers in Chad: army",
-              "url": "https://www.tehrantimes.com/news/533495/Boko-Haram-kills-56-soldiers-in-Chad-army",
-              "tid": 1798294313.0,
-              "statskontrollerad": true
-            }
-          ],
-          "sverige": [
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+              "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+              "tid": 1798279969.0,
+              "statskontrollerad": false
+            },
             {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
-              "url": "https://www.sverigesradio.se/artikel/9371610",
-              "tid": 1798267920.0,
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/26/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths_6813358_4.html",
+              "tid": 1798292412.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": null,
         "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
-              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
-              "tid": 1798298814.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
-              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-              "tid": 1798284723.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
+        "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+      "reserv_rubrik": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
       "kallor": [
         {
-          "namn": "Washington Examiner",
-          "rubrik": "Boko Haram kills 56 Chadian soldiers in deadly raid",
-          "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
-          "tid": 1798298814.0,
+          "namn": "Africanews",
+          "rubrik": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+          "url": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
+          "tid": 1798295000.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "CG",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "BBC World",
-          "rubrik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "tid": 1798298398.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "DR Nyheder",
-          "rubrik": "Boko Haram har dræbt 56 soldater i Tchad",
-          "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-          "tid": 1798289010.0,
+          "rubrik": "Over 7.000 er døde af ebola i DR Congo",
+          "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+          "tid": 1798287137.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DK",
@@ -2704,46 +2538,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "NPR",
-          "rubrik": "Boko Haram attack kills dozens of Chadian soldiers",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "tid": 1798284723.0,
+          "namn": "ABC News (Australien)",
+          "rubrik": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+          "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+          "tid": 1798286959.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-          "tid": 1798282954.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
+          "land": "AU",
           "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Boko Haram attack kills 56 Chadian soldiers, army says",
-          "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798278300.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "Al Jazeera",
-          "rubrik": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-          "tid": 1798276108.0,
+          "rubrik": "Ebola death toll surpasses 7,000 in DR Congo",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+          "tid": 1798284949.0,
           "betalvagg": false,
           "typ": "media",
           "land": "QA",
@@ -2752,22 +2562,22 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "tid": 1798269327.0,
+          "namn": "Deutsche Welle",
+          "rubrik": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798282080.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
+          "land": "DE",
           "region": "europa",
-          "agare": "privat",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "France 24",
-          "rubrik": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-          "tid": 1798269313.0,
+          "rubrik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+          "tid": 1798279969.0,
           "betalvagg": false,
           "typ": "media",
           "land": "FR",
@@ -2776,22 +2586,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Boko Haram-attack i Tchad – 56 soldater döda",
-          "url": "https://www.sverigesradio.se/artikel/9371610",
-          "tid": 1798267920.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "The Straits Times",
-          "rubrik": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
-          "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-          "tid": 1798266412.0,
+          "rubrik": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
+          "url": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
+          "tid": 1798277861.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -2800,33 +2598,281 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Hindu",
+          "rubrik": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+          "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
+          "tid": 1798217373.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Le Monde (English)",
-          "rubrik": "Boko Haram attack on military patrol in Chad kills 56 soldiers",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers_6813325_4.html",
-          "tid": 1798286375.0,
+          "rubrik": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths_6813358_4.html",
+          "tid": 1798292412.0,
           "betalvagg": true,
           "typ": "media",
           "land": "FR",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Boko Haram kills 56 soldiers in Chad: army",
-          "url": "https://www.tehrantimes.com/news/533495/Boko-Haram-kills-56-soldiers-in-Chad-army",
-          "tid": 1798294313.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
         "sv": 2,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "dc589c5fc2",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 29.1,
+      "vikt": {
+        "bredd": 0.741,
+        "regioner": {
+          "mellanostern": 1,
+          "asien": 4,
+          "afrika": 2,
+          "europa": 1,
+          "usa": 1
+        },
+        "timmar": 41,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T15:45:54+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.641,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+              "tid": 1798299823.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "20 killed in Christmas crowd crush as Nigeria sees second stampede in 2 days",
+              "url": "https://www.hindustantimes.com/world-news/20-killed-in-christmas-crowd-crush-as-nigeria-sees-second-stampede-in-2-days-101798291610975.html",
+              "tid": 1798294266.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
+              "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
+              "tid": 1798291443.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+              "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+              "tid": 1798252193.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+              "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+              "tid": 1798241161.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Premium Times",
+              "land": "NG",
+              "rubrik": "Tinubu condoles with Cross River over deadly Christmas stampede",
+              "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
+              "tid": 1798285438.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+              "url": "https://nation.africa/kenya/news/africa/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-11261306",
+              "tid": 1798262969.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Nigeria: Christmas Day stampede leaves many dead",
+              "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798224600.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+              "tid": 1798299954.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "tid": 1798299823.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "20 killed in Christmas crowd crush as Nigeria sees second stampede in 2 days",
+          "url": "https://www.hindustantimes.com/world-news/20-killed-in-christmas-crowd-crush-as-nigeria-sees-second-stampede-in-2-days-101798291610975.html",
+          "tid": 1798294266.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
+          "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
+          "tid": 1798291443.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Premium Times",
+          "rubrik": "Tinubu condoles with Cross River over deadly Christmas stampede",
+          "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
+          "tid": 1798285438.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+          "url": "https://nation.africa/kenya/news/africa/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-11261306",
+          "tid": 1798262969.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+          "tid": 1798252193.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+          "tid": 1798241161.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Nigeria: Christmas Day stampede leaves many dead",
+          "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798224600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "tid": 1798299954.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
         "en": 3
       },
       "autopilot": [
@@ -3060,6 +3106,253 @@
       "data": null
     },
     {
+      "id": "7717cc4318",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.7,
+      "vikt": {
+        "bredd": 0.728,
+        "regioner": {
+          "mellanostern": 3,
+          "europa": 3,
+          "asien": 2,
+          "usa": 1
+        },
+        "timmar": 19,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "rattigheter"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T15:46:05+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.743,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+              "tid": 1798299965.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+              "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
+              "tid": 1798285586.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+              "url": "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
+              "tid": 1798280917.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+              "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+              "tid": 1798292726.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Al Jazeera network banned from operating in Pakistan",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798268751.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+              "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+              "tid": 1798236477.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+              "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
+              "tid": 1798283448.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Pakistan shuts Al Jazeera office after coverage of militant attack",
+              "url": "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
+              "tid": 1798215890.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+              "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+              "tid": 1798282458.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+          "tid": 1798299965.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+          "tid": 1798292726.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+          "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
+          "tid": 1798285586.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+          "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
+          "tid": 1798283448.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+          "url": "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
+          "tid": 1798280917.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Al Jazeera network banned from operating in Pakistan",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798268751.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+          "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+          "tid": 1798236477.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Pakistan shuts Al Jazeera office after coverage of militant attack",
+          "url": "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
+          "tid": 1798215890.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+          "tid": 1798282458.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "c1a8b6df20",
       "amnen": [
         "latinamerika",
@@ -3242,7 +3535,7 @@
       "data": null
     },
     {
-      "id": "dba87d82d4",
+      "id": "0ec506c0c1",
       "amnen": [
         "asien",
         "geopolitik",
@@ -3344,545 +3637,6 @@
       "data": null
     },
     {
-      "id": "1279c22ec3",
-      "amnen": [
-        "ai",
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 28.6,
-      "vikt": {
-        "bredd": 0.385,
-        "regioner": {
-          "usa": 2,
-          "mellanostern": 2,
-          "asien": 1
-        },
-        "timmar": 42,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T14:24:21+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.445,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
-              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
-              "tid": 1798295061.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-              "tid": 1798226148.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/your-vote-showed-you-are-repulsed-zionists-irgc-christmas-message",
-              "tid": 1798259447.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "IRGC issues Christmas message to Americans, calls for end to US support for Israel",
-              "url": "https://www.tehrantimes.com/news/533452/IRGC-issues-Christmas-message-to-Americans-calls-for-end-to",
-              "tid": 1798221358.0,
-              "statskontrollerad": true
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans",
-              "url": "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
-              "tid": 1798230721.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
-              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
-              "tid": 1798295061.0,
-              "lutning": "mitten"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-              "tid": 1798226148.0,
-              "lutning": "hoger"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
-      "kallor": [
-        {
-          "namn": "The Hill",
-          "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
-          "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
-          "tid": 1798295061.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/your-vote-showed-you-are-repulsed-zionists-irgc-christmas-message",
-          "tid": 1798259447.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans",
-          "url": "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
-          "tid": 1798230721.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-          "tid": 1798226148.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "IRGC issues Christmas message to Americans, calls for end to US support for Israel",
-          "url": "https://www.tehrantimes.com/news/533452/IRGC-issues-Christmas-message-to-Americans-calls-for-end-to",
-          "tid": 1798221358.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "dc589c5fc2",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.6,
-      "vikt": {
-        "bredd": 0.69,
-        "regioner": {
-          "mellanostern": 1,
-          "sverige": 1,
-          "asien": 4,
-          "afrika": 1,
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 41,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 9,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T15:45:54+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.62,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-              "tid": 1798299823.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
-              "url": "https://www.sverigesradio.se/artikel/9371704",
-              "tid": 1798298100.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "20 killed in Christmas crowd crush as Nigeria sees second stampede in 2 days",
-              "url": "https://www.hindustantimes.com/world-news/20-killed-in-christmas-crowd-crush-as-nigeria-sees-second-stampede-in-2-days-101798291610975.html",
-              "tid": 1798294266.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
-              "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
-              "tid": 1798291443.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-              "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-              "tid": 1798252193.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-              "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-              "tid": 1798241161.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Premium Times",
-              "land": "NG",
-              "rubrik": "Tinubu condoles with Cross River over deadly Christmas stampede",
-              "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
-              "tid": 1798285438.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Nigeria: Christmas Day stampede leaves many dead",
-              "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798224600.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-              "tid": 1798299954.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-          "tid": 1798299823.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
-          "url": "https://www.sverigesradio.se/artikel/9371704",
-          "tid": 1798298100.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "20 killed in Christmas crowd crush as Nigeria sees second stampede in 2 days",
-          "url": "https://www.hindustantimes.com/world-news/20-killed-in-christmas-crowd-crush-as-nigeria-sees-second-stampede-in-2-days-101798291610975.html",
-          "tid": 1798294266.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
-          "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
-          "tid": 1798291443.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Premium Times",
-          "rubrik": "Tinubu condoles with Cross River over deadly Christmas stampede",
-          "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
-          "tid": 1798285438.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-          "tid": 1798252193.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-          "tid": 1798241161.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Nigeria: Christmas Day stampede leaves many dead",
-          "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798224600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-          "tid": 1798299954.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "d75b10ceed",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 28.2,
-      "vikt": {
-        "bredd": 0.286,
-        "regioner": {
-          "afrika": 1,
-          "mellanostern": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T15:13:53+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.903,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "mellanostern"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-              "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-              "tid": 1798298033.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack",
-              "tid": 1798261494.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-      "kallor": [
-        {
-          "namn": "Africanews",
-          "rubrik": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-          "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-          "tid": 1798298033.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack",
-          "tid": 1798261494.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "72b5e8ee87",
       "amnen": [
         "latinamerika",
@@ -3912,7 +3666,7 @@
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.883,
+      "sammanhang": 0.868,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3925,7 +3679,7 @@
             {
               "kalla": "South China Morning Post",
               "land": "HK",
-              "rubrik": "Fire in Brazil retirement home kills 14 people",
+              "rubrik": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
               "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
               "tid": 1798298756.0,
               "statskontrollerad": false
@@ -3989,11 +3743,11 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Fire in Brazil retirement home kills 14 people",
+      "reserv_rubrik": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
       "kallor": [
         {
           "namn": "South China Morning Post",
-          "rubrik": "Fire in Brazil retirement home kills 14 people",
+          "rubrik": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
           "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
           "tid": 1798298756.0,
           "betalvagg": false,
@@ -4085,6 +3839,406 @@
         "inget utkast",
         "ingen källkontroll",
         "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "b157b18816",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 28.0,
+      "vikt": {
+        "bredd": 0.618,
+        "regioner": {
+          "europa": 1,
+          "usa": 2,
+          "mellanostern": 2,
+          "asien": 4
+        },
+        "timmar": 42,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T15:45:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.511,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Iraq vows 'iron fist' response as militia threatens US embassy",
+              "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798299900.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+              "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+              "tid": 1798297084.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "An Iran-backed militia in Iraq claims it targeted a U.S. base in Kuwait, and other Mideast news",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
+              "tid": 1798231280.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Iraq puts nationwide security forces on highest alert after militia threat",
+              "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+              "tid": 1798289186.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+              "tid": 1798221615.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Iraq puts forces on highest alert after threat from Iran-backed militia",
+              "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
+              "tid": 1798287432.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+              "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+              "tid": 1798234216.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
+              "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
+              "tid": 1798232961.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
+              "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798244780.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+              "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+              "tid": 1798297084.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "An Iran-backed militia in Iraq claims it targeted a U.S. base in Kuwait, and other Mideast news",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
+              "tid": 1798231280.0,
+              "lutning": "lutar_hoger"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iraq vows 'iron fist' response as militia threatens US embassy",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Iraq vows 'iron fist' response as militia threatens US embassy",
+          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798299900.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+          "tid": 1798297084.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Iraq puts nationwide security forces on highest alert after militia threat",
+          "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+          "tid": 1798289186.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Iraq puts forces on highest alert after threat from Iran-backed militia",
+          "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
+          "tid": 1798287432.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+          "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+          "tid": 1798234216.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
+          "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
+          "tid": 1798232961.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "An Iran-backed militia in Iraq claims it targeted a U.S. base in Kuwait, and other Mideast news",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
+          "tid": 1798231280.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Iraqi armed group Kata'ib Hezbollah claims attack on US base in Kuwait",
+          "url": "https://news.cgtn.com/news/2026-12-26/Iraqi-armed-group-Kata-ib-Hezbollah-claims-attack-on-US-base-in-Kuwait-1TbedQvlyec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798244780.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+          "tid": 1798221615.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "9c4a91fec6",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.8,
+      "vikt": {
+        "bredd": 0.403,
+        "regioner": {
+          "asien": 2,
+          "mellanostern": 2
+        },
+        "timmar": 67,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T16:12:22+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.805,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+              "url": "https://www.hindustantimes.com/world-news/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-101798299384134.html",
+              "tid": 1798301542.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis",
+              "url": "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say",
+              "tid": 1798297307.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Two women killed in Saudi Arabia after missile interception",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception",
+              "tid": 1798299258.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "2 women killed, 24 others injured in Riyadh amid fighting between Yemen and Saudi Arabia",
+              "url": "https://www.tehrantimes.com/news/533498/2-women-killed-24-others-injured-in-Riyadh-amid-fighting-between",
+              "tid": 1798301360.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+          "url": "https://www.hindustantimes.com/world-news/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-101798299384134.html",
+          "tid": 1798301542.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Two women killed in Saudi Arabia after missile interception",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception",
+          "tid": 1798299258.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis",
+          "url": "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say",
+          "tid": 1798297307.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "2 women killed, 24 others injured in Riyadh amid fighting between Yemen and Saudi Arabia",
+          "url": "https://www.tehrantimes.com/news/533498/2-women-killed-24-others-injured-in-Riyadh-amid-fighting-between",
+          "tid": 1798301360.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -4228,6 +4382,284 @@
       "data": null
     },
     {
+      "id": "fd9eb787b7",
+      "amnen": [
+        "ai",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 27.3,
+      "vikt": {
+        "bredd": 0.484,
+        "regioner": {
+          "europa": 2,
+          "asien": 3,
+          "usa": 3,
+          "mellanostern": 1
+        },
+        "timmar": 24,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T15:53:42+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.529,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "King Charles wins Christmas Day TV ratings battle",
+              "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+              "tid": 1798299719.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+              "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+              "tid": 1798219114.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Britain’s King Charles warns AI must not eclipse humanity in Christmas message",
+              "url": "https://www.hindustantimes.com/world-news/britains-king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-101798217485943.html",
+              "tid": 1798217982.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "King Charles warns AI must not eclipse humanity in Christmas message",
+              "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+              "tid": 1798217807.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "King Charles’ Christmas speech calls for compassion in an age of rapid tech advances",
+              "url": "https://www.straitstimes.com/king-charles-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances",
+              "tid": 1798199540.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+              "tid": 1798215055.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "King Charles Warns of A.I. Dangers in Christmas Address",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+              "tid": 1798300422.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "King Charles warns technology must not overtake ‘light of humanity within us’",
+              "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
+              "tid": 1798218413.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "King Charles hails 'compassion and selflessness' of world's religions",
+              "url": "https://www.thenationalnews.com/news/uk/2026/12/25/king-charles-hails-compassion-and-selflessness-of-all-the-worlds-great-religions/",
+              "tid": 1798214835.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "rod": [
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+              "tid": 1798215055.0,
+              "lutning": "lutar_hoger"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "King Charles Warns of A.I. Dangers in Christmas Address",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+              "tid": 1798300422.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The Washington Post",
+              "rubrik": "King Charles warns technology must not overtake ‘light of humanity within us’",
+              "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
+              "tid": 1798218413.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "King Charles wins Christmas Day TV ratings battle",
+      "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "King Charles wins Christmas Day TV ratings battle",
+          "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+          "tid": 1798299719.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+          "tid": 1798219114.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Britain’s King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://www.hindustantimes.com/world-news/britains-king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-101798217485943.html",
+          "tid": 1798217982.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+          "tid": 1798217807.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+          "tid": 1798215055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "King Charles’ Christmas speech calls for compassion in an age of rapid tech advances",
+          "url": "https://www.straitstimes.com/king-charles-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances",
+          "tid": 1798199540.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "tid": 1798300422.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "King Charles warns technology must not overtake ‘light of humanity within us’",
+          "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
+          "tid": 1798218413.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "King Charles hails 'compassion and selflessness' of world's religions",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/25/king-charles-hails-compassion-and-selflessness-of-all-the-worlds-great-religions/",
+          "tid": 1798214835.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "ac4f2a96fb",
       "amnen": [],
       "amnen_sektion": [],
@@ -4321,6 +4753,174 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "1279c22ec3",
+      "amnen": [
+        "ai",
+        "geopolitik"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "geopolitik"
+      ],
+      "poang": 27.2,
+      "vikt": {
+        "bredd": 0.242,
+        "regioner": {
+          "usa": 2,
+          "asien": 1,
+          "mellanostern": 1
+        },
+        "timmar": 42,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T14:24:21+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.563,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+              "tid": 1798295061.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+              "tid": 1798226148.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans",
+              "url": "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
+              "tid": 1798230721.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "IRGC issues Christmas message to Americans, calls for end to US support for Israel",
+              "url": "https://www.tehrantimes.com/news/533452/IRGC-issues-Christmas-message-to-Americans-calls-for-end-to",
+              "tid": 1798221358.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+              "tid": 1798295061.0,
+              "lutning": "mitten"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+              "tid": 1798226148.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+      "kallor": [
+        {
+          "namn": "The Hill",
+          "rubrik": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+          "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+          "tid": 1798295061.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans",
+          "url": "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
+          "tid": 1798230721.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+          "tid": 1798226148.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "IRGC issues Christmas message to Americans, calls for end to US support for Israel",
+          "url": "https://www.tehrantimes.com/news/533452/IRGC-issues-Christmas-message-to-Americans-calls-for-end-to",
+          "tid": 1798221358.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -4441,108 +5041,6 @@
       "data": null
     },
     {
-      "id": "bc37641402",
-      "amnen": [
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 26.9,
-      "vikt": {
-        "bredd": 0.163,
-        "regioner": {
-          "mellanostern": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T12:17:42+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.618,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "As the US threatens Cuba, what are the possible scenarios?",
-              "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-              "tid": 1798287462.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-              "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-              "tid": 1798247376.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "As the US threatens Cuba, what are the possible scenarios?",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "As the US threatens Cuba, what are the possible scenarios?",
-          "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-          "tid": 1798287462.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-          "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-          "tid": 1798247376.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "7740c68baa",
       "amnen": [
         "geopolitik",
@@ -4552,11 +5050,11 @@
         "geopolitik",
         "latinamerika"
       ],
-      "poang": 26.9,
+      "poang": 27.1,
       "vikt": {
-        "bredd": 0.156,
+        "bredd": 0.176,
         "regioner": {
-          "usa": 2,
+          "usa": 3,
           "asien": 1,
           "europa": 1
         },
@@ -4567,13 +5065,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 5,
       "har_primarkalla": false,
       "senast": "2026-12-26T01:19:58+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.587,
+      "sammanhang": 0.644,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4597,6 +5095,14 @@
               "rubrik": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
               "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
               "tid": 1798240550.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Times",
+              "land": "US",
+              "rubrik": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
+              "tid": 1798228159.0,
               "statskontrollerad": false
             }
           ],
@@ -4640,6 +5146,13 @@
               "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
               "tid": 1798240550.0,
               "lutning": "hoger"
+            },
+            {
+              "kalla": "The Washington Times",
+              "rubrik": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
+              "tid": 1798228159.0,
+              "lutning": "lutar_hoger"
             }
           ]
         },
@@ -4680,6 +5193,18 @@
           "typ": "media",
           "land": "IN",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Times",
+          "rubrik": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
+          "tid": 1798228159.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -4803,273 +5328,6 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (2)",
         "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "7717cc4318",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 23.7,
-      "vikt": {
-        "bredd": 0.748,
-        "regioner": {
-          "mellanostern": 3,
-          "europa": 3,
-          "usa": 2,
-          "asien": 2
-        },
-        "timmar": 5,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "rattigheter"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 10,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T15:46:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.758,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-              "tid": 1798299965.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-              "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
-              "tid": 1798285586.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
-              "url": "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
-              "tid": 1798280917.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-              "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-              "tid": 1798292726.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Al Jazeera network banned from operating in Pakistan",
-              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-              "tid": 1798268751.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-              "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-              "tid": 1798236477.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "HuffPost",
-              "land": "US",
-              "rubrik": "Pakistan Shuts Down Al Jazeera Operations In The Country",
-              "url": "https://www.huffpost.com/entry/al-jazeera-pakistan_n_6b2fbfabe4b0a3316b866cec",
-              "tid": 1798291696.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-              "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-              "tid": 1798282458.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-              "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
-              "tid": 1798283448.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Pakistan shuts Al Jazeera office after coverage of militant attack",
-              "url": "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
-              "tid": 1798215890.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-          "tid": 1798299965.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-          "tid": 1798292726.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "Pakistan Shuts Down Al Jazeera Operations In The Country",
-          "url": "https://www.huffpost.com/entry/al-jazeera-pakistan_n_6b2fbfabe4b0a3316b866cec",
-          "tid": 1798291696.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-          "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
-          "tid": 1798285586.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-          "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
-          "tid": 1798283448.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
-          "url": "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau",
-          "tid": 1798280917.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Al Jazeera network banned from operating in Pakistan",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "tid": 1798268751.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-          "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-          "tid": 1798236477.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Pakistan shuts Al Jazeera office after coverage of militant attack",
-          "url": "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
-          "tid": 1798215890.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-          "tid": 1798282458.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
         "blind fläck"
       ],
       "data": null
@@ -6389,6 +6647,87 @@
       "data": null
     },
     {
+      "id": "952433812e",
+      "amnen": [
+        "norden",
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 11.5,
+      "vikt": {
+        "bredd": 0.3,
+        "regioner": {
+          "norden": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-26T16:08:47+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "norden"
+        ],
+        "per_region": {
+          "norden": [
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+              "url": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
+              "tid": 1798301327.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+      "kallor": [
+        {
+          "namn": "NRK",
+          "rubrik": "Politiet banket på døren med «julegave»: Fikk 20.000 kroner i bot",
+          "url": "https://www.nrk.no/artikkel/politiet-banket-pa-doren-med-julegave-fikk-20000-kroner-i-bot-1536950",
+          "tid": 1798301327.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region",
+        "färre än två svenska källor"
+      ],
+      "data": null
+    },
+    {
       "id": "0e7de6f40b",
       "amnen": [
         "norden",
@@ -6428,8 +6767,8 @@
             {
               "kalla": "NRK",
               "land": "NO",
-              "rubrik": "Båt med fire personer kantret i Trøndelag",
-              "url": "https://www.nrk.no/artikkel/bat-med-fire-personer-kantret-i-trondelag-1536978",
+              "rubrik": "Båt med fire personer om bord kantret i Trøndelag",
+              "url": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978",
               "tid": 1798298988.0,
               "statskontrollerad": false
             }
@@ -6440,94 +6779,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Båt med fire personer kantret i Trøndelag",
+      "reserv_rubrik": "Båt med fire personer om bord kantret i Trøndelag",
       "kallor": [
         {
           "namn": "NRK",
-          "rubrik": "Båt med fire personer kantret i Trøndelag",
-          "url": "https://www.nrk.no/artikkel/bat-med-fire-personer-kantret-i-trondelag-1536978",
+          "rubrik": "Båt med fire personer om bord kantret i Trøndelag",
+          "url": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978",
           "tid": 1798298988.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "NO",
-          "region": "norden",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region",
-        "färre än två svenska källor"
-      ],
-      "data": null
-    },
-    {
-      "id": "0074f55a3c",
-      "amnen": [
-        "norden",
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.5,
-      "vikt": {
-        "bredd": 0.3,
-        "regioner": {
-          "norden": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": false,
-      "senast": "2026-12-26T14:55:35+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "norden"
-        ],
-        "per_region": {
-          "norden": [
-            {
-              "kalla": "NRK",
-              "land": "NO",
-              "rubrik": "En person frigjort etter frontkollisjon",
-              "url": "https://www.nrk.no/artikkel/en-person-frigjort-etter-frontkollisjon-1536977",
-              "tid": 1798296935.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "En person frigjort etter frontkollisjon",
-      "kallor": [
-        {
-          "namn": "NRK",
-          "rubrik": "En person frigjort etter frontkollisjon",
-          "url": "https://www.nrk.no/artikkel/en-person-frigjort-etter-frontkollisjon-1536977",
-          "tid": 1798296935.0,
           "betalvagg": false,
           "typ": "media",
           "land": "NO",
@@ -6567,7 +6825,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 58,
+      "artiklar": 60,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6639,7 +6897,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 16,
+      "artiklar": 17,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -6758,7 +7016,7 @@
     {
       "id": "japantimes",
       "ok": true,
-      "artiklar": 29,
+      "artiklar": 27,
       "url": "https://www.japantimes.co.jp/feed/"
     },
     {
@@ -6990,8 +7248,9 @@
     },
     {
       "id": "import-ai",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 0,
+      "url": "https://importai.substack.com/feed"
     },
     {
       "id": "superhuman",
@@ -7026,7 +7285,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 6,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -7043,8 +7302,9 @@
     },
     {
       "id": "wash-times",
-      "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "artiklar": 20,
+      "url": "https://www.washingtontimes.com/rss/headlines/news/"
     },
     {
       "id": "reason",
@@ -7139,7 +7399,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 70,
+      "artiklar": 69,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -7174,13 +7434,14 @@
     },
     {
       "id": "nation-ke",
-      "ok": false,
-      "fel": "HTTP Error 404: Not Found"
+      "ok": true,
+      "artiklar": 25,
+      "url": "https://nation.africa/kenya/rss.xml"
     },
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 57,
+      "artiklar": 56,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -7312,7 +7573,7 @@
     {
       "id": "theeastafrican",
       "ok": false,
-      "fel": "HTTP Error 403: Forbidden"
+      "fel": "HTTP Error 404: Not Found"
     },
     {
       "id": "kyivindependent",
