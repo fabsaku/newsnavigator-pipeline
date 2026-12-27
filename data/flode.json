@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-27T20:06:27.423984+00:00",
+  "skapad": "2026-12-27T21:06:35.322467+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -14,15 +14,15 @@
         "latinamerika",
         "usa"
       ],
-      "poang": 36.6,
+      "poang": 37.6,
       "vikt": {
-        "bredd": 0.826,
+        "bredd": 0.933,
         "regioner": {
           "afrika": 1,
+          "europa": 3,
           "mellanostern": 1,
-          "asien": 3,
-          "latinamerika": 2,
-          "europa": 2
+          "asien": 4,
+          "latinamerika": 2
         },
         "timmar": 96,
         "konsekvens": null,
@@ -33,16 +33,16 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 11,
       "har_primarkalla": false,
       "senast": "2026-12-27T19:58:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSqFeb4SePao4HR9Z3Rg, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSuqi263jCCcKMoJwao2, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.581,
+      "sammanhang": 0.624,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -63,6 +63,32 @@
               "statskontrollerad": false
             }
           ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Caribbean countries offer to mediate talks between Cuba and the US",
+              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+              "tid": 1798401134.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Cuba's president vows 'no surrender' as US tensions rise",
+              "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798342980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Why are tensions high between the US and Cuba right now?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "tid": 1798305046.0,
+              "statskontrollerad": false
+            }
+          ],
           "mellanostern": [
             {
               "kalla": "Al Jazeera",
@@ -74,6 +100,14 @@
             }
           ],
           "asien": [
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+              "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+              "tid": 1798398366.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "Hindustan Times",
               "land": "IN",
@@ -116,24 +150,6 @@
               "tid": 1798351799.0,
               "statskontrollerad": false
             }
-          ],
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Cuba's president vows 'no surrender' as US tensions rise",
-              "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798342980.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Why are tensions high between the US and Cuba right now?",
-              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-              "tid": 1798305046.0,
-              "statskontrollerad": false
-            }
           ]
         },
         "blind_flack": "saknas_i_sverige",
@@ -156,6 +172,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Guardian",
+          "rubrik": "Caribbean countries offer to mediate talks between Cuba and the US",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "tid": 1798401134.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Al Jazeera",
           "rubrik": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
           "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
@@ -165,6 +193,18 @@
           "land": "QA",
           "region": "mellanostern",
           "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+          "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+          "tid": 1798398366.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -268,34 +308,34 @@
       "id": "d495ce78ae",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 36.2,
+      "poang": 35.7,
       "vikt": {
-        "bredd": 1.163,
+        "bredd": 1.104,
         "regioner": {
-          "asien": 6,
+          "asien": 5,
           "latinamerika": 1,
           "europa": 5,
           "mellanostern": 2,
           "sverige": 1,
           "usa": 2
         },
-        "timmar": 81,
+        "timmar": 82,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 17,
+      "antal_kallor": 16,
       "har_primarkalla": false,
       "senast": "2026-12-27T16:58:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSqFebYbp2qqWPsdfLkg, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSuqi26Rd2eG6ecnkpZV, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.638,
+      "sammanhang": 0.635,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -330,14 +370,6 @@
               "rubrik": "100 arrested, 31 police injured in Israel’s anti-government riots",
               "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
               "tid": 1798387977.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "100 arrested, 31 police injured in Israel's anti-government riots",
-              "url": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291",
-              "tid": 1798375980.0,
               "statskontrollerad": false
             },
             {
@@ -509,18 +541,6 @@
           "land": "CO",
           "region": "latinamerika",
           "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "100 arrested, 31 police injured in Israel's anti-government riots",
-          "url": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291",
-          "tid": 1798375980.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
           "statskontrollerad": false
         },
         {
@@ -710,7 +730,7 @@
       "senast": "2026-12-27T17:48:02+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSqFebo95zanBRanGHGK, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSuqi2qFiTAzxGqbMa35, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -854,7 +874,7 @@
       "id": "81a20da3db",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 33.3,
+      "poang": 33.6,
       "vikt": {
         "bredd": 1.532,
         "regioner": {
@@ -863,7 +883,7 @@
           "europa": 6,
           "usa": 8
         },
-        "timmar": 17,
+        "timmar": 18,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -872,14 +892,14 @@
       "maste": false,
       "antal_kallor": 26,
       "har_primarkalla": false,
-      "senast": "2026-12-27T19:35:29+00:00",
+      "senast": "2026-12-27T20:28:09+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSqFecJ5giJeihdbPrw4, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiSuqi3LaUErHk8QxFGgS, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.687,
+      "sammanhang": 0.689,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -893,9 +913,9 @@
             {
               "kalla": "Middle East Eye",
               "land": "GB",
-              "rubrik": "Hezbollah says commander's killing will have 'dangerous consequences'",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences",
-              "tid": 1798400129.0,
+              "rubrik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
+              "tid": 1798403289.0,
               "statskontrollerad": false
             },
             {
@@ -1174,13 +1194,13 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Hezbollah says commander's killing will have 'dangerous consequences'",
+      "reserv_rubrik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
       "kallor": [
         {
           "namn": "Middle East Eye",
-          "rubrik": "Hezbollah says commander's killing will have 'dangerous consequences'",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences",
-          "tid": 1798400129.0,
+          "rubrik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
+          "tid": 1798403289.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -1498,6 +1518,251 @@
         "inget utkast",
         "ingen källkontroll",
         "troligen hopslagna händelser"
+      ],
+      "data": null
+    },
+    {
+      "id": "98319be6aa",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 33.4,
+      "vikt": {
+        "bredd": 0.811,
+        "regioner": {
+          "mellanostern": 3,
+          "asien": 4,
+          "europa": 1,
+          "global": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T20:37:26+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.622,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "global",
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+              "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+              "tid": 1798403846.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+              "tid": 1798400482.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+              "url": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+              "tid": 1798389991.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+              "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
+              "tid": 1798398526.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+              "url": "https://www.hindustantimes.com/world-news/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame-101798396559176.html",
+              "tid": 1798396558.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+              "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+              "tid": 1798297920.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
+              "url": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+              "tid": 1798294525.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+              "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+              "tid": 1798302188.0,
+              "statskontrollerad": false
+            }
+          ],
+          "global": [
+            {
+              "kalla": "International Crisis Group",
+              "land": "BE",
+              "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+              "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+              "tid": null,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "tid": 1798403846.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+          "tid": 1798400482.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+          "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
+          "tid": 1798398526.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+          "url": "https://www.hindustantimes.com/world-news/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame-101798396559176.html",
+          "tid": 1798396558.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+          "url": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+          "tid": 1798389991.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "tid": 1798302188.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+          "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+          "tid": 1798297920.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
+          "url": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+          "tid": 1798294525.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "International Crisis Group",
+          "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+          "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+          "tid": null,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BE",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -1828,260 +2093,37 @@
       "data": null
     },
     {
-      "id": "98319be6aa",
+      "id": "3a30641a10",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 32.0,
+      "poang": 31.5,
       "vikt": {
-        "bredd": 0.669,
+        "bredd": 0.792,
         "regioner": {
-          "mellanostern": 2,
           "asien": 4,
-          "europa": 1,
-          "global": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T19:41:22+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.631,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "global",
-          "mellanostern"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
-              "tid": 1798400482.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-              "url": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
-              "tid": 1798389991.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-              "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
-              "tid": 1798398526.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-              "url": "https://www.hindustantimes.com/world-news/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame-101798396559176.html",
-              "tid": 1798396558.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-              "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-              "tid": 1798297920.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
-              "url": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
-              "tid": 1798294525.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-              "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-              "tid": 1798302188.0,
-              "statskontrollerad": false
-            }
-          ],
-          "global": [
-            {
-              "kalla": "International Crisis Group",
-              "land": "BE",
-              "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
-              "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
-      "kallor": [
-        {
-          "namn": "Middle East Eye",
-          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
-          "tid": 1798400482.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNA",
-          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-          "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
-          "tid": 1798398526.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-          "url": "https://www.hindustantimes.com/world-news/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame-101798396559176.html",
-          "tid": 1798396558.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al-Monitor",
-          "rubrik": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-          "url": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
-          "tid": 1798389991.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "mellanostern",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "tid": 1798302188.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-          "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-          "tid": 1798297920.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
-          "url": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
-          "tid": 1798294525.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "International Crisis Group",
-          "rubrik": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
-          "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
-          "tid": null,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BE",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "c6795120c4",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 31.1,
-      "vikt": {
-        "bredd": 0.583,
-        "regioner": {
-          "asien": 6,
-          "europa": 1,
+          "europa": 4,
+          "afrika": 1,
           "mellanostern": 1,
           "usa": 2
         },
-        "timmar": 96,
+        "timmar": 64,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 10,
+      "antal_kallor": 12,
       "har_primarkalla": false,
-      "senast": "2026-12-27T19:54:30+00:00",
+      "senast": "2026-12-27T20:35:02+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.723,
+      "sammanhang": 0.797,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
           "europa",
           "mellanostern",
@@ -2090,61 +2132,79 @@
         "per_region": {
           "asien": [
             {
-              "kalla": "CNA",
-              "land": "SG",
-              "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-              "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
-              "tid": 1798401270.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-              "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
-              "tid": 1798399720.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
-              "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-              "tid": 1798399690.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-              "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-              "tid": 1798393899.0,
+              "kalla": "ABC News (Australien)",
+              "land": "AU",
+              "rubrik": "Concert stampede kills 21 people in Cameroon",
+              "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+              "tid": 1798403702.0,
               "statskontrollerad": false
             },
             {
               "kalla": "South China Morning Post",
               "land": "HK",
-              "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-              "tid": 1798390239.0,
+              "rubrik": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+              "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+              "tid": 1798386724.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Suspected Russian drone crashes in Poland, says defense minister",
-              "url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798334193.0,
-              "statskontrollerad": true
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "At least 21 dead in crowd crush before rapper Tiakola’s concert in Cameroon",
+              "url": "https://www.straitstimes.com/world/crush-at-rappers-concert-in-cameroon-results-in-some-casualties-minister-says",
+              "tid": 1798371806.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Over 20 killed in stampede in Cameroon ahead of French rapper Tiakola’s concert",
+              "url": "https://www.hindustantimes.com/world-news/several-killed-in-stampede-in-cameroon-ahead-of-french-rapper-tiakola-s-concert-101798370295323.html",
+              "tid": 1798370393.0,
+              "statskontrollerad": false
             }
           ],
           "europa": [
             {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
-              "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
-              "tid": 1798393876.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Cameroon: Many killed in Tiakola concert crush",
+              "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798391400.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+              "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+              "tid": 1798390103.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+              "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+              "tid": 1798386064.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+              "tid": 1798385835.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+              "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
+              "tid": 1798389534.0,
               "statskontrollerad": false
             }
           ],
@@ -2152,328 +2212,55 @@
             {
               "kalla": "Al Jazeera",
               "land": "QA",
-              "rubrik": "Russian attacks kill at least 13 across Ukraine",
-              "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-              "tid": 1798389035.0,
+              "rubrik": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+              "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+              "tid": 1798384897.0,
               "statskontrollerad": false
             }
           ],
           "usa": [
             {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-              "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-              "tid": 1798377229.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "HuffPost",
               "land": "US",
-              "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
-              "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
-              "tid": 1798371925.0,
+              "rubrik": "At Least 21 Killed In Stampede Ahead Of Concert In Cameroon, Officials Say",
+              "url": "https://www.huffpost.com/entry/cameroon-tiakola-concert-stampede_n_6b312349e4b08783e2779321",
+              "tid": 1798382842.0,
               "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
+            },
             {
-              "kalla": "The Hill",
-              "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-              "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-              "tid": 1798377229.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "HuffPost",
-              "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
-              "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
-              "tid": 1798371925.0,
-              "lutning": "vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-      "kallor": [
-        {
-          "namn": "CNA",
-          "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-          "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
-          "tid": 1798401270.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
-          "tid": 1798399720.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-          "tid": 1798399690.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-          "tid": 1798393899.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
-          "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
-          "tid": 1798393876.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-          "tid": 1798390239.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Russian attacks kill at least 13 across Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "tid": 1798389035.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-          "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-          "tid": 1798377229.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "HuffPost",
-          "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
-          "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
-          "tid": 1798371925.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Suspected Russian drone crashes in Poland, says defense minister",
-          "url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798334193.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: child, suspected",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "133d5706e2",
-      "amnen": [
-        "energi",
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "energi",
-        "geopolitik"
-      ],
-      "poang": 30.7,
-      "vikt": {
-        "bredd": 0.241,
-        "regioner": {
-          "usa": 1,
-          "europa": 3,
-          "asien": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T12:43:23+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.809,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "Fox News",
+              "kalla": "The New York Times",
               "land": "US",
-              "rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-              "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-              "tid": 1798375403.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-              "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
-              "tid": 1798327705.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-              "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798305000.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-              "tid": 1798290314.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
-              "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
-              "tid": 1798326720.0,
+              "rubrik": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+              "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+              "tid": 1798389882.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
+        "blind_flack": null,
+        "grannar_svenska": true,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+      "reserv_rubrik": "Concert stampede kills 21 people in Cameroon",
       "kallor": [
         {
-          "namn": "Fox News",
-          "rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-          "tid": 1798375403.0,
+          "namn": "ABC News (Australien)",
+          "rubrik": "Concert stampede kills 21 people in Cameroon",
+          "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+          "tid": 1798403702.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
-          "tid": 1798327705.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
-          "tid": 1798326720.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
+          "land": "AU",
           "region": "asien",
-          "agare": "privat",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "Deutsche Welle",
-          "rubrik": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798305000.0,
+          "rubrik": "Cameroon: Many killed in Tiakola concert crush",
+          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798391400.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DE",
@@ -2482,15 +2269,123 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Guardian",
+          "rubrik": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "tid": 1798390103.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+          "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
+          "tid": 1798389534.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+          "tid": 1798386724.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+          "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+          "tid": 1798386064.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
           "namn": "BBC World",
-          "rubrik": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "tid": 1798290314.0,
+          "rubrik": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "tid": 1798385835.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "tid": 1798384897.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "At Least 21 Killed In Stampede Ahead Of Concert In Cameroon, Officials Say",
+          "url": "https://www.huffpost.com/entry/cameroon-tiakola-concert-stampede_n_6b312349e4b08783e2779321",
+          "tid": 1798382842.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "At least 21 dead in crowd crush before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.straitstimes.com/world/crush-at-rappers-concert-in-cameroon-results-in-some-casualties-minister-says",
+          "tid": 1798371806.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Over 20 killed in stampede in Cameroon ahead of French rapper Tiakola’s concert",
+          "url": "https://www.hindustantimes.com/world-news/several-killed-in-stampede-in-cameroon-ahead-of-french-rapper-tiakola-s-concert-101798370295323.html",
+          "tid": 1798370393.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+          "tid": 1798389882.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
           "statskontrollerad": false
         }
       ],
@@ -2501,8 +2396,7 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2519,7 +2413,7 @@
           "mellanostern": 1,
           "usa": 2
         },
-        "timmar": 91,
+        "timmar": 92,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2771,22 +2665,168 @@
       "data": null
     },
     {
-      "id": "5c402fb7db",
+      "id": "133d5706e2",
       "amnen": [
-        "latinamerika",
-        "usa"
+        "energi",
+        "geopolitik"
       ],
       "amnen_sektion": [
-        "latinamerika",
-        "usa"
+        "energi",
+        "geopolitik"
       ],
       "poang": 30.1,
       "vikt": {
-        "bredd": 0.485,
+        "bredd": 0.184,
+        "regioner": {
+          "usa": 1,
+          "europa": 2,
+          "asien": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T12:43:23+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.791,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+              "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+              "tid": 1798375403.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+              "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+              "tid": 1798327705.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+              "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798305000.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+              "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+              "tid": 1798326720.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+      "kallor": [
+        {
+          "namn": "Fox News",
+          "rubrik": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+          "tid": 1798375403.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+          "tid": 1798327705.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+          "tid": 1798326720.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798305000.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "ae425dc36a",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 29.9,
+      "vikt": {
+        "bredd": 0.46,
         "regioner": {
           "asien": 4,
-          "europa": 4,
-          "usa": 2
+          "usa": 5,
+          "latinamerika": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -2797,154 +2837,160 @@
       "maste": false,
       "antal_kallor": 10,
       "har_primarkalla": false,
-      "senast": "2026-12-27T19:07:26+00:00",
+      "senast": "2026-12-27T20:50:39+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.547,
+      "sammanhang": 0.833,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
-          "europa",
+          "latinamerika",
           "usa"
         ],
         "per_region": {
           "asien": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
-              "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
-              "tid": 1798398446.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Wave of US military aircraft positioning near Cuba: analysis",
-              "url": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
-              "tid": 1798371068.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "US envoy to UN says Cuba regime ‘shaky, isolated’ as Trump weighs military action",
-              "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html",
-              "tid": 1798359553.0,
+              "rubrik": "Trump seeks to ban remittances from US to Somalia",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-seeks-to-ban-remittances-from-us-to-somalia-101798404639801.html",
+              "tid": 1798404639.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
-              "url": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798339521.0,
-              "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-              "tid": 1798360391.0,
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Trump seeks to ban remittances from U.S. to Somalia",
+              "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+              "tid": 1798398572.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-              "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-              "tid": 1798325861.0,
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Trump seeks to ban Somalis from sending money from US to Somalia",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+              "tid": 1798397344.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "US lawmakers warn against launching Cuba military action",
-              "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-              "tid": 1798396355.0,
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump seeks to ban remittances from US to Somalia",
+              "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
+              "tid": 1798394132.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "US lawmakers warn Trump against attacking Cuba",
-              "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1798348091.0,
-              "statskontrollerad": true
             }
           ],
           "usa": [
             {
-              "kalla": "The Daily Caller",
+              "kalla": "Axios",
               "land": "US",
-              "rubrik": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
-              "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
-              "tid": 1798331776.0,
+              "rubrik": "Trump wants to stop Americans from sending money to Somalia",
+              "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+              "tid": 1798403709.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Washington Examiner",
+              "land": "US",
+              "rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+              "tid": 1798399206.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "New York Post",
+              "land": "US",
+              "rubrik": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
+              "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
+              "tid": 1798395267.0,
               "statskontrollerad": false
             },
             {
               "kalla": "Fox News",
               "land": "US",
-              "rubrik": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-              "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-              "tid": 1798298728.0,
+              "rubrik": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+              "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+              "tid": 1798394019.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
+              "url": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed",
+              "tid": 1798403940.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "Trump anuncia una prohibición de transferencias de dinero a Somalia en una nueva ofensiva contra inmigrantes de ese país",
+              "url": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html",
+              "tid": 1798403023.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "Axios",
+              "rubrik": "Trump wants to stop Americans from sending money to Somalia",
+              "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+              "tid": 1798403709.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Washington Examiner",
+              "rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+              "tid": 1798399206.0,
+              "lutning": "lutar_hoger"
+            },
+            {
+              "kalla": "New York Post",
+              "rubrik": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
+              "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
+              "tid": 1798395267.0,
+              "lutning": "hoger"
+            },
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+              "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+              "tid": 1798394019.0,
+              "lutning": "hoger"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
+              "url": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed",
+              "tid": 1798403940.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "reserv_rubrik": "Trump seeks to ban remittances from US to Somalia",
       "kallor": [
         {
-          "namn": "The Straits Times",
-          "rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
-          "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
-          "tid": 1798398446.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Wave of US military aircraft positioning near Cuba: analysis",
-          "url": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
-          "tid": 1798371068.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "tid": 1798360391.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
-          "rubrik": "US envoy to UN says Cuba regime ‘shaky, isolated’ as Trump weighs military action",
-          "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html",
-          "tid": 1798359553.0,
+          "rubrik": "Trump seeks to ban remittances from US to Somalia",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-seeks-to-ban-remittances-from-us-to-somalia-101798404639801.html",
+          "tid": 1798404639.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2953,10 +2999,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Daily Caller",
-          "rubrik": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
-          "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
-          "tid": 1798331776.0,
+          "namn": "Axios",
+          "rubrik": "Trump wants to stop Americans from sending money to Somalia",
+          "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+          "tid": 1798403709.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2965,22 +3011,82 @@
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-          "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-          "tid": 1798325861.0,
+          "namn": "El País América",
+          "rubrik": "Trump anuncia una prohibición de transferencias de dinero a Somalia en una nueva ofensiva contra inmigrantes de ese país",
+          "url": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html",
+          "tid": 1798403023.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Washington Examiner",
+          "rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+          "tid": 1798399206.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Trump seeks to ban remittances from U.S. to Somalia",
+          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+          "tid": 1798398572.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Trump seeks to ban Somalis from sending money from US to Somalia",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+          "tid": 1798397344.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "New York Post",
+          "rubrik": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
+          "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
+          "tid": 1798395267.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump seeks to ban remittances from US to Somalia",
+          "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
+          "tid": 1798394132.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
           "statskontrollerad": false
         },
         {
           "namn": "Fox News",
-          "rubrik": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-          "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-          "tid": 1798298728.0,
+          "rubrik": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+          "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+          "tid": 1798394019.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2989,40 +3095,16 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Le Monde (English)",
-          "rubrik": "US lawmakers warn against launching Cuba military action",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-          "tid": 1798396355.0,
+          "namn": "The Wall Street Journal",
+          "rubrik": "The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.",
+          "url": "https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed",
+          "tid": 1798403940.0,
           "betalvagg": true,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "US lawmakers warn Trump against attacking Cuba",
-          "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1798348091.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
-          "url": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798339521.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -3041,7 +3123,7 @@
       "id": "59d56f00e5",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 29.6,
+      "poang": 29.7,
       "vikt": {
         "bredd": 0.753,
         "regioner": {
@@ -3050,7 +3132,7 @@
           "norden": 1,
           "afrika": 2
         },
-        "timmar": 45,
+        "timmar": 46,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3202,6 +3284,246 @@
       "data": null
     },
     {
+      "id": "c6795120c4",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 29.7,
+      "vikt": {
+        "bredd": 0.478,
+        "regioner": {
+          "europa": 4,
+          "asien": 4,
+          "usa": 1
+        },
+        "timmar": 88,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 9,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T20:57:47+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.715,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Serbia's student-led movement declares victory in presidential election",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "tid": 1798405067.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+              "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+              "tid": 1798404061.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Serbia: Student List's Radomir Saicic set to win presidential election",
+              "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798403460.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
+              "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+              "tid": 1798388620.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Serbia's Saicic set to win presidential vote-pollster",
+              "url": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
+              "tid": 1798404459.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+              "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+              "tid": 1798403796.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Serbia's Saicic set to win presidential vote-pollster",
+              "url": "https://www.straitstimes.com/world/europe/serbias-saicic-set-to-win-presidential-vote-pollster",
+              "tid": 1798402796.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Serbia votes in presidential election in the wake of deadly factory blasts",
+              "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+              "tid": 1798357494.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Serbia votes in presidential election in the wake of deadly factory blasts",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+              "tid": 1798356689.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Serbia's student-led movement declares victory in presidential election",
+      "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "tid": 1798405067.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Serbia's Saicic set to win presidential vote-pollster",
+          "url": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
+          "tid": 1798404459.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "tid": 1798404061.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+          "tid": 1798403796.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Serbia: Student List's Radomir Saicic set to win presidential election",
+          "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798403460.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Serbia's Saicic set to win presidential vote-pollster",
+          "url": "https://www.straitstimes.com/world/europe/serbias-saicic-set-to-win-presidential-vote-pollster",
+          "tid": 1798402796.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Serbia votes in presidential election after student movement ends Vucic's 14-year political dominance",
+          "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+          "tid": 1798388620.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+          "tid": 1798357494.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "tid": 1798356689.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "c1a8b6df20",
       "amnen": [
         "latinamerika",
@@ -3302,6 +3624,290 @@
         "inget utkast",
         "ingen källkontroll",
         "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "9bb625b716",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 29.1,
+      "vikt": {
+        "bredd": 0.583,
+        "regioner": {
+          "europa": 1,
+          "asien": 6,
+          "mellanostern": 1,
+          "usa": 2
+        },
+        "timmar": 59,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 10,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T20:08:10+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.69,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
+              "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
+              "tid": 1798402090.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CNA",
+              "land": "SG",
+              "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+              "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+              "tid": 1798401270.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+              "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+              "tid": 1798399720.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
+              "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+              "tid": 1798399690.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+              "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+              "tid": 1798393899.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+              "tid": 1798390239.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Suspected Russian drone crashes in Poland, says defense minister",
+              "url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798334193.0,
+              "statskontrollerad": true
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Russian attacks kill at least 13 across Ukraine",
+              "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+              "tid": 1798389035.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+              "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+              "tid": 1798377229.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
+              "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
+              "tid": 1798371925.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "The Hill",
+              "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+              "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+              "tid": 1798377229.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "HuffPost",
+              "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
+              "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
+              "tid": 1798371925.0,
+              "lutning": "vanster"
+            }
+          ]
+        },
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
+      "kallor": [
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
+          "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
+          "tid": 1798402090.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CNA",
+          "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+          "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+          "tid": 1798401270.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+          "tid": 1798399720.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+          "tid": 1798399690.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+          "tid": 1798393899.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+          "tid": 1798390239.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Russian attacks kill at least 13 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "tid": 1798389035.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+          "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+          "tid": 1798377229.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
+          "url": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
+          "tid": 1798371925.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Suspected Russian drone crashes in Poland, says defense minister",
+          "url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798334193.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: suspected"
       ],
       "data": null
     },
@@ -3653,239 +4259,10 @@
       "data": null
     },
     {
-      "id": "dc589c5fc2",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 28.4,
-      "vikt": {
-        "bredd": 0.448,
-        "regioner": {
-          "afrika": 1,
-          "usa": 2,
-          "europa": 2,
-          "sverige": 1,
-          "asien": 1
-        },
-        "timmar": 69,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 7,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T08:09:30+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.543,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "At least 20 women killed in second Nigeria holiday stampede",
-              "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
-              "tid": 1798358970.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-              "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-              "tid": 1798319852.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-              "tid": 1798299954.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-              "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-              "tid": 1798317916.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Nigeria: At least 20 women killed in second Christmas stampede",
-              "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798311600.0,
-              "statskontrollerad": false
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
-              "url": "https://www.sverigesradio.se/artikel/9371704",
-              "tid": 1798298100.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
-              "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
-              "tid": 1798291443.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-              "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-              "tid": 1798319852.0,
-              "lutning": "hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-              "tid": 1798299954.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "At least 20 women killed in second Nigeria holiday stampede",
-      "kallor": [
-        {
-          "namn": "Africanews",
-          "rubrik": "At least 20 women killed in second Nigeria holiday stampede",
-          "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
-          "tid": 1798358970.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-          "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-          "tid": 1798319852.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "tid": 1798317916.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Nigeria: At least 20 women killed in second Christmas stampede",
-          "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798311600.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
-          "url": "https://www.sverigesradio.se/artikel/9371704",
-          "tid": 1798298100.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
-          "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
-          "tid": 1798291443.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-          "tid": 1798299954.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "7717cc4318",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 28.1,
+      "poang": 28.2,
       "vikt": {
         "bredd": 0.289,
         "regioner": {
@@ -3894,7 +4271,7 @@
           "mellanostern": 1,
           "asien": 1
         },
-        "timmar": 47,
+        "timmar": 48,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4049,182 +4426,22 @@
       "data": null
     },
     {
-      "id": "1d2dbac234",
+      "id": "dc589c5fc2",
       "amnen": [
-        "latinamerika",
-        "usa"
+        "varlden"
       ],
-      "amnen_sektion": [
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 27.8,
+      "amnen_sektion": [],
+      "poang": 28.2,
       "vikt": {
-        "bredd": 0.33,
+        "bredd": 0.428,
         "regioner": {
-          "mellanostern": 2,
-          "usa": 2
+          "afrika": 1,
+          "europa": 2,
+          "sverige": 1,
+          "asien": 1,
+          "usa": 1
         },
-        "timmar": 79,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 4,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T17:52:10+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.601,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "‘US pressure on Cuba is causing enormous mental health crisis’",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-              "tid": 1798384996.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Possible imminent US invasion of Cuba at Rubio’s urging",
-              "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
-              "tid": 1798393930.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-              "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-              "tid": 1798376486.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-              "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
-              "tid": 1798376096.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "bla": [
-            {
-              "kalla": "NPR",
-              "rubrik": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-              "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-              "tid": 1798376486.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "The Hill",
-              "rubrik": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-              "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
-              "tid": 1798376096.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "‘US pressure on Cuba is causing enormous mental health crisis’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-          "tid": 1798384996.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-          "tid": 1798376486.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-          "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
-          "tid": 1798376096.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Possible imminent US invasion of Cuba at Rubio’s urging",
-          "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
-          "tid": 1798393930.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "ae425dc36a",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 27.7,
-      "vikt": {
-        "bredd": 0.236,
-        "regioner": {
-          "usa": 3,
-          "asien": 3
-        },
-        "timmar": 96,
+        "timmar": 70,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4233,131 +4450,140 @@
       "maste": false,
       "antal_kallor": 6,
       "har_primarkalla": false,
-      "senast": "2026-12-27T19:20:06+00:00",
+      "senast": "2026-12-27T08:09:30+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.85,
+      "sammanhang": 0.675,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
+          "afrika",
           "asien",
+          "europa",
+          "sverige",
           "usa"
         ],
         "per_region": {
-          "usa": [
+          "afrika": [
             {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
-              "tid": 1798399206.0,
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "At least 20 women killed in second Nigeria holiday stampede",
+              "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
+              "tid": 1798358970.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+              "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+              "tid": 1798317916.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
-              "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
-              "tid": 1798395267.0,
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Nigeria: At least 20 women killed in second Christmas stampede",
+              "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798311600.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "sverige": [
             {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
-              "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
-              "tid": 1798394019.0,
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
+              "url": "https://www.sverigesradio.se/artikel/9371704",
+              "tid": 1798298100.0,
               "statskontrollerad": false
             }
           ],
           "asien": [
             {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump seeks to ban Somalis from sending money from US to Somalia",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-              "tid": 1798397344.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump announces plan to ban US money transfers to Somalia: 'looted BILLIONS in Welfare Dollars…'",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-plan-to-ban-us-money-transfers-to-somalia-looted-billions-in-welfare-dollars-101798393417445.html",
-              "tid": 1798394911.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The Straits Times",
               "land": "SG",
-              "rubrik": "Trump seeks to ban remittances from US to Somalia",
-              "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
-              "tid": 1798394132.0,
+              "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
+              "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
+              "tid": 1798291443.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+              "tid": 1798299954.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
+        "blind_flack": null,
         "grannar_svenska": false,
         "usa": null,
-        "usa_blind": "mest_rod"
+        "usa_blind": null
       },
-      "reserv_rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
+      "reserv_rubrik": "At least 20 women killed in second Nigeria holiday stampede",
       "kallor": [
         {
-          "namn": "Washington Examiner",
-          "rubrik": "Trump moves to ban US money transfers to Somalia via executive order",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
-          "tid": 1798399206.0,
+          "namn": "Africanews",
+          "rubrik": "At least 20 women killed in second Nigeria holiday stampede",
+          "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
+          "tid": 1798358970.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "CG",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump seeks to ban Somalis from sending money from US to Somalia",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-          "tid": 1798397344.0,
+          "namn": "BBC World",
+          "rubrik": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "tid": 1798317916.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "New York Post",
-          "rubrik": "Trump banning money transfers from US to Somalia as he blasts ‘scammers’ funding terror overseas",
-          "url": "https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/",
-          "tid": 1798395267.0,
+          "namn": "Deutsche Welle",
+          "rubrik": "Nigeria: At least 20 women killed in second Christmas stampede",
+          "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798311600.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump announces plan to ban US money transfers to Somalia: 'looted BILLIONS in Welfare Dollars…'",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-plan-to-ban-us-money-transfers-to-somalia-looted-billions-in-welfare-dollars-101798393417445.html",
-          "tid": 1798394911.0,
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
+          "url": "https://www.sverigesradio.se/artikel/9371704",
+          "tid": 1798298100.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
           "statskontrollerad": false
         },
         {
           "namn": "The Straits Times",
-          "rubrik": "Trump seeks to ban remittances from US to Somalia",
-          "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
-          "tid": 1798394132.0,
+          "rubrik": "Back-to-back holiday stampedes kill dozens in Nigeria",
+          "url": "https://www.straitstimes.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says",
+          "tid": 1798291443.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SG",
@@ -4366,11 +4592,11 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Fox News",
-          "rubrik": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
-          "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
-          "tid": 1798394019.0,
-          "betalvagg": false,
+          "namn": "The New York Times",
+          "rubrik": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "tid": 1798299954.0,
+          "betalvagg": true,
           "typ": "media",
           "land": "US",
           "region": "usa",
@@ -4380,13 +4606,12 @@
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
+        "sv": 2,
         "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -4513,17 +4738,22 @@
       "data": null
     },
     {
-      "id": "92be0fd88c",
+      "id": "a0256768a8",
       "amnen": [
+        "latinamerika",
+        "usa",
         "varlden"
       ],
-      "amnen_sektion": [],
-      "poang": 27.5,
+      "amnen_sektion": [
+        "latinamerika",
+        "usa"
+      ],
+      "poang": 27.2,
       "vikt": {
-        "bredd": 0.221,
+        "bredd": 0.189,
         "regioner": {
-          "europa": 3,
-          "asien": 1
+          "usa": 3,
+          "latinamerika": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -4534,120 +4764,247 @@
       "maste": false,
       "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-27T19:13:00+00:00",
+      "senast": "2026-12-27T20:51:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.67,
+      "sammanhang": 0.692,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
-          "europa"
+          "latinamerika",
+          "usa"
         ],
         "per_region": {
-          "europa": [
+          "usa": [
             {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Serbia: Voting wraps up as country awaits new president",
-              "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798398780.0,
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+              "tid": 1798376483.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Voting underway in Serbia",
-              "url": "https://www.france24.com/en/voting-underway-in-serbia",
-              "tid": 1798377396.0,
+              "kalla": "The Wall Street Journal",
+              "land": "US",
+              "rubrik": "Opinion | Does Trump Have a Plan for Cuba?",
+              "url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews",
+              "tid": 1798404660.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Serbia voting for Vucic’s successor (VIDEOS)",
-              "url": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1798361309.0,
-              "statskontrollerad": true
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+              "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+              "tid": 1798358615.0,
+              "statskontrollerad": false
             }
           ],
-          "asien": [
+          "latinamerika": [
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
-              "url": "https://www.straitstimes.com/world/europe/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion",
-              "tid": 1798326443.0,
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+              "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+              "tid": 1798346701.0,
               "statskontrollerad": false
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+              "tid": 1798376483.0,
+              "lutning": "lutar_vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+              "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+              "tid": 1798358615.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "mitten": [
+            {
+              "kalla": "The Wall Street Journal",
+              "rubrik": "Opinion | Does Trump Have a Plan for Cuba?",
+              "url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews",
+              "tid": 1798404660.0,
+              "lutning": "mitten"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Serbia: Voting wraps up as country awaits new president",
+      "reserv_rubrik": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
       "kallor": [
         {
-          "namn": "Deutsche Welle",
-          "rubrik": "Serbia: Voting wraps up as country awaits new president",
-          "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798398780.0,
+          "namn": "NPR",
+          "rubrik": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+          "tid": 1798376483.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "DE",
-          "region": "europa",
+          "land": "US",
+          "region": "usa",
           "agare": "public-service",
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Voting underway in Serbia",
-          "url": "https://www.france24.com/en/voting-underway-in-serbia",
-          "tid": 1798377396.0,
+          "namn": "El País América",
+          "rubrik": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+          "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+          "tid": 1798346701.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
-          "url": "https://www.straitstimes.com/world/europe/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion",
-          "tid": 1798326443.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
+          "land": "ES",
+          "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "RT",
-          "rubrik": "Serbia voting for Vucic’s successor (VIDEOS)",
-          "url": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1798361309.0,
+          "namn": "The Wall Street Journal",
+          "rubrik": "Opinion | Does Trump Have a Plan for Cuba?",
+          "url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews",
+          "tid": 1798404660.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+          "tid": 1798358615.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "8fd6786ea9",
+      "amnen": [
+        "latinamerika",
+        "mellanostern"
+      ],
+      "amnen_sektion": [
+        "latinamerika"
+      ],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.286,
+        "regioner": {
+          "mellanostern": 2
+        },
+        "timmar": 36,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "samarbete"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T10:30:38+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.607,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "mellanostern"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+              "url": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
+              "tid": 1798367438.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+              "tid": 1798361777.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+      "kallor": [
+        {
+          "namn": "Middle East Eye",
+          "rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+          "url": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
+          "tid": 1798367438.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "RU",
-          "region": "europa",
+          "land": "GB",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+          "tid": 1798361777.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
           "agare": "statlig",
           "statskontrollerad": true
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 1,
-        "en": 2
+        "sv": 0,
+        "en": 1
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "blind fläck"
+        "färre än tre oberoende källor (1)",
+        "bara en region"
       ],
       "data": null
     },
@@ -4769,89 +5126,362 @@
       "data": null
     },
     {
-      "id": "8fd6786ea9",
+      "id": "5c402fb7db",
       "amnen": [
         "latinamerika",
-        "mellanostern"
+        "usa"
       ],
       "amnen_sektion": [
-        "latinamerika"
+        "latinamerika",
+        "usa"
       ],
       "poang": 26.9,
       "vikt": {
-        "bredd": 0.286,
+        "bredd": 0.635,
         "regioner": {
-          "mellanostern": 2
+          "asien": 4,
+          "europa": 5,
+          "mellanostern": 1
         },
-        "timmar": 35,
+        "timmar": 31,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 10,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T20:13:52+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.566,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
+              "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+              "tid": 1798398446.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Wave of US military aircraft positioning near Cuba: analysis",
+              "url": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
+              "tid": 1798371068.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US envoy to UN says Cuba regime ‘shaky, isolated’ as Trump weighs military action",
+              "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html",
+              "tid": 1798359553.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
+              "url": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798339521.0,
+              "statskontrollerad": true
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798360391.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+              "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+              "tid": 1798325861.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "US builds up military presence near Cuba as speculation of strike mounts",
+              "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+              "tid": 1798402432.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "US lawmakers warn against launching Cuba military action",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+              "tid": 1798396355.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "US lawmakers warn Trump against attacking Cuba",
+              "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1798348091.0,
+              "statskontrollerad": true
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "Possible imminent US invasion of Cuba at Rubio’s urging",
+              "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
+              "tid": 1798393930.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "US Democrats, some Republicans warn against Trump attack on Cuba",
+          "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+          "tid": 1798398446.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Wave of US military aircraft positioning near Cuba: analysis",
+          "url": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
+          "tid": 1798371068.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798360391.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US envoy to UN says Cuba regime ‘shaky, isolated’ as Trump weighs military action",
+          "url": "https://www.hindustantimes.com/world-news/us-envoy-to-un-says-cuba-regime-shaky-isolated-as-trump-weighs-military-action-101798356011288.html",
+          "tid": 1798359553.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+          "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+          "tid": 1798325861.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Financial Times",
+          "rubrik": "US builds up military presence near Cuba as speculation of strike mounts",
+          "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+          "tid": 1798402432.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "US lawmakers warn against launching Cuba military action",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+          "tid": 1798396355.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "Possible imminent US invasion of Cuba at Rubio’s urging",
+          "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
+          "tid": 1798393930.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "US lawmakers warn Trump against attacking Cuba",
+          "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1798348091.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
+          "url": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798339521.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "89c95fc546",
+      "amnen": [
+        "ai",
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "ai",
+        "usa"
+      ],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.068,
+        "regioner": {
+          "usa": 1,
+          "europa": 1
+        },
+        "timmar": 57,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "samarbete"
+          "teknik"
         ]
       },
       "maste": false,
       "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-27T10:30:38+00:00",
+      "senast": "2026-12-27T20:44:17+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.607,
+      "sammanhang": 0.818,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "mellanostern"
+          "europa",
+          "usa"
         ],
         "per_region": {
-          "mellanostern": [
+          "usa": [
             {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
-              "url": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
-              "tid": 1798367438.0,
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Congress \"literally can't keep up\" with all the AI bills",
+              "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+              "tid": 1798286412.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "europa": [
             {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
-              "tid": 1798361777.0,
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "AI-generated bills overwhelm US Congress – Axios",
+              "url": "https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1798404257.0,
               "statskontrollerad": true
             }
           ]
         },
         "blind_flack": null,
-        "grannar_svenska": true,
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+      "reserv_rubrik": "Congress \"literally can't keep up\" with all the AI bills",
       "kallor": [
         {
-          "namn": "Middle East Eye",
-          "rubrik": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
-          "url": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
-          "tid": 1798367438.0,
+          "namn": "Axios",
+          "rubrik": "Congress \"literally can't keep up\" with all the AI bills",
+          "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+          "tid": 1798286412.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
+          "land": "US",
+          "region": "usa",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "The National",
-          "rubrik": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
-          "tid": 1798361777.0,
+          "namn": "RT",
+          "rubrik": "AI-generated bills overwhelm US Congress – Axios",
+          "url": "https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1798404257.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
+          "land": "RU",
+          "region": "europa",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -4866,6 +5496,275 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "ef43bd7f9c",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 26.8,
+      "vikt": {
+        "bredd": 0.543,
+        "regioner": {
+          "europa": 1,
+          "afrika": 1,
+          "usa": 4,
+          "asien": 3,
+          "sverige": 1
+        },
+        "timmar": 38,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 10,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T20:48:54+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.616,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "sverige",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+              "tid": 1798391612.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Netanyahu vows to topple new Israeli government in address to protesters",
+              "url": "http://www.africanews.com/2026/12/27/netanyahu-vows-to-topple-new-israeli-government-in-address-to-protesters/",
+              "tid": 1798362851.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+              "tid": 1798345520.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+              "url": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932",
+              "tid": 1798339787.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+              "tid": 1798404534.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+              "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+              "tid": 1798398000.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Eisenkot warns against incitement as violent anti-government protests continue in Israel",
+              "url": "https://www.hindustantimes.com/world-news/eisenkot-warns-against-incitement-as-violent-anti-government-protests-continue-in-israel-101798323603570.html",
+              "tid": 1798323968.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+              "url": "https://www.straitstimes.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires",
+              "tid": 1798317545.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+              "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+              "tid": 1798285946.0,
+              "statskontrollerad": false
+            }
+          ],
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Netanyahu uppmanar till nya protester mot regeringen",
+              "url": "https://www.svt.se/nyheter/utrikes/netanyahu-uppmanar-till-nya-protester-mot-regeringen",
+              "tid": 1798305586.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "kallor": [
+        {
+          "namn": "The Guardian",
+          "rubrik": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "tid": 1798391612.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Netanyahu vows to topple new Israeli government in address to protesters",
+          "url": "http://www.africanews.com/2026/12/27/netanyahu-vows-to-topple-new-israeli-government-in-address-to-protesters/",
+          "tid": 1798362851.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "tid": 1798345520.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "HuffPost",
+          "rubrik": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+          "url": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932",
+          "tid": 1798339787.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Eisenkot warns against incitement as violent anti-government protests continue in Israel",
+          "url": "https://www.hindustantimes.com/world-news/eisenkot-warns-against-incitement-as-violent-anti-government-protests-continue-in-israel-101798323603570.html",
+          "tid": 1798323968.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "url": "https://www.straitstimes.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires",
+          "tid": 1798317545.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Netanyahu uppmanar till nya protester mot regeringen",
+          "url": "https://www.svt.se/nyheter/utrikes/netanyahu-uppmanar-till-nya-protester-mot-regeringen",
+          "tid": 1798305586.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+          "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+          "tid": 1798285946.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+          "tid": 1798404534.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+          "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+          "tid": 1798398000.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 2,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -5072,299 +5971,6 @@
       "data": null
     },
     {
-      "id": "3ae4708f47",
-      "amnen": [
-        "asien",
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T10:48:12+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.843,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-              "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
-              "tid": 1798368492.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-              "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-              "tid": 1798352057.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-      "kallor": [
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
-          "tid": 1798368492.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-          "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-          "tid": 1798352057.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "0666ea8d91",
-      "amnen": [
-        "asien"
-      ],
-      "amnen_sektion": [],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T08:23:40+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.452,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Focus Taiwan",
-              "land": "TW",
-              "rubrik": "U.S. imports from Taiwan top China's for 1st time in 34 years",
-              "url": "https://focustaiwan.tw/business/202612270008",
-              "tid": 1798359820.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Nikkei Asia",
-              "land": "JP",
-              "rubrik": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
-              "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china",
-              "tid": null,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "U.S. imports from Taiwan top China's for 1st time in 34 years",
-      "kallor": [
-        {
-          "namn": "Focus Taiwan",
-          "rubrik": "U.S. imports from Taiwan top China's for 1st time in 34 years",
-          "url": "https://focustaiwan.tw/business/202612270008",
-          "tid": 1798359820.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "TW",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nikkei Asia",
-          "rubrik": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
-          "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china",
-          "tid": null,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
-      "id": "ac4f2a96fb",
-      "amnen": [
-        "asien",
-        "latinamerika",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 26.5,
-      "vikt": {
-        "bredd": 0.118,
-        "regioner": {
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T03:18:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.968,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Cuban President says will not surrender in face of U.S. aggression: reports",
-              "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-              "tid": 1798341508.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Cuban president says country will not surrender in face of US aggression",
-              "url": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
-              "tid": 1798337700.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Cuban President says will not surrender in face of U.S. aggression: reports",
-      "kallor": [
-        {
-          "namn": "The Hindu",
-          "rubrik": "Cuban President says will not surrender in face of U.S. aggression: reports",
-          "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-          "tid": 1798341508.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Cuban president says country will not surrender in face of US aggression",
-          "url": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
-          "tid": 1798337700.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "8851778f47",
       "amnen": [
         "sverige",
@@ -5373,14 +5979,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 24.3,
+      "poang": 24.5,
       "vikt": {
         "bredd": 0.485,
         "regioner": {
           "norden": 1,
           "sverige": 2
         },
-        "timmar": 24,
+        "timmar": 25,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5494,13 +6100,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.4,
+      "poang": 22.5,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 34,
+        "timmar": 35,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5593,13 +6199,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.0,
+      "poang": 22.2,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 31,
+        "timmar": 32,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5688,14 +6294,14 @@
       "id": "18c255dca2",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 20.9,
+      "poang": 21.3,
       "vikt": {
         "bredd": 0.243,
         "regioner": {
           "mellanostern": 1,
           "global": 1
         },
-        "timmar": 9,
+        "timmar": 10,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5791,13 +6397,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.0,
+      "poang": 19.3,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 15,
+        "timmar": 16,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5891,13 +6497,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 18.9,
+      "poang": 19.2,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5987,13 +6593,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 14.0,
+      "poang": 14.8,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 4,
+        "timmar": 5,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -6075,6 +6681,103 @@
         "färre än tre oberoende källor (2)",
         "bara en region",
         "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "fe2dba01b6",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 13.2,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-27T16:06:28+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.838,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+              "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+              "tid": 1798387588.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
+              "url": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
+              "tid": 1798382486.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+          "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+          "tid": 1798387588.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
+          "url": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
+          "tid": 1798382486.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -6411,104 +7114,7 @@
       "data": null
     },
     {
-      "id": "fe2dba01b6",
-      "amnen": [
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.9,
-      "vikt": {
-        "bredd": 0.169,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 2,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-27T16:06:28+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.838,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-              "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
-              "tid": 1798387588.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
-              "url": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
-              "tid": 1798382486.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-      "kallor": [
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-          "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
-          "tid": 1798387588.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
-          "url": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
-          "tid": 1798382486.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "76ddb0e7f7",
+      "id": "ffa195a8fa",
       "amnen": [
         "norden",
         "sverige",
@@ -6532,7 +7138,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-27T20:02:08+00:00",
+      "senast": "2026-12-27T21:03:23+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6547,9 +7153,9 @@
             {
               "kalla": "DR Nyheder",
               "land": "DK",
-              "rubrik": "Russiske fly krænkede norsk luftrum to gange i år",
-              "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
-              "tid": 1798401728.0,
+              "rubrik": "Thomas Franks Crystal Palace tager point mod Arsenal",
+              "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+              "tid": 1798405403.0,
               "statskontrollerad": false
             }
           ]
@@ -6559,13 +7165,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Russiske fly krænkede norsk luftrum to gange i år",
+      "reserv_rubrik": "Thomas Franks Crystal Palace tager point mod Arsenal",
       "kallor": [
         {
           "namn": "DR Nyheder",
-          "rubrik": "Russiske fly krænkede norsk luftrum to gange i år",
-          "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
-          "tid": 1798401728.0,
+          "rubrik": "Thomas Franks Crystal Palace tager point mod Arsenal",
+          "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+          "tid": 1798405403.0,
           "betalvagg": false,
           "typ": "media",
           "land": "DK",
@@ -6593,7 +7199,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 24,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -6605,7 +7211,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 57,
+      "artiklar": 56,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6629,7 +7235,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 34,
+      "artiklar": 36,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6683,7 +7289,7 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 31,
+      "artiklar": 33,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
@@ -6695,7 +7301,7 @@
     {
       "id": "france24",
       "ok": true,
-      "artiklar": 22,
+      "artiklar": 21,
       "url": "https://www.france24.com/en/rss"
     },
     {
@@ -6748,7 +7354,7 @@
     {
       "id": "wsj",
       "ok": true,
-      "artiklar": 11,
+      "artiklar": 14,
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
@@ -6808,7 +7414,7 @@
     {
       "id": "thehindu",
       "ok": true,
-      "artiklar": 39,
+      "artiklar": 42,
       "url": "https://www.thehindu.com/news/international/feeder/default.rss"
     },
     {
@@ -6895,7 +7501,7 @@
     {
       "id": "techcrunch",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://techcrunch.com/feed/"
     },
     {
@@ -6930,7 +7536,7 @@
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -7011,7 +7617,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 5,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -7023,7 +7629,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 9,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -7058,7 +7664,7 @@
     {
       "id": "axios",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 11,
       "url": "https://www.axios.com/feeds/feed.rss"
     },
     {
@@ -7207,7 +7813,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 11,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -7219,7 +7825,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 32,
+      "artiklar": 29,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -7231,7 +7837,7 @@
     {
       "id": "almonitor",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://www.al-monitor.com/rss"
     },
     {
@@ -7355,7 +7961,7 @@
     {
       "id": "kyivindependent",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://kyivindependent.com/news-archive/rss/"
     },
     {
@@ -7367,7 +7973,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 20,
+      "artiklar": 15,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
