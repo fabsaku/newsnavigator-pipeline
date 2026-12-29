@@ -1,18 +1,26 @@
 {
- "skapad": "2026-12-29T11:06:52.500597+00:00",
+ "skapad": "2026-12-29T12:06:29.032751+00:00",
  "rader": [
   {
    "kod": "ai",
    "id": "ai",
-   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiVuiuwm5tz22RihT9ajN, path: /v1/messages, type: authentication_error)",
+   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiVzGXDPUFH9ornbVD5pC, path: /v1/messages, type: authentication_error)",
    "handling": "Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console",
    "url": null,
    "allvarlig": true
   },
   {
    "kod": "hopslagen",
-   "id": "hopslagen:832f28f56e",
-   "rad": "Troligen hopslagna händelser: Trump’s Taiwan capitulation hands China the century",
+   "id": "hopslagen:d4105bd152",
+   "rad": "Troligen hopslagna händelser: Fact check: Old videos falsely linked to US attack on Cuba",
+   "handling": "Dela upp eller avvisa",
+   "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
+   "allvarlig": false
+  },
+  {
+   "kod": "hopslagen",
+   "id": "hopslagen:982b520305",
+   "rad": "Troligen hopslagna händelser: White House under pressure to prove Cuba posed a threat to US after Trump's airstrikes on Havana",
    "handling": "Dela upp eller avvisa",
    "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
    "allvarlig": false
@@ -21,14 +29,6 @@
    "kod": "hopslagen",
    "id": "hopslagen:1cf4871837",
    "rad": "Troligen hopslagna händelser: UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-   "handling": "Dela upp eller avvisa",
-   "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
-   "allvarlig": false
-  },
-  {
-   "kod": "hopslagen",
-   "id": "hopslagen:54ccdf1302",
-   "rad": "Troligen hopslagna händelser: What’s next after the Cuba strikes",
    "handling": "Dela upp eller avvisa",
    "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
    "allvarlig": false
@@ -84,6 +84,6 @@
  ],
  "rapport": {
   "amne": "Newsnavigator: 10 saker behöver dig",
-  "text": "10 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiVuiuwm5tz22RihT9ajN, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: Trump’s Taiwan capitulation hands China the century\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. Troligen hopslagna händelser: UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n4. Troligen hopslagna händelser: What’s next after the Cuba strikes\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n5. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n6. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n7. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n8. Federal Reserve tyst sedan 9 december\n   Gör: Kontrollera flödet, pausa\n9. Svenska kraftnät tyst sedan 10 december\n   Gör: Kontrollera flödet, pausa\n10. och 7 källor till är tysta\n   Gör: Kontrollera källstatus\n\nKällor: 126 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
+  "text": "10 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiVzGXDPUFH9ornbVD5pC, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: Fact check: Old videos falsely linked to US attack on Cuba\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. Troligen hopslagna händelser: White House under pressure to prove Cuba posed a threat to US after Trump's airstrikes on Havana\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n4. Troligen hopslagna händelser: UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n5. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n6. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n7. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n8. Federal Reserve tyst sedan 9 december\n   Gör: Kontrollera flödet, pausa\n9. Svenska kraftnät tyst sedan 10 december\n   Gör: Kontrollera flödet, pausa\n10. och 7 källor till är tysta\n   Gör: Kontrollera källstatus\n\nKällor: 125 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
  }
 }
