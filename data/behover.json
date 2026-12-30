@@ -1,13 +1,29 @@
 {
- "skapad": "2026-12-30T21:26:36.193357+00:00",
+ "skapad": "2026-12-30T22:06:10.636427+00:00",
  "rader": [
   {
    "kod": "ai",
    "id": "ai",
-   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiYcnnrXAtjSEhnrrXMbL, path: /v1/messages, type: authentication_error)",
+   "rad": "AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiYforwxHDmC3cFG2MpVw, path: /v1/messages, type: authentication_error)",
    "handling": "Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console",
    "url": null,
    "allvarlig": true
+  },
+  {
+   "kod": "hopslagen",
+   "id": "hopslagen:172c071f7e",
+   "rad": "Troligen hopslagna händelser: HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+   "handling": "Dela upp eller avvisa",
+   "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
+   "allvarlig": false
+  },
+  {
+   "kod": "hopslagen",
+   "id": "hopslagen:7df4593230",
+   "rad": "Troligen hopslagna händelser: Trump formally informs Congress of Cuba strikes in letter to Grassley",
+   "handling": "Dela upp eller avvisa",
+   "url": "https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning",
+   "allvarlig": false
   },
   {
    "kod": "tyst",
@@ -35,6 +51,14 @@
   },
   {
    "kod": "tyst",
+   "id": "tyst:import-ai",
+   "rad": "Import AI tyst sedan 7 december",
+   "handling": "Kontrollera flödet, pausa",
+   "url": null,
+   "allvarlig": false
+  },
+  {
+   "kod": "tyst",
    "id": "tyst:svk",
    "rad": "Svenska kraftnät tyst sedan 10 december",
    "handling": "Kontrollera flödet, pausa",
@@ -43,23 +67,15 @@
   },
   {
    "kod": "tyst",
-   "id": "tyst:spiegel",
-   "rad": "Der Spiegel International tyst sedan 17 december",
-   "handling": "Kontrollera flödet, pausa",
-   "url": null,
-   "allvarlig": false
-  },
-  {
-   "kod": "tyst",
    "id": "tyst:fler",
-   "rad": "och 6 källor till är tysta",
+   "rad": "och 7 källor till är tysta",
    "handling": "Kontrollera källstatus",
    "url": null,
    "allvarlig": false
   }
  ],
  "rapport": {
-  "amne": "Newsnavigator: 7 saker behöver dig",
-  "text": "7 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiYcnnrXAtjSEhnrrXMbL, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n3. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n4. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n5. Svenska kraftnät tyst sedan 10 december\n   Gör: Kontrollera flödet, pausa\n6. Der Spiegel International tyst sedan 17 december\n   Gör: Kontrollera flödet, pausa\n7. och 6 källor till är tysta\n   Gör: Kontrollera källstatus\n\nKällor: 126 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
+  "amne": "Newsnavigator: 9 saker behöver dig",
+  "text": "9 saker behöver dig.\n\n1. AI-tjänsten svarar med fel 401: 401 invalid x-api-key (request_id: req_011CiYforwxHDmC3cFG2MpVw, path: /v1/messages, type: authentication_error)\n   Gör: Kontrollera nyckeln ANTHROPIC_API_KEY (GitHub, Settings, Secrets) och krediten i Anthropic Console\n2. Troligen hopslagna händelser: HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n3. Troligen hopslagna händelser: Trump formally informs Congress of Cuba strikes in letter to Grassley\n   Gör: Dela upp eller avvisa\n   https://github.com/fabsaku/newsnavigator-pipeline/issues?q=is%3Aissue+label%3Agranskning\n4. CNN tyst sedan 22 augusti\n   Gör: Kontrollera flödet, pausa\n5. WHO tyst sedan 10 oktober\n   Gör: Kontrollera flödet, pausa\n6. IMF tyst sedan 4 november\n   Gör: Kontrollera flödet, pausa\n7. Import AI tyst sedan 7 december\n   Gör: Kontrollera flödet, pausa\n8. Svenska kraftnät tyst sedan 10 december\n   Gör: Kontrollera flödet, pausa\n9. och 7 källor till är tysta\n   Gör: Kontrollera källstatus\n\nKällor: 129 av 142 går att läsa.\n\nDet här mejlet kommer varje morgon kl 07.00. Är listan tom behöver du inte öppna något.\n"
  }
 }
