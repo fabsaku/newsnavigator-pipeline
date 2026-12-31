@@ -1,5 +1,5 @@
 {
-  "skapad": "2026-12-31T09:06:43.935975+00:00",
+  "skapad": "2026-12-31T10:06:31.947219+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
@@ -11,13 +11,13 @@
       "amnen_sektion": [
         "geopolitik"
       ],
-      "poang": 37.5,
+      "poang": 37.7,
       "vikt": {
-        "bredd": 0.916,
+        "bredd": 0.94,
         "regioner": {
-          "asien": 6,
+          "usa": 2,
           "europa": 5,
-          "usa": 1,
+          "asien": 6,
           "afrika": 1,
           "mellanostern": 1
         },
@@ -30,12 +30,12 @@
         ]
       },
       "maste": false,
-      "antal_kallor": 14,
+      "antal_kallor": 15,
       "har_primarkalla": false,
-      "senast": "2026-12-31T08:29:55+00:00",
+      "senast": "2026-12-31T09:56:52+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZYBYJixddghTYAXEbdP, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZck2dA4NHGqCUJQ9nwD, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -50,6 +50,66 @@
           "usa"
         ],
         "per_region": {
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+              "tid": 1798711012.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+              "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+              "tid": 1798651837.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+              "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/",
+              "tid": 1798708004.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "New year ceasefire between Russia and Ukraine appears to be holding",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798699782.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+              "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+              "tid": 1798698698.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+              "tid": 1798672696.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Meduza",
+              "land": "LV",
+              "rubrik": "New Year’s ceasefire between Russia and Ukraine takes effect",
+              "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+              "tid": 1798667036.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
               "kalla": "The Hindu",
@@ -100,58 +160,6 @@
               "statskontrollerad": true
             }
           ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "New year ceasefire between Russia and Ukraine appears to be holding",
-              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-              "tid": 1798699782.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-              "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-              "tid": 1798698698.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
-              "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
-              "tid": 1798695973.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-              "tid": 1798672696.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Meduza",
-              "land": "LV",
-              "rubrik": "New Year’s ceasefire between Russia and Ukraine takes effect",
-              "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
-              "tid": 1798667036.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-              "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-              "tid": 1798651837.0,
-              "statskontrollerad": false
-            }
-          ],
           "afrika": [
             {
               "kalla": "Africanews",
@@ -173,13 +181,56 @@
             }
           ]
         },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": {
+          "bla": [
+            {
+              "kalla": "NPR",
+              "rubrik": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+              "tid": 1798711012.0,
+              "lutning": "lutar_vanster"
+            }
+          ],
+          "rod": [
+            {
+              "kalla": "Fox News",
+              "rubrik": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+              "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+              "tid": 1798651837.0,
+              "lutning": "hoger"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "reserv_rubrik": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "kallor": [
+        {
+          "namn": "NPR",
+          "rubrik": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "tid": 1798711012.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+          "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/",
+          "tid": 1798708004.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "The Hindu",
           "rubrik": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -214,18 +265,6 @@
           "land": "FR",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway",
-          "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
-          "tid": 1798695973.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -356,8 +395,7 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -391,7 +429,7 @@
       "senast": "2026-12-31T08:18:41+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZYBYJy17gza1N8PqXdH, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZck2cvMRPmVuVgEiU7B, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -612,633 +650,6 @@
       "data": null
     },
     {
-      "id": "745b032a17",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 32.1,
-      "vikt": {
-        "bredd": 0.679,
-        "regioner": {
-          "usa": 7,
-          "mellanostern": 1,
-          "asien": 3,
-          "europa": 3,
-          "sverige": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 15,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T08:45:51+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZYBYLhwMq5PvkxWZeQe, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.628,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "sverige",
-          "usa"
-        ],
-        "per_region": {
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-              "tid": 1798706401.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hill",
-              "land": "US",
-              "rubrik": "Trump weighing resumption of major military strikes on Iran: Report",
-              "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
-              "tid": 1798688192.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Axios",
-              "land": "US",
-              "rubrik": "Trump meets with national security team to weigh fresh strikes on Iran",
-              "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-              "tid": 1798686703.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "New York Post",
-              "land": "US",
-              "rubrik": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
-              "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
-              "tid": 1798680283.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-              "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
-              "tid": 1798674309.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Trump Weighs New Round of Major Strikes Against Iran",
-              "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-              "tid": 1798686780.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
-              "tid": 1798684860.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Oil prices spike after reports Trump considering new strikes on Iran",
-              "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-              "tid": 1798706361.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Trump mulling new attacks on Iran, US media reports",
-              "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
-              "tid": 1798694443.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump weighing whether to resume major combat operations against Iran: Report",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-weighing-whether-to-resume-major-combat-operations-against-iran-report-101798684864216.html",
-              "tid": 1798685221.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Trump mulling new attacks on Iran: reports",
-              "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
-              "tid": 1798681098.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-              "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-              "tid": 1798693240.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Oil rises as Trump considers new strikes on Iran",
-              "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-              "tid": 1798706751.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Trump considering ‘major’ new attack on Iran – media",
-              "url": "https://rt-english.com/news/650862-trump-iran-renew-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1798680698.0,
-              "statskontrollerad": true
-            }
-          ],
-          "sverige": [
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Källor: Trump överväger nya attacker mot Iran",
-              "url": "https://www.dn.se/varlden/kallor-trump-overvager-nya-attacker-mot-iran/",
-              "tid": 1798698483.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-              "tid": 1798706401.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Hill",
-              "rubrik": "Trump weighing resumption of major military strikes on Iran: Report",
-              "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
-              "tid": 1798688192.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
-              "tid": 1798684860.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "Axios",
-              "rubrik": "Trump meets with national security team to weigh fresh strikes on Iran",
-              "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-              "tid": 1798686703.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Trump Weighs New Round of Major Strikes Against Iran",
-              "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-              "tid": 1798686780.0,
-              "lutning": "lutar_vanster"
-            }
-          ],
-          "rod": [
-            {
-              "kalla": "New York Post",
-              "rubrik": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
-              "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
-              "tid": 1798680283.0,
-              "lutning": "hoger"
-            },
-            {
-              "kalla": "Fox News",
-              "rubrik": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-              "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
-              "tid": 1798674309.0,
-              "lutning": "hoger"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "kallor": [
-        {
-          "namn": "CNBC",
-          "rubrik": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-          "tid": 1798706401.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Oil prices spike after reports Trump considering new strikes on Iran",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-          "tid": 1798706361.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Trump mulling new attacks on Iran, US media reports",
-          "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
-          "tid": 1798694443.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-          "tid": 1798693240.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hill",
-          "rubrik": "Trump weighing resumption of major military strikes on Iran: Report",
-          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
-          "tid": 1798688192.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Axios",
-          "rubrik": "Trump meets with national security team to weigh fresh strikes on Iran",
-          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-          "tid": 1798686703.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump weighing whether to resume major combat operations against Iran: Report",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-weighing-whether-to-resume-major-combat-operations-against-iran-report-101798684864216.html",
-          "tid": 1798685221.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Trump mulling new attacks on Iran: reports",
-          "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
-          "tid": 1798681098.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "New York Post",
-          "rubrik": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
-          "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
-          "tid": 1798680283.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-          "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
-          "tid": 1798674309.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Oil rises as Trump considers new strikes on Iran",
-          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-          "tid": 1798706751.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Källor: Trump överväger nya attacker mot Iran",
-          "url": "https://www.dn.se/varlden/kallor-trump-overvager-nya-attacker-mot-iran/",
-          "tid": 1798698483.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Trump Weighs New Round of Major Strikes Against Iran",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-          "tid": 1798686780.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-          "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
-          "tid": 1798684860.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Trump considering ‘major’ new attack on Iran – media",
-          "url": "https://rt-english.com/news/650862-trump-iran-renew-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1798680698.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 2,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "9eef92505b",
-      "amnen": [
-        "usa"
-      ],
-      "amnen_sektion": [
-        "usa"
-      ],
-      "poang": 31.6,
-      "vikt": {
-        "bredd": 0.632,
-        "regioner": {
-          "mellanostern": 1,
-          "latinamerika": 1,
-          "afrika": 2,
-          "asien": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T06:53:03+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZYBYJTmWrcS4DUqh6yE, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.807,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump signs order banning money transfers to Somalia from or through US",
-              "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-              "tid": 1798699983.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Trump Bans US Money Transfers to Somalia",
-              "url": "https://www.riotimesonline.com/trump-bans-us-money-transfers-to-somalia/",
-              "tid": 1798699953.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Nation (Kenya)",
-              "land": "KE",
-              "rubrik": "Trump signs order to end money transfers to Somalia from US",
-              "url": "https://nation.africa/kenya/news/africa/trump-signs-order-to-end-money-transfers-to-somalia-from-us-11265310",
-              "tid": 1798693579.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Somalis fear impact of Trump's plan to ban US money transfers",
-              "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
-              "tid": 1798625428.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump signs order to end money transfers to Somalia from US",
-              "url": "https://www.straitstimes.com/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us",
-              "tid": 1798692225.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Trump Considers Blocking Somalis From Sending Money Home",
-              "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-              "tid": 1798673098.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump signs order banning money transfers to Somalia from or through US",
-      "kallor": [
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump signs order banning money transfers to Somalia from or through US",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-          "tid": 1798699983.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Rio Times",
-          "rubrik": "Trump Bans US Money Transfers to Somalia",
-          "url": "https://www.riotimesonline.com/trump-bans-us-money-transfers-to-somalia/",
-          "tid": 1798699953.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Nation (Kenya)",
-          "rubrik": "Trump signs order to end money transfers to Somalia from US",
-          "url": "https://nation.africa/kenya/news/africa/trump-signs-order-to-end-money-transfers-to-somalia-from-us-11265310",
-          "tid": 1798693579.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "KE",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump signs order to end money transfers to Somalia from US",
-          "url": "https://www.straitstimes.com/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us",
-          "tid": 1798692225.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Somalis fear impact of Trump's plan to ban US money transfers",
-          "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
-          "tid": 1798625428.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Trump Considers Blocking Somalis From Sending Money Home",
-          "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-          "tid": 1798673098.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "c10f5bc351",
       "amnen": [
         "usa"
@@ -1266,7 +677,10 @@
       "antal_kallor": 4,
       "har_primarkalla": false,
       "senast": "2026-12-30T19:13:02+00:00",
-      "utkast": null,
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZck2du3RP8cvzvA1Lpq, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.899,
@@ -1386,220 +800,42 @@
       "data": null
     },
     {
-      "id": "18ddb111ae",
-      "amnen": [
-        "varlden"
-      ],
-      "amnen_sektion": [],
-      "poang": 31.2,
-      "vikt": {
-        "bredd": 0.605,
-        "regioner": {
-          "afrika": 2,
-          "mellanostern": 1,
-          "asien": 3
-        },
-        "timmar": 93,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T05:27:42+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.565,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "mellanostern"
-        ],
-        "per_region": {
-          "afrika": [
-            {
-              "kalla": "AllAfrica",
-              "land": "INT",
-              "rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
-              "url": "https://allafrica.com/stories/202612310140.html",
-              "tid": 1798694862.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
-              "url": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
-              "tid": 1798630594.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Israeli president condemns racist attacks against Arab minority",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-              "tid": 1798686358.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Israeli President condemns racism after attacks on Arab minority",
-              "url": "https://www.straitstimes.com/world/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority",
-              "tid": 1798672200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
-              "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
-              "tid": 1798643086.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "Ethiopia rejects Arab League's resolution on attacks against Sudan",
-              "url": "https://newsaf.cgtn.com/news/2026-12-30/Ethiopia-rejects-Arab-League-s-resolution-on-attacks-against-Sudan-1TiOLdd8VNe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798641212.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
-      "kallor": [
-        {
-          "namn": "AllAfrica",
-          "rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
-          "url": "https://allafrica.com/stories/202612310140.html",
-          "tid": 1798694862.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "INT",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Israeli president condemns racist attacks against Arab minority",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-          "tid": 1798686358.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Israeli President condemns racism after attacks on Arab minority",
-          "url": "https://www.straitstimes.com/world/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority",
-          "tid": 1798672200.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
-          "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
-          "tid": 1798643086.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
-          "url": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
-          "tid": 1798630594.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "Ethiopia rejects Arab League's resolution on attacks against Sudan",
-          "url": "https://newsaf.cgtn.com/news/2026-12-30/Ethiopia-rejects-Arab-League-s-resolution-on-attacks-against-Sudan-1TiOLdd8VNe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798641212.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "e6df8630bb",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 30.9,
+      "poang": 31.1,
       "vikt": {
-        "bredd": 0.685,
+        "bredd": 0.705,
         "regioner": {
           "asien": 5,
           "europa": 2,
-          "mellanostern": 2
+          "mellanostern": 2,
+          "usa": 1
         },
-        "timmar": 71,
+        "timmar": 72,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 9,
+      "antal_kallor": 10,
       "har_primarkalla": false,
-      "senast": "2026-12-31T08:37:22+00:00",
-      "utkast": null,
+      "senast": "2026-12-31T09:31:29+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011CiZck2duoLWXXt4iLZQRe, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.767,
+      "sammanhang": 0.772,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
-          "mellanostern"
+          "mellanostern",
+          "usa"
         ],
         "per_region": {
           "asien": [
@@ -1608,7 +844,7 @@
               "land": "PK",
               "rubrik": "23 dead as New Year tour bus plunges off road in northeast Turkiye",
               "url": "https://www.dawn.com/news/2054966/23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkiye",
-              "tid": 1798706242.0,
+              "tid": 1798709489.0,
               "statskontrollerad": false
             },
             {
@@ -1679,6 +915,16 @@
               "tid": 1798696999.0,
               "statskontrollerad": true
             }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Tour Bus Crash in Turkey Kills at Least 23",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+              "tid": 1798708396.0,
+              "statskontrollerad": false
+            }
           ]
         },
         "blind_flack": null,
@@ -1692,7 +938,7 @@
           "namn": "Dawn",
           "rubrik": "23 dead as New Year tour bus plunges off road in northeast Turkiye",
           "url": "https://www.dawn.com/news/2054966/23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkiye",
-          "tid": 1798706242.0,
+          "tid": 1798709489.0,
           "betalvagg": false,
           "typ": "media",
           "land": "PK",
@@ -1785,6 +1031,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The New York Times",
+          "rubrik": "Tour Bus Crash in Turkey Kills at Least 23",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+          "tid": 1798708396.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The National",
           "rubrik": "Tour bus accident kills 23 and injures dozens in Turkey",
           "url": "https://www.thenationalnews.com/news/mena/2026/12/31/turkey-crash-23-killed-and-dozens-injured-as-tour-bus-plunges-off-a-cliff/",
@@ -1800,387 +1058,11 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "2b4adae7bf",
-      "amnen": [
-        "ai",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "ai"
-      ],
-      "poang": 30.9,
-      "vikt": {
-        "bredd": 0.257,
-        "regioner": {
-          "europa": 2,
-          "mellanostern": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 3,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T01:31:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.651,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "mellanostern"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-              "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798680660.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-              "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-              "tid": 1798647127.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "France facing 'unprecedented wave of cyber attacks', says Prime Minister",
-              "url": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
-              "tid": 1798642748.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "kallor": [
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798680660.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "France 24",
-          "rubrik": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-          "tid": 1798647127.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "France facing 'unprecedented wave of cyber attacks', says Prime Minister",
-          "url": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
-          "tid": 1798642748.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "641738c0cc",
-      "amnen": [
-        "latinamerika",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 30.9,
-      "vikt": {
-        "bredd": 0.558,
-        "regioner": {
-          "europa": 2,
-          "afrika": 2,
-          "usa": 2,
-          "asien": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 8,
-      "har_primarkalla": false,
-      "senast": "2026-12-30T23:12:54+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.58,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "afrika",
-          "asien",
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "South Africans voice solidarity after US strikes on Cuba",
-              "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
-              "tid": 1798667876.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Watch: On the ground in Cuba after US strikes",
-              "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-              "tid": 1798660743.0,
-              "statskontrollerad": false
-            }
-          ],
-          "afrika": [
-            {
-              "kalla": "Daily Maverick",
-              "land": "ZA",
-              "rubrik": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
-              "tid": 1798666961.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Africanews",
-              "land": "CG",
-              "rubrik": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
-              "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
-              "tid": 1798664468.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Reason",
-              "land": "US",
-              "rubrik": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-              "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-              "tid": 1798658419.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Ripple Effects From the Cuba Strikes",
-              "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-              "tid": 1798611968.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "'All I can do is wait': Cancelled flights, closed skies leave US travellers stranded in Cuba after strikes",
-              "url": "https://www.hindustantimes.com/world-news/all-i-can-do-is-wait-cancelled-flights-closed-skies-leave-us-travellers-stranded-in-cuba-after-strikes-101798633979165.html",
-              "tid": 1798652143.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "What can the world do beyond condemning the US strikes on Cuba?",
-              "url": "https://newsus.cgtn.com/news/2026-12-31/What-can-the-world-do-beyond-condemning-the-US-strikes-on-Cuba--1TjttcVLLwI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798672374.0,
-              "statskontrollerad": true
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Reason",
-              "rubrik": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-              "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-              "tid": 1798658419.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Ripple Effects From the Cuba Strikes",
-              "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-              "tid": 1798611968.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "South Africans voice solidarity after US strikes on Cuba",
-      "kallor": [
-        {
-          "namn": "France 24",
-          "rubrik": "South Africans voice solidarity after US strikes on Cuba",
-          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
-          "tid": 1798667876.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Daily Maverick",
-          "rubrik": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
-          "tid": 1798666961.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ZA",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Africanews",
-          "rubrik": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
-          "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
-          "tid": 1798664468.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CG",
-          "region": "afrika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Watch: On the ground in Cuba after US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "tid": 1798660743.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Reason",
-          "rubrik": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-          "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-          "tid": 1798658419.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "'All I can do is wait': Cancelled flights, closed skies leave US travellers stranded in Cuba after strikes",
-          "url": "https://www.hindustantimes.com/world-news/all-i-can-do-is-wait-cancelled-flights-closed-skies-leave-us-travellers-stranded-in-cuba-after-strikes-101798633979165.html",
-          "tid": 1798652143.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Ripple Effects From the Cuba Strikes",
-          "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-          "tid": 1798611968.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CGTN",
-          "rubrik": "What can the world do beyond condemning the US strikes on Cuba?",
-          "url": "https://newsus.cgtn.com/news/2026-12-31/What-can-the-world-do-beyond-condemning-the-US-strikes-on-Cuba--1TjttcVLLwI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798672374.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "CN",
-          "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
         "en": 3
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -2194,7 +1076,7 @@
         "latinamerika",
         "usa"
       ],
-      "poang": 30.8,
+      "poang": 30.9,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
@@ -2202,7 +1084,7 @@
           "mellanostern": 2,
           "usa": 1
         },
-        "timmar": 86,
+        "timmar": 87,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2407,6 +1289,701 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "2b4adae7bf",
+      "amnen": [
+        "ai",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 30.9,
+      "vikt": {
+        "bredd": 0.257,
+        "regioner": {
+          "europa": 2,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T01:31:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.651,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "mellanostern"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+              "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798680660.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
+              "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+              "tid": 1798647127.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "France facing 'unprecedented wave of cyber attacks', says Prime Minister",
+              "url": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
+              "tid": 1798642748.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+      "kallor": [
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798680660.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "tid": 1798647127.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "France facing 'unprecedented wave of cyber attacks', says Prime Minister",
+          "url": "https://www.thenationalnews.com/news/2026/12/30/france-facing-unprecedented-wave-of-cyber-attacks-says-prime-minister/",
+          "tid": 1798642748.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "07a8d022a7",
+      "amnen": [
+        "geopolitik",
+        "latinamerika",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "latinamerika",
+        "usa"
+      ],
+      "poang": 30.6,
+      "vikt": {
+        "bredd": 0.53,
+        "regioner": {
+          "mellanostern": 2,
+          "asien": 3,
+          "usa": 1,
+          "europa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 7,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T09:46:30+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.443,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Iran says new US attack would threaten the whole region",
+              "url": "https://www.al-monitor.com/originals/2026/12/iran-says-new-us-attack-would-threaten-whole-region",
+              "tid": 1798710390.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tehran Times",
+              "land": "IR",
+              "rubrik": "The secret behind US aggression on Cuba",
+              "url": "https://www.tehrantimes.com/news/533671/The-secret-behind-US-aggression-on-Cuba",
+              "tid": 1798652687.0,
+              "statskontrollerad": true
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Iran says new US attack would threaten the whole region",
+              "url": "https://www.straitstimes.com/world/middle-east/iran-says-new-us-attack-would-threaten-the-whole-region",
+              "tid": 1798707208.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Global markets rise as investors await Fed minutes, weigh AI concerns and track US-Cuba tensions",
+              "url": "https://www.hindustantimes.com/world-news/us-news/global-markets-rise-as-investors-await-fed-minutes-weigh-ai-concerns-and-track-us-cuba-tensions-101798628448073.html",
+              "tid": 1798631062.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Caribbean nations worry over US military action in Cuba",
+              "url": "https://newsus.cgtn.com/news/2026-12-31/Caribbean-nations-worry-over-US-military-action-in-Cuba-1Tjmih2X9qE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798671056.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Fox News",
+              "land": "US",
+              "rubrik": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
+              "url": "https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare",
+              "tid": 1798621227.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "US lying about Cuba to justify aggression – Scott Ritter (VIDEO)",
+              "url": "https://rt-english.com/news/650847-us-lie-cuba-justify-aggression/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1798665875.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Iran says new US attack would threaten the whole region",
+      "kallor": [
+        {
+          "namn": "Al-Monitor",
+          "rubrik": "Iran says new US attack would threaten the whole region",
+          "url": "https://www.al-monitor.com/originals/2026/12/iran-says-new-us-attack-would-threaten-whole-region",
+          "tid": 1798710390.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "mellanostern",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Iran says new US attack would threaten the whole region",
+          "url": "https://www.straitstimes.com/world/middle-east/iran-says-new-us-attack-would-threaten-the-whole-region",
+          "tid": 1798707208.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Global markets rise as investors await Fed minutes, weigh AI concerns and track US-Cuba tensions",
+          "url": "https://www.hindustantimes.com/world-news/us-news/global-markets-rise-as-investors-await-fed-minutes-weigh-ai-concerns-and-track-us-cuba-tensions-101798628448073.html",
+          "tid": 1798631062.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Fox News",
+          "rubrik": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
+          "url": "https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare",
+          "tid": 1798621227.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Caribbean nations worry over US military action in Cuba",
+          "url": "https://newsus.cgtn.com/news/2026-12-31/Caribbean-nations-worry-over-US-military-action-in-Cuba-1Tjmih2X9qE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798671056.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "RT",
+          "rubrik": "US lying about Cuba to justify aggression – Scott Ritter (VIDEO)",
+          "url": "https://rt-english.com/news/650847-us-lie-cuba-justify-aggression/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1798665875.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "Tehran Times",
+          "rubrik": "The secret behind US aggression on Cuba",
+          "url": "https://www.tehrantimes.com/news/533671/The-secret-behind-US-aggression-on-Cuba",
+          "tid": 1798652687.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IR",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
+      "id": "641738c0cc",
+      "amnen": [
+        "latinamerika",
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "latinamerika",
+        "usa"
+      ],
+      "poang": 30.5,
+      "vikt": {
+        "bredd": 0.518,
+        "regioner": {
+          "europa": 2,
+          "afrika": 2,
+          "asien": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-30T23:12:54+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.617,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "South Africans voice solidarity after US strikes on Cuba",
+              "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+              "tid": 1798667876.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Watch: On the ground in Cuba after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+              "tid": 1798660743.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Daily Maverick",
+              "land": "ZA",
+              "rubrik": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
+              "tid": 1798666961.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+              "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
+              "tid": 1798664468.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "'All I can do is wait': Cancelled flights, closed skies leave US travellers stranded in Cuba after strikes",
+              "url": "https://www.hindustantimes.com/world-news/all-i-can-do-is-wait-cancelled-flights-closed-skies-leave-us-travellers-stranded-in-cuba-after-strikes-101798633979165.html",
+              "tid": 1798652143.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "What can the world do beyond condemning the US strikes on Cuba?",
+              "url": "https://newsus.cgtn.com/news/2026-12-31/What-can-the-world-do-beyond-condemning-the-US-strikes-on-Cuba--1TjttcVLLwI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798672374.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "South Africans voice solidarity after US strikes on Cuba",
+      "kallor": [
+        {
+          "namn": "France 24",
+          "rubrik": "South Africans voice solidarity after US strikes on Cuba",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+          "tid": 1798667876.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Daily Maverick",
+          "rubrik": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/",
+          "tid": 1798666961.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ZA",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+          "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
+          "tid": 1798664468.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Watch: On the ground in Cuba after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+          "tid": 1798660743.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "'All I can do is wait': Cancelled flights, closed skies leave US travellers stranded in Cuba after strikes",
+          "url": "https://www.hindustantimes.com/world-news/all-i-can-do-is-wait-cancelled-flights-closed-skies-leave-us-travellers-stranded-in-cuba-after-strikes-101798633979165.html",
+          "tid": 1798652143.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "What can the world do beyond condemning the US strikes on Cuba?",
+          "url": "https://newsus.cgtn.com/news/2026-12-31/What-can-the-world-do-beyond-condemning-the-US-strikes-on-Cuba--1TjttcVLLwI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798672374.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "9eef92505b",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 30.4,
+      "vikt": {
+        "bredd": 0.507,
+        "regioner": {
+          "mellanostern": 1,
+          "afrika": 2,
+          "asien": 1,
+          "usa": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T06:53:03+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.791,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "mellanostern": [
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump signs order banning money transfers to Somalia from or through US",
+              "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+              "tid": 1798699983.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "Nation (Kenya)",
+              "land": "KE",
+              "rubrik": "Trump signs order to end money transfers to Somalia from US",
+              "url": "https://nation.africa/kenya/news/africa/trump-signs-order-to-end-money-transfers-to-somalia-from-us-11265310",
+              "tid": 1798693579.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Somalis fear impact of Trump's plan to ban US money transfers",
+              "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
+              "tid": 1798625428.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump signs order to end money transfers to Somalia from US",
+              "url": "https://www.straitstimes.com/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us",
+              "tid": 1798692225.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Trump Considers Blocking Somalis From Sending Money Home",
+              "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+              "tid": 1798673098.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Trump signs order banning money transfers to Somalia from or through US",
+      "kallor": [
+        {
+          "namn": "Al Jazeera",
+          "rubrik": "Trump signs order banning money transfers to Somalia from or through US",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+          "tid": 1798699983.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "QA",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Nation (Kenya)",
+          "rubrik": "Trump signs order to end money transfers to Somalia from US",
+          "url": "https://nation.africa/kenya/news/africa/trump-signs-order-to-end-money-transfers-to-somalia-from-us-11265310",
+          "tid": 1798693579.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "KE",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump signs order to end money transfers to Somalia from US",
+          "url": "https://www.straitstimes.com/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us",
+          "tid": 1798692225.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Somalis fear impact of Trump's plan to ban US money transfers",
+          "url": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
+          "tid": 1798625428.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Trump Considers Blocking Somalis From Sending Money Home",
+          "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+          "tid": 1798673098.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -2684,101 +2261,84 @@
       "data": null
     },
     {
-      "id": "4bf4d3ad20",
+      "id": "18ddb111ae",
       "amnen": [
-        "latinamerika",
-        "usa"
+        "geopolitik",
+        "varlden"
       ],
       "amnen_sektion": [
-        "latinamerika",
-        "usa"
+        "geopolitik"
       ],
-      "poang": 30.0,
+      "poang": 29.8,
       "vikt": {
-        "bredd": 0.473,
+        "bredd": 0.462,
         "regioner": {
-          "asien": 1,
-          "mellanostern": 2,
-          "europa": 2,
-          "usa": 1
+          "afrika": 2,
+          "asien": 3
         },
-        "timmar": 96,
+        "timmar": 94,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 6,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-31T04:09:17+00:00",
+      "senast": "2026-12-31T05:27:42+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.512,
+      "sammanhang": 0.576,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
-          "europa",
-          "mellanostern",
-          "usa"
+          "afrika",
+          "asien"
         ],
         "per_region": {
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
+              "url": "https://allafrica.com/stories/202612310140.html",
+              "tid": 1798694862.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
+              "url": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
+              "tid": 1798630594.0,
+              "statskontrollerad": false
+            }
+          ],
           "asien": [
             {
-              "kalla": "Hindustan Times",
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Israeli President condemns racism after attacks on Arab minority",
+              "url": "https://www.straitstimes.com/world/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority",
+              "tid": 1798672200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
               "land": "IN",
-              "rubrik": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
-              "url": "https://www.hindustantimes.com/world-news/us-news/cia-finds-cuba-s-drones-could-not-reach-continental-us-despite-trump-s-direct-threat-claim-report-101798689649621.html",
-              "tid": 1798690157.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
-              "tid": 1798671176.0,
+              "rubrik": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
+              "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
+              "tid": 1798643086.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "Tehran Times",
-              "land": "IR",
-              "rubrik": "Shocking report reveals Israel's role in US attack on Cuba",
-              "url": "https://www.tehrantimes.com/news/533660/Shocking-report-reveals-Israel-s-role-in-US-attack-on-Cuba",
-              "tid": 1798650986.0,
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Ethiopia rejects Arab League's resolution on attacks against Sudan",
+              "url": "https://newsaf.cgtn.com/news/2026-12-30/Ethiopia-rejects-Arab-League-s-resolution-on-attacks-against-Sudan-1TiOLdd8VNe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798641212.0,
               "statskontrollerad": true
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "France 24",
-              "land": "FR",
-              "rubrik": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-              "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-              "tid": 1798647327.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Israel fed US unverified intel on Cuba ‘drone threat’ – Reuters",
-              "url": "https://rt-english.com/news/650819-israel-intel-cuba-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1798627319.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "NPR",
-              "land": "US",
-              "rubrik": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-              "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-              "tid": 1798634779.0,
-              "statskontrollerad": false
             }
           ]
         },
@@ -2787,13 +2347,37 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
+      "reserv_rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
       "kallor": [
         {
-          "namn": "Hindustan Times",
-          "rubrik": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
-          "url": "https://www.hindustantimes.com/world-news/us-news/cia-finds-cuba-s-drones-could-not-reach-continental-us-despite-trump-s-direct-threat-claim-report-101798689649621.html",
-          "tid": 1798690157.0,
+          "namn": "AllAfrica",
+          "rubrik": "Sudan: Ethiopia Rejects Arab League Claims of Attacks on Sudan",
+          "url": "https://allafrica.com/stories/202612310140.html",
+          "tid": 1798694862.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Israeli President condemns racism after attacks on Arab minority",
+          "url": "https://www.straitstimes.com/world/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority",
+          "tid": 1798672200.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
+          "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
+          "tid": 1798643086.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2802,62 +2386,26 @@
           "statskontrollerad": false
         },
         {
-          "namn": "Middle East Eye",
-          "rubrik": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
-          "tid": 1798671176.0,
+          "namn": "Africanews",
+          "rubrik": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
+          "url": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
+          "tid": 1798630594.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
-          "region": "mellanostern",
+          "land": "CG",
+          "region": "afrika",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "France 24",
-          "rubrik": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-          "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-          "tid": 1798647327.0,
+          "namn": "CGTN",
+          "rubrik": "Ethiopia rejects Arab League's resolution on attacks against Sudan",
+          "url": "https://newsaf.cgtn.com/news/2026-12-30/Ethiopia-rejects-Arab-League-s-resolution-on-attacks-against-Sudan-1TiOLdd8VNe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798641212.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "NPR",
-          "rubrik": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "tid": 1798634779.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Tehran Times",
-          "rubrik": "Shocking report reveals Israel's role in US attack on Cuba",
-          "url": "https://www.tehrantimes.com/news/533660/Shocking-report-reveals-Israel-s-role-in-US-attack-on-Cuba",
-          "tid": 1798650986.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IR",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Israel fed US unverified intel on Cuba ‘drone threat’ – Reuters",
-          "url": "https://rt-english.com/news/650819-israel-intel-cuba-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1798627319.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
+          "land": "CN",
+          "region": "asien",
           "agare": "statlig",
           "statskontrollerad": true
         }
@@ -2865,7 +2413,7 @@
       "granskad": false,
       "relevans": {
         "sv": 1,
-        "en": 3
+        "en": 2
       },
       "autopilot": [
         "inget utkast",
@@ -3108,105 +2656,125 @@
       "data": null
     },
     {
-      "id": "ed2a79a2fd",
+      "id": "757df65304",
       "amnen": [
-        "rymd"
+        "geopolitik"
       ],
       "amnen_sektion": [
-        "rymd"
+        "geopolitik"
       ],
       "poang": 29.4,
       "vikt": {
-        "bredd": 0.106,
+        "bredd": 0.115,
         "regioner": {
-          "asien": 1,
-          "europa": 1
+          "europa": 2,
+          "usa": 1
         },
         "timmar": 96,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": [
-          "teknik"
+          "samarbete"
         ]
       },
       "maste": false,
-      "antal_kallor": 2,
+      "antal_kallor": 3,
       "har_primarkalla": false,
-      "senast": "2026-12-30T19:25:04+00:00",
+      "senast": "2026-12-31T10:01:25+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.303,
+      "sammanhang": 0.591,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "asien",
-          "europa"
+          "europa",
+          "usa"
         ],
         "per_region": {
-          "asien": [
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say",
-              "url": "https://www.straitstimes.com/world/europe/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
-              "tid": 1798658704.0,
-              "statskontrollerad": false
-            }
-          ],
           "europa": [
             {
               "kalla": "Meduza",
               "land": "LV",
-              "rubrik": "Kremlin warned Elon Musk that Russia could target Starlink satellites over Ukrainian strikes, WSJ reports",
-              "url": "https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports",
-              "tid": 1798620167.0,
+              "rubrik": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+              "url": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+              "tid": 1798705394.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Kyiv Independent",
+              "land": "UA",
+              "rubrik": "Ukraine 2026: Year in photos",
+              "url": "https://kyivindependent.com/ukraine-2026-year-in-photos/",
+              "tid": 1798652312.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "The Year When Ukraine Went Back on the Offensive",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+              "tid": 1798711285.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say",
+      "reserv_rubrik": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
       "kallor": [
         {
-          "namn": "The Straits Times",
-          "rubrik": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say",
-          "url": "https://www.straitstimes.com/world/europe/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
-          "tid": 1798658704.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Meduza",
-          "rubrik": "Kremlin warned Elon Musk that Russia could target Starlink satellites over Ukrainian strikes, WSJ reports",
-          "url": "https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports",
-          "tid": 1798620167.0,
+          "rubrik": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+          "url": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+          "tid": 1798705394.0,
           "betalvagg": false,
           "typ": "media",
           "land": "LV",
           "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "The Kyiv Independent",
+          "rubrik": "Ukraine 2026: Year in photos",
+          "url": "https://kyivindependent.com/ukraine-2026-year-in-photos/",
+          "tid": 1798652312.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "UA",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "The Year When Ukraine Went Back on the Offensive",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+          "tid": 1798711285.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
       "relevans": {
-        "sv": 0,
-        "en": 1
+        "sv": 1,
+        "en": 3
       },
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
+        "blind fläck"
       ],
       "data": null
     },
@@ -3457,115 +3025,12 @@
       "data": null
     },
     {
-      "id": "435b51cead",
-      "amnen": [
-        "geopolitik"
-      ],
-      "amnen_sektion": [
-        "geopolitik"
-      ],
-      "poang": 29.0,
-      "vikt": {
-        "bredd": 0.068,
-        "regioner": {
-          "europa": 1,
-          "usa": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "samarbete"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-30T21:07:10+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.695,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Kyiv Independent",
-              "land": "UA",
-              "rubrik": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
-              "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-              "tid": 1798586326.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-              "tid": 1798664830.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
-      "kallor": [
-        {
-          "namn": "The Kyiv Independent",
-          "rubrik": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
-          "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-          "tid": 1798586326.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "UA",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-          "tid": 1798664830.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
       "id": "52d0966d85",
       "amnen": [
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 28.6,
+      "poang": 28.7,
       "vikt": {
         "bredd": 0.819,
         "regioner": {
@@ -3574,7 +3039,7 @@
           "asien": 3,
           "norden": 1
         },
-        "timmar": 30,
+        "timmar": 31,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3766,23 +3231,191 @@
       "data": null
     },
     {
-      "id": "1978a9e841",
+      "id": "a28d6cb85c",
+      "amnen": [
+        "ai"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 28.6,
+      "vikt": {
+        "bredd": 0.176,
+        "regioner": {
+          "usa": 3,
+          "europa": 1,
+          "asien": 1
+        },
+        "timmar": 68,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo",
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 5,
+      "har_primarkalla": false,
+      "senast": "2026-12-30T18:24:15+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.62,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "usa"
+        ],
+        "per_region": {
+          "usa": [
+            {
+              "kalla": "CNBC",
+              "land": "US",
+              "rubrik": "Google says the Gemini hack was material. It hasn’t said why",
+              "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+              "tid": 1798655055.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Verge",
+              "land": "US",
+              "rubrik": "Google’s Gemini AI code breach is being investigated by the FBI",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "tid": 1798640927.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Tom's Hardware",
+              "land": "US",
+              "rubrik": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+              "tid": 1798628400.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798627655.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Google says hacker stole code of two Gemini AI models in data breach",
+              "url": "https://news.cgtn.com/news/2026-12-30/Google-says-hacker-stole-code-of-two-Gemini-AI-models-in-data-breach-1TigiE28eru/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798614797.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Google says the Gemini hack was material. It hasn’t said why",
+      "kallor": [
+        {
+          "namn": "CNBC",
+          "rubrik": "Google says the Gemini hack was material. It hasn’t said why",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "tid": 1798655055.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Verge",
+          "rubrik": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "tid": 1798640927.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Tom's Hardware",
+          "rubrik": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+          "tid": 1798628400.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798627655.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://news.cgtn.com/news/2026-12-30/Google-says-hacker-stole-code-of-two-Gemini-AI-models-in-data-breach-1TigiE28eru/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798614797.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "21d1f9399d",
       "amnen": [
         "geopolitik",
-        "latinamerika",
-        "usa"
+        "usa",
+        "varlden"
       ],
       "amnen_sektion": [
         "geopolitik",
-        "latinamerika",
         "usa"
       ],
-      "poang": 28.2,
+      "poang": 28.4,
       "vikt": {
-        "bredd": 0.29,
+        "bredd": 0.308,
         "regioner": {
-          "usa": 2,
-          "latinamerika": 2
+          "asien": 2,
+          "europa": 1,
+          "mellanostern": 1
         },
         "timmar": 96,
         "konsekvens": null,
@@ -3793,109 +3426,112 @@
       "maste": false,
       "antal_kallor": 4,
       "har_primarkalla": false,
-      "senast": "2026-12-31T01:47:56+00:00",
+      "senast": "2026-12-31T09:49:40+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.546,
+      "sammanhang": 0.772,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
-          "latinamerika",
-          "usa"
+          "asien",
+          "europa",
+          "mellanostern"
         ],
         "per_region": {
-          "usa": [
+          "asien": [
             {
-              "kalla": "Defense News",
-              "land": "US",
-              "rubrik": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-              "url": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
-              "tid": 1798681676.0,
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump hits refined copper imports with 15% import tariff",
+              "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+              "tid": 1798707528.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-              "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-              "tid": 1798593183.0,
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump administration to impose 15% tariff on refined copper imports from January 1",
+              "url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
+              "tid": 1798692579.0,
               "statskontrollerad": false
             }
           ],
-          "latinamerika": [
+          "europa": [
             {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-              "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-              "tid": 1798613500.0,
+              "kalla": "Financial Times",
+              "land": "GB",
+              "rubrik": "Copper surges after Trump imposes new tariff",
+              "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+              "tid": 1798710580.0,
               "statskontrollerad": false
-            },
+            }
+          ],
+          "mellanostern": [
             {
-              "kalla": "Buenos Aires Times",
-              "land": "AR",
-              "rubrik": "Milei offers ‘most fervent support’ for Trump’s actions in Cuba",
-              "url": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
-              "tid": 1798601851.0,
-              "statskontrollerad": false
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+              "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+              "tid": 1798696844.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "reserv_rubrik": "Trump hits refined copper imports with 15% import tariff",
       "kallor": [
         {
-          "namn": "Defense News",
-          "rubrik": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
-          "url": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
-          "tid": 1798681676.0,
+          "namn": "The Straits Times",
+          "rubrik": "Trump hits refined copper imports with 15% import tariff",
+          "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+          "tid": 1798707528.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "SG",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "El País América",
-          "rubrik": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-          "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-          "tid": 1798613500.0,
+          "namn": "Hindustan Times",
+          "rubrik": "Trump administration to impose 15% tariff on refined copper imports from January 1",
+          "url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
+          "tid": 1798692579.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
+          "land": "IN",
+          "region": "asien",
           "agare": "privat",
           "statskontrollerad": false
         },
         {
-          "namn": "Buenos Aires Times",
-          "rubrik": "Milei offers ‘most fervent support’ for Trump’s actions in Cuba",
-          "url": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
-          "tid": 1798601851.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-          "tid": 1798593183.0,
+          "namn": "Financial Times",
+          "rubrik": "Copper surges after Trump imposes new tariff",
+          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+          "tid": 1798710580.0,
           "betalvagg": true,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
+          "land": "GB",
+          "region": "europa",
           "agare": "privat",
           "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+          "tid": 1798696844.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -3905,7 +3541,107 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "fcb6a1272f",
+      "amnen": [
+        "varlden"
+      ],
+      "amnen_sektion": [],
+      "poang": 28.0,
+      "vikt": {
+        "bredd": 0.268,
+        "regioner": {
+          "latinamerika": 1,
+          "afrika": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T08:23:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.883,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "latinamerika"
+        ],
+        "per_region": {
+          "latinamerika": [
+            {
+              "kalla": "The Rio Times",
+              "land": "BR",
+              "rubrik": "Africa 2026 Review and 2027 Outlook",
+              "url": "https://www.riotimesonline.com/africa-2026-year-in-review/",
+              "tid": 1798705380.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Africa: All of Africa Today - December 31, 2026",
+              "url": "https://allafrica.com/stories/202612310170.html",
+              "tid": 1798697864.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Africa 2026 Review and 2027 Outlook",
+      "kallor": [
+        {
+          "namn": "The Rio Times",
+          "rubrik": "Africa 2026 Review and 2027 Outlook",
+          "url": "https://www.riotimesonline.com/africa-2026-year-in-review/",
+          "tid": 1798705380.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Africa: All of Africa Today - December 31, 2026",
+          "url": "https://allafrica.com/stories/202612310170.html",
+          "tid": 1798697864.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
       ],
       "data": null
     },
@@ -3913,7 +3649,7 @@
       "id": "0c19132fc6",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.6,
+      "poang": 27.7,
       "vikt": {
         "bredd": 0.3,
         "regioner": {
@@ -3921,7 +3657,7 @@
           "usa": 1,
           "asien": 2
         },
-        "timmar": 82,
+        "timmar": 83,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4360,13 +4096,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 21.9,
+      "poang": 22.3,
       "vikt": {
         "bredd": 0.6,
         "regioner": {
           "norden": 2
         },
-        "timmar": 10,
+        "timmar": 11,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4453,103 +4189,6 @@
       "data": null
     },
     {
-      "id": "3986f6c302",
-      "amnen": [
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 19.9,
-      "vikt": {
-        "bredd": 0.185,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 17,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-30T16:11:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.794,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Sveriges Radio Ekot",
-              "land": "SE",
-              "rubrik": "Sålde jultidningar för 70 000 – kan bli utan ersättning",
-              "url": "https://www.sverigesradio.se/artikel/9373321",
-              "tid": 1798647060.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Noel, 12, sålde jultidningar för 70 000 kronor – ignorerades av förlaget",
-              "url": "https://www.svt.se/nyheter/lokalt/smaland/noel-12-salde-jultidningar-for-70-000-kronor-ignorerades-av-forlaget",
-              "tid": 1798618574.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Sålde jultidningar för 70 000 – kan bli utan ersättning",
-      "kallor": [
-        {
-          "namn": "Sveriges Radio Ekot",
-          "rubrik": "Sålde jultidningar för 70 000 – kan bli utan ersättning",
-          "url": "https://www.sverigesradio.se/artikel/9373321",
-          "tid": 1798647060.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Noel, 12, sålde jultidningar för 70 000 kronor – ignorerades av förlaget",
-          "url": "https://www.svt.se/nyheter/lokalt/smaland/noel-12-salde-jultidningar-for-70-000-kronor-ignorerades-av-forlaget",
-          "tid": 1798618574.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "9ce0ccfef5",
       "amnen": [
         "noje"
@@ -4557,13 +4196,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 19.8,
+      "poang": 20.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4656,13 +4295,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 18.8,
+      "poang": 19.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4755,13 +4394,13 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 14.9,
+      "poang": 15.9,
       "vikt": {
         "bredd": 0.04,
         "regioner": {
           "usa": 2
         },
-        "timmar": 3,
+        "timmar": 4,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -4848,36 +4487,35 @@
       "data": null
     },
     {
-      "id": "eb1e524f5b",
+      "id": "5b7fd6670c",
       "amnen": [
         "norden",
-        "sverige"
+        "sverige",
+        "varlden"
       ],
       "amnen_sektion": [
         "sverige"
       ],
       "poang": 14.5,
       "vikt": {
-        "bredd": 0.3,
+        "bredd": 0.6,
         "regioner": {
-          "norden": 1
+          "norden": 2
         },
         "timmar": 1,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
-        "spar": [
-          "miljo"
-        ]
+        "spar": []
       },
       "maste": false,
-      "antal_kallor": 1,
+      "antal_kallor": 2,
       "har_primarkalla": false,
-      "senast": "2026-12-29T21:07:40+00:00",
+      "senast": "2026-12-31T09:18:27+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 1.0,
+      "sammanhang": 0.76,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -4886,30 +4524,50 @@
         "per_region": {
           "norden": [
             {
-              "kalla": "RÚV English",
-              "land": "IS",
-              "rubrik": "Glaciers continue to shrink, with no sign of a reversal in sight",
-              "url": "https://www.ruv.is/english/2026-12-29-glaciers-continue-to-shrink-with-no-sign-of-a-reversal-in-sight-497250/",
-              "tid": 1798578460.0,
+              "kalla": "DR Nyheder",
+              "land": "DK",
+              "rubrik": "Omfattende brand: Flere biler udbrændt",
+              "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+              "tid": 1798708707.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "NRK",
+              "land": "NO",
+              "rubrik": "Flere biler i brann ved bilbutikk",
+              "url": "https://www.nrk.no/artikkel/flere-biler-i-brann-ved-bilbutikk-1537284",
+              "tid": 1798676190.0,
               "statskontrollerad": false
             }
           ]
         },
-        "blind_flack": null,
+        "blind_flack": "bara_i_sverige",
         "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Glaciers continue to shrink, with no sign of a reversal in sight",
+      "reserv_rubrik": "Omfattende brand: Flere biler udbrændt",
       "kallor": [
         {
-          "namn": "RÚV English",
-          "rubrik": "Glaciers continue to shrink, with no sign of a reversal in sight",
-          "url": "https://www.ruv.is/english/2026-12-29-glaciers-continue-to-shrink-with-no-sign-of-a-reversal-in-sight-497250/",
-          "tid": 1798578460.0,
+          "namn": "DR Nyheder",
+          "rubrik": "Omfattende brand: Flere biler udbrændt",
+          "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+          "tid": 1798708707.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "IS",
+          "land": "DK",
+          "region": "norden",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NRK",
+          "rubrik": "Flere biler i brann ved bilbutikk",
+          "url": "https://www.nrk.no/artikkel/flere-biler-i-brann-ved-bilbutikk-1537284",
+          "tid": 1798676190.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "NO",
           "region": "norden",
           "agare": "public-service",
           "statskontrollerad": false
@@ -4923,9 +4581,107 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
+        "färre än tre oberoende källor (2)",
         "bara en region",
-        "färre än två svenska källor"
+        "färre än två svenska källor",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "f85b65a521",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 13.2,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 3,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T08:31:21+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.953,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
+              "url": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6",
+              "tid": 1798705881.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Ny spionmyndighet på plats – blir Sveriges MI6",
+              "url": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/",
+              "tid": 1798618564.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
+          "url": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6",
+          "tid": 1798705881.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Ny spionmyndighet på plats – blir Sveriges MI6",
+          "url": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/",
+          "tid": 1798618564.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
       ],
       "data": null
     },
@@ -5260,6 +5016,103 @@
       "data": null
     },
     {
+      "id": "d4179c1fc1",
+      "amnen": [
+        "sverige",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 12.1,
+      "vikt": {
+        "bredd": 0.185,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 2,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T05:46:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.792,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "Sveriges Radio Ekot",
+              "land": "SE",
+              "rubrik": "Buss störtade ut för stup – många döda i Turkiet",
+              "url": "https://www.sverigesradio.se/artikel/9373973",
+              "tid": 1798695960.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Tjugotal döda i bussolycka i Turkiet",
+              "url": "https://www.svt.se/nyheter/utrikes/tjugotal-doda-i-bussolycka-i-turkiet",
+              "tid": 1798695211.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Buss störtade ut för stup – många döda i Turkiet",
+      "kallor": [
+        {
+          "namn": "Sveriges Radio Ekot",
+          "rubrik": "Buss störtade ut för stup – många döda i Turkiet",
+          "url": "https://www.sverigesradio.se/artikel/9373973",
+          "tid": 1798695960.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Tjugotal döda i bussolycka i Turkiet",
+          "url": "https://www.svt.se/nyheter/utrikes/tjugotal-doda-i-bussolycka-i-turkiet",
+          "tid": 1798695211.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "4f1bda7ac0",
       "amnen": [
         "asien",
@@ -5418,103 +5271,6 @@
       "data": null
     },
     {
-      "id": "f85b65a521",
-      "amnen": [
-        "sverige",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 11.9,
-      "vikt": {
-        "bredd": 0.169,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 2,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T08:31:21+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.953,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
-              "url": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6",
-              "tid": 1798705881.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Ny spionmyndighet på plats – blir Sveriges MI6",
-              "url": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/",
-              "tid": 1798618564.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
-      "kallor": [
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Ny spionmyndighet ska bli ”Sveriges MI6”",
-          "url": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6",
-          "tid": 1798705881.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Ny spionmyndighet på plats – blir Sveriges MI6",
-          "url": "https://www.dn.se/sverige/ny-spionmyndighet-pa-plats-blir-sveriges-mi6/",
-          "tid": 1798618564.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "bad7612b7b",
       "amnen": [
         "varlden"
@@ -5593,13 +5349,15 @@
       "data": null
     },
     {
-      "id": "05fea59782",
+      "id": "38b095e468",
       "amnen": [
+        "geopolitik",
         "norden",
         "sverige",
         "varlden"
       ],
       "amnen_sektion": [
+        "geopolitik",
         "sverige"
       ],
       "poang": 11.5,
@@ -5617,7 +5375,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-31T08:41:49+00:00",
+      "senast": "2026-12-31T09:11:45+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5632,9 +5390,9 @@
             {
               "kalla": "NRK",
               "land": "NO",
-              "rubrik": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
-              "url": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-kvinne-kritisk-skadd-1537301",
-              "tid": 1798706509.0,
+              "rubrik": "Iran advarer USA: Mer klar for krig enn noensinne",
+              "url": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
+              "tid": 1798708305.0,
               "statskontrollerad": false
             }
           ]
@@ -5644,13 +5402,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
+      "reserv_rubrik": "Iran advarer USA: Mer klar for krig enn noensinne",
       "kallor": [
         {
           "namn": "NRK",
-          "rubrik": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
-          "url": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-kvinne-kritisk-skadd-1537301",
-          "tid": 1798706509.0,
+          "rubrik": "Iran advarer USA: Mer klar for krig enn noensinne",
+          "url": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
+          "tid": 1798708305.0,
           "betalvagg": false,
           "typ": "media",
           "land": "NO",
@@ -5674,7 +5432,7 @@
       "data": null
     },
     {
-      "id": "a103c2b1d7",
+      "id": "3446a81888",
       "amnen": [
         "noje"
       ],
@@ -5696,7 +5454,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2026-12-31T08:20:04+00:00",
+      "senast": "2026-12-31T10:00:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -5709,11 +5467,11 @@
         "per_region": {
           "sverige": [
             {
-              "kalla": "Aftonbladet Nöjesbladet",
+              "kalla": "Expressen Nöje",
               "land": "SE",
-              "rubrik": "Clint Eastwoods exfru i sorg: ”Skyldig dig ett tack”",
-              "url": "https://www.aftonbladet.se/nojesbladet/a/xJ4L7Q/exfrun-dina-ruiz-om-clint-eastwoods-dod?utm_medium=rss",
-              "tid": 1798705204.0,
+              "rubrik": "Så träffades Peg Parnevik och pojkvännen Melvin Carrere",
+              "url": "https://www.expressen.se/noje/sa-traffades-peg-parnevik-och-pojkvannen-melvin-carrere/",
+              "tid": 1798711200.0,
               "statskontrollerad": false
             }
           ]
@@ -5723,13 +5481,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Clint Eastwoods exfru i sorg: ”Skyldig dig ett tack”",
+      "reserv_rubrik": "Så träffades Peg Parnevik och pojkvännen Melvin Carrere",
       "kallor": [
         {
-          "namn": "Aftonbladet Nöjesbladet",
-          "rubrik": "Clint Eastwoods exfru i sorg: ”Skyldig dig ett tack”",
-          "url": "https://www.aftonbladet.se/nojesbladet/a/xJ4L7Q/exfrun-dina-ruiz-om-clint-eastwoods-dod?utm_medium=rss",
-          "tid": 1798705204.0,
+          "namn": "Expressen Nöje",
+          "rubrik": "Så träffades Peg Parnevik och pojkvännen Melvin Carrere",
+          "url": "https://www.expressen.se/noje/sa-traffades-peg-parnevik-och-pojkvannen-melvin-carrere/",
+          "tid": 1798711200.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -5756,7 +5514,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -5768,7 +5526,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 57,
+      "artiklar": 58,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -5780,7 +5538,7 @@
     {
       "id": "breakit",
       "ok": true,
-      "artiklar": 6,
+      "artiklar": 5,
       "url": "https://www.breakit.se/feed/artiklar"
     },
     {
@@ -5792,7 +5550,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 35,
+      "artiklar": 34,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -5846,13 +5604,13 @@
     {
       "id": "guardian",
       "ok": true,
-      "artiklar": 35,
+      "artiklar": 36,
       "url": "https://www.theguardian.com/world/rss"
     },
     {
       "id": "lemonde",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 12,
       "url": "https://www.lemonde.fr/en/rss/une.xml"
     },
     {
@@ -5899,13 +5657,13 @@
     {
       "id": "nyt",
       "ok": true,
-      "artiklar": 47,
+      "artiklar": 49,
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 17,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -5935,7 +5693,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 26,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -5947,7 +5705,7 @@
     {
       "id": "nasa",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.nasa.gov/news-release/feed/"
     },
     {
@@ -5993,7 +5751,7 @@
     {
       "id": "mg",
       "ok": true,
-      "artiklar": 3,
+      "artiklar": 2,
       "url": "https://mg.co.za/rss/"
     },
     {
@@ -6005,7 +5763,7 @@
     {
       "id": "rt",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 21,
       "url": "https://www.rt.com/rss/news/"
     },
     {
@@ -6089,13 +5847,13 @@
     {
       "id": "aftonbladet-noje",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 14,
       "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/nojesbladet/"
     },
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 14,
+      "artiklar": 15,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -6177,7 +5935,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 16,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -6188,8 +5946,9 @@
     },
     {
       "id": "hacker-news",
-      "ok": false,
-      "fel": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "artiklar": 7,
+      "url": "https://hnrss.org/frontpage?points=250"
     },
     {
       "id": "import-ai",
@@ -6229,13 +5988,13 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 0,
+      "artiklar": 1,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
       "id": "vox",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 6,
       "url": "https://www.vox.com/rss/index.xml"
     },
     {
@@ -6252,7 +6011,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 29,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -6282,7 +6041,7 @@
     {
       "id": "technode",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 21,
       "url": "https://technode.com/feed/"
     },
     {
@@ -6342,7 +6101,7 @@
     {
       "id": "elpais-america",
       "ok": true,
-      "artiklar": 73,
+      "artiklar": 68,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
     },
     {
@@ -6360,7 +6119,7 @@
     {
       "id": "dailymaverick",
       "ok": true,
-      "artiklar": 12,
+      "artiklar": 15,
       "url": "https://www.dailymaverick.co.za/dmrss/"
     },
     {
@@ -6384,7 +6143,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 85,
+      "artiklar": 89,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -6420,7 +6179,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 102,
+      "artiklar": 97,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -6456,13 +6215,13 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 18,
+      "artiklar": 19,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -6485,13 +6244,13 @@
     {
       "id": "meduza",
       "ok": true,
-      "artiklar": 28,
+      "artiklar": 26,
       "url": "https://meduza.io/rss/en/all"
     },
     {
       "id": "notesfrompoland",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://notesfrompoland.com/feed/"
     },
     {
@@ -6562,13 +6321,13 @@
     {
       "id": "insideclimate",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 3,
       "url": "https://insideclimatenews.org/feed/"
     },
     {
       "id": "mongabay",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 25,
       "url": "https://news.mongabay.com/feed/"
     },
     {
