@@ -1,88 +1,66 @@
 {
-  "skapad": "2027-01-01T04:06:25.021590+00:00",
+  "skapad": "2027-01-01T05:06:57.471494+00:00",
   "modell": "claude-haiku-5-5",
   "over_sprak": false,
   "handelser": [
     {
-      "id": "7321c72e54",
+      "id": "1978a9e841",
       "amnen": [
         "geopolitik",
+        "latinamerika",
         "usa"
       ],
       "amnen_sektion": [
         "geopolitik",
+        "latinamerika",
         "usa"
       ],
-      "poang": 39.7,
+      "poang": 39.4,
       "vikt": {
-        "bredd": 1.437,
+        "bredd": 1.65,
         "regioner": {
-          "mellanostern": 4,
           "asien": 7,
-          "usa": 7,
-          "europa": 6
+          "usa": 9,
+          "mellanostern": 4,
+          "latinamerika": 1,
+          "europa": 7
         },
-        "timmar": 96,
+        "timmar": 55,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 24,
+      "antal_kallor": 28,
       "har_primarkalla": false,
-      "senast": "2027-01-01T03:46:33+00:00",
+      "senast": "2027-01-01T04:39:31+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib36CiVAY1MKGUqbSYwD, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib7hxnJWRrWud6vQXLaT, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.593,
+      "sammanhang": 0.545,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
           "asien",
           "europa",
+          "latinamerika",
           "mellanostern",
           "usa"
         ],
         "per_region": {
-          "mellanostern": [
-            {
-              "kalla": "Al-Monitor",
-              "land": "US",
-              "rubrik": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-              "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
-              "tid": 1798775193.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-              "tid": 1798762577.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
-              "tid": 1798747986.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Tehran says armed forces ‘locked and loaded’ as Trump weighs more strikes",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
-              "tid": 1798730484.0,
-              "statskontrollerad": true
-            }
-          ],
           "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump says no attacks imminent but Iran is ‘misbehaving’",
+              "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+              "tid": 1798776600.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "The Japan Times",
               "land": "JP",
@@ -124,14 +102,6 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Iran says ‘loaded, locked’ against threat of renewed US attacks",
-              "url": "https://www.straitstimes.com/world/middle-east/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
-              "tid": 1798718040.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "CGTN",
               "land": "CN",
               "rubrik": "Iran warns US it’s ready for war as Trump weighs fresh strikes",
@@ -141,6 +111,14 @@
             }
           ],
           "usa": [
+            {
+              "kalla": "The Hill",
+              "land": "US",
+              "rubrik": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+              "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+              "tid": 1798775304.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "CNBC",
               "land": "US",
@@ -166,11 +144,27 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "HuffPost",
+              "land": "US",
+              "rubrik": "Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes",
+              "url": "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99",
+              "tid": 1798721198.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "Reason",
               "land": "US",
               "rubrik": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
               "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
               "tid": 1798658419.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+              "tid": 1798769406.0,
               "statskontrollerad": false
             },
             {
@@ -182,23 +176,67 @@
               "statskontrollerad": false
             },
             {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-              "tid": 1798729712.0,
-              "statskontrollerad": false
-            },
-            {
               "kalla": "The Wall Street Journal",
               "land": "US",
-              "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
+              "rubrik": "Trump Is Considering New Strikes on Iran",
+              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
               "tid": 1798721220.0,
               "statskontrollerad": false
             }
           ],
+          "mellanostern": [
+            {
+              "kalla": "Al-Monitor",
+              "land": "US",
+              "rubrik": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+              "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+              "tid": 1798775193.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+              "tid": 1798762577.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Middle East Eye",
+              "land": "GB",
+              "rubrik": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+              "tid": 1798747986.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+              "url": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+              "tid": 1798778371.0,
+              "statskontrollerad": true
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "The Rio Times",
+              "land": "BR",
+              "rubrik": "US Oil Jumps 5.9% to US$80.87 a Barrel on Iran Fears",
+              "url": "https://www.riotimesonline.com/oil-markets-latam-thursday-december-31-2026/",
+              "tid": 1798770750.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+              "tid": 1798736715.0,
+              "statskontrollerad": false
+            },
             {
               "kalla": "France 24",
               "land": "FR",
@@ -208,19 +246,19 @@
               "statskontrollerad": false
             },
             {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "Trump meets with national security team as he weighs resuming war against Iran",
+              "url": "https://english.elpais.com/usa/2026-12-31/trump-meets-with-national-security-team-as-he-weighs-resuming-war-against-iran.html",
+              "tid": 1798721102.0,
+              "statskontrollerad": false
+            },
+            {
               "kalla": "BBC World",
               "land": "GB",
               "rubrik": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
               "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
               "tid": 1798720397.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-              "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-              "tid": 1798717389.0,
               "statskontrollerad": false
             },
             {
@@ -254,6 +292,13 @@
         "usa": {
           "mitten": [
             {
+              "kalla": "The Hill",
+              "rubrik": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+              "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+              "tid": 1798775304.0,
+              "lutning": "mitten"
+            },
+            {
               "kalla": "CNBC",
               "rubrik": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
               "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -262,8 +307,8 @@
             },
             {
               "kalla": "The Wall Street Journal",
-              "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
+              "rubrik": "Trump Is Considering New Strikes on Iran",
+              "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
               "tid": 1798721220.0,
               "lutning": "mitten"
             }
@@ -277,17 +322,24 @@
               "lutning": "lutar_vanster"
             },
             {
+              "kalla": "HuffPost",
+              "rubrik": "Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes",
+              "url": "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99",
+              "tid": 1798721198.0,
+              "lutning": "vanster"
+            },
+            {
+              "kalla": "The New York Times",
+              "rubrik": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+              "tid": 1798769406.0,
+              "lutning": "lutar_vanster"
+            },
+            {
               "kalla": "The Washington Post",
               "rubrik": "Iran’s foreign minister says country is primed for more war in 2027",
               "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
               "tid": 1798731000.0,
-              "lutning": "lutar_vanster"
-            },
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-              "tid": 1798729712.0,
               "lutning": "lutar_vanster"
             }
           ],
@@ -310,8 +362,32 @@
         },
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "reserv_rubrik": "Trump says no attacks imminent but Iran is ‘misbehaving’",
       "kallor": [
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump says no attacks imminent but Iran is ‘misbehaving’",
+          "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+          "tid": 1798776600.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hill",
+          "rubrik": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+          "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+          "tid": 1798775304.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
         {
           "namn": "Al-Monitor",
           "rubrik": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
@@ -333,6 +409,18 @@
           "typ": "media",
           "land": "JP",
           "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Rio Times",
+          "rubrik": "US Oil Jumps 5.9% to US$80.87 a Barrel on Iran Fears",
+          "url": "https://www.riotimesonline.com/oil-markets-latam-thursday-december-31-2026/",
+          "tid": 1798770750.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "BR",
+          "region": "latinamerika",
           "agare": "privat",
           "statskontrollerad": false
         },
@@ -409,6 +497,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The Guardian",
+          "rubrik": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "tid": 1798736715.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "Fox News",
           "rubrik": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
           "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
@@ -457,6 +557,30 @@
           "statskontrollerad": false
         },
         {
+          "namn": "HuffPost",
+          "rubrik": "Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes",
+          "url": "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99",
+          "tid": 1798721198.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País (English)",
+          "rubrik": "Trump meets with national security team as he weighs resuming war against Iran",
+          "url": "https://english.elpais.com/usa/2026-12-31/trump-meets-with-national-security-team-as-he-weighs-resuming-war-against-iran.html",
+          "tid": 1798721102.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "BBC World",
           "rubrik": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -466,30 +590,6 @@
           "land": "GB",
           "region": "europa",
           "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Iran says ‘loaded, locked’ against threat of renewed US attacks",
-          "url": "https://www.straitstimes.com/world/middle-east/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
-          "tid": 1798718040.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "tid": 1798717389.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
           "statskontrollerad": false
         },
         {
@@ -529,6 +629,18 @@
           "statskontrollerad": false
         },
         {
+          "namn": "The New York Times",
+          "rubrik": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+          "tid": 1798769406.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "The Washington Post",
           "rubrik": "Iran’s foreign minister says country is primed for more war in 2027",
           "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
@@ -541,10 +653,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The New York Times",
-          "rubrik": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-          "tid": 1798729712.0,
+          "namn": "The Wall Street Journal",
+          "rubrik": "Trump Is Considering New Strikes on Iran",
+          "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+          "tid": 1798721220.0,
           "betalvagg": true,
           "typ": "media",
           "land": "US",
@@ -553,16 +665,16 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Wall Street Journal",
-          "rubrik": "President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz",
-          "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed",
-          "tid": 1798721220.0,
-          "betalvagg": true,
+          "namn": "The National",
+          "rubrik": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+          "tid": 1798778371.0,
+          "betalvagg": false,
           "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
         },
         {
           "namn": "CGTN",
@@ -587,12 +699,396 @@
           "region": "europa",
           "agare": "statlig",
           "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "troligen hopslagna händelser"
+      ],
+      "data": null
+    },
+    {
+      "id": "9eef92505b",
+      "amnen": [
+        "usa"
+      ],
+      "amnen_sektion": [
+        "usa"
+      ],
+      "poang": 35.9,
+      "vikt": {
+        "bredd": 1.061,
+        "regioner": {
+          "asien": 6,
+          "usa": 3,
+          "europa": 4,
+          "afrika": 2,
+          "mellanostern": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 16,
+      "har_primarkalla": false,
+      "senast": "2027-01-01T04:35:18+00:00",
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib7hxnoJKVEMhBAC9xNu, path: /v1/messages, type: authentication_error)"
+      },
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.579,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "afrika",
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Focus Taiwan",
+              "land": "TW",
+              "rubrik": "Trump signs NASA act into law; expands space cooperation with Taiwan",
+              "url": "https://focustaiwan.tw/sci-tech/202701010009",
+              "tid": 1798778118.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+              "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+              "tid": 1798749585.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Trump signs bill banning Chinese vehicles in US for 15 years, expands restrictions to Russia, Iran, North Korea",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
+              "tid": 1798741482.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+              "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+              "tid": 1798710303.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Trump signs legislation to ban Chinese cars through at least 2042",
+              "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+              "tid": 1798699020.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "China firmly opposes US ban on Chinese cars, says spokesperson",
+              "url": "https://news.cgtn.com/news/2026-12-31/China-firmly-opposes-US-ban-on-Chinese-cars-says-spokesperson-1TkdtPR3apO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798713069.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "Axios",
+              "land": "US",
+              "rubrik": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+              "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
+              "tid": 1798741904.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Trump signs bill banning Chinese car sales until at least 2042",
+              "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+              "tid": 1798729200.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+              "tid": 1798713221.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "Why has the US banned Chinese cars?",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+              "tid": 1798730196.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Trump signs bill banning Chinese car sales in US for 15 years",
+              "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+              "tid": 1798724884.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Trump signs bill banning Chinese car sales in US until at least 2042",
+              "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+              "tid": 1798712825.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "US: Trump signs bill banning Chinese cars until 2042",
+              "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798705320.0,
+              "statskontrollerad": false
+            }
+          ],
+          "afrika": [
+            {
+              "kalla": "AllAfrica",
+              "land": "INT",
+              "rubrik": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
+              "url": "https://allafrica.com/stories/202612310396.html",
+              "tid": 1798719168.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Africanews",
+              "land": "CG",
+              "rubrik": "Trump signs order banning money transfers to Somalia from or through the US",
+              "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/",
+              "tid": 1798718349.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+              "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+              "tid": 1798696844.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "Trump signs NASA act into law; expands space cooperation with Taiwan",
+      "kallor": [
+        {
+          "namn": "Focus Taiwan",
+          "rubrik": "Trump signs NASA act into law; expands space cooperation with Taiwan",
+          "url": "https://focustaiwan.tw/sci-tech/202701010009",
+          "tid": 1798778118.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "TW",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+          "tid": 1798749585.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Axios",
+          "rubrik": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+          "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
+          "tid": 1798741904.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Trump signs bill banning Chinese vehicles in US for 15 years, expands restrictions to Russia, Iran, North Korea",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
+          "tid": 1798741482.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "BBC World",
+          "rubrik": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "tid": 1798730196.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Trump signs bill banning Chinese car sales in US for 15 years",
+          "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+          "tid": 1798724884.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "AllAfrica",
+          "rubrik": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
+          "url": "https://allafrica.com/stories/202612310396.html",
+          "tid": 1798719168.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "INT",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Africanews",
+          "rubrik": "Trump signs order banning money transfers to Somalia from or through the US",
+          "url": "http://www.africanews.com/2026/12/31/somalia-raises-concern-over-trumps-move-to-ban-us-money-transfers/",
+          "tid": 1798718349.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CG",
+          "region": "afrika",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "tid": 1798712825.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "tid": 1798710303.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798705320.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+          "tid": 1798699020.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Trump signs bill banning Chinese car sales until at least 2042",
+          "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+          "tid": 1798729200.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+          "tid": 1798713221.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "China firmly opposes US ban on Chinese cars, says spokesperson",
+          "url": "https://news.cgtn.com/news/2026-12-31/China-firmly-opposes-US-ban-on-Chinese-cars-says-spokesperson-1TkdtPR3apO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798713069.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
         },
         {
           "namn": "The National",
-          "rubrik": "Tehran says armed forces ‘locked and loaded’ as Trump weighs more strikes",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
-          "tid": 1798730484.0,
+          "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+          "tid": 1798696844.0,
           "betalvagg": false,
           "typ": "media",
           "land": "AE",
@@ -609,7 +1105,7 @@
       "autopilot": [
         "inget utkast",
         "ingen källkontroll",
-        "troligen hopslagna händelser"
+        "blind fläck"
       ],
       "data": null
     },
@@ -643,7 +1139,7 @@
       "senast": "2027-01-01T03:30:37+00:00",
       "utkast": {
         "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib36Cf2D33FdgWmwYh2e, path: /v1/messages, type: authentication_error)"
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib7hxoJHnAf7P86iTZ9w, path: /v1/messages, type: authentication_error)"
       },
       "kallkontroll": null,
       "narrativ": null,
@@ -969,712 +1465,6 @@
       "data": null
     },
     {
-      "id": "3a25f8ef4d",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 33.7,
-      "vikt": {
-        "bredd": 0.842,
-        "regioner": {
-          "latinamerika": 1,
-          "asien": 5,
-          "mellanostern": 1,
-          "europa": 4,
-          "usa": 4
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 15,
-      "har_primarkalla": false,
-      "senast": "2027-01-01T03:19:36+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib36CgkDUcRxvXJamwSA, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.787,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Trump Raises Tariff on Canada’s Cars to 35%",
-              "url": "https://www.riotimesonline.com/trump-raises-tariff-canada-cars-35-percent-mexico/",
-              "tid": 1798769977.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-              "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-              "tid": 1798763261.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
-              "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
-              "tid": 1798762200.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump raises tariffs on Canadian cars and auto parts from 25% to 35%, offers lower rates for US production",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-tariffs-on-canadian-cars-and-auto-parts-from-25-to-35-offers-lower-rates-for-us-production-101798758944474.html",
-              "tid": 1798761470.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "U.S. raises tariff on Canadian autos, intensifying trade war",
-              "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
-              "tid": 1798760580.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-              "tid": 1798757416.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "US raises tariffs on Canadian autos from 25 to 35 percent",
-              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-              "tid": 1798762635.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Trump raises US auto tariffs on Canada in trade war escalation",
-              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-              "tid": 1798760955.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-              "tid": 1798759227.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Financial Times",
-              "land": "GB",
-              "rubrik": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-              "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-              "tid": 1798773576.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Le Monde (English)",
-              "land": "FR",
-              "rubrik": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-              "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35_6816849_19.html",
-              "tid": 1798761812.0,
-              "statskontrollerad": false
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Washington Examiner",
-              "land": "US",
-              "rubrik": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-              "tid": 1798760741.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Trump hikes Canada auto tariffs to 35%",
-              "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-              "tid": 1798759328.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-              "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-              "tid": 1798762893.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "land": "US",
-              "rubrik": "Trump Raises Tariffs on Canadian Autos to 35%",
-              "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
-              "tid": 1798758960.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Washington Examiner",
-              "rubrik": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-              "tid": 1798760741.0,
-              "lutning": "lutar_hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Trump hikes Canada auto tariffs to 35%",
-              "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-              "tid": 1798759328.0,
-              "lutning": "mitten"
-            },
-            {
-              "kalla": "The Wall Street Journal",
-              "rubrik": "Trump Raises Tariffs on Canadian Autos to 35%",
-              "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
-              "tid": 1798758960.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-              "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-              "tid": 1798762893.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Trump Raises Tariff on Canada’s Cars to 35%",
-      "kallor": [
-        {
-          "namn": "The Rio Times",
-          "rubrik": "Trump Raises Tariff on Canada’s Cars to 35%",
-          "url": "https://www.riotimesonline.com/trump-raises-tariff-canada-cars-35-percent-mexico/",
-          "tid": 1798769977.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-          "tid": 1798763261.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-          "tid": 1798762635.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
-          "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
-          "tid": 1798762200.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump raises tariffs on Canadian cars and auto parts from 25% to 35%, offers lower rates for US production",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-tariffs-on-canadian-cars-and-auto-parts-from-25-to-35-offers-lower-rates-for-us-production-101798758944474.html",
-          "tid": 1798761470.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "tid": 1798760955.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Washington Examiner",
-          "rubrik": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-          "tid": 1798760741.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "U.S. raises tariff on Canadian autos, intensifying trade war",
-          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
-          "tid": 1798760580.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Trump hikes Canada auto tariffs to 35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "tid": 1798759328.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "tid": 1798759227.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-          "tid": 1798757416.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Financial Times",
-          "rubrik": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-          "tid": 1798773576.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-          "tid": 1798762893.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Le Monde (English)",
-          "rubrik": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-          "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35_6816849_19.html",
-          "tid": 1798761812.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "FR",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Wall Street Journal",
-          "rubrik": "Trump Raises Tariffs on Canadian Autos to 35%",
-          "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
-          "tid": 1798758960.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
-      "id": "6f5745b0a6",
-      "amnen": [
-        "geopolitik",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "geopolitik",
-        "usa"
-      ],
-      "poang": 32.7,
-      "vikt": {
-        "bredd": 0.745,
-        "regioner": {
-          "latinamerika": 1,
-          "mellanostern": 2,
-          "usa": 2,
-          "asien": 5
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 10,
-      "har_primarkalla": false,
-      "senast": "2027-01-01T02:31:26+00:00",
-      "utkast": {
-        "osaker": true,
-        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib36CgFf3FbjQkGFvvDp, path: /v1/messages, type: authentication_error)"
-      },
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.641,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "latinamerika",
-          "mellanostern",
-          "usa"
-        ],
-        "per_region": {
-          "latinamerika": [
-            {
-              "kalla": "The Rio Times",
-              "land": "BR",
-              "rubrik": "Copper Fund Jumps 10.11% on US Import Tariff",
-              "url": "https://www.riotimesonline.com/copper-markets-latam-thursday-december-31-2026/",
-              "tid": 1798770686.0,
-              "statskontrollerad": false
-            }
-          ],
-          "mellanostern": [
-            {
-              "kalla": "Al Jazeera",
-              "land": "QA",
-              "rubrik": "Trump announces 15 percent tariff on copper imports to US",
-              "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-              "tid": 1798767686.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
-              "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-              "tid": 1798696844.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-              "tid": 1798744891.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The New York Times",
-              "land": "US",
-              "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-              "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-              "tid": 1798718450.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028",
-              "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
-              "tid": 1798741448.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Hindu",
-              "land": "IN",
-              "rubrik": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-              "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-              "tid": 1798713344.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Trump slaps 15% tariff on copper imports",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-              "tid": 1798713111.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Japan Times",
-              "land": "JP",
-              "rubrik": "Trump hits refined copper imports with 15% import tariff",
-              "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-              "tid": 1798711980.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Trump hits refined copper imports with 15% import tariff",
-              "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-              "tid": 1798707528.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "saknas_i_sverige",
-        "grannar_svenska": false,
-        "usa": {
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-              "tid": 1798744891.0,
-              "lutning": "mitten"
-            }
-          ],
-          "bla": [
-            {
-              "kalla": "The New York Times",
-              "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-              "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-              "tid": 1798718450.0,
-              "lutning": "lutar_vanster"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Copper Fund Jumps 10.11% on US Import Tariff",
-      "kallor": [
-        {
-          "namn": "The Rio Times",
-          "rubrik": "Copper Fund Jumps 10.11% on US Import Tariff",
-          "url": "https://www.riotimesonline.com/copper-markets-latam-thursday-december-31-2026/",
-          "tid": 1798770686.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "BR",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Al Jazeera",
-          "rubrik": "Trump announces 15 percent tariff on copper imports to US",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-          "tid": 1798767686.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "QA",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-          "tid": 1798744891.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
-          "tid": 1798741448.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Hindu",
-          "rubrik": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-          "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-          "tid": 1798713344.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Trump slaps 15% tariff on copper imports",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-          "tid": 1798713111.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Japan Times",
-          "rubrik": "Trump hits refined copper imports with 15% import tariff",
-          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-          "tid": 1798711980.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "JP",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Trump hits refined copper imports with 15% import tariff",
-          "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-          "tid": 1798707528.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The New York Times",
-          "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-          "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-          "tid": 1798718450.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The National",
-          "rubrik": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
-          "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-          "tid": 1798696844.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "4b7bf4c92c",
       "amnen": [],
       "amnen_sektion": [],
@@ -1688,7 +1478,7 @@
           "asien": 2,
           "norden": 1
         },
-        "timmar": 49,
+        "timmar": 50,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -1698,7 +1488,10 @@
       "antal_kallor": 9,
       "har_primarkalla": false,
       "senast": "2026-12-31T21:17:56+00:00",
-      "utkast": null,
+      "utkast": {
+        "osaker": true,
+        "kommentar": "AI-utkast misslyckades: 401 invalid x-api-key (request_id: req_011Cib7hxnomJhZyiEGaGojv, path: /v1/messages, type: authentication_error)"
+      },
       "kallkontroll": null,
       "narrativ": null,
       "sammanhang": 0.702,
@@ -2499,7 +2292,7 @@
           "usa": 1,
           "mellanostern": 1
         },
-        "timmar": 89,
+        "timmar": 90,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -2731,16 +2524,22 @@
       "data": null
     },
     {
-      "id": "57c14d5e51",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 29.5,
+      "id": "6f5745b0a6",
+      "amnen": [
+        "geopolitik",
+        "usa"
+      ],
+      "amnen_sektion": [
+        "geopolitik",
+        "usa"
+      ],
+      "poang": 30.1,
       "vikt": {
-        "bredd": 0.423,
+        "bredd": 0.477,
         "regioner": {
-          "mellanostern": 2,
-          "usa": 1,
-          "asien": 2
+          "mellanostern": 1,
+          "usa": 2,
+          "asien": 5
         },
         "timmar": 96,
         "konsekvens": null,
@@ -2749,13 +2548,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 5,
+      "antal_kallor": 8,
       "har_primarkalla": false,
-      "senast": "2026-12-31T22:54:45+00:00",
+      "senast": "2027-01-01T01:41:26+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.568,
+      "sammanhang": 0.639,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -2766,29 +2565,29 @@
         "per_region": {
           "mellanostern": [
             {
-              "kalla": "Middle East Eye",
-              "land": "GB",
-              "rubrik": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
-              "tid": 1798754285.0,
+              "kalla": "Al Jazeera",
+              "land": "QA",
+              "rubrik": "Trump announces 15 percent tariff on copper imports to US",
+              "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+              "tid": 1798767686.0,
               "statskontrollerad": false
-            },
-            {
-              "kalla": "The National",
-              "land": "AE",
-              "rubrik": "Saudi-led coalition says Houthis have positioned naval mines in Red Sea",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
-              "tid": 1798730488.0,
-              "statskontrollerad": true
             }
           ],
           "usa": [
             {
               "kalla": "CNBC",
               "land": "US",
-              "rubrik": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-              "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-              "tid": 1798739133.0,
+              "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+              "tid": 1798744891.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+              "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+              "tid": 1798718450.0,
               "statskontrollerad": false
             }
           ],
@@ -2796,45 +2595,88 @@
             {
               "kalla": "Hindustan Times",
               "land": "IN",
-              "rubrik": "Yemen's Houthis say struck tanker at Saudi port",
-              "url": "https://www.hindustantimes.com/world-news/us-news/yemens-houthis-say-struck-tanker-at-saudi-port-101798656235709.html",
-              "tid": 1798656235.0,
+              "rubrik": "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028",
+              "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
+              "tid": 1798741448.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "CGTN",
-              "land": "CN",
-              "rubrik": "6 killed, 12 injured in Saudi attack on Yemen's Al-Salif port",
-              "url": "https://news.cgtn.com/news/2027-01-01/news-1Tl7pUL8Kk0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-              "tid": 1798757685.0,
-              "statskontrollerad": true
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+              "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+              "tid": 1798713344.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Trump slaps 15% tariff on copper imports",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+              "tid": 1798713111.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Trump hits refined copper imports with 15% import tariff",
+              "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+              "tid": 1798711980.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Trump hits refined copper imports with 15% import tariff",
+              "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+              "tid": 1798707528.0,
+              "statskontrollerad": false
             }
           ]
         },
         "blind_flack": "saknas_i_sverige",
         "grannar_svenska": false,
-        "usa": null,
+        "usa": {
+          "mitten": [
+            {
+              "kalla": "CNBC",
+              "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+              "tid": 1798744891.0,
+              "lutning": "mitten"
+            }
+          ],
+          "bla": [
+            {
+              "kalla": "The New York Times",
+              "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+              "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+              "tid": 1798718450.0,
+              "lutning": "lutar_vanster"
+            }
+          ]
+        },
         "usa_blind": null
       },
-      "reserv_rubrik": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
+      "reserv_rubrik": "Trump announces 15 percent tariff on copper imports to US",
       "kallor": [
         {
-          "namn": "Middle East Eye",
-          "rubrik": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
-          "tid": 1798754285.0,
+          "namn": "Al Jazeera",
+          "rubrik": "Trump announces 15 percent tariff on copper imports to US",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+          "tid": 1798767686.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "GB",
+          "land": "QA",
           "region": "mellanostern",
-          "agare": "privat",
+          "agare": "statlig",
           "statskontrollerad": false
         },
         {
           "namn": "CNBC",
-          "rubrik": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-          "tid": 1798739133.0,
+          "rubrik": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "tid": 1798744891.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -2844,9 +2686,9 @@
         },
         {
           "namn": "Hindustan Times",
-          "rubrik": "Yemen's Houthis say struck tanker at Saudi port",
-          "url": "https://www.hindustantimes.com/world-news/us-news/yemens-houthis-say-struck-tanker-at-saudi-port-101798656235709.html",
-          "tid": 1798656235.0,
+          "rubrik": "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
+          "tid": 1798741448.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -2855,28 +2697,64 @@
           "statskontrollerad": false
         },
         {
-          "namn": "CGTN",
-          "rubrik": "6 killed, 12 injured in Saudi attack on Yemen's Al-Salif port",
-          "url": "https://news.cgtn.com/news/2027-01-01/news-1Tl7pUL8Kk0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-          "tid": 1798757685.0,
+          "namn": "The Hindu",
+          "rubrik": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+          "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+          "tid": 1798713344.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "CN",
+          "land": "IN",
           "region": "asien",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "agare": "privat",
+          "statskontrollerad": false
         },
         {
-          "namn": "The National",
-          "rubrik": "Saudi-led coalition says Houthis have positioned naval mines in Red Sea",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
-          "tid": 1798730488.0,
+          "namn": "South China Morning Post",
+          "rubrik": "Trump slaps 15% tariff on copper imports",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+          "tid": 1798713111.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "AE",
-          "region": "mellanostern",
-          "agare": "statlig",
-          "statskontrollerad": true
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Trump hits refined copper imports with 15% import tariff",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+          "tid": 1798711980.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Trump hits refined copper imports with 15% import tariff",
+          "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+          "tid": 1798707528.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+          "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+          "tid": 1798718450.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
         }
       ],
       "granskad": false,
@@ -3306,7 +3184,7 @@
         "regioner": {
           "europa": 2
         },
-        "timmar": 86,
+        "timmar": 87,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3538,7 +3416,7 @@
       "data": null
     },
     {
-      "id": "745b032a17",
+      "id": "114007f9cb",
       "amnen": [
         "latinamerika",
         "usa",
@@ -3548,12 +3426,12 @@
         "latinamerika",
         "usa"
       ],
-      "poang": 27.5,
+      "poang": 28.1,
       "vikt": {
-        "bredd": 0.222,
+        "bredd": 0.28,
         "regioner": {
-          "europa": 2,
-          "asien": 2
+          "asien": 2,
+          "europa": 3
         },
         "timmar": 96,
         "konsekvens": null,
@@ -3562,13 +3440,13 @@
         "spar": []
       },
       "maste": false,
-      "antal_kallor": 4,
+      "antal_kallor": 5,
       "har_primarkalla": false,
-      "senast": "2026-12-31T21:46:27+00:00",
+      "senast": "2027-01-01T04:35:00+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
-      "sammanhang": 0.674,
+      "sammanhang": 0.528,
       "betydelse": null,
       "perspektiv": {
         "regioner": [
@@ -3576,55 +3454,75 @@
           "europa"
         ],
         "per_region": {
+          "asien": [
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Cubans celebrate New Year against backdrop of Trump warning",
+              "url": "https://www.straitstimes.com/world/cubans-celebrate-new-year-against-backdrop-of-trump-warning",
+              "tid": 1798778100.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Nervous after US strikes, Cubans celebrate New Year with guns and cakes",
+              "url": "https://www.hindustantimes.com/world-news/us-news/nervous-after-us-strikes-cubans-celebrate-new-year-with-guns-and-cakes-101798746827659.html",
+              "tid": 1798746827.0,
+              "statskontrollerad": false
+            }
+          ],
           "europa": [
             {
               "kalla": "BBC World",
               "land": "GB",
-              "rubrik": "Trump says US working to get stranded Americans out of Cuba",
-              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "tid": 1798753587.0,
+              "rubrik": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+              "tid": 1798751548.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Trump says US working to get stranded Americans out of Cuba",
-              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-              "tid": 1798748820.0,
-              "statskontrollerad": false
-            }
-          ],
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "US Embassy in Havana issues security alert, urges Americans in Cuba to limit public visibility and consider departure",
-              "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-issues-security-alert-urges-americans-in-cuba-to-limit-public-visibility-and-consider-departure-101798691969378.html",
-              "tid": 1798692364.0,
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "US strikes on Cuba: Trump sets his sights on regime change",
+              "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+              "tid": 1798720254.0,
               "statskontrollerad": false
             },
             {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "US embassy says Americans in Cuba should consider departing the island",
-              "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
-              "tid": 1798691608.0,
-              "statskontrollerad": false
+              "kalla": "RT",
+              "land": "RU",
+              "rubrik": "‘Mom, we’re going to die’: Cubans recall nighttime US attack (VIDEO)",
+              "url": "https://rt-english.com/news/650871-havana-cuba-residents-recall-bombing/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+              "tid": 1798774342.0,
+              "statskontrollerad": true
             }
           ]
         },
-        "blind_flack": null,
-        "grannar_svenska": true,
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Trump says US working to get stranded Americans out of Cuba",
+      "reserv_rubrik": "Cubans celebrate New Year against backdrop of Trump warning",
       "kallor": [
         {
+          "namn": "The Straits Times",
+          "rubrik": "Cubans celebrate New Year against backdrop of Trump warning",
+          "url": "https://www.straitstimes.com/world/cubans-celebrate-new-year-against-backdrop-of-trump-warning",
+          "tid": 1798778100.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
           "namn": "BBC World",
-          "rubrik": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "tid": 1798753587.0,
+          "rubrik": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "tid": 1798751548.0,
           "betalvagg": false,
           "typ": "media",
           "land": "GB",
@@ -3633,22 +3531,10 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Guardian",
-          "rubrik": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "tid": 1798748820.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
           "namn": "Hindustan Times",
-          "rubrik": "US Embassy in Havana issues security alert, urges Americans in Cuba to limit public visibility and consider departure",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-issues-security-alert-urges-americans-in-cuba-to-limit-public-visibility-and-consider-departure-101798691969378.html",
-          "tid": 1798692364.0,
+          "rubrik": "Nervous after US strikes, Cubans celebrate New Year with guns and cakes",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nervous-after-us-strikes-cubans-celebrate-new-year-with-guns-and-cakes-101798746827659.html",
+          "tid": 1798746827.0,
           "betalvagg": false,
           "typ": "media",
           "land": "IN",
@@ -3657,16 +3543,28 @@
           "statskontrollerad": false
         },
         {
-          "namn": "The Straits Times",
-          "rubrik": "US embassy says Americans in Cuba should consider departing the island",
-          "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
-          "tid": 1798691608.0,
+          "namn": "France 24",
+          "rubrik": "US strikes on Cuba: Trump sets his sights on regime change",
+          "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+          "tid": 1798720254.0,
           "betalvagg": false,
           "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
           "statskontrollerad": false
+        },
+        {
+          "namn": "RT",
+          "rubrik": "‘Mom, we’re going to die’: Cubans recall nighttime US attack (VIDEO)",
+          "url": "https://rt-english.com/news/650871-havana-cuba-residents-recall-bombing/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+          "tid": 1798774342.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "RU",
+          "region": "europa",
+          "agare": "statlig",
+          "statskontrollerad": true
         }
       ],
       "granskad": false,
@@ -3676,7 +3574,8 @@
       },
       "autopilot": [
         "inget utkast",
-        "ingen källkontroll"
+        "ingen källkontroll",
+        "blind fläck"
       ],
       "data": null
     },
@@ -3686,14 +3585,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 27.4,
+      "poang": 27.5,
       "vikt": {
         "bredd": 0.286,
         "regioner": {
           "afrika": 1,
           "mellanostern": 1
         },
-        "timmar": 81,
+        "timmar": 82,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -3777,6 +3676,183 @@
         "ingen källkontroll",
         "färre än tre oberoende källor (1)",
         "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "f822c55db5",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.4,
+      "vikt": {
+        "bredd": 0.34,
+        "regioner": {
+          "asien": 4,
+          "europa": 2
+        },
+        "timmar": 71,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 6,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T19:03:56+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.785,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
+              "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
+              "tid": 1798743836.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
+              "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+              "tid": 1798737203.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Man shoots dead girl, 9, in Hungary, shocking nation",
+              "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+              "tid": 1798720485.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Straits Times",
+              "land": "SG",
+              "rubrik": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
+              "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+              "tid": 1798701602.0,
+              "statskontrollerad": false
+            }
+          ],
+          "europa": [
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "Hungary: Man shoots dead 9-year-old Roma girl",
+              "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798724700.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+              "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+              "tid": 1798724501.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
+      "kallor": [
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
+          "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
+          "tid": 1798743836.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
+          "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
+          "tid": 1798737203.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "Hungary: Man shoots dead 9-year-old Roma girl",
+          "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798724700.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+          "tid": 1798724501.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Man shoots dead girl, 9, in Hungary, shocking nation",
+          "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+          "tid": 1798720485.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Straits Times",
+          "rubrik": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
+          "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+          "tid": 1798701602.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SG",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 2
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "spärrord: arrest, girl"
       ],
       "data": null
     },
@@ -3984,183 +4060,6 @@
       "data": null
     },
     {
-      "id": "f822c55db5",
-      "amnen": [],
-      "amnen_sektion": [],
-      "poang": 27.3,
-      "vikt": {
-        "bredd": 0.34,
-        "regioner": {
-          "asien": 4,
-          "europa": 2
-        },
-        "timmar": 70,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 6,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T19:03:56+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.785,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "asien",
-          "europa"
-        ],
-        "per_region": {
-          "asien": [
-            {
-              "kalla": "Hindustan Times",
-              "land": "IN",
-              "rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
-              "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
-              "tid": 1798743836.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dawn",
-              "land": "PK",
-              "rubrik": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-              "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
-              "tid": 1798737203.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "South China Morning Post",
-              "land": "HK",
-              "rubrik": "Man shoots dead girl, 9, in Hungary, shocking nation",
-              "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-              "tid": 1798720485.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Straits Times",
-              "land": "SG",
-              "rubrik": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
-              "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
-              "tid": 1798701602.0,
-              "statskontrollerad": false
-            }
-          ],
-          "europa": [
-            {
-              "kalla": "Deutsche Welle",
-              "land": "DE",
-              "rubrik": "Hungary: Man shoots dead 9-year-old Roma girl",
-              "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
-              "tid": 1798724700.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-              "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-              "tid": 1798724501.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
-      "kallor": [
-        {
-          "namn": "Hindustan Times",
-          "rubrik": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
-          "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
-          "tid": 1798743836.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "IN",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dawn",
-          "rubrik": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-          "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation",
-          "tid": 1798737203.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "PK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Deutsche Welle",
-          "rubrik": "Hungary: Man shoots dead 9-year-old Roma girl",
-          "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
-          "tid": 1798724700.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "DE",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Guardian",
-          "rubrik": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-          "tid": 1798724501.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "South China Morning Post",
-          "rubrik": "Man shoots dead girl, 9, in Hungary, shocking nation",
-          "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-          "tid": 1798720485.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "HK",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "The Straits Times",
-          "rubrik": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
-          "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
-          "tid": 1798701602.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SG",
-          "region": "asien",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 2
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "spärrord: arrest, girl"
-      ],
-      "data": null
-    },
-    {
       "id": "0c19132fc6",
       "amnen": [],
       "amnen_sektion": [],
@@ -4302,395 +4201,10 @@
       "data": null
     },
     {
-      "id": "1d2dbac234",
-      "amnen": [
-        "latinamerika",
-        "usa"
-      ],
-      "amnen_sektion": [
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 27.1,
-      "vikt": {
-        "bredd": 0.192,
-        "regioner": {
-          "europa": 3,
-          "usa": 2
-        },
-        "timmar": 94,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 5,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T14:11:36+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.612,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "usa"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "The Guardian",
-              "land": "GB",
-              "rubrik": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-              "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-              "tid": 1798718178.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "BBC World",
-              "land": "GB",
-              "rubrik": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-              "tid": 1798647132.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "RT",
-              "land": "RU",
-              "rubrik": "Cuba will ‘never’ surrender to US – president",
-              "url": "https://rt-english.com/news/650867-cuba-never-kneel-us-empire/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-              "tid": 1798726296.0,
-              "statskontrollerad": true
-            }
-          ],
-          "usa": [
-            {
-              "kalla": "Fox News",
-              "land": "US",
-              "rubrik": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
-              "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
-              "tid": 1798669293.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "CNBC",
-              "land": "US",
-              "rubrik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-              "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-              "tid": 1798648740.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": {
-          "rod": [
-            {
-              "kalla": "Fox News",
-              "rubrik": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
-              "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
-              "tid": 1798669293.0,
-              "lutning": "hoger"
-            }
-          ],
-          "mitten": [
-            {
-              "kalla": "CNBC",
-              "rubrik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-              "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-              "tid": 1798648740.0,
-              "lutning": "mitten"
-            }
-          ]
-        },
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-      "kallor": [
-        {
-          "namn": "The Guardian",
-          "rubrik": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-          "tid": 1798718178.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Fox News",
-          "rubrik": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
-          "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
-          "tid": 1798669293.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "CNBC",
-          "rubrik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-          "tid": 1798648740.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "US",
-          "region": "usa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "BBC World",
-          "rubrik": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "tid": 1798647132.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "GB",
-          "region": "europa",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "RT",
-          "rubrik": "Cuba will ‘never’ surrender to US – president",
-          "url": "https://rt-english.com/news/650867-cuba-never-kneel-us-empire/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-          "tid": 1798726296.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "RU",
-          "region": "europa",
-          "agare": "statlig",
-          "statskontrollerad": true
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 1,
-        "en": 3
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
-      "id": "0aeba90190",
-      "amnen": [
-        "latinamerika",
-        "usa",
-        "varlden"
-      ],
-      "amnen_sektion": [
-        "latinamerika",
-        "usa"
-      ],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.173,
-        "regioner": {
-          "europa": 1,
-          "latinamerika": 1
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T11:52:51+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "europa",
-          "latinamerika"
-        ],
-        "per_region": {
-          "europa": [
-            {
-              "kalla": "El País (English)",
-              "land": "ES",
-              "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-              "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
-              "tid": 1798717971.0,
-              "statskontrollerad": false
-            }
-          ],
-          "latinamerika": [
-            {
-              "kalla": "El País América",
-              "land": "ES",
-              "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-              "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
-              "tid": 1798717971.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": true,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-      "kallor": [
-        {
-          "namn": "El País (English)",
-          "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-          "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
-          "tid": 1798717971.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "europa",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "El País América",
-          "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-          "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
-          "tid": 1798717971.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "ES",
-          "region": "latinamerika",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)"
-      ],
-      "data": null
-    },
-    {
-      "id": "1aeb5aaff1",
-      "amnen": [
-        "latinamerika",
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "latinamerika"
-      ],
-      "poang": 27.0,
-      "vikt": {
-        "bredd": 0.169,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 96,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T08:13:05+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.637,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "SVT Nyheter",
-              "land": "SE",
-              "rubrik": "Uppgifter: Så vill USA förändra Kuba",
-              "url": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba",
-              "tid": 1798655346.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Uppgifter: Kubanska drönare kunde inte nå USA",
-              "url": "https://www.di.se/nyheter/uppgifter-kubanska-dronare-kunde-inte-na-usa/",
-              "tid": 1798704785.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Uppgifter: Så vill USA förändra Kuba",
-      "kallor": [
-        {
-          "namn": "SVT Nyheter",
-          "rubrik": "Uppgifter: Så vill USA förändra Kuba",
-          "url": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba",
-          "tid": 1798655346.0,
-          "betalvagg": false,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "public-service",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Uppgifter: Kubanska drönare kunde inte nå USA",
-          "url": "https://www.di.se/nyheter/uppgifter-kubanska-dronare-kunde-inte-na-usa/",
-          "tid": 1798704785.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (2)",
-        "bara en region",
-        "blind fläck"
-      ],
-      "data": null
-    },
-    {
       "id": "1dd6aa61a4",
       "amnen": [],
       "amnen_sektion": [],
-      "poang": 27.0,
+      "poang": 27.2,
       "vikt": {
         "bredd": 0.85,
         "regioner": {
@@ -4699,7 +4213,7 @@
           "asien": 6,
           "europa": 3
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5030,6 +4544,535 @@
       "data": null
     },
     {
+      "id": "0aeba90190",
+      "amnen": [
+        "latinamerika",
+        "usa",
+        "varlden"
+      ],
+      "amnen_sektion": [
+        "latinamerika",
+        "usa"
+      ],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.173,
+        "regioner": {
+          "europa": 1,
+          "latinamerika": 1
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T11:52:51+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "europa",
+          "latinamerika"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "El País (English)",
+              "land": "ES",
+              "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
+              "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+              "tid": 1798717971.0,
+              "statskontrollerad": false
+            }
+          ],
+          "latinamerika": [
+            {
+              "kalla": "El País América",
+              "land": "ES",
+              "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
+              "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+              "tid": 1798717971.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
+      "kallor": [
+        {
+          "namn": "El País (English)",
+          "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
+          "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+          "tid": 1798717971.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "El País América",
+          "rubrik": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
+          "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+          "tid": 1798717971.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "ES",
+          "region": "latinamerika",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)"
+      ],
+      "data": null
+    },
+    {
+      "id": "1aeb5aaff1",
+      "amnen": [
+        "latinamerika",
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "latinamerika"
+      ],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.169,
+        "regioner": {
+          "sverige": 2
+        },
+        "timmar": 96,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 2,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T08:13:05+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.637,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Uppgifter: Så vill USA förändra Kuba",
+              "url": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba",
+              "tid": 1798655346.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Uppgifter: Kubanska drönare kunde inte nå USA",
+              "url": "https://www.di.se/nyheter/uppgifter-kubanska-dronare-kunde-inte-na-usa/",
+              "tid": 1798704785.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Uppgifter: Så vill USA förändra Kuba",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Uppgifter: Så vill USA förändra Kuba",
+          "url": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba",
+          "tid": 1798655346.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Uppgifter: Kubanska drönare kunde inte nå USA",
+          "url": "https://www.di.se/nyheter/uppgifter-kubanska-dronare-kunde-inte-na-usa/",
+          "tid": 1798704785.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (2)",
+        "bara en region",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
+      "id": "cac686cd0f",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 27.0,
+      "vikt": {
+        "bredd": 0.709,
+        "regioner": {
+          "europa": 5,
+          "asien": 4,
+          "usa": 3,
+          "mellanostern": 1
+        },
+        "timmar": 27,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 13,
+      "har_primarkalla": false,
+      "senast": "2027-01-01T01:43:18+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.708,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "europa",
+          "mellanostern",
+          "usa"
+        ],
+        "per_region": {
+          "europa": [
+            {
+              "kalla": "BBC World",
+              "land": "GB",
+              "rubrik": "At least 60 dead after avalanche buries Kashmir village",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+              "tid": 1798767798.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "France 24",
+              "land": "FR",
+              "rubrik": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+              "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+              "tid": 1798735277.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Guardian",
+              "land": "GB",
+              "rubrik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+              "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+              "tid": 1798728388.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Deutsche Welle",
+              "land": "DE",
+              "rubrik": "India news: Dozens dead after avalanche buries Kashmir village",
+              "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+              "tid": 1798709880.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Le Monde (English)",
+              "land": "FR",
+              "rubrik": "Avalanche in Indian Kashmir kills 28, nearly 60 missing",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/31/avalanche-in-indian-kashmir-kills-28-nearly-60-missing_6816839_4.html",
+              "tid": 1798728630.0,
+              "statskontrollerad": false
+            }
+          ],
+          "asien": [
+            {
+              "kalla": "Dawn",
+              "land": "PK",
+              "rubrik": "At least 65 dead in avalanche in India-occupied Kashmir amid worst snowfall in decades",
+              "url": "https://www.dawn.com/news/2054992/at-least-65-dead-in-avalanche-in-india-occupied-kashmir-amid-worst-snowfall-in-decades",
+              "tid": 1798724519.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "South China Morning Post",
+              "land": "HK",
+              "rubrik": "Avalanche in Indian Kashmir kills 28, 60 missing",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+              "tid": 1798712592.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Japan Times",
+              "land": "JP",
+              "rubrik": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+              "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+              "tid": 1798706160.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "CGTN",
+              "land": "CN",
+              "rubrik": "Dozens feared trapped in avalanche in Indian-controlled Kashmir: media",
+              "url": "https://news.cgtn.com/news/2026-12-31/news-1Tk3rlPxcWY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+              "tid": 1798702290.0,
+              "statskontrollerad": true
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "NPR",
+              "land": "US",
+              "rubrik": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+              "tid": 1798715615.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Washington Post",
+              "land": "US",
+              "rubrik": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+              "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+              "tid": 1798758668.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The New York Times",
+              "land": "US",
+              "rubrik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+              "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+              "tid": 1798747349.0,
+              "statskontrollerad": false
+            }
+          ],
+          "mellanostern": [
+            {
+              "kalla": "The National",
+              "land": "AE",
+              "rubrik": "At least 65 killed by avalanche in Indian Kashmir as heavy snowfall hampers rescue",
+              "url": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/",
+              "tid": 1798710040.0,
+              "statskontrollerad": true
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": true,
+        "usa": null,
+        "usa_blind": "mest_bla"
+      },
+      "reserv_rubrik": "At least 60 dead after avalanche buries Kashmir village",
+      "kallor": [
+        {
+          "namn": "BBC World",
+          "rubrik": "At least 60 dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "tid": 1798767798.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "France 24",
+          "rubrik": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+          "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+          "tid": 1798735277.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Guardian",
+          "rubrik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "tid": 1798728388.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "GB",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dawn",
+          "rubrik": "At least 65 dead in avalanche in India-occupied Kashmir amid worst snowfall in decades",
+          "url": "https://www.dawn.com/news/2054992/at-least-65-dead-in-avalanche-in-india-occupied-kashmir-amid-worst-snowfall-in-decades",
+          "tid": 1798724519.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "NPR",
+          "rubrik": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "tid": 1798715615.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "South China Morning Post",
+          "rubrik": "Avalanche in Indian Kashmir kills 28, 60 missing",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+          "tid": 1798712592.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "HK",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Deutsche Welle",
+          "rubrik": "India news: Dozens dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "tid": 1798709880.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "DE",
+          "region": "europa",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Japan Times",
+          "rubrik": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+          "tid": 1798706160.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "JP",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Washington Post",
+          "rubrik": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+          "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+          "tid": 1798758668.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The New York Times",
+          "rubrik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+          "tid": 1798747349.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Le Monde (English)",
+          "rubrik": "Avalanche in Indian Kashmir kills 28, nearly 60 missing",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/31/avalanche-in-indian-kashmir-kills-28-nearly-60-missing_6816839_4.html",
+          "tid": 1798728630.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "FR",
+          "region": "europa",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The National",
+          "rubrik": "At least 65 killed by avalanche in Indian Kashmir as heavy snowfall hampers rescue",
+          "url": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/",
+          "tid": 1798710040.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "AE",
+          "region": "mellanostern",
+          "agare": "statlig",
+          "statskontrollerad": true
+        },
+        {
+          "namn": "CGTN",
+          "rubrik": "Dozens feared trapped in avalanche in Indian-controlled Kashmir: media",
+          "url": "https://news.cgtn.com/news/2026-12-31/news-1Tk3rlPxcWY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+          "tid": 1798702290.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "CN",
+          "region": "asien",
+          "agare": "statlig",
+          "statskontrollerad": true
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "c8f338e6fa",
       "amnen": [
         "geopolitik",
@@ -5039,14 +5082,14 @@
         "geopolitik",
         "sverige"
       ],
-      "poang": 25.4,
+      "poang": 25.5,
       "vikt": {
         "bredd": 0.217,
         "regioner": {
           "sverige": 2,
           "europa": 1
         },
-        "timmar": 29,
+        "timmar": 30,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5155,6 +5198,149 @@
       "data": null
     },
     {
+      "id": "38697da095",
+      "amnen": [
+        "ai"
+      ],
+      "amnen_sektion": [
+        "ai"
+      ],
+      "poang": 24.7,
+      "vikt": {
+        "bredd": 0.196,
+        "regioner": {
+          "asien": 3,
+          "usa": 1
+        },
+        "timmar": 26,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "teknik"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 4,
+      "har_primarkalla": false,
+      "senast": "2026-12-31T09:09:54+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.722,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "asien",
+          "usa"
+        ],
+        "per_region": {
+          "asien": [
+            {
+              "kalla": "Rappler",
+              "land": "PH",
+              "rubrik": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+              "url": "https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/",
+              "tid": 1798708194.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "The Hindu",
+              "land": "IN",
+              "rubrik": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+              "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+              "tid": 1798688647.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Hindustan Times",
+              "land": "IN",
+              "rubrik": "US government wants companies to change encryption methods amid AI threat to online security",
+              "url": "https://www.hindustantimes.com/world-news/us-news/us-government-wants-companies-to-change-encryption-methods-amid-ai-threat-to-online-security-101798679645613.html",
+              "tid": 1798682987.0,
+              "statskontrollerad": false
+            }
+          ],
+          "usa": [
+            {
+              "kalla": "The Information",
+              "land": "US",
+              "rubrik": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+              "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+              "tid": 1798682679.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "saknas_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "kallor": [
+        {
+          "namn": "Rappler",
+          "rubrik": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+          "url": "https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/",
+          "tid": 1798708194.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "PH",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Hindu",
+          "rubrik": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+          "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+          "tid": 1798688647.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Hindustan Times",
+          "rubrik": "US government wants companies to change encryption methods amid AI threat to online security",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-government-wants-companies-to-change-encryption-methods-amid-ai-threat-to-online-security-101798679645613.html",
+          "tid": 1798682987.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "IN",
+          "region": "asien",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "The Information",
+          "rubrik": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+          "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+          "tid": 1798682679.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "US",
+          "region": "usa",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 1,
+        "en": 3
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "blind fläck"
+      ],
+      "data": null
+    },
+    {
       "id": "46f8da518f",
       "amnen": [
         "noje"
@@ -5162,13 +5348,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 22.8,
+      "poang": 22.9,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 37,
+        "timmar": 38,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5262,14 +5448,14 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 22.0,
+      "poang": 22.2,
       "vikt": {
         "bredd": 0.377,
         "regioner": {
           "norden": 1,
           "sverige": 1
         },
-        "timmar": 18,
+        "timmar": 19,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5363,14 +5549,14 @@
         "varlden"
       ],
       "amnen_sektion": [],
-      "poang": 21.4,
+      "poang": 21.7,
       "vikt": {
         "bredd": 0.116,
         "regioner": {
           "europa": 1,
           "asien": 1
         },
-        "timmar": 14,
+        "timmar": 15,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5459,6 +5645,122 @@
       "data": null
     },
     {
+      "id": "e8e33afd7f",
+      "amnen": [
+        "sverige"
+      ],
+      "amnen_sektion": [
+        "sverige"
+      ],
+      "poang": 21.3,
+      "vikt": {
+        "bredd": 0.246,
+        "regioner": {
+          "sverige": 3
+        },
+        "timmar": 21,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": []
+      },
+      "maste": false,
+      "antal_kallor": 3,
+      "har_primarkalla": false,
+      "senast": "2027-01-01T00:00:00+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 0.861,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "sverige"
+        ],
+        "per_region": {
+          "sverige": [
+            {
+              "kalla": "SVT Nyheter",
+              "land": "SE",
+              "rubrik": "Här ringdes 2027 in",
+              "url": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in",
+              "tid": 1798759230.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens Nyheter",
+              "land": "SE",
+              "rubrik": "Det här blir inne (och ute) 2027",
+              "url": "https://www.dn.se/podd/kara-dagbok/det-har-blir-inne-och-ute-2027/",
+              "tid": 1798761600.0,
+              "statskontrollerad": false
+            },
+            {
+              "kalla": "Dagens industri",
+              "land": "SE",
+              "rubrik": "Så blir makroåret 2027",
+              "url": "https://www.di.se/analys/sa-blir-makroaret-2027/",
+              "tid": 1798719968.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": "bara_i_sverige",
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Här ringdes 2027 in",
+      "kallor": [
+        {
+          "namn": "SVT Nyheter",
+          "rubrik": "Här ringdes 2027 in",
+          "url": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in",
+          "tid": 1798759230.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "public-service",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens Nyheter",
+          "rubrik": "Det här blir inne (och ute) 2027",
+          "url": "https://www.dn.se/podd/kara-dagbok/det-har-blir-inne-och-ute-2027/",
+          "tid": 1798761600.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        },
+        {
+          "namn": "Dagens industri",
+          "rubrik": "Så blir makroåret 2027",
+          "url": "https://www.di.se/analys/sa-blir-makroaret-2027/",
+          "tid": 1798719968.0,
+          "betalvagg": true,
+          "typ": "media",
+          "land": "SE",
+          "region": "sverige",
+          "agare": "privat",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 3,
+        "en": 0
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll"
+      ],
+      "data": null
+    },
+    {
       "id": "d4179c1fc1",
       "amnen": [
         "sverige",
@@ -5467,13 +5769,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 20.3,
+      "poang": 20.5,
       "vikt": {
         "bredd": 0.185,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 19,
+        "timmar": 20,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5556,102 +5858,6 @@
       "data": null
     },
     {
-      "id": "e8e33afd7f",
-      "amnen": [
-        "sverige"
-      ],
-      "amnen_sektion": [
-        "sverige"
-      ],
-      "poang": 20.2,
-      "vikt": {
-        "bredd": 0.154,
-        "regioner": {
-          "sverige": 2
-        },
-        "timmar": 20,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": []
-      },
-      "maste": false,
-      "antal_kallor": 2,
-      "har_primarkalla": false,
-      "senast": "2026-12-31T12:26:08+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 0.659,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "sverige"
-        ],
-        "per_region": {
-          "sverige": [
-            {
-              "kalla": "Dagens industri",
-              "land": "SE",
-              "rubrik": "Så blir makroåret 2027",
-              "url": "https://www.di.se/analys/sa-blir-makroaret-2027/",
-              "tid": 1798719968.0,
-              "statskontrollerad": false
-            },
-            {
-              "kalla": "Dagens Nyheter",
-              "land": "SE",
-              "rubrik": "Tolv kulturpersoner siar om 2027 – så blir det nya året",
-              "url": "https://www.dn.se/kultur/tolv-kulturpersoner-siar-om-2027-sa-blir-det-nya-aret/",
-              "tid": 1798698379.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": "bara_i_sverige",
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Så blir makroåret 2027",
-      "kallor": [
-        {
-          "namn": "Dagens industri",
-          "rubrik": "Så blir makroåret 2027",
-          "url": "https://www.di.se/analys/sa-blir-makroaret-2027/",
-          "tid": 1798719968.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        },
-        {
-          "namn": "Dagens Nyheter",
-          "rubrik": "Tolv kulturpersoner siar om 2027 – så blir det nya året",
-          "url": "https://www.dn.se/kultur/tolv-kulturpersoner-siar-om-2027-sa-blir-det-nya-aret/",
-          "tid": 1798698379.0,
-          "betalvagg": true,
-          "typ": "media",
-          "land": "SE",
-          "region": "sverige",
-          "agare": "privat",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 3,
-        "en": 0
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll"
-      ],
-      "data": null
-    },
-    {
       "id": "a103c2b1d7",
       "amnen": [
         "noje"
@@ -5659,13 +5865,13 @@
       "amnen_sektion": [
         "noje"
       ],
-      "poang": 15.5,
+      "poang": 16.0,
       "vikt": {
         "bredd": 0.154,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 6,
+        "timmar": 7,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5759,13 +5965,13 @@
       "amnen_sektion": [
         "sverige"
       ],
-      "poang": 14.9,
+      "poang": 15.6,
       "vikt": {
         "bredd": 0.169,
         "regioner": {
           "sverige": 2
         },
-        "timmar": 5,
+        "timmar": 6,
         "konsekvens": null,
         "bekraftad": null,
         "maste": false,
@@ -5849,89 +6055,6 @@
       "data": null
     },
     {
-      "id": "fa7b4d4317",
-      "amnen": [
-        "ai",
-        "rymd"
-      ],
-      "amnen_sektion": [
-        "ai",
-        "rymd"
-      ],
-      "poang": 13.0,
-      "vikt": {
-        "bredd": 0.15,
-        "regioner": {
-          "global": 1
-        },
-        "timmar": 1,
-        "konsekvens": null,
-        "bekraftad": null,
-        "maste": false,
-        "spar": [
-          "miljo",
-          "teknik"
-        ]
-      },
-      "maste": false,
-      "antal_kallor": 1,
-      "har_primarkalla": true,
-      "senast": "2026-12-31T05:00:00+00:00",
-      "utkast": null,
-      "kallkontroll": null,
-      "narrativ": null,
-      "sammanhang": 1.0,
-      "betydelse": null,
-      "perspektiv": {
-        "regioner": [
-          "global"
-        ],
-        "per_region": {
-          "global": [
-            {
-              "kalla": "arXiv cs.AI",
-              "land": "INT",
-              "rubrik": "Real-Time Wildfire Localization on the NASA Autonomous Modular Sensor using Deep Learning",
-              "url": "https://arxiv.org/abs/2601.14475",
-              "tid": 1798693200.0,
-              "statskontrollerad": false
-            }
-          ]
-        },
-        "blind_flack": null,
-        "grannar_svenska": false,
-        "usa": null,
-        "usa_blind": null
-      },
-      "reserv_rubrik": "Real-Time Wildfire Localization on the NASA Autonomous Modular Sensor using Deep Learning",
-      "kallor": [
-        {
-          "namn": "arXiv cs.AI",
-          "rubrik": "Real-Time Wildfire Localization on the NASA Autonomous Modular Sensor using Deep Learning",
-          "url": "https://arxiv.org/abs/2601.14475",
-          "tid": 1798693200.0,
-          "betalvagg": false,
-          "typ": "forskning",
-          "land": "INT",
-          "region": "global",
-          "agare": "organisation",
-          "statskontrollerad": false
-        }
-      ],
-      "granskad": false,
-      "relevans": {
-        "sv": 0,
-        "en": 1
-      },
-      "autopilot": [
-        "inget utkast",
-        "ingen källkontroll",
-        "färre än tre oberoende källor (1)",
-        "bara en region"
-      ],
-      "data": null
-    },
-    {
       "id": "b72ac069b2",
       "amnen": [
         "latinamerika"
@@ -5990,6 +6113,82 @@
           "rubrik": "Climate change puts migratory animals, ecosystems and local economies at risk",
           "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
           "tid": 1798716222.0,
+          "betalvagg": false,
+          "typ": "media",
+          "land": "US",
+          "region": "global",
+          "agare": "organisation",
+          "statskontrollerad": false
+        }
+      ],
+      "granskad": false,
+      "relevans": {
+        "sv": 0,
+        "en": 1
+      },
+      "autopilot": [
+        "inget utkast",
+        "ingen källkontroll",
+        "färre än tre oberoende källor (1)",
+        "bara en region"
+      ],
+      "data": null
+    },
+    {
+      "id": "1974cf5393",
+      "amnen": [],
+      "amnen_sektion": [],
+      "poang": 12.5,
+      "vikt": {
+        "bredd": 0.1,
+        "regioner": {
+          "global": 1
+        },
+        "timmar": 1,
+        "konsekvens": null,
+        "bekraftad": null,
+        "maste": false,
+        "spar": [
+          "miljo"
+        ]
+      },
+      "maste": false,
+      "antal_kallor": 1,
+      "har_primarkalla": false,
+      "senast": "2026-12-30T17:56:23+00:00",
+      "utkast": null,
+      "kallkontroll": null,
+      "narrativ": null,
+      "sammanhang": 1.0,
+      "betydelse": null,
+      "perspektiv": {
+        "regioner": [
+          "global"
+        ],
+        "per_region": {
+          "global": [
+            {
+              "kalla": "Mongabay",
+              "land": "US",
+              "rubrik": "Cacti, the plants built for drought, can’t cope with climate extremes",
+              "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+              "tid": 1798653383.0,
+              "statskontrollerad": false
+            }
+          ]
+        },
+        "blind_flack": null,
+        "grannar_svenska": false,
+        "usa": null,
+        "usa_blind": null
+      },
+      "reserv_rubrik": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "kallor": [
+        {
+          "namn": "Mongabay",
+          "rubrik": "Cacti, the plants built for drought, can’t cope with climate extremes",
+          "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+          "tid": 1798653383.0,
           "betalvagg": false,
           "typ": "media",
           "land": "US",
@@ -6422,7 +6621,7 @@
       "data": null
     },
     {
-      "id": "d62f177c42",
+      "id": "0a948e342a",
       "amnen": [
         "noje"
       ],
@@ -6444,7 +6643,7 @@
       "maste": false,
       "antal_kallor": 1,
       "har_primarkalla": false,
-      "senast": "2027-01-01T03:44:59+00:00",
+      "senast": "2027-01-01T05:01:27+00:00",
       "utkast": null,
       "kallkontroll": null,
       "narrativ": null,
@@ -6459,9 +6658,9 @@
             {
               "kalla": "Expressen Nöje",
               "land": "SE",
-              "rubrik": "Kunskapskanalen har slutat sända",
-              "url": "https://www.expressen.se/noje/tv-och-streaming/kunskapskanalen-har-slutat-sanda/",
-              "tid": 1798775099.0,
+              "rubrik": "Louie Pérez död – hade världshit med Los Lobos",
+              "url": "https://www.expressen.se/noje/louie-perez-dod-hade-varldshit-med-los-lobos/",
+              "tid": 1798779687.0,
               "statskontrollerad": false
             }
           ]
@@ -6471,13 +6670,13 @@
         "usa": null,
         "usa_blind": null
       },
-      "reserv_rubrik": "Kunskapskanalen har slutat sända",
+      "reserv_rubrik": "Louie Pérez död – hade världshit med Los Lobos",
       "kallor": [
         {
           "namn": "Expressen Nöje",
-          "rubrik": "Kunskapskanalen har slutat sända",
-          "url": "https://www.expressen.se/noje/tv-och-streaming/kunskapskanalen-har-slutat-sanda/",
-          "tid": 1798775099.0,
+          "rubrik": "Louie Pérez död – hade världshit med Los Lobos",
+          "url": "https://www.expressen.se/noje/louie-perez-dod-hade-varldshit-med-los-lobos/",
+          "tid": 1798779687.0,
           "betalvagg": false,
           "typ": "media",
           "land": "SE",
@@ -6504,7 +6703,7 @@
     {
       "id": "svt",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 25,
       "url": "https://www.svt.se/nyheter/rss.xml"
     },
     {
@@ -6516,7 +6715,7 @@
     {
       "id": "dn",
       "ok": true,
-      "artiklar": 52,
+      "artiklar": 54,
       "url": "https://www.dn.se/rss/"
     },
     {
@@ -6539,7 +6738,7 @@
     {
       "id": "nrk",
       "ok": true,
-      "artiklar": 41,
+      "artiklar": 40,
       "url": "https://www.nrk.no/toppsaker.rss"
     },
     {
@@ -6575,7 +6774,7 @@
     {
       "id": "ft",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.ft.com/rss/home"
     },
     {
@@ -6587,7 +6786,7 @@
     {
       "id": "bbc",
       "ok": true,
-      "artiklar": 30,
+      "artiklar": 28,
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
@@ -6599,7 +6798,7 @@
     {
       "id": "lemonde",
       "ok": true,
-      "artiklar": 13,
+      "artiklar": 14,
       "url": "https://www.lemonde.fr/en/rss/une.xml"
     },
     {
@@ -6617,13 +6816,13 @@
     {
       "id": "dw",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://rss.dw.com/rdf/rss-en-all"
     },
     {
       "id": "elpais",
       "ok": true,
-      "artiklar": 11,
+      "artiklar": 10,
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     },
     {
@@ -6652,7 +6851,7 @@
     {
       "id": "wapo",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 24,
       "url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
@@ -6682,7 +6881,7 @@
     {
       "id": "cnbc",
       "ok": true,
-      "artiklar": 24,
+      "artiklar": 23,
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     {
@@ -6694,7 +6893,7 @@
     {
       "id": "nasa",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 8,
       "url": "https://www.nasa.gov/news-release/feed/"
     },
     {
@@ -6763,9 +6962,8 @@
     },
     {
       "id": "arxiv-ai",
-      "ok": true,
-      "artiklar": 333,
-      "url": "https://rss.arxiv.org/rss/cs.AI"
+      "ok": false,
+      "fel": "inga artiklar"
     },
     {
       "id": "hf-blog",
@@ -6806,7 +7004,7 @@
     {
       "id": "techcrunch",
       "ok": true,
-      "artiklar": 9,
+      "artiklar": 7,
       "url": "https://techcrunch.com/feed/"
     },
     {
@@ -6830,7 +7028,7 @@
     {
       "id": "fz",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 7,
       "url": "https://www.fz.se/feeds/nyheter"
     },
     {
@@ -6842,7 +7040,7 @@
     {
       "id": "expressen-noje",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 16,
       "url": "https://www.expressen.se/rss/noje"
     },
     {
@@ -6866,7 +7064,7 @@
     {
       "id": "breaking-defense",
       "ok": true,
-      "artiklar": 7,
+      "artiklar": 6,
       "url": "https://breakingdefense.com/feed/"
     },
     {
@@ -6924,7 +7122,7 @@
     {
       "id": "the-information",
       "ok": true,
-      "artiklar": 15,
+      "artiklar": 14,
       "url": "https://www.theinformation.com/feed"
     },
     {
@@ -6936,7 +7134,7 @@
     {
       "id": "hacker-news",
       "ok": true,
-      "artiklar": 8,
+      "artiklar": 5,
       "url": "https://hnrss.org/frontpage?points=250"
     },
     {
@@ -6977,7 +7175,7 @@
     {
       "id": "huffpost",
       "ok": true,
-      "artiklar": 1,
+      "artiklar": 2,
       "url": "https://www.huffpost.com/section/world-news/feed"
     },
     {
@@ -7000,7 +7198,7 @@
     {
       "id": "reason",
       "ok": true,
-      "artiklar": 33,
+      "artiklar": 32,
       "url": "https://reason.com/latest/feed/"
     },
     {
@@ -7012,7 +7210,7 @@
     {
       "id": "daily-caller",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://dailycaller.com/feed/"
     },
     {
@@ -7048,7 +7246,7 @@
     {
       "id": "toms-hardware",
       "ok": true,
-      "artiklar": 23,
+      "artiklar": 22,
       "url": "https://www.tomshardware.com/feeds/all"
     },
     {
@@ -7083,7 +7281,7 @@
     {
       "id": "agenciabrasil",
       "ok": true,
-      "artiklar": 2,
+      "artiklar": 1,
       "url": "https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml"
     },
     {
@@ -7118,7 +7316,7 @@
     {
       "id": "africanews",
       "ok": true,
-      "artiklar": 17,
+      "artiklar": 15,
       "url": "https://www.africanews.com/feed/rss"
     },
     {
@@ -7130,7 +7328,7 @@
     {
       "id": "thenational",
       "ok": true,
-      "artiklar": 70,
+      "artiklar": 71,
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
@@ -7166,7 +7364,7 @@
     {
       "id": "yonhap",
       "ok": true,
-      "artiklar": 64,
+      "artiklar": 67,
       "url": "https://en.yna.co.kr/RSS/news.xml"
     },
     {
@@ -7190,7 +7388,7 @@
     {
       "id": "abc-au",
       "ok": true,
-      "artiklar": 25,
+      "artiklar": 23,
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml"
     },
     {
@@ -7201,13 +7399,13 @@
     {
       "id": "dr",
       "ok": true,
-      "artiklar": 19,
+      "artiklar": 18,
       "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder"
     },
     {
       "id": "ruv",
       "ok": true,
-      "artiklar": 10,
+      "artiklar": 9,
       "url": "https://www.ruv.is/rss/english"
     },
     {
@@ -7277,7 +7475,7 @@
     {
       "id": "focustaiwan",
       "ok": true,
-      "artiklar": 26,
+      "artiklar": 29,
       "url": "https://feeds.feedburner.com/rsscna/engnews"
     },
     {
